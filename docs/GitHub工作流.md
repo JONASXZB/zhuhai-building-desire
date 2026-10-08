@@ -41,7 +41,7 @@ Release以单文件输出，不创建ZIP。新的Release自带更新后的`asset
 
 日常更新：完成相应局部建模/验证后，提交源码、当前数据及`发布/`里的模型与图纸，再push到main，Vercel即自动部署。只上传源码而未提交更新后的模型资源，不能改变网站的建筑几何。分支push用于预览，main用于正式网址。每次构建的`/deployment.json`可核对实际Git提交与59个模型资源检查结果；新增楼层后数量可变化。原始离线HTML和完整模型仍在Release中保留，不把238MB整合离线HTML塞入Git。
 
-`scripts/build-web.mjs`复用现有查看器构建脚本，必要时从已提交静态资源恢复两项原有输入；遇到不同的本地模型会报错并保留，不覆盖用户修改。`npm run test:web`验证恢复、修改保护、缺失引用及损坏GLB。建筑几何仍按三级验证流程在本地或Actions制作，Vercel不会重建整栋建筑。
+`scripts/build-web.mjs`复用现有查看器构建脚本，按当前`发布/special/r79-special-data.js`的资源引用恢复两项输入；不用历史Release清单替换当前模型。遇到不同的本地模型会报错并保留，不覆盖用户修改。`npm run test:web`验证恢复、修改保护、新模型不会回退、缺失引用及损坏GLB。建筑几何仍按三级验证流程在本地或Actions制作，Vercel不会重建整栋建筑。
 
 ## 验证与修改边界
 

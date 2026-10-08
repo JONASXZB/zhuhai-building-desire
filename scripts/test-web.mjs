@@ -14,6 +14,8 @@ async function fixture(t) {
   const bytes = Buffer.alloc(12);bytes.write('glTF');bytes.writeUInt32LE(2,4);bytes.writeUInt32LE(12,8);
   const sha = crypto.createHash('sha256').update(bytes).digest('hex');
   const name = sha+'.glb'; await fs.writeFile(path.join(root,'发布/assets',name),bytes);
+  await fs.writeFile(path.join(root,'发布/special/r79-special-data.js'),
+    'window.R79_SPECIAL='+JSON.stringify({assets:{1:'/assets/'+name,2:'/assets/'+name}})+';');
   await fs.writeFile(path.join(root,'artifacts/asset-manifest.json'),JSON.stringify({files:
     ['模型/A2-1f-r79.glb','模型/A2-2f-fine-dining-r79.glb'].map(p=>({path:p,asset:name,bytes:12,sha256:sha}))}));
   return {root,bytes,name};
@@ -28,6 +30,17 @@ test('changed local input is preserved',async t=>{
   const p=path.join(root,'模型/A2-1f-r79.glb');await fs.writeFile(p,'local edit');
   await assert.rejects(restoreViewerInputs(root),/Preserve changed local model/);
   assert.equal(await fs.readFile(p,'utf8'),'local edit');
+});
+test('new floor metadata takes precedence over frozen release history',async t=>{
+  const {root,bytes,name}=await fixture(t);
+  const next=Buffer.alloc(16);bytes.copy(next);next.writeUInt32LE(16,8);
+  const sha=crypto.createHash('sha256').update(next).digest('hex');
+  await fs.writeFile(path.join(root,'发布/assets',sha+'.glb'),next);
+  await fs.writeFile(path.join(root,'发布/special/r79-special-data.js'),
+    'window.R79_SPECIAL='+JSON.stringify({assets:{1:'/assets/'+sha+'.glb',2:'/assets/'+name}})+';');
+  await restoreViewerInputs(root);
+  assert.deepEqual(await fs.readFile(path.join(root,'模型/A2-1f-r79.glb')),next);
+  assert.deepEqual(await fs.readFile(path.join(root,'模型/A2-2f-fine-dining-r79.glb')),bytes);
 });
 test('missing browser model reference rejects deployment',async t=>{
   const {root}=await fixture(t);

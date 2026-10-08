@@ -8,16 +8,23 @@ import {fileURLToPath} from 'node:url';
 const root = path.resolve(import.meta.dirname, '..');
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 export async function restoreViewerInputs(base) {
-  const manifest = JSON.parse(await fs.readFile(path.join(base, 'artifacts/asset-manifest.json'), 'utf8'));
-  for (const name of ['模型/A2-1f-r79.glb', '模型/A2-2f-fine-dining-r79.glb']) {
-    const item = manifest.files.find(x => x.path === name);
-    if (!item || !/^[a-f0-9]{64}\.glb$/.test(item.asset)) throw new Error('Missing viewer input: '+name);
-    const bytes = await fs.readFile(path.join(base, '发布/assets', item.asset));
-    if (bytes.length !== item.bytes || hash(bytes) !== item.sha256) throw new Error('Viewer input checksum: '+name);
+  // Use CURRENT committed viewer metadata, not the immutable historical Release.
+  // Otherwise a future floor update could silently restore an older model.
+  const text = (await fs.readFile(path.join(base,'发布/special/r79-special-data.js'),'utf8')).trim();
+  const prefix='window.R79_SPECIAL=';
+  if (!text.startsWith(prefix) || !text.endsWith(';')) throw new Error('Invalid current viewer metadata');
+  const current = JSON.parse(text.slice(prefix.length,-1));
+  const names=['模型/A2-1f-r79.glb', '模型/A2-2f-fine-dining-r79.glb'];
+  for (const [i,name] of names.entries()) {
+    const asset = current.assets?.[i+1];
+    if (!/^\/assets\/[a-f0-9]{64}\.glb$/.test(asset || '')) throw new Error('Missing viewer input: '+name);
+    const digest=path.basename(asset).slice(0,64);
+    const bytes = await fs.readFile(path.join(base,'发布',asset.slice(1)));
+    if (hash(bytes) !== digest) throw new Error('Viewer input checksum: '+name);
     const dest = path.join(base, name);
     let existing;
     try { existing = await fs.readFile(dest); } catch (e) { if (e.code !== 'ENOENT') throw e; }
-    if (existing && hash(existing) !== item.sha256) throw new Error('Preserve changed local model: '+name);
+    if (existing && hash(existing) !== digest) throw new Error('Preserve changed local model: '+name);
     if (!existing) { await fs.mkdir(path.dirname(dest), {recursive:true}); await fs.writeFile(dest, bytes); }
   }
 }
