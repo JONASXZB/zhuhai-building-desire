@@ -1,0 +1,15 @@
+{
+  "repository": "JONASXZB/zhuhai-building-desire",
+  "visibility": "private",
+  "vercelTeam": "jonasxzbs-projects",
+  "vercelProject": "haixu-building-explorer-2",
+  "vercelProjectId": "prj_GEciXn3Ly2kxMqpnHABcGRgn3hMp",
+  "productionBranch": "main",
+  "rootDirectory": null,
+  "installCommand": "npm ci --no-audit --no-fund",
+  "buildCommand": "npm run build:web",
+  "outputDirectory": "发布",
+  "productionUrl": "https://haixu-building-explorer-2.vercel.app",
+  "secretsCommitted": false,
+  "geometryRebuiltDuringDeployment": false
+}

@@ -2,6 +2,12 @@
 
 GitHub开发入口：[完整GitHub工作流](docs/GitHub工作流.md)。首次克隆后先运行`python3 scripts/assets.py --profile full`恢复大模型及离线查看器；资源通过版本Release交付并校验SHA-256。
 
+## 在线部署
+
+现有Vercel项目`haixu-building-explorer-2`已连接此私有仓库；生产分支为`main`。网址：[海序双塔3D查看器](https://haixu-building-explorer-2.vercel.app)。
+
+完成局部验证后，将源码、数据和更新后的`发布/`资源一起提交并push到main，Vercel自动构建并更新同一网址。只改查看器代码时仅运行轻量`npm run build:web`；它不会重新生成建筑。完整离线文件继续通过Release保存，不需要手工拖入Vercel或提交登录令牌。实际在线提交号可查看`/deployment.json`。
+
 海序 HAI XU / A1 100m + A2 120m。当前工作版本 **HAIXU R7.9**（2026-10-07）。这是完整的当前模型交付、可复建的局部开发工作流和保留式整合基线，不是施工图或工程认证。
 
 ## 直接查看
