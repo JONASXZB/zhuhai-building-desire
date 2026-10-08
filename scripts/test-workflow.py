@@ -56,6 +56,19 @@ spec=importlib.util.spec_from_file_location('publish_release',Path(__file__).wit
 publish_release=importlib.util.module_from_spec(spec);spec.loader.exec_module(publish_release)
 
 class ReleaseRecoveryTests(unittest.TestCase):
+    def test_partial_batch_resumes_only_missing_attachment(self):
+        with tempfile.TemporaryDirectory() as d:
+            saved=Path(d)/'saved.glb';saved.write_bytes(b'saved')
+            missing=Path(d)/'missing.glb';missing.write_bytes(b'missing')
+            asset={'name':saved.name,'state':'uploaded','size':saved.stat().st_size,
+                   'digest':'sha256:'+hashlib.sha256(saved.read_bytes()).hexdigest()}
+            with patch.object(publish_release.subprocess,'run',return_value=subprocess.CompletedProcess(['gh'],1,stderr='EOF')), \
+                 patch.object(publish_release,'release_info',return_value={'id':1}), \
+                 patch.object(publish_release.subprocess,'check_output',return_value=json.dumps([[asset]])), \
+                 patch.object(publish_release,'upload_checked') as fallback:
+                publish_release.upload_batch_checked('v1',[saved,missing],'owner/repo')
+            fallback.assert_called_once_with('v1',missing,'owner/repo')
+
     def test_saved_attachment_after_eof_is_not_uploaded_twice(self):
         with tempfile.TemporaryDirectory() as d:
             file=Path(d)/'test.glb';file.write_bytes(b'verified attachment')

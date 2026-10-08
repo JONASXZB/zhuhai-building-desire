@@ -29,6 +29,30 @@ def upload_checked(tag, file, repo):
             raise
         print('Attachment saved and SHA256 verified after interrupted response',flush=True)
 
+def upload_batch_checked(tag, files, repo):
+    result=subprocess.run(['gh','release','upload',tag,*map(str,files),'--repo',repo],
+                          capture_output=True,text=True)
+    if result.returncode==0:
+        return
+    # Resolve the draft once per batch, rather than once per small file.
+    # If the connection breaks, inspect saved files before a single fallback.
+    if not any(s in result.stderr for s in ['EOF','TLS handshake timeout','HTTP 502','HTTP 503']):
+        raise subprocess.CalledProcessError(result.returncode,result.args,stderr=result.stderr)
+    release=release_info(repo,tag)
+    pages=json.loads(subprocess.check_output(['gh','api','--paginate','--slurp',
+        f'repos/{repo}/releases/{release["id"]}/assets?per_page=100'],text=True))
+    existing={a['name']:a for page in pages for a in page}
+    import hashlib
+    for file in files:
+        asset=existing.get(file.name)
+        if asset:
+            with file.open('rb') as stream:
+                digest='sha256:'+hashlib.file_digest(stream,'sha256').hexdigest()
+            if asset.get('state')!='uploaded' or asset['size']!=file.stat().st_size or asset.get('digest')!=digest:
+                raise RuntimeError('Preserve unexpected attachment; do not overwrite: '+file.name)
+        else:
+            upload_checked(tag,file,repo)
+
 def publish(tag, stage, target='main'):
     stage=Path(stage).resolve();manifest=json.loads((stage/'asset-manifest.json').read_text())
     assert manifest['tag']==tag
@@ -50,11 +74,13 @@ def publish(tag, stage, target='main'):
         notes=ROOT/'docs/RELEASE_NOTES.md'
         subprocess.run(['gh','release','create',tag,'--repo',repo,'--target',target,'--draft',
                         '--title','HAIXU '+tag,'--notes-file',str(notes)],check=True)
-    for i,item in enumerate(manifest['assets'],1):
-        if item['name'] in previous:
-            continue
-        upload_checked(tag,stage/item['name'],repo)
-        if i%10==0:print(f'Uploaded {i}/{len(manifest["assets"])} release assets',flush=True)
+    pending=[stage/item['name'] for item in manifest['assets'] if item['name'] not in previous]
+    completed=len(manifest['assets'])-len(pending)
+    for start in range(0,len(pending),10):
+        batch=pending[start:start+10]
+        upload_batch_checked(tag,batch,repo)
+        completed+=len(batch)
+        print(f'Uploaded {completed}/{len(manifest["assets"])} release assets',flush=True)
     if 'asset-manifest.json' not in previous:
         upload_checked(tag,stage/'asset-manifest.json',repo)
     remote=release_info(repo,tag)
