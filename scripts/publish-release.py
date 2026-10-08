@@ -93,6 +93,7 @@ def publish(tag, stage, target='main'):
     digest_verified=0
     for item in manifest['assets']:
         a=remote_assets[item['name']]
+        assert a.get('state')=='uploaded', 'Attachment still pending: '+item['name']
         assert a['size']==item['bytes'],item['name']
         if a.get('digest'):
             assert a['digest']=='sha256:'+item['sha256'],item['name']

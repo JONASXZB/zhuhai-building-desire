@@ -56,6 +56,19 @@ spec=importlib.util.spec_from_file_location('publish_release',Path(__file__).wit
 publish_release=importlib.util.module_from_spec(spec);spec.loader.exec_module(publish_release)
 
 class ReleaseRecoveryTests(unittest.TestCase):
+    def test_incomplete_attachment_is_never_replaced_or_counted_as_saved(self):
+        with tempfile.TemporaryDirectory() as d:
+            file=Path(d)/'pending.html';file.write_bytes(b'pending content')
+            asset={'name':file.name,'state':'starter','size':file.stat().st_size,
+                   'digest':'sha256:'+hashlib.sha256(file.read_bytes()).hexdigest()}
+            with patch.object(publish_release.subprocess,'run',return_value=subprocess.CompletedProcess(['gh'],1,stderr='EOF')), \
+                 patch.object(publish_release,'release_info',return_value={'id':1}), \
+                 patch.object(publish_release.subprocess,'check_output',return_value=json.dumps([[asset]])), \
+                 patch.object(publish_release,'upload_checked') as fallback:
+                with self.assertRaisesRegex(RuntimeError,'Preserve unexpected attachment'):
+                    publish_release.upload_batch_checked('v1',[file],'owner/repo')
+            fallback.assert_not_called()
+
     def test_partial_batch_resumes_only_missing_attachment(self):
         with tempfile.TemporaryDirectory() as d:
             saved=Path(d)/'saved.glb';saved.write_bytes(b'saved')
