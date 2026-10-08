@@ -56,6 +56,26 @@ spec=importlib.util.spec_from_file_location('publish_release',Path(__file__).wit
 publish_release=importlib.util.module_from_spec(spec);spec.loader.exec_module(publish_release)
 
 class ReleaseRecoveryTests(unittest.TestCase):
+    def test_release_receipt_uses_confirmed_published_url(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);stage=root/'stage';stage.mkdir();(root/'验证').mkdir()
+            content=b'model';digest=hashlib.sha256(content).hexdigest()
+            m={'repository':'owner/repo','tag':'v1','assets':[{'name':'model.glb','bytes':5,'sha256':digest}],
+               'files':[{'path':'model.glb'}]}
+            file=stage/'asset-manifest.json';file.write_text(json.dumps(m))
+            model={'name':'model.glb','size':5,'state':'uploaded','digest':'sha256:'+digest}
+            meta={'name':file.name,'size':file.stat().st_size,'state':'uploaded','id':2}
+            draft={'isDraft':True,'targetCommitish':'main','assets':[model,meta]}
+            published={'draft':False,'html_url':'https://github.com/owner/repo/releases/tag/v1'}
+            with patch.object(publish_release,'ROOT',root), \
+                 patch.object(publish_release,'release_info',return_value={'id':1,'html_url':'https://github.com/owner/repo/releases/tag/untagged'}), \
+                 patch.object(publish_release.subprocess,'run',side_effect=[subprocess.CompletedProcess(['gh'],0,stdout=json.dumps(draft)),subprocess.CompletedProcess(['gh'],0)]), \
+                 patch.object(publish_release.subprocess,'check_output',side_effect=[json.dumps([[model,meta]]),file.read_bytes(),json.dumps(published)]), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                publish_release.publish('v1',stage)
+            receipt=json.loads((root/'验证/github-release.json').read_text())
+            self.assertEqual(receipt['url'],published['html_url'])
+
     def test_incomplete_attachment_is_never_replaced_or_counted_as_saved(self):
         with tempfile.TemporaryDirectory() as d:
             file=Path(d)/'pending.html';file.write_bytes(b'pending content')

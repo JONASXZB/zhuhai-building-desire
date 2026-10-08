@@ -102,7 +102,10 @@ def publish(tag, stage, target='main'):
                                     f'repos/{repo}/releases/assets/{remote_assets["asset-manifest.json"]["id"]}'])
     assert readback==(stage/'asset-manifest.json').read_bytes()
     subprocess.run(['gh','release','edit',tag,'--repo',repo,'--draft=false'],check=True)
-    receipt={'repository':repo,'tag':tag,'url':remote['html_url'],'uniqueAssets':len(manifest['assets']),
+    published=json.loads(subprocess.check_output(['gh','api',
+        f'repos/{repo}/releases/{remote["id"]}'],text=True))
+    assert not published['draft'], 'Release publication not confirmed'
+    receipt={'repository':repo,'tag':tag,'url':published['html_url'],'uniqueAssets':len(manifest['assets']),
              'assetPaths':len(manifest['files']),'bytesVerified':True,'assetDigestsVerified':digest_verified,
              'manifestReadback':True,'historyReplaced':False}
     (ROOT/'验证/github-release.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
