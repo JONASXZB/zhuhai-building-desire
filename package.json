@@ -5,6 +5,8 @@
   "type": "module",
   "description": "HAI XU A1/A2 concept building workflow; frozen legacy models and scoped floor patches",
   "scripts": {
+    "build:web": "node scripts/build-web.mjs",
+    "test:web": "node --test scripts/test-web.mjs",
     "build:local": "node 源文件/build-r79.mjs",
     "validate:local": "node 源文件/validate-r79.mjs",
     "integrate": "node 源文件/integrate-r79.mjs",

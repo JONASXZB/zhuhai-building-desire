@@ -3,6 +3,26 @@ from pathlib import Path
 import argparse, json, subprocess
 from assets import ROOT
 
+def upload_checked(tag, file, repo):
+    try:
+        subprocess.run(['gh','release','upload',tag,str(file),'--repo',repo],check=True,
+                       stdout=subprocess.DEVNULL)
+    except subprocess.CalledProcessError:
+        # An EOF response can occur after GitHub has already saved the file.
+        # Read back the exact attachment instead of uploading a duplicate blindly.
+        import hashlib
+        release=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/releases/tags/{tag}'],text=True))
+        pages=json.loads(subprocess.check_output(['gh','api','--paginate','--slurp',
+            f'repos/{repo}/releases/{release["id"]}/assets?per_page=100'],text=True))
+        asset=next((a for page in pages for a in page if a['name']==file.name),None)
+        if not asset or asset.get('state')!='uploaded' or asset['size']!=file.stat().st_size:
+            raise
+        with file.open('rb') as stream:
+            expected='sha256:'+hashlib.file_digest(stream,'sha256').hexdigest()
+        if asset.get('digest')!=expected:
+            raise
+        print('Attachment saved and SHA256 verified after interrupted response',flush=True)
+
 def publish(tag, stage, target='main'):
     stage=Path(stage).resolve();manifest=json.loads((stage/'asset-manifest.json').read_text())
     assert manifest['tag']==tag
@@ -27,11 +47,10 @@ def publish(tag, stage, target='main'):
     for i,item in enumerate(manifest['assets'],1):
         if item['name'] in previous:
             continue
-        subprocess.run(['gh','release','upload',tag,str(stage/item['name']),'--repo',repo],check=True,
-                        stdout=subprocess.DEVNULL)
+        upload_checked(tag,stage/item['name'],repo)
         if i%10==0:print(f'Uploaded {i}/{len(manifest["assets"])} release assets',flush=True)
     if 'asset-manifest.json' not in previous:
-        subprocess.run(['gh','release','upload',tag,str(stage/'asset-manifest.json'),'--repo',repo],check=True)
+        upload_checked(tag,stage/'asset-manifest.json',repo)
     remote=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/releases/tags/{tag}'],text=True))
     remote_assets={}
     # GitHub's release-detail response may truncate large asset lists; paginate explicitly.

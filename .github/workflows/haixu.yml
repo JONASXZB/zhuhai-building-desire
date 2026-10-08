@@ -63,6 +63,10 @@ jobs:
           cache: npm
       - name: Install exact existing model dependencies
         run: npm ci --no-audit --no-fund
+      - name: Verify automatic deployment assets and input protection
+        run: |
+          npm run test:web
+          npm run build:web
       - name: Select minimal validation scope
         id: scope
         env:

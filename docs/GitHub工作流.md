@@ -1,6 +1,6 @@
 # HAIXU R7.9 GitHub工作流
 
-当前仓库：`JONASXZB/zhuhai-building-desire`，独立私有仓库。源码与轻量图纸/数据保存在Git，GLB与24个离线HTML通过Release单文件附件保存。`artifacts/asset-manifest.json`记录90个原路径、87个去重附件及SHA-256；原始R7.9设计不变。GitHub不是Drive或Vercel的自动同步配置。
+当前仓库：`JONASXZB/zhuhai-building-desire`，独立私有仓库。源码、图纸及网站所用的59个GLB资源保存在Git；完整模型和24个离线HTML另以Release单文件附件保存。`artifacts/asset-manifest.json`记录90个原路径、87个去重附件及SHA-256；原始R7.9设计不变。Vercel连接目标为现有`haixu-building-explorer-2`，Drive不自动修改。
 
 ## 首次使用
 
@@ -33,13 +33,21 @@ npm run serve
 
 Actions → HAIXU build and validation → Run workflow：选择scope及browser。publish默认关闭。需要新版本Release时选择full、browser和publish，并填写新的tag。已有tag禁止覆盖，原始R7.9资源清单继续锁定v7.9.0基线。
 
-Release以单文件输出，不创建ZIP。新的Release自带更新后的`asset-manifest.json`；要将新的版本作为后续开发基线，应核对并提交该清单和当前数据，不能仅更新tag文字。`发布/`作为Vercel静态根目录，下载资源后可直接部署。未配置Vercel令牌、Drive自动写入或生产部署钩子。
+Release以单文件输出，不创建ZIP。新的Release自带更新后的`asset-manifest.json`；要将新的版本作为后续开发基线，应核对并提交该清单和当前数据，不能仅更新tag文字。
+
+## Vercel自动同步
+
+现有项目`jonasxzbs-projects/haixu-building-explorer-2`连接此仓库，生产分支为`main`。仓库根目录为项目根，`npm ci`安装锁定依赖，`npm run build:web`仅打包查看器代码并检查静态模型，输出目录为`发布`。不需要Vercel令牌、GitHub Release下载令牌或新增系统依赖。
+
+日常更新：完成相应局部建模/验证后，提交源码、当前数据及`发布/`里的模型与图纸，再push到main，Vercel即自动部署。只上传源码而未提交更新后的模型资源，不能改变网站的建筑几何。分支push用于预览，main用于正式网址。每次构建的`/deployment.json`可核对实际Git提交与59个模型资源检查结果；新增楼层后数量可变化。原始离线HTML和完整模型仍在Release中保留，不把238MB整合离线HTML塞入Git。
+
+`scripts/build-web.mjs`复用现有查看器构建脚本，必要时从已提交静态资源恢复两项原有输入；遇到不同的本地模型会报错并保留，不覆盖用户修改。`npm run test:web`验证恢复、修改保护、缺失引用及损坏GLB。建筑几何仍按三级验证流程在本地或Actions制作，Vercel不会重建整栋建筑。
 
 ## 验证与修改边界
 
 当前可复建范围是A2 1F礼宾与2F品鉴餐厅；其他楼层和双塔结构复用冻结R7.8模型及既有发布资源。旧楼层不是从零生成。`docs/楼层索引.csv`关联58个楼层入口，修改历史楼层前仍需该楼层专用来源。
 
-原建筑、历史文件、Drive和Vercel本轮不修改。模型/面积/路径/GLB读取通过不等于结构、消防、机电、无障碍、餐饮经营或声学认证。后勤电梯及双塔连接支承等未决问题保持记录。
+原建筑、历史文件及Drive保持不变。Vercel本轮仅连接用户指定的现有项目并部署相同建筑。模型/面积/路径/GLB读取通过不等于结构、消防、机电、无障碍、餐饮经营或声学认证。后勤电梯及双塔连接支承等未决问题保持记录。
 
 ## 本次初始化上传
 
