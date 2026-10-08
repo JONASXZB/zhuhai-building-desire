@@ -3,6 +3,12 @@ from pathlib import Path
 import argparse, json, subprocess
 from assets import ROOT
 
+def release_info(repo, tag):
+    # Draft releases do not have a published tag endpoint yet.
+    pages=json.loads(subprocess.check_output(['gh','api','--paginate','--slurp',
+        f'repos/{repo}/releases?per_page=100'],text=True))
+    return next(r for page in pages for r in page if r['tag_name']==tag)
+
 def upload_checked(tag, file, repo):
     try:
         subprocess.run(['gh','release','upload',tag,str(file),'--repo',repo],check=True,
@@ -11,7 +17,7 @@ def upload_checked(tag, file, repo):
         # An EOF response can occur after GitHub has already saved the file.
         # Read back the exact attachment instead of uploading a duplicate blindly.
         import hashlib
-        release=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/releases/tags/{tag}'],text=True))
+        release=release_info(repo,tag)
         pages=json.loads(subprocess.check_output(['gh','api','--paginate','--slurp',
             f'repos/{repo}/releases/{release["id"]}/assets?per_page=100'],text=True))
         asset=next((a for page in pages for a in page if a['name']==file.name),None)
@@ -51,7 +57,7 @@ def publish(tag, stage, target='main'):
         if i%10==0:print(f'Uploaded {i}/{len(manifest["assets"])} release assets',flush=True)
     if 'asset-manifest.json' not in previous:
         upload_checked(tag,stage/'asset-manifest.json',repo)
-    remote=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/releases/tags/{tag}'],text=True))
+    remote=release_info(repo,tag)
     remote_assets={}
     # GitHub's release-detail response may truncate large asset lists; paginate explicitly.
     pages=json.loads(subprocess.check_output(['gh','api','--paginate','--slurp',

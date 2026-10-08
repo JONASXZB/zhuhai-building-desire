@@ -1,6 +1,6 @@
 """Test integrity restoration, edit protection, and scope boundaries using tiny fixtures."""
 from pathlib import Path
-import contextlib, hashlib, io, json, tempfile, unittest
+import contextlib, hashlib, io, json, tempfile, unittest, importlib.util, subprocess
 from unittest.mock import patch
 import assets
 
@@ -51,5 +51,37 @@ class WorkflowTests(unittest.TestCase):
             item['path']='../outside.glb';m.write_text(json.dumps({'files':[item]}))
             with patch.object(assets,'ROOT',root),patch.object(assets,'MANIFEST',m):
                 with self.assertRaises(ValueError):assets.restore('runtime',cache)
+
+spec=importlib.util.spec_from_file_location('publish_release',Path(__file__).with_name('publish-release.py'))
+publish_release=importlib.util.module_from_spec(spec);spec.loader.exec_module(publish_release)
+
+class ReleaseRecoveryTests(unittest.TestCase):
+    def test_saved_attachment_after_eof_is_not_uploaded_twice(self):
+        with tempfile.TemporaryDirectory() as d:
+            file=Path(d)/'test.glb';file.write_bytes(b'verified attachment')
+            remote={'name':file.name,'size':file.stat().st_size,'state':'uploaded',
+                    'digest':'sha256:'+hashlib.sha256(file.read_bytes()).hexdigest()}
+            with patch.object(publish_release,'release_info',return_value={'id':1}), \
+                 patch.object(publish_release.subprocess,'check_output',return_value=json.dumps([[remote]])), \
+                 patch.object(publish_release.subprocess,'run',side_effect=subprocess.CalledProcessError(1,['gh'])) as upload, \
+                 contextlib.redirect_stdout(io.StringIO()):
+                publish_release.upload_checked('v1',file,'owner/repo')
+            self.assertEqual(upload.call_count,1)
+
+    def test_eof_with_wrong_remote_digest_remains_failure(self):
+        with tempfile.TemporaryDirectory() as d:
+            file=Path(d)/'test.glb';file.write_bytes(b'verified attachment')
+            remote={'name':file.name,'size':file.stat().st_size,'state':'uploaded','digest':'sha256:wrong'}
+            with patch.object(publish_release,'release_info',return_value={'id':1}), \
+                 patch.object(publish_release.subprocess,'check_output',return_value=json.dumps([[remote]])), \
+                 patch.object(publish_release.subprocess,'run',side_effect=subprocess.CalledProcessError(1,['gh'])):
+                with self.assertRaises(subprocess.CalledProcessError):
+                    publish_release.upload_checked('v1',file,'owner/repo')
+
+    def test_unpublished_draft_can_be_read_before_tag_exists(self):
+        draft={'id':1,'draft':True,'tag_name':'v1'}
+        with patch.object(publish_release.subprocess,'check_output',return_value=json.dumps([[draft]])) as read:
+            self.assertEqual(publish_release.release_info('owner/repo','v1'),draft)
+        self.assertNotIn('/tags/',read.call_args.args[0][-1])
 
 unittest.main()
