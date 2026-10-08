@@ -1,0 +1,17 @@
+{
+  "version": "R7.9",
+  "reviewed": [
+    "concierge.png",
+    "dining.png",
+    "private.png",
+    "餐厅整体俯视.png"
+  ],
+  "elevationDoubleApplicationFixed": true,
+  "professionalApproval": false,
+  "notes": [
+    "礼宾背景墙与台面同一中线，文字正向",
+    "二层家具位于实际+4.80m楼层，近景坐标正确",
+    "四间包房及厨房设备实际可见",
+    "No full historical visual regression"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "version": "R7.9",
+  "offline": false,
+  "passed": true,
+  "checks": [
+    {
+      "id": "Main defaults to whole twin building",
+      "pass": true
+    },
+    {
+      "id": "Existing 3 headquarters fitouts retained",
+      "pass": true
+    },
+    {
+      "id": "23 specialist entries retained",
+      "pass": true
+    },
+    {
+      "id": "Select A2 1F",
+      "pass": true
+    },
+    {
+      "id": "Drawing 1F current",
+      "pass": true
+    },
+    {
+      "id": "Current specialist link 1F",
+      "pass": true
+    },
+    {
+      "id": "Select A2 2F",
+      "pass": true
+    },
+    {
+      "id": "Drawing 2F current",
+      "pass": true
+    },
+    {
+      "id": "Current specialist link 2F",
+      "pass": true
+    },
+    {
+      "id": "Desk and backdrop aligned in rendered scene",
+      "pass": true
+    },
+    {
+      "id": "Restaurant world-space table height 5.57m",
+      "pass": true
+    },
+    {
+      "id": "Main layer walls",
+      "pass": true
+    },
+    {
+      "id": "Main layer furniture",
+      "pass": true
+    },
+    {
+      "id": "Main layer glass",
+      "pass": true
+    },
+    {
+      "id": "Main layer ceiling",
+      "pass": true
+    },
+    {
+      "id": "Main layer mep",
+      "pass": true
+    },
+    {
+      "id": "Main layer routes",
+      "pass": true
+    },
+    {
+      "id": "Main door open/close",
+      "pass": true
+    },
+    {
+      "id": "Specialist floor 1",
+      "pass": true
+    },
+    {
+      "id": "Specialist floor 2",
+      "pass": true
+    },
+    {
+      "id": "Specialist floor 0",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer walls",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer furniture",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer glass",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer ceiling",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer core",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer toilets",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer mep",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer routes",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer labels",
+      "pass": true
+    },
+    {
+      "id": "Specialist focus concierge",
+      "pass": true
+    },
+    {
+      "id": "Specialist focus dining",
+      "pass": true
+    },
+    {
+      "id": "Specialist focus private",
+      "pass": true
+    },
+    {
+      "id": "Specialist focus kitchen",
+      "pass": true
+    },
+    {
+      "id": "Night state",
+      "pass": true
+    },
+    {
+      "id": "Ceiling/light synchronous",
+      "pass": true
+    },
+    {
+      "id": "Door controls",
+      "pass": true
+    },
+    {
+      "id": "No JavaScript errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "No missing resources",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "scope": "Main twin overview, A2 1F/2F and new specialist; other floors protected by unchanged resource/binary comparison. Not a full historical UI regression."
+}

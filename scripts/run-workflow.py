@@ -1,0 +1,55 @@
+"""Scope-aware reuse of the existing HAIXU pipeline. No implicit cloud writes."""
+from pathlib import Path
+import argparse, os, subprocess, sys, time
+
+ROOT = Path(__file__).resolve().parents[1]
+def run(*args):
+    subprocess.run(args,cwd=ROOT,check=True)
+
+def pipeline(scope, browser=False):
+    run('npm','run','lint')
+    run(sys.executable,'scripts/check-workflow.py')
+    run(sys.executable,'scripts/test-workflow.py')
+    if scope == 'syntax':
+        return
+    if scope == 'local':
+        run('npm','run','build:local')
+        run('npm','run','validate:local')
+        return
+    if scope in ['floor','full']:
+        run('npm','run','build:local')
+        run('npm','run','validate:local')
+        run('npm','run','integrate')
+        run('npm','run','draw')
+    run('npm','run','build:viewer')
+    run('npm','test')
+    if scope == 'full':
+        run('npm','run','build:offline')
+    if browser:
+        import urllib.request
+        server = subprocess.Popen([sys.executable,'-m','http.server','8779','--bind','127.0.0.1','--directory','发布'],
+                                  cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+        try:
+            for i in range(30):
+                if server.poll() is not None:
+                    raise RuntimeError('Preview server failed to start; check port 8779')
+                try:
+                    with urllib.request.urlopen('http://127.0.0.1:8779/',timeout=1):
+                        break
+                except OSError:
+                    time.sleep(.2)
+            else:
+                raise RuntimeError('Preview server not ready')
+            run('npm','run','test:browser')
+            if scope == 'full':
+                run('npm','run','test:offline')
+        finally:
+            server.terminate()
+            server.wait(timeout=10)
+
+if __name__ == '__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--scope',choices=['syntax','local','ui','floor','full'],default='syntax')
+    p.add_argument('--browser',action='store_true')
+    a=p.parse_args()
+    pipeline(a.scope,a.browser)

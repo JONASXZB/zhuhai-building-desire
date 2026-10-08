@@ -1,0 +1,219 @@
+{
+  "version": "R7.9",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Syntax ai-finish.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax build-r79.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax build-viewer-r79.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax campus-navigation.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax check-delivery.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax core-io.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax glb-append.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax glb-subset.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax hotel-ui-r72.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax integrate-r79.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax office-components.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax r75-ui.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax r76-ui.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax r78-special-viewer.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax r78-ui.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax r79-special-viewer.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax r79-ui.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax test-r79.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax twin-controls.mjs",
+      "pass": true
+    },
+    {
+      "id": "Syntax validate-r79.mjs",
+      "pass": true
+    },
+    {
+      "id": "GLB readback 模型/海序_R7.9_完整双塔模型.glb",
+      "pass": true
+    },
+    {
+      "id": "GLB readback 模型/A2-1f-r79.glb",
+      "pass": true
+    },
+    {
+      "id": "GLB readback 模型/A2-2f-fine-dining-r79.glb",
+      "pass": true
+    },
+    {
+      "id": "GLB readback 模型/A2-1f-2f-r79.glb",
+      "pass": true
+    },
+    {
+      "id": "local-geometry passed",
+      "pass": true
+    },
+    {
+      "id": "preservation passed",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash whole.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash basement.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash ground.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash office.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash hotel.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash bar.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash conference.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash wellness.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash innovation.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash restaurant.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash podium.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash local.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash ground-r62.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash store.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash cafe.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash client7.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash research8.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash hotel21.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash hotel23.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash hotel24.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash offices.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash core-stack.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash parking-upgrade.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash underground-study.glb",
+      "pass": true
+    },
+    {
+      "id": "Main asset hash a2-parking.glb",
+      "pass": true
+    },
+    {
+      "id": "Independent published actual files",
+      "pass": true
+    },
+    {
+      "id": "World-space dining table placed at floor 4.80m + local 0.77m",
+      "pass": true
+    }
+  ],
+  "professionalApproval": false
+}

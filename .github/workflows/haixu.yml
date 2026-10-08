@@ -1,0 +1,137 @@
+name: HAIXU build and validation
+
+on:
+  push:
+    branches: [main, 'codex/**']
+    paths-ignore: ['docs/**', '*.md']
+  pull_request:
+    paths-ignore: ['docs/**', '*.md']
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Validation scope (UI changes skip geometry generation)
+        type: choice
+        default: full
+        options: [syntax, local, ui, floor, full]
+      browser:
+        description: Run the existing focused browser test; no screenshot batch
+        type: boolean
+        default: true
+      publish:
+        description: Publish individual assets as a NEW release after full validation
+        type: boolean
+        default: false
+      release_tag:
+        description: New version tag, only used when publish is checked
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: haixu-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      scope: ${{ steps.scope.outputs.scope }}
+    steps:
+      - name: Validate explicit release request
+        env:
+          REQUESTED_PUBLISH: ${{ inputs.publish }}
+          REQUESTED_SCOPE: ${{ inputs.scope }}
+          REQUESTED_BROWSER: ${{ inputs.browser }}
+          REQUESTED_TAG: ${{ inputs.release_tag }}
+        run: |
+          python3 - <<'PY'
+          import os
+          if os.getenv('REQUESTED_PUBLISH') == 'true':
+              assert os.getenv('REQUESTED_SCOPE') == 'full', 'Release requires full validation'
+              assert os.getenv('REQUESTED_BROWSER') == 'true', 'Release requires browser validation'
+              assert os.getenv('REQUESTED_TAG'), 'Release requires a new version tag'
+          PY
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install exact existing model dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Select minimal validation scope
+        id: scope
+        env:
+          REQUESTED_SCOPE: ${{ inputs.scope || 'auto' }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 scripts/detect-scope.py
+      - name: Restore verified runtime/baseline assets
+        if: steps.scope.outputs.scope != 'syntax' && steps.scope.outputs.scope != 'local'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VALIDATION_SCOPE: ${{ steps.scope.outputs.scope }}
+        run: |
+          profile=runtime
+          if [ "$VALIDATION_SCOPE" = full ]; then profile=full; fi
+          python3 scripts/assets.py --profile "$profile"
+      - name: Prepare existing browser test runtime on CI only
+        if: steps.scope.outputs.scope != 'syntax' && steps.scope.outputs.scope != 'local' && (github.event_name != 'workflow_dispatch' || inputs.browser)
+        run: |
+          npm install --prefix .browser-runtime --no-save --package-lock=false --no-audit --no-fund playwright@1.62.1
+          .browser-runtime/node_modules/.bin/playwright install --with-deps chromium
+          echo "HAIXU_PLAYWRIGHT_MODULE=$PWD/.browser-runtime/node_modules/playwright/index.mjs" >> "$GITHUB_ENV"
+          node --input-type=module -e "import {chromium} from './.browser-runtime/node_modules/playwright/index.mjs'; console.log('HAIXU_CHROME='+chromium.executablePath());" >> "$GITHUB_ENV"
+      - name: Build and verify only the selected scope
+        env:
+          VALIDATION_SCOPE: ${{ steps.scope.outputs.scope }}
+          RUN_BROWSER: ${{ github.event_name != 'workflow_dispatch' || inputs.browser }}
+        run: |
+          browser_flag=()
+          if [ "$RUN_BROWSER" = true ] && [ "$VALIDATION_SCOPE" != syntax ] && [ "$VALIDATION_SCOPE" != local ]; then browser_flag=(--browser); fi
+          python3 scripts/run-workflow.py --scope "$VALIDATION_SCOPE" "${browser_flag[@]}"
+      - name: Validation summary
+        if: always()
+        run: |
+          echo '## HAIXU validation' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Model geometry checks are concept checks, not professional engineering approval.' >> "$GITHUB_STEP_SUMMARY"
+          for f in 验证/local-geometry.json 验证/preservation.json 验证/browser.json 验证/offline.json; do
+            if [ -f "$f" ]; then echo "Report: $f" >> "$GITHUB_STEP_SUMMARY"; fi
+          done
+      - name: Stage exactly the validated files for explicit release
+        if: github.event_name == 'workflow_dispatch' && inputs.publish && steps.scope.outputs.scope == 'full' && inputs.browser && inputs.release_tag != ''
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: python3 scripts/package-release.py --tag "$RELEASE_TAG"
+      - name: Transfer validated release files to the release job
+        if: github.event_name == 'workflow_dispatch' && inputs.publish && steps.scope.outputs.scope == 'full' && inputs.browser && inputs.release_tag != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: validated-release-files
+          path: .release-stage/
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
+          include-hidden-files: true
+
+  release:
+    needs: validate
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && needs.validate.outputs.scope == 'full' && inputs.browser && inputs.release_tag != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: validated-release-files
+          path: .release-stage/
+      - name: Publish and read back; never overwrite an existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: python3 scripts/publish-release.py --tag "$RELEASE_TAG" --stage .release-stage --target "$GITHUB_SHA"

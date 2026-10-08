@@ -1,0 +1,1 @@
+/* This specialty uses the current master viewer via an offline-compatible iframe. */

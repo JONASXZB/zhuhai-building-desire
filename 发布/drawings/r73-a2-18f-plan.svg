@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="830" viewBox="0 0 840 830">
+<rect width="840" height="830" fill="#f5f4ec"/>
+<text x="50" y="40" fill="#254e49" font-size="25">海序 R7.3｜A2 18F 扩容平面</text>
+<text x="50" y="69" fill="#526460" font-size="15">北向上 · 米制坐标 · 建筑面积 1342.00㎡ · 标高 +67.20m</text>
+<polygon points="110.00,140.00 590.00,140.00 680.00,230.00 680.00,620.00 620.00,680.00 110.00,680.00" fill="#e1eae5" stroke="#24544d" stroke-width="3"/>
+<polygon points="110.00,170.00 470.00,170.00 560.00,260.00 560.00,590.00 500.00,650.00 110.00,650.00" fill="none" stroke="#9a8f78" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="230" y="260" width="300" height="300" fill="#f4efdf" stroke="#7e9290"/>
+<rect x="260" y="290" width="240" height="240" fill="#b6ccc5" stroke="#7e9290"/>
+<rect x="263.375" y="293.375" width="105.0" height="74.62500000000001" fill="#e9ebe6" stroke="#7e9290"/>
+<rect x="391.6250000000001" y="293.375" width="105.0" height="74.62500000000001" fill="#e9ebe6" stroke="#7e9290"/>
+<rect x="273.87499999999994" y="481.25" width="38.250000000000064" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="317.37499999999994" y="481.25" width="38.250000000000064" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="360.8749999999999" y="481.25" width="38.25000000000017" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="404.375" y="481.25" width="38.24999999999996" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="447.8749999999999" y="481.25" width="38.25000000000017" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="264.49999999999994" y="395.75" width="62.250000000000085" height="34.5" fill="#c1d7d8" stroke="#7e9290"/>
+<rect x="329.75" y="395.75" width="62.24999999999998" height="34.5" fill="#c1d7d8" stroke="#7e9290"/>
+<rect x="395" y="395.75" width="36.75000000000004" height="34.5" fill="#c1d7d8" stroke="#7e9290"/>
+<rect x="447.5" y="395.75" width="48.00000000000004" height="34.5" fill="#d9c9a8" stroke="#7e9290"/>
+<text x="380" y="350" text-anchor="middle" fill="#254e49" font-size="14">16×16m 核心筒 / CORE</text>
+<text x="380" y="455" text-anchor="middle" fill="#254e49" font-size="13">五梯候梯厅 / FIVE LIFTS</text>
+<rect x="123.125" y="226.625" width="6.750000000000043" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="123.125" y="286.625" width="6.750000000000043" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="123.125" y="406.625" width="6.750000000000043" height="6.75" fill="#526460" stroke="#7e9290"/>
+<rect x="123.125" y="526.625" width="6.750000000000043" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="123.125" y="616.625" width="6.750000000000043" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="211.62499999999997" y="150.12499999999994" width="6.750000000000043" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="331.625" y="150.12499999999994" width="6.750000000000043" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="511.6250000000001" y="150.12499999999994" width="6.7499999999998295" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="630.1250000000002" y="286.625" width="6.7499999999998295" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="630.1250000000002" y="406.625" width="6.7499999999998295" height="6.75" fill="#526460" stroke="#7e9290"/>
+<rect x="630.1250000000002" y="526.625" width="6.7499999999998295" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="630.1250000000002" y="586.625" width="6.7499999999998295" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="511.6250000000001" y="663.125" width="6.7499999999998295" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="331.625" y="663.125" width="6.750000000000043" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="211.62499999999997" y="663.125" width="6.750000000000043" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<path d="M745 155V105l-8 13m8-13 8 13" fill="none" stroke="#254e49" stroke-width="2"/>
+<text x="741" y="94" fill="#254e49" font-size="15">N</text>
+<line x1="80" y1="737" x2="230" y2="737" stroke="#254e49" stroke-width="3"/>
+<text x="80" y="760" fill="#254e49" font-size="13">0　　　　　　10m</text>
+<text x="50" y="794" fill="#526460" font-size="12">虚线：R7.2原轮廓。核心筒东移2m；净使用面积须扣墙、柱和竖井。概念支承未经专业计算。</text>
+</svg>

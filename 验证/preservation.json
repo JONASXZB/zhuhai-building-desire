@@ -1,0 +1,60 @@
+{
+  "version": "R7.9",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Original nodes retained",
+      "pass": true
+    },
+    {
+      "id": "Original meshes retained",
+      "pass": true
+    },
+    {
+      "id": "Original accessors retained",
+      "pass": true
+    },
+    {
+      "id": "Original bufferViews retained",
+      "pass": true
+    },
+    {
+      "id": "Original materials retained",
+      "pass": true
+    },
+    {
+      "id": "Original textures retained",
+      "pass": true
+    },
+    {
+      "id": "Original images retained",
+      "pass": true
+    },
+    {
+      "id": "Original samplers retained",
+      "pass": true
+    },
+    {
+      "id": "Immutable original binary prefix",
+      "pass": true
+    },
+    {
+      "id": "Original scene roots",
+      "pass": true
+    },
+    {
+      "id": "Source baseline unchanged",
+      "pass": true
+    }
+  ],
+  "changedOriginalNodes": [
+    67515,
+    67516,
+    66624,
+    56757,
+    56893
+  ],
+  "scope": "Only A2 1F concierge desk/luggage/sign and A2 2F new fitout; all other resources and A1/A2 floors preserved",
+  "modelSHA256": "498f1c45e1679476fbed1480e150539f523323f84b560fb0eab86aed8955ac13",
+  "professionalApproval": false
+}

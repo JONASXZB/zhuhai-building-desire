@@ -1,0 +1,97 @@
+{
+  "version": "HAIXU R7.8",
+  "passed": true,
+  "scope": "Only A2 11–13F continuous interior layout; A1, other A2 floors, parking and bridge structure retained",
+  "reports": {
+    "local-geometry": {
+      "passed": true,
+      "checkCount": 26516
+    },
+    "continuity": {
+      "passed": true,
+      "checkCount": 2116
+    },
+    "operations": {
+      "passed": true,
+      "checkCount": 49
+    },
+    "preservation": {
+      "passed": true,
+      "checkCount": 14
+    },
+    "readback-and-source": {
+      "passed": true,
+      "checkCount": 20
+    },
+    "offline": {
+      "passed": true,
+      "checkCount": 45
+    },
+    "final-preview-and-pick": {
+      "passed": true,
+      "checkCount": 7
+    }
+  },
+  "floors": [
+    {
+      "floor": 11,
+      "grossArea": 1505.375,
+      "unassignedArea": 0,
+      "dedicatedCirculationArea": 210,
+      "sharedRoomEdges": 5,
+      "zones": 13,
+      "fixedDesks": 40
+    },
+    {
+      "floor": 12,
+      "grossArea": 1505.375,
+      "unassignedArea": 0,
+      "dedicatedCirculationArea": 225,
+      "sharedRoomEdges": 5,
+      "zones": 15,
+      "fixedDesks": 36
+    },
+    {
+      "floor": 13,
+      "grossArea": 1456,
+      "unassignedArea": 0,
+      "dedicatedCirculationArea": 229.2,
+      "sharedRoomEdges": 6,
+      "zones": 17,
+      "fixedDesks": 28
+    }
+  ],
+  "visualReview": {
+    "inspected": [
+      "11F / 12F / 13F top with glass partitions visible",
+      "11F workstations",
+      "12F sprint room with ceiling and lamps",
+      "13F boardroom with ceiling and lamps"
+    ],
+    "finding": "Continuous adjacent room boundaries, retained circulation and columns, no obvious severe intersections in inspected views. Does not replace professional spatial/compliance review."
+  },
+  "professionalApproval": false,
+  "pending": [
+    "Structure / acoustic / fire / accessibility / MEP / lift capacity professional review",
+    "13F twin bridge support and deformation remains UNRESOLVED"
+  ],
+  "cloudUploaded": false,
+  "vercelDeployed": false,
+  "files": [
+    {
+      "path": "/Users/jonas/Documents/设计/海序_R7_8_A2总部连续空间优化_2026-10-06/海序_R7.8_A2总部连续空间优化_离线3D查看器.html",
+      "sizeBytes": 237729032,
+      "sha256": "9ba72e2f1188989659048d9a11590670e5d90cdc9e95edd027eabe377f2052b7"
+    },
+    {
+      "path": "/Users/jonas/Documents/设计/海序_R7_8_A2总部连续空间优化_2026-10-06/专项查看器/海序_R7.8_A2总部连续空间优化_专项查看器.html",
+      "sizeBytes": 4612623,
+      "sha256": "6b5dd75655ea5b543c2f1092346c5afcda57c6c835f43f1169f796b7f443b066"
+    },
+    {
+      "path": "/Users/jonas/Documents/设计/海序_R7_8_A2总部连续空间优化_2026-10-06/模型/海序_R7.8_A2总部连续空间优化_完整双塔模型.glb",
+      "sizeBytes": 68335596,
+      "sha256": "1eae6d424cd85076b767d51cff0d0fd2d14b4b72ebcbc928af762874ffdcf3ce"
+    }
+  ]
+}

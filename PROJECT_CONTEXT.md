@@ -1,0 +1,14 @@
+# zhuhai building desire / HAIXU R7.9
+
+当前入口：`发布/index.html`；独立离线入口：`海序_R7.9_A2礼宾与品鉴餐厅_离线3D查看器.html`。
+当前整栋：`模型/海序_R7.9_完整双塔模型.glb`。不可写基线：`基线/R78-whole.glb`。
+
+只改A2 1F礼宾及2F餐厅：读对应`数据/A2-1f-r79-plan.json`或`A2-2f-r79-plan.json`，再读`源文件/build-r79.mjs`局部函数。不要把GLB、打包HTML、发布JS、旧截图和完整验证日志当上下文。
+
+建模→`build-r79.mjs`；局部验证→`validate-r79.mjs`；保留式整合→`integrate-r79.mjs`；平面→`draw-r79.py`；主UI→`r79-ui.mjs`；专项→`r79-special-viewer.mjs`；打包→`build-viewer-r79.mjs`/`build-offline.py`；浏览器→`test-r79.mjs`。
+
+文字/UI修改：只构建查看器和必要的离线HTML，不生成模型。楼层修改：先局部构建及验证，通过后整合一次。跨楼层/外壳修改：追加基线保留检查与相关楼层浏览器回归。
+
+全楼结构、其他楼层、原Drive和历史版本均保留。米其林、消防、结构、食品许可、无障碍及机电均不是模型认证。全楼服务电梯缺口、桥廊支承维持未解决。云端更新按文件清单覆盖同名交付；不删除历史、不同名文件或更改分享权限。
+
+GitHub流程：scripts/run-workflow.py按syntax/local/ui/floor/full选择检查；artifacts/asset-manifest.json锁定大文件Release；docs/GitHub工作流.md记录克隆、下载、PR、CI及发布。不要自动写Drive/Vercel。

@@ -1,0 +1,34 @@
+{
+  "version": "R7.9",
+  "results": {
+    "local-geometry": {
+      "passed": true,
+      "checks": 5873
+    },
+    "preservation": {
+      "passed": true,
+      "checks": 11
+    },
+    "readback-and-source": {
+      "passed": true,
+      "checks": 53
+    },
+    "browser": {
+      "passed": true,
+      "checks": 39
+    },
+    "offline": {
+      "passed": true,
+      "checks": 39
+    }
+  },
+  "allPassed": true,
+  "actualDiningSeats": 64,
+  "privateDiningRooms": 4,
+  "changedFloors": [
+    "A2 1F",
+    "A2 2F"
+  ],
+  "professionalApproval": false,
+  "unchangedFloors": "Preservation checked against frozen R7.8 resource and binary prefix; no full historical floor regression."
+}

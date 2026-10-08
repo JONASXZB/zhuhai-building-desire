@@ -1,0 +1,32 @@
+{
+  "name": "zhuhai-building-desire",
+  "version": "7.9.0",
+  "private": true,
+  "type": "module",
+  "description": "HAI XU A1/A2 concept building workflow; frozen legacy models and scoped floor patches",
+  "scripts": {
+    "build:local": "node 源文件/build-r79.mjs",
+    "validate:local": "node 源文件/validate-r79.mjs",
+    "integrate": "node 源文件/integrate-r79.mjs",
+    "draw": "python3 源文件/draw-r79.py",
+    "build:viewer": "node 源文件/build-viewer-r79.mjs",
+    "build:offline": "python3 源文件/build-offline.py",
+    "lint": "node 源文件/check-delivery.mjs --syntax-only",
+    "test": "node 源文件/validate-r79.mjs && node 源文件/check-delivery.mjs",
+    "test:browser": "node 源文件/test-r79.mjs",
+    "test:offline": "node 源文件/test-r79.mjs --offline",
+    "serve": "python3 -m http.server 8779 --bind 127.0.0.1 --directory 发布",
+    "workflow": "python3 scripts/run-workflow.py",
+    "assets:restore": "python3 scripts/assets.py --profile full",
+    "workflow:check": "python3 scripts/check-workflow.py"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.9"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}
