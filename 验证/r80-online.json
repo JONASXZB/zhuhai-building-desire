@@ -1,0 +1,248 @@
+{
+  "version": "R8.0",
+  "mode": "ONLINE",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Special ready",
+      "pass": true
+    },
+    {
+      "id": "Show 14",
+      "pass": true
+    },
+    {
+      "id": "Show 26",
+      "pass": true
+    },
+    {
+      "id": "Show 0",
+      "pass": true
+    },
+    {
+      "id": "walls off",
+      "pass": true
+    },
+    {
+      "id": "walls on",
+      "pass": true
+    },
+    {
+      "id": "furniture off",
+      "pass": true
+    },
+    {
+      "id": "furniture on",
+      "pass": true
+    },
+    {
+      "id": "glass off",
+      "pass": true
+    },
+    {
+      "id": "glass on",
+      "pass": true
+    },
+    {
+      "id": "ceiling off",
+      "pass": true
+    },
+    {
+      "id": "ceiling on",
+      "pass": true
+    },
+    {
+      "id": "core off",
+      "pass": true
+    },
+    {
+      "id": "core on",
+      "pass": true
+    },
+    {
+      "id": "toilets off",
+      "pass": true
+    },
+    {
+      "id": "toilets on",
+      "pass": true
+    },
+    {
+      "id": "mep off",
+      "pass": true
+    },
+    {
+      "id": "mep on",
+      "pass": true
+    },
+    {
+      "id": "routes off",
+      "pass": true
+    },
+    {
+      "id": "routes on",
+      "pass": true
+    },
+    {
+      "id": "labels off",
+      "pass": true
+    },
+    {
+      "id": "labels on",
+      "pass": true
+    },
+    {
+      "id": "clearances off",
+      "pass": true
+    },
+    {
+      "id": "clearances on",
+      "pass": true
+    },
+    {
+      "id": "risk off",
+      "pass": true
+    },
+    {
+      "id": "risk on",
+      "pass": true
+    },
+    {
+      "id": "Ceiling and lighting synchronized",
+      "pass": true
+    },
+    {
+      "id": "Focus research",
+      "pass": true
+    },
+    {
+      "id": "Focus project",
+      "pass": true
+    },
+    {
+      "id": "Focus room",
+      "pass": true
+    },
+    {
+      "id": "Focus suite",
+      "pass": true
+    },
+    {
+      "id": "Focus accessible",
+      "pass": true
+    },
+    {
+      "id": "Focus service",
+      "pass": true
+    },
+    {
+      "id": "Suite bed independently selectable",
+      "pass": true
+    },
+    {
+      "id": "Role guest",
+      "pass": true
+    },
+    {
+      "id": "Role visitor",
+      "pass": true
+    },
+    {
+      "id": "Role service",
+      "pass": true
+    },
+    {
+      "id": "Role staff",
+      "pass": true
+    },
+    {
+      "id": "Night",
+      "pass": true
+    },
+    {
+      "id": "Day",
+      "pass": true
+    },
+    {
+      "id": "Doors false",
+      "pass": true
+    },
+    {
+      "id": "Doors true",
+      "pass": true
+    },
+    {
+      "id": "Main ready",
+      "pass": true
+    },
+    {
+      "id": "Permission panel",
+      "pass": true
+    },
+    {
+      "id": "24 specialist entries",
+      "pass": true
+    },
+    {
+      "id": "Existing R79 preserved",
+      "pass": true
+    },
+    {
+      "id": "Unbuilt floors PLANNED",
+      "pass": true
+    },
+    {
+      "id": "Main a2f14",
+      "pass": true
+    },
+    {
+      "id": "Main a2f26",
+      "pass": true
+    },
+    {
+      "id": "Main a2f1",
+      "pass": true
+    },
+    {
+      "id": "Main a2f2",
+      "pass": true
+    },
+    {
+      "id": "Main rental15",
+      "pass": true
+    },
+    {
+      "id": "Main hotel",
+      "pass": true
+    },
+    {
+      "id": "Main bar",
+      "pass": true
+    },
+    {
+      "id": "Main link13",
+      "pass": true
+    },
+    {
+      "id": "Main link25",
+      "pass": true
+    },
+    {
+      "id": "Main whole",
+      "pass": true
+    },
+    {
+      "id": "New specialist link",
+      "pass": true
+    },
+    {
+      "id": "64 fixed workstations / 12 guest rooms",
+      "pass": true
+    },
+    {
+      "id": "No browser errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

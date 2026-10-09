@@ -1,0 +1,17 @@
+{
+  "version": "R8.0",
+  "repository": "https://github.com/JONASXZB/zhuhai-building-desire",
+  "sourceCommit": "b5e8e5b2d218d4d1899400af884129b047de4285",
+  "project": "haixu-building-explorer-2",
+  "productionURL": "https://haixu-building-explorer-2.vercel.app",
+  "productionDeploymentId": "dpl_Ai2SZXdZ3EQUC9ZMmbjs4Fdi61dm",
+  "productionState": "READY",
+  "onlineChecks": 60,
+  "onlinePassed": true,
+  "gitProductionBranch": "main",
+  "currentDeploymentTriggered": "existing Git connection API after push event did not produce deployment",
+  "floorCIRun": "https://github.com/JONASXZB/zhuhai-building-desire/actions/runs/37888431834",
+  "automaticPushVerification": "pending delivery-receipt commit",
+  "floorCIState": "SUCCESS",
+  "floorCIScope": "floor, browser=true, publish=false"
+}
