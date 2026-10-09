@@ -1,0 +1,88 @@
+{
+  "version": "R8.0",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Original nodes unchanged",
+      "pass": true
+    },
+    {
+      "id": "Original meshes unchanged",
+      "pass": true
+    },
+    {
+      "id": "Original accessors unchanged",
+      "pass": true
+    },
+    {
+      "id": "Original bufferViews unchanged",
+      "pass": true
+    },
+    {
+      "id": "Original materials unchanged",
+      "pass": true
+    },
+    {
+      "id": "Original textures unchanged",
+      "pass": true
+    },
+    {
+      "id": "Original images unchanged",
+      "pass": true
+    },
+    {
+      "id": "Original samplers unchanged",
+      "pass": true
+    },
+    {
+      "id": "Original binary prefix",
+      "pass": true
+    },
+    {
+      "id": "Only 14F and 26F parents changed",
+      "pass": true
+    },
+    {
+      "id": "Frozen 基线/R79/海序_R7.9_完整双塔模型.glb",
+      "pass": true
+    },
+    {
+      "id": "Frozen 基线/R79/data.js",
+      "pass": true
+    },
+    {
+      "id": "Frozen 基线/R79/drawings-index.js",
+      "pass": true
+    },
+    {
+      "id": "Frozen 基线/R79/index.html",
+      "pass": true
+    }
+  ],
+  "changedOriginalNodes": [
+    51806,
+    53398
+  ],
+  "shellRepair": {
+    "approved": true,
+    "onlyFloors": [
+      14,
+      26
+    ],
+    "previousArea": [
+      998,
+      823
+    ],
+    "newArea": [
+      1456,
+      1279
+    ],
+    "originalColumnsUnmoved": true,
+    "currentFiveLiftCoreRetained": true,
+    "emptyLegacyCorePlaceholderInactive": true,
+    "fitoutCoordinateCorrectionX": -2,
+    "structuralSupport": "UNRESOLVED"
+  },
+  "modelSHA256": "1c7ba85a31d8f0bad557a9a4f145c3195028170f535bddac3d38187e1e878987",
+  "professionalApproval": false
+}

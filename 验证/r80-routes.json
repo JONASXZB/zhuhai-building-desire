@@ -1,0 +1,203 @@
+{
+  "version": "R8.0",
+  "passed": true,
+  "checks": [
+    {
+      "id": "14 HQ STAFF segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 HQ STAFF segment 2",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 HQ STAFF segment 3",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 HQ STAFF segment 4",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 HQ STAFF segment 5",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 AUTHORIZED SERVICE segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 AUTHORIZED SERVICE segment 2",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 AUTHORIZED SERVICE segment 3",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 AUTHORIZED SERVICE segment 4",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 PUBLIC_ENTRY_P1 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 PUBLIC_ENTRY_M1 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 PUBLIC_ENTRY_P2 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 PUBLIC_ENTRY_PANTRY segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 PUBLIC_ENTRY_FOCUS segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "14 PUBLIC_ENTRY_SUPPORT segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 HOTEL GUEST segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 HOTEL GUEST segment 2",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 HOTEL GUEST segment 3",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 HOTEL GUEST segment 4",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 HOTEL GUEST segment 5",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 AUTHORIZED SERVICE segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 AUTHORIZED SERVICE segment 2",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 AUTHORIZED SERVICE segment 3",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 AUTHORIZED SERVICE segment 4",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2601 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2602 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2603 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2604 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2605 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2606 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2607 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2608 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2609 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2610 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2611 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_2612 segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_LINEN segment 1",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "id": "26 PUBLIC_ENTRY_CLEANER segment 1",
+      "pass": true,
+      "hits": []
+    }
+  ],
+  "testedWidth": 0.6,
+  "testedHeights": [
+    0.9,
+    1.6
+  ],
+  "professionalApproval": false,
+  "note": "Physical route ray checks at concept width; not an accessibility or egress certification"
+}

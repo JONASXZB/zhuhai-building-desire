@@ -1,0 +1,13 @@
+﻿id,name,gross_area_m2,polygon_m,entry_m,status
+CORE,既有核心筒 / EXISTING CORE,256,"[[54, -8], [70, -8], [70, 8], [54, 8]]",null,SAMPLE_MODEL
+RING,公共环廊 / PUBLIC RING,144,"[[52, -10], [72, -10], [72, 10], [52, 10]]",null,SAMPLE_MODEL
+T1,平台研发团队一 / ENGINEERING 1,152,"[[44, -19], [52, -19], [52, 0], [44, 0]]",null,SAMPLE_MODEL
+T2,平台研发团队二 / ENGINEERING 2,152,"[[44, 0], [52, 0], [52, 19], [44, 19]]",null,SAMPLE_MODEL
+T3,算法工程团队 / ALGORITHM,191,"[[72, -19], [77, -19], [83, -13], [83, 0], [72, 0]]",null,SAMPLE_MODEL
+T4,产品工程团队 / PRODUCT ENGINEERING,201,"[[72, 0], [83, 0], [83, 15], [79, 19], [72, 19]]",null,SAMPLE_MODEL
+P1,项目室一 / PROJECT 1,54,"[[52, -19], [58, -19], [58, -10], [52, -10]]","[[54.3, -10], [55.5, -10]]",SAMPLE_MODEL
+M1,12人内部会议 / INTERNAL MEETING,72,"[[58, -19], [66, -19], [66, -10], [58, -10]]","[[61.3, -10], [62.5, -10]]",SAMPLE_MODEL
+P2,项目室二 / PROJECT 2,54,"[[66, -19], [72, -19], [72, -10], [66, -10]]","[[68.3, -10], [69.5, -10]]",SAMPLE_MODEL
+PANTRY,茶水与休息 / PANTRY & LOUNGE,63,"[[52, 10], [59, 10], [59, 19], [52, 19]]","[[54.3, 10], [55.5, 10]]",SAMPLE_MODEL
+FOCUS,专注与电话 / FOCUS & PHONE,54,"[[59, 10], [65, 10], [65, 19], [59, 19]]","[[60.2, 10], [61.4, 10]]",SAMPLE_MODEL
+SUPPORT,打印、储藏与普通网络 / OFFICE SUPPORT,63,"[[65, 10], [72, 10], [72, 19], [65, 19]]","[[67.4, 10], [68.6, 10]]",SAMPLE_MODEL

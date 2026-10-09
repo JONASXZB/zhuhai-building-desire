@@ -8,25 +8,18 @@ import {fileURLToPath} from 'node:url';
 const root = path.resolve(import.meta.dirname, '..');
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 export async function restoreViewerInputs(base) {
-  // Use CURRENT committed viewer metadata, not the immutable historical Release.
-  // Otherwise a future floor update could silently restore an older model.
-  const text = (await fs.readFile(path.join(base,'发布/special/r79-special-data.js'),'utf8')).trim();
-  const prefix='window.R79_SPECIAL=';
-  if (!text.startsWith(prefix) || !text.endsWith(';')) throw new Error('Invalid current viewer metadata');
-  const current = JSON.parse(text.slice(prefix.length,-1));
-  const names=['模型/A2-1f-r79.glb', '模型/A2-2f-fine-dining-r79.glb'];
-  for (const [i,name] of names.entries()) {
-    const asset = current.assets?.[i+1];
-    if (!/^\/assets\/[a-f0-9]{64}\.glb$/.test(asset || '')) throw new Error('Missing viewer input: '+name);
-    const digest=path.basename(asset).slice(0,64);
-    const bytes = await fs.readFile(path.join(base,'发布',asset.slice(1)));
-    if (hash(bytes) !== digest) throw new Error('Viewer input checksum: '+name);
-    const dest = path.join(base, name);
-    let existing;
-    try { existing = await fs.readFile(dest); } catch (e) { if (e.code !== 'ENOENT') throw e; }
-    if (existing && hash(existing) !== digest) throw new Error('Preserve changed local model: '+name);
-    if (!existing) { await fs.mkdir(path.dirname(dest), {recursive:true}); await fs.writeFile(dest, bytes); }
+  const profiles=[['r79','R79',[[1,'A2-1f-r79.glb'],[2,'A2-2f-fine-dining-r79.glb']]],['r80','R80',[[14,'A2-14f-r80.glb'],[26,'A2-26f-r80.glb']]]];
+  for(const [tag,key,names] of profiles){
+    let text;try{text=(await fs.readFile(path.join(base,'发布/special/'+tag+'-special-data.js'),'utf8')).trim()}catch(e){if(e.code==='ENOENT'&&tag==='r80')continue;throw e;}
+    const prefix='window.'+key+'_SPECIAL=';
+    if(!text.startsWith(prefix)||!text.endsWith(';'))throw new Error('Invalid current viewer metadata');
+    const current=JSON.parse(text.slice(prefix.length,-1));
+    for(const [f,name] of names){const asset=current.assets?.[f];if(!/^\/assets\/[a-f0-9]{64}\.glb$/.test(asset||''))throw new Error('Missing viewer input: '+name);const digest=path.basename(asset).slice(0,64),bytes=await fs.readFile(path.join(base,'发布',asset.slice(1)));if(hash(bytes)!==digest)throw new Error('Viewer input checksum: '+name);const dest=path.join(base,'模型',name);let old;try{old=await fs.readFile(dest)}catch(e){if(e.code!=='ENOENT')throw e}if(old&&hash(old)!==digest)throw new Error('Preserve changed local model: '+name);if(!old){await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,bytes);}}
   }
+}
+export async function restoreR80Baseline(base){
+ const file=path.join(base,'基线/R79/manifest.json');let entries;try{entries=JSON.parse(await fs.readFile(file,'utf8'))}catch(e){if(e.code==='ENOENT')return;throw e}
+ for(const e of entries.filter(v=>v.frozen.endsWith('.glb'))){const bytes=await fs.readFile(path.join(base,'发布/assets',e.sha256+'.glb'));if(hash(bytes)!==e.sha256)throw Error('Frozen R79 baseline checksum');const dest=path.join(base,e.frozen);let old;try{old=await fs.readFile(dest)}catch(err){if(err.code!=='ENOENT')throw err}if(old&&hash(old)!==e.sha256)throw Error('Preserve changed R79 baseline');if(!old){await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,bytes)}}
 }
 export async function validateWebAssets(base) {
   const published = path.join(base, '发布');
@@ -54,10 +47,11 @@ export async function validateWebAssets(base) {
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   await validateWebAssets(root);
   await restoreViewerInputs(root);
-  execFileSync(process.execPath,[path.join(root,'源文件/build-viewer-r79.mjs')],{cwd:root,stdio:'inherit'});
+  await restoreR80Baseline(root);
+  execFileSync(process.execPath,[path.join(root,'源文件/build-viewer-r80.mjs')],{cwd:root,stdio:'inherit'});
   const count = await validateWebAssets(root);
   await fs.writeFile(path.join(root,'发布/deployment.json'),JSON.stringify({
-    version:'R7.9',project:'haixu-building-explorer-2',
+    version:'R8.0',project:'haixu-building-explorer-2',
     commit:process.env.VERCEL_GIT_COMMIT_SHA || execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),
     staticModels:count,build:'viewer only; committed model geometry unchanged'
   },null,2)+'\n');

@@ -52,3 +52,12 @@ test('corrupt hash rejects deployment',async t=>{
   await fs.writeFile(path.join(root,'发布/assets',name),bytes);
   await assert.rejects(validateWebAssets(root),/Unreadable static GLB/);
 });
+
+test('R8 viewer inputs restore both sample floors without changing R79',async t=>{
+ const {root,bytes,name}=await fixture(t);
+ await fs.writeFile(path.join(root,'发布/special/r80-special-data.js'),'window.R80_SPECIAL='+JSON.stringify({assets:{14:'/assets/'+name,26:'/assets/'+name}})+';');
+ await restoreViewerInputs(root);
+ assert.deepEqual(await fs.readFile(path.join(root,'模型/A2-14f-r80.glb')),bytes);
+ assert.deepEqual(await fs.readFile(path.join(root,'模型/A2-26f-r80.glb')),bytes);
+ assert.equal((await fs.readdir(path.join(root,'模型'))).length,4);
+});

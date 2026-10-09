@@ -21,3 +21,6 @@ __pycache__/
 验证/github-preparation.json
 发布/deployment.json
 验证/vercel-connection.json
+
+基线/R79/*.glb
+海序_R8.0_双塔总部与酒店样板_离线3D查看器.html

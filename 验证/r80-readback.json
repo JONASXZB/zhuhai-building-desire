@@ -1,0 +1,163 @@
+{
+  "version": "R8.0",
+  "passed": true,
+  "checks": [
+    {
+      "id": "14 world floor elevation",
+      "pass": true
+    },
+    {
+      "id": "14 coordinate calibration",
+      "pass": true
+    },
+    {
+      "id": "14 new fitout readback",
+      "pass": true
+    },
+    {
+      "id": "14 original core retained",
+      "pass": true
+    },
+    {
+      "id": "14 approved shell repair",
+      "pass": true
+    },
+    {
+      "id": "14 slab local polygon and coordinate alignment",
+      "pass": true
+    },
+    {
+      "id": "26 world floor elevation",
+      "pass": true
+    },
+    {
+      "id": "26 coordinate calibration",
+      "pass": true
+    },
+    {
+      "id": "26 new fitout readback",
+      "pass": true
+    },
+    {
+      "id": "26 original core retained",
+      "pass": true
+    },
+    {
+      "id": "26 approved shell repair",
+      "pass": true
+    },
+    {
+      "id": "26 slab local polygon and coordinate alignment",
+      "pass": true
+    },
+    {
+      "id": "r80-local-geometry",
+      "pass": true
+    },
+    {
+      "id": "r80-preservation",
+      "pass": true
+    },
+    {
+      "id": "Asset whole.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset basement.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset ground.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset office.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset hotel.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset bar.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset conference.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset wellness.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset innovation.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset restaurant.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset podium.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset local.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset ground-r62.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset store.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset cafe.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset client7.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset research8.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset hotel21.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset hotel23.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset hotel24.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset offices.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset core-stack.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset parking-upgrade.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset underground-study.glb",
+      "pass": true
+    },
+    {
+      "id": "Asset a2-parking.glb",
+      "pass": true
+    }
+  ],
+  "professionalApproval": false
+}

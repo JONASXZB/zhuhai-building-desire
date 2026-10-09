@@ -1,0 +1,22 @@
+[
+  {
+    "source": "模型/海序_R7.9_完整双塔模型.glb",
+    "frozen": "基线/R79/海序_R7.9_完整双塔模型.glb",
+    "sha256": "498f1c45e1679476fbed1480e150539f523323f84b560fb0eab86aed8955ac13"
+  },
+  {
+    "source": "发布/data.js",
+    "frozen": "基线/R79/data.js",
+    "sha256": "c21bce1319078b13cbd7eaf1243f1302fac198e2beb9eb9edbaf6089aa3a8d1d"
+  },
+  {
+    "source": "发布/drawings-index.js",
+    "frozen": "基线/R79/drawings-index.js",
+    "sha256": "72b1e7b588b46ccc2ef8c3646a0149ae48727a279d56beb26dab9c618e9c1f5d"
+  },
+  {
+    "source": "发布/index.html",
+    "frozen": "基线/R79/index.html",
+    "sha256": "e2d006d9d88a293a8c169e7b827dfdff37a23772627d5e351ca234d084f2371b"
+  }
+]

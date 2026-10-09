@@ -1,0 +1,284 @@
+{
+  "version": "R8.0",
+  "positioning": {
+    "A2": "futureAI集团总部 + 高端hospitality",
+    "A1": "商务办公 + 商务酒店；15—16F为futureAI业务分部"
+  },
+  "program": [
+    {
+      "tower": "A2",
+      "floor": 1,
+      "name": "共享礼宾与城市客厅",
+      "status": "PRESERVED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 2,
+      "name": "时令品鉴餐厅",
+      "status": "PRESERVED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 3,
+      "name": "内部会议、培训与学习",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 4,
+      "name": "员工交流与阅读休息",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 5,
+      "name": "平台工程",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 6,
+      "name": "云基础设施与研发运维",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 7,
+      "name": "算法研究",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 8,
+      "name": "应用研发",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 9,
+      "name": "产品设计",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 10,
+      "name": "产品工程与协作",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 11,
+      "name": "AI研发总部",
+      "status": "PRESERVED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 12,
+      "name": "算法产品总部",
+      "status": "PRESERVED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 13,
+      "name": "总部管理",
+      "status": "PRESERVED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 14,
+      "name": "工程研发样板",
+      "status": "SAMPLE_MODEL",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 15,
+      "name": "产品验证与研发扩展",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 16,
+      "name": "跨团队研发协作",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 17,
+      "name": "人力与财务",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 18,
+      "name": "法务与集团支持",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 19,
+      "name": "国际业务",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 20,
+      "name": "安静办公与弹性扩展",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 21,
+      "name": "高端酒店空中接待",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 22,
+      "name": "静澜酒店与观景连接",
+      "status": "PARTIAL_PRESERVED",
+      "notes": "既有连接与已建内容保留；未深化部分仍为规划"
+    },
+    {
+      "tower": "A2",
+      "floor": 23,
+      "name": "顶级典藏套房",
+      "status": "PRESERVED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 24,
+      "name": "高级会所与酒店咖啡厅",
+      "status": "PRESERVED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 25,
+      "name": "安静预约会客与餐饮",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 26,
+      "name": "高端酒店样板",
+      "status": "SAMPLE_MODEL",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 27,
+      "name": "精品客房规划",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 28,
+      "name": "精品客房与套房规划",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 29,
+      "name": "高端客房规划",
+      "status": "PLANNED",
+      "notes": ""
+    },
+    {
+      "tower": "A2",
+      "floor": 30,
+      "name": "冠部设备与未来用途",
+      "status": "PLANNED",
+      "notes": "不计入酒店经营面积"
+    }
+  ],
+  "permissions": {
+    "conceptOnly": true,
+    "dispatchCalculation": "PENDING",
+    "lifts": [
+      {
+        "id": "A2-L1",
+        "group": "HQ",
+        "floors": "B2/B1/1F/3—20F",
+        "rule": "员工卡或受邀访客权限；不构成专用电梯"
+      },
+      {
+        "id": "A2-L2",
+        "group": "HQ",
+        "floors": "B2/B1/1F/3—20F",
+        "rule": "员工卡或受邀访客权限；不构成专用电梯"
+      },
+      {
+        "id": "A2-L3",
+        "group": "HQ",
+        "floors": "B2/B1/1F/3—20F",
+        "rule": "员工卡或受邀访客权限；不构成专用电梯"
+      },
+      {
+        "id": "A2-L4",
+        "group": "HOTEL",
+        "floors": "B2/B1/1F/2F/21—29F",
+        "rule": "住客房卡、餐饮预约及授权员工；井道与门位不改"
+      },
+      {
+        "id": "A2-L5",
+        "group": "HOTEL",
+        "floors": "B2/B1/1F/2F/21—29F",
+        "rule": "住客房卡、餐饮预约及授权员工；井道与门位不改"
+      }
+    ],
+    "bridges": [
+      {
+        "floor": 13,
+        "rule": "授权跨塔商务；公共候梯区接驳，不借道其他租户办公室"
+      },
+      {
+        "floor": 22,
+        "rule": "住客权限；观景公共休息不穿越客房"
+      },
+      {
+        "floor": 23,
+        "rule": "典藏套房住客及邀请权限"
+      },
+      {
+        "floor": 24,
+        "rule": "酒店咖啡厅与预约公共休息"
+      },
+      {
+        "floor": 25,
+        "rule": "夜间预约核验；声学前室意图，隔声待专项计算"
+      }
+    ],
+    "unresolved": [
+      "桥廊支承与消防未解决",
+      "全楼服务电梯尚未贯通",
+      "电梯运力、消防和调度待专项计算",
+      "酒店定位不代表星级评级",
+      "保留柱在环廊局部突出，净宽须专项复核"
+    ]
+  }
+}

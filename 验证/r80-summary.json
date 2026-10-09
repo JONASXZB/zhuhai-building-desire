@@ -1,0 +1,56 @@
+{
+  "version": "R8.0",
+  "phase": "HQ + hospitality samples",
+  "samples": {
+    "14F": {
+      "area": 1456,
+      "elevation": 51.6,
+      "fixedWorkstations": 64
+    },
+    "26F": {
+      "area": 1279,
+      "elevation": 98.4,
+      "rooms": 12,
+      "suites": 2,
+      "accessibleConcept": 1
+    }
+  },
+  "validated": {
+    "local-geometry": {
+      "passed": true,
+      "checks": 3824
+    },
+    "routes": {
+      "passed": true,
+      "checks": 38
+    },
+    "preservation": {
+      "passed": true,
+      "checks": 14
+    },
+    "readback": {
+      "passed": true,
+      "checks": 39
+    },
+    "browser": {
+      "passed": true,
+      "checks": 60
+    },
+    "offline": {
+      "passed": true,
+      "checks": 60
+    },
+    "webWorkflow": {
+      "tests": 6,
+      "passed": true
+    }
+  },
+  "professionalApproval": false,
+  "unresolved": [
+    "Extended floor plate support and neighboring facade coordination",
+    "Bridge support and fire strategy",
+    "Continuous service lift and hotel logistics",
+    "Lift capacity and 3+2 dispatch",
+    "Structural, fire, MEP, acoustic and accessible design reviews"
+  ]
+}

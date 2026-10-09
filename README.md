@@ -1,3 +1,11 @@
+# 当前版本：HAIXU R8.0
+
+A2为futureAI集团总部与高端hospitality；A1为商务办公与商务酒店，15—16F保留业务分部。新增A2 14F、26F样板，R7.9冻结保留。
+
+请先阅读 [R8.0成果、构建与风险说明](R8.0_README.md)。网页入口为发布/index.html；本地离线入口为海序_R8.0_双塔总部与酒店样板_离线3D查看器.html。
+
+下方保留R7.9历史工作流说明。
+
 # zhuhai building desire
 
 GitHub开发入口：[完整GitHub工作流](docs/GitHub工作流.md)。首次克隆后先运行`python3 scripts/assets.py --profile full`恢复大模型及离线查看器；资源通过版本Release交付并校验SHA-256。
