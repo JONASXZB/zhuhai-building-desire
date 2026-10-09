@@ -6,7 +6,7 @@
   "description": "HAI XU A1/A2 concept building workflow; frozen legacy models and scoped floor patches",
   "scripts": {
     "build:web": "node scripts/build-web.mjs",
-    "test:web": "node --test scripts/test-web.mjs",
+    "test:web": "node --test scripts/test-web.mjs scripts/test-browser-profile.mjs",
     "build:local": "node \u6e90\u6587\u4ef6/build-r81.mjs",
     "validate:local": "node \u6e90\u6587\u4ef6/validate-r81.mjs && node \u6e90\u6587\u4ef6/r81-check-routes.mjs",
     "integrate": "node \u6e90\u6587\u4ef6/r81-integrate.mjs",
