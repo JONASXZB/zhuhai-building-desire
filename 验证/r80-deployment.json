@@ -4,14 +4,20 @@
   "sourceCommit": "b5e8e5b2d218d4d1899400af884129b047de4285",
   "project": "haixu-building-explorer-2",
   "productionURL": "https://haixu-building-explorer-2.vercel.app",
-  "productionDeploymentId": "dpl_Ai2SZXdZ3EQUC9ZMmbjs4Fdi61dm",
+  "productionDeploymentId": "dpl_CrUPhT15g3MAytr4fjV5Fe9FAgEt",
   "productionState": "READY",
   "onlineChecks": 60,
   "onlinePassed": true,
   "gitProductionBranch": "main",
-  "currentDeploymentTriggered": "existing Git connection API after push event did not produce deployment",
+  "currentDeploymentTriggered": "native GitHub main push",
   "floorCIRun": "https://github.com/JONASXZB/zhuhai-building-desire/actions/runs/37888431834",
-  "automaticPushVerification": "pending delivery-receipt commit",
+  "automaticPushVerification": {
+    "passed": true,
+    "commit": "6445dc432023e7b9c55a902768fd6051c5713c9b",
+    "deploymentId": "dpl_CrUPhT15g3MAytr4fjV5Fe9FAgEt",
+    "state": "READY"
+  },
   "floorCIState": "SUCCESS",
-  "floorCIScope": "floor, browser=true, publish=false"
+  "floorCIScope": "floor, browser=true, publish=false",
+  "deployedCommit": "6445dc432023e7b9c55a902768fd6051c5713c9b"
 }
