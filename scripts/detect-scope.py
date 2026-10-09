@@ -7,7 +7,7 @@ if requested!='auto':
 elif not base or set(base)=={'0'}:
     scope='syntax'
 else:
-    paths=subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines()
+    paths=subprocess.check_output(['git','diff','--name-only','-z',base,'HEAD']).decode('utf-8').split('\0')
     bootstrap='artifacts/asset-manifest.json' in paths and subprocess.run(
         ['git','cat-file','-e',base+':artifacts/asset-manifest.json'],capture_output=True).returncode!=0
     if bootstrap:

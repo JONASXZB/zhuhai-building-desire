@@ -3,8 +3,27 @@ from pathlib import Path
 import contextlib, hashlib, io, json, tempfile, unittest, importlib.util, subprocess
 from unittest.mock import patch
 import assets
+import os, sys
 
 class WorkflowTests(unittest.TestCase):
+    def test_unicode_git_paths_select_geometry_and_ui_scopes(self):
+        script=Path(__file__).with_name('detect-scope.py').resolve()
+        for filename,expected in [('数据/楼层.json','floor'),('源文件/界面.mjs','ui')]:
+            with self.subTest(filename=filename),tempfile.TemporaryDirectory() as d:
+                root=Path(d)
+                def git(*args):
+                    return subprocess.check_output(['git','-c','user.name=Fixture','-c','user.email=fixture@example.invalid',*args],cwd=root).decode().strip()
+                git('init','-q')
+                (root/'artifacts').mkdir();(root/'artifacts/asset-manifest.json').write_text('{}')
+                git('add','.');git('commit','-qm','baseline')
+                base=git('rev-parse','HEAD')
+                target=root/filename;target.parent.mkdir();target.write_text('fixture')
+                git('add','.');git('commit','-qm','unicode change')
+                output=root/'scope.txt'
+                subprocess.run([sys.executable,str(script)],cwd=root,check=True,capture_output=True,
+                    env={**os.environ,'BASE_SHA':base,'REQUESTED_SCOPE':'auto','GITHUB_OUTPUT':str(output)})
+                self.assertEqual(output.read_text().strip(),'scope='+expected)
+
     def fixture(self, root, content=b'fixture GLB bytes'):
         digest=hashlib.sha256(content).hexdigest()
         cache=root/'cache';cache.mkdir()
