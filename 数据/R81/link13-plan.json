@@ -1,0 +1,264 @@
+{
+  "id": "link13",
+  "tower": "LINK",
+  "floor": 13,
+  "elevation": 47.7,
+  "area": 240,
+  "version": "R8.1",
+  "name": [
+    "futureAI国内与全球总部连接",
+    "Domestic / global HQ bridge"
+  ],
+  "polygon": [
+    [
+      16,
+      0
+    ],
+    [
+      46,
+      0
+    ],
+    [
+      46,
+      8
+    ],
+    [
+      16,
+      8
+    ]
+  ],
+  "core": null,
+  "zones": [
+    {
+      "id": "N",
+      "name": [
+        "协作与艺术",
+        "Collaboration & art"
+      ],
+      "poly": [
+        [
+          16,
+          0
+        ],
+        [
+          46,
+          0
+        ],
+        [
+          46,
+          2.8
+        ],
+        [
+          16,
+          2.8
+        ]
+      ],
+      "area": 84
+    },
+    {
+      "id": "PASSAGE",
+      "name": [
+        "授权连续通道",
+        "Authorised continuous route"
+      ],
+      "poly": [
+        [
+          16,
+          2.8
+        ],
+        [
+          46,
+          2.8
+        ],
+        [
+          46,
+          5.2
+        ],
+        [
+          16,
+          5.2
+        ]
+      ],
+      "area": 72,
+      "kind": "corridor"
+    },
+    {
+      "id": "S",
+      "name": [
+        "安静休息",
+        "Quiet lounge"
+      ],
+      "poly": [
+        [
+          16,
+          5.2
+        ],
+        [
+          46,
+          5.2
+        ],
+        [
+          46,
+          8
+        ],
+        [
+          16,
+          8
+        ]
+      ],
+      "area": 84
+    }
+  ],
+  "columns": [],
+  "items": [
+    {
+      "id": "BRIDGE_SEAT_21",
+      "zone": "S",
+      "rect": [
+        19.9,
+        6.075,
+        22.85,
+        6.925
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "BRIDGE_ART_21",
+      "zone": "N",
+      "rect": [
+        20.2745,
+        1.02,
+        21.7255,
+        1.78
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "BRIDGE_SEAT_28",
+      "zone": "S",
+      "rect": [
+        26.9,
+        6.075,
+        29.85,
+        6.925
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "BRIDGE_ART_28",
+      "zone": "N",
+      "rect": [
+        27.2745,
+        1.02,
+        28.7255,
+        1.78
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "BRIDGE_SEAT_35",
+      "zone": "S",
+      "rect": [
+        33.9,
+        6.075,
+        36.85,
+        6.925
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "BRIDGE_ART_35",
+      "zone": "N",
+      "rect": [
+        34.2745,
+        1.02,
+        35.7255,
+        1.78
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "BRIDGE_SEAT_42",
+      "zone": "S",
+      "rect": [
+        40.9,
+        6.075,
+        43.85,
+        6.925
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "BRIDGE_ART_42",
+      "zone": "N",
+      "rect": [
+        41.2745,
+        1.02,
+        42.7255,
+        1.78
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    }
+  ],
+  "labels": [
+    {
+      "cn": "futureAI 国内 ⇄ 全球总部",
+      "en": "DOMESTIC ⇄ GLOBAL HQ",
+      "at": [
+        31,
+        50.3,
+        1.4
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "FUTUREAI_CROSS_TOWER",
+      "points": [
+        [
+          16,
+          4
+        ],
+        [
+          46,
+          4
+        ]
+      ]
+    }
+  ],
+  "doors": [],
+  "adjustments": [],
+  "fixedWorkstations": 0
+}

@@ -1,0 +1,604 @@
+{
+  "version": "R8.1",
+  "mode": "LOCAL",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Special loaded",
+      "pass": true
+    },
+    {
+      "id": "a2f3 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f4 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f5 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f6 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f7 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f8 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f9 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f10 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f11 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f12 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f13 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f14 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f15 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f16 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f17 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f18 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f19 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f20 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f21 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f25 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f30 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a1f13 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a1f14 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a1f15 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f26 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f27 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f28 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f29 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "link13 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "walls false",
+      "pass": true
+    },
+    {
+      "id": "walls true",
+      "pass": true
+    },
+    {
+      "id": "glass false",
+      "pass": true
+    },
+    {
+      "id": "glass true",
+      "pass": true
+    },
+    {
+      "id": "furniture false",
+      "pass": true
+    },
+    {
+      "id": "furniture true",
+      "pass": true
+    },
+    {
+      "id": "ceiling false",
+      "pass": true
+    },
+    {
+      "id": "ceiling true",
+      "pass": true
+    },
+    {
+      "id": "core false",
+      "pass": true
+    },
+    {
+      "id": "core true",
+      "pass": true
+    },
+    {
+      "id": "toilets false",
+      "pass": true
+    },
+    {
+      "id": "toilets true",
+      "pass": true
+    },
+    {
+      "id": "mep false",
+      "pass": true
+    },
+    {
+      "id": "mep true",
+      "pass": true
+    },
+    {
+      "id": "routes false",
+      "pass": true
+    },
+    {
+      "id": "routes true",
+      "pass": true
+    },
+    {
+      "id": "labels false",
+      "pass": true
+    },
+    {
+      "id": "labels true",
+      "pass": true
+    },
+    {
+      "id": "risk false",
+      "pass": true
+    },
+    {
+      "id": "risk true",
+      "pass": true
+    },
+    {
+      "id": "clearances false",
+      "pass": true
+    },
+    {
+      "id": "clearances true",
+      "pass": true
+    },
+    {
+      "id": "Lighting with ceiling",
+      "pass": true
+    },
+    {
+      "id": "Button top",
+      "pass": true
+    },
+    {
+      "id": "Button persp",
+      "pass": true
+    },
+    {
+      "id": "Button night",
+      "pass": true
+    },
+    {
+      "id": "Button day",
+      "pass": true
+    },
+    {
+      "id": "Door false",
+      "pass": true
+    },
+    {
+      "id": "Door true",
+      "pass": true
+    },
+    {
+      "id": "Pantry focus",
+      "pass": true
+    },
+    {
+      "id": "Main R81 ready",
+      "pass": true
+    },
+    {
+      "id": "Legacy restaurant 64 seats retained",
+      "pass": true
+    },
+    {
+      "id": "Staff restaurant 48 seats",
+      "pass": true
+    },
+    {
+      "id": "Actual active HQ fitout, not inactive retained nodes",
+      "pass": true
+    },
+    {
+      "id": "Main whole",
+      "pass": true
+    },
+    {
+      "id": "Main r6local",
+      "pass": true
+    },
+    {
+      "id": "Main r6podium",
+      "pass": true
+    },
+    {
+      "id": "Main r5ground",
+      "pass": true
+    },
+    {
+      "id": "Main section",
+      "pass": true
+    },
+    {
+      "id": "Main floorcut",
+      "pass": true
+    },
+    {
+      "id": "Main b2",
+      "pass": true
+    },
+    {
+      "id": "Main b1",
+      "pass": true
+    },
+    {
+      "id": "Main ground",
+      "pass": true
+    },
+    {
+      "id": "Main store",
+      "pass": true
+    },
+    {
+      "id": "Main cafe",
+      "pass": true
+    },
+    {
+      "id": "Main restaurant2",
+      "pass": true
+    },
+    {
+      "id": "Main conference3",
+      "pass": true
+    },
+    {
+      "id": "Main wellness4",
+      "pass": true
+    },
+    {
+      "id": "Main innovation5",
+      "pass": true
+    },
+    {
+      "id": "Main innovation6",
+      "pass": true
+    },
+    {
+      "id": "Main client7",
+      "pass": true
+    },
+    {
+      "id": "Main research8",
+      "pass": true
+    },
+    {
+      "id": "Main office",
+      "pass": true
+    },
+    {
+      "id": "Main hotel21",
+      "pass": true
+    },
+    {
+      "id": "Main hotel",
+      "pass": true
+    },
+    {
+      "id": "Main hotel23",
+      "pass": true
+    },
+    {
+      "id": "Main hotel24",
+      "pass": true
+    },
+    {
+      "id": "Main bar",
+      "pass": true
+    },
+    {
+      "id": "Main roof",
+      "pass": true
+    },
+    {
+      "id": "Main rental9",
+      "pass": true
+    },
+    {
+      "id": "Main rental10",
+      "pass": true
+    },
+    {
+      "id": "Main rental11",
+      "pass": true
+    },
+    {
+      "id": "Main rental13",
+      "pass": true
+    },
+    {
+      "id": "Main rental14",
+      "pass": true
+    },
+    {
+      "id": "Main rental15",
+      "pass": true
+    },
+    {
+      "id": "Main rental16",
+      "pass": true
+    },
+    {
+      "id": "Main rental17",
+      "pass": true
+    },
+    {
+      "id": "Main rental18",
+      "pass": true
+    },
+    {
+      "id": "Main rental19",
+      "pass": true
+    },
+    {
+      "id": "Main rental20",
+      "pass": true
+    },
+    {
+      "id": "Main corestack",
+      "pass": true
+    },
+    {
+      "id": "Main lifts",
+      "pass": true
+    },
+    {
+      "id": "Main a2f1",
+      "pass": true
+    },
+    {
+      "id": "Main a2f2",
+      "pass": true
+    },
+    {
+      "id": "Main a2f3",
+      "pass": true
+    },
+    {
+      "id": "Main a2f4",
+      "pass": true
+    },
+    {
+      "id": "Main a2f5",
+      "pass": true
+    },
+    {
+      "id": "Main a2f6",
+      "pass": true
+    },
+    {
+      "id": "Main a2f7",
+      "pass": true
+    },
+    {
+      "id": "Main a2f8",
+      "pass": true
+    },
+    {
+      "id": "Main a2f9",
+      "pass": true
+    },
+    {
+      "id": "Main a2f10",
+      "pass": true
+    },
+    {
+      "id": "Main a2f11",
+      "pass": true
+    },
+    {
+      "id": "Main a2f12",
+      "pass": true
+    },
+    {
+      "id": "Main a2f13",
+      "pass": true
+    },
+    {
+      "id": "Main a2f14",
+      "pass": true
+    },
+    {
+      "id": "Main a2f15",
+      "pass": true
+    },
+    {
+      "id": "Main a2f16",
+      "pass": true
+    },
+    {
+      "id": "Main a2f17",
+      "pass": true
+    },
+    {
+      "id": "Main a2f18",
+      "pass": true
+    },
+    {
+      "id": "Main a2f19",
+      "pass": true
+    },
+    {
+      "id": "Main a2f20",
+      "pass": true
+    },
+    {
+      "id": "Main a2f21",
+      "pass": true
+    },
+    {
+      "id": "Main a2f22",
+      "pass": true
+    },
+    {
+      "id": "Main a2f23",
+      "pass": true
+    },
+    {
+      "id": "Main a2f24",
+      "pass": true
+    },
+    {
+      "id": "Main a2f25",
+      "pass": true
+    },
+    {
+      "id": "Main a2f26",
+      "pass": true
+    },
+    {
+      "id": "Main a2f27",
+      "pass": true
+    },
+    {
+      "id": "Main a2f28",
+      "pass": true
+    },
+    {
+      "id": "Main a2f29",
+      "pass": true
+    },
+    {
+      "id": "Main a2f30",
+      "pass": true
+    },
+    {
+      "id": "Main a2core",
+      "pass": true
+    },
+    {
+      "id": "Main a2whole",
+      "pass": true
+    },
+    {
+      "id": "Main link13",
+      "pass": true
+    },
+    {
+      "id": "Main link22",
+      "pass": true
+    },
+    {
+      "id": "Main link23",
+      "pass": true
+    },
+    {
+      "id": "Main link24",
+      "pass": true
+    },
+    {
+      "id": "Main link25",
+      "pass": true
+    },
+    {
+      "id": "Main a1whole",
+      "pass": true
+    },
+    {
+      "id": "Main campus",
+      "pass": true
+    },
+    {
+      "id": "Main a2b1",
+      "pass": true
+    },
+    {
+      "id": "Main a2b2",
+      "pass": true
+    },
+    {
+      "id": "Floor specialist retained",
+      "pass": true
+    },
+    {
+      "id": "Planning updated / crown reserved",
+      "pass": true
+    },
+    {
+      "id": "Current floor labels near physical floor",
+      "pass": true
+    },
+    {
+      "id": "Room doors and component selection available",
+      "pass": true
+    },
+    {
+      "id": "29 updated drawings",
+      "pass": true
+    },
+    {
+      "id": "No browser errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

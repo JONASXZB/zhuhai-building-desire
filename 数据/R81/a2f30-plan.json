@@ -1,0 +1,647 @@
+{
+  "tower": "A2",
+  "floor": 30,
+  "elevation": 114,
+  "polygon": [
+    [
+      46,
+      -18
+    ],
+    [
+      77,
+      -18
+    ],
+    [
+      82,
+      -13
+    ],
+    [
+      82,
+      15
+    ],
+    [
+      79,
+      18
+    ],
+    [
+      46,
+      18
+    ]
+  ],
+  "area": 1279,
+  "columns": [
+    {
+      "rect": [
+        46.875,
+        -12.225000381469727,
+        47.32500076293945,
+        -11.774999618530273
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        -8.225000381469727,
+        47.32500076293945,
+        -7.775000095367432
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        -0.22499999403953552,
+        47.32500076293945,
+        0.22499999403953552
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        7.775000095367432,
+        47.32500076293945,
+        8.225000381469727
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        13.774999618530273,
+        47.32500076293945,
+        14.225000381469727
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        52.775001525878906,
+        -17.325000762939453,
+        53.224998474121094,
+        -16.875
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        60.775001525878906,
+        -17.325000762939453,
+        61.224998474121094,
+        -16.875
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        72.7750015258789,
+        -17.325000762939453,
+        73.2249984741211,
+        -16.875
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        -8.225000381469727,
+        81.125,
+        -7.775000095367432
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        -0.22499999403953552,
+        81.125,
+        0.22499999403953552
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        7.775000095367432,
+        81.125,
+        8.225000381469727
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        11.774999618530273,
+        81.125,
+        12.225000381469727
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        72.7750015258789,
+        16.875,
+        73.2249984741211,
+        17.325000762939453
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        60.775001525878906,
+        16.875,
+        61.224998474121094,
+        17.325000762939453
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        52.775001525878906,
+        16.875,
+        53.224998474121094,
+        17.325000762939453
+      ],
+      "y": [
+        114,
+        117.72000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    }
+  ],
+  "children": [
+    {
+      "name": "structure_33",
+      "category": "structure"
+    },
+    {
+      "name": "slabs_29",
+      "category": "slabs"
+    },
+    {
+      "name": "core_33",
+      "category": "core"
+    },
+    {
+      "name": "glass_39",
+      "category": "glass"
+    },
+    {
+      "name": "routes_40",
+      "category": "routes"
+    },
+    {
+      "name": "A2_CORE_TEMPLATE_29"
+    }
+  ],
+  "position": [
+    0,
+    114,
+    0
+  ],
+  "coreBounds": [
+    54,
+    -8,
+    74,
+    8
+  ],
+  "id": "a2f30",
+  "version": "R8.1",
+  "name": [
+    "冠部维护与设备研究预留",
+    "Crown maintenance reservation"
+  ],
+  "core": [
+    56,
+    -8,
+    72,
+    8
+  ],
+  "zones": [
+    {
+      "id": "CORE",
+      "name": [
+        "原核心筒与本层卫生间",
+        "Retained core & toilets"
+      ],
+      "poly": [
+        [
+          56,
+          -8
+        ],
+        [
+          72,
+          -8
+        ],
+        [
+          72,
+          8
+        ],
+        [
+          56,
+          8
+        ]
+      ],
+      "area": 256,
+      "kind": "core"
+    },
+    {
+      "id": "RING",
+      "name": [
+        "公共环廊",
+        "Public circulation"
+      ],
+      "poly": [
+        [
+          54,
+          -10
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          74,
+          10
+        ],
+        [
+          54,
+          10
+        ]
+      ],
+      "holes": [
+        [
+          [
+            56,
+            -8
+          ],
+          [
+            72,
+            -8
+          ],
+          [
+            72,
+            8
+          ],
+          [
+            56,
+            8
+          ]
+        ]
+      ],
+      "area": 144,
+      "kind": "corridor"
+    },
+    {
+      "id": "WEST",
+      "name": [
+        "住客艺术休息",
+        "Guest art lounge"
+      ],
+      "poly": [
+        [
+          46,
+          -18
+        ],
+        [
+          54,
+          -18
+        ],
+        [
+          54,
+          18
+        ],
+        [
+          46,
+          18
+        ]
+      ],
+      "area": 288,
+      "kind": "open"
+    },
+    {
+      "id": "EAST",
+      "name": [
+        "酒店服务与安静会客",
+        "Hotel service / quiet lounge"
+      ],
+      "poly": [
+        [
+          74,
+          -18
+        ],
+        [
+          77,
+          -18
+        ],
+        [
+          82,
+          -13
+        ],
+        [
+          82,
+          15
+        ],
+        [
+          79,
+          18
+        ],
+        [
+          74,
+          18
+        ]
+      ],
+      "area": 271,
+      "kind": "open"
+    },
+    {
+      "id": "NORTH",
+      "name": [
+        "住客礼宾与清洁服务",
+        "Guest concierge / clean service"
+      ],
+      "poly": [
+        [
+          54,
+          -18
+        ],
+        [
+          74,
+          -18
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          54,
+          -10
+        ]
+      ],
+      "area": 160,
+      "kind": "open"
+    },
+    {
+      "id": "SOUTH",
+      "name": [
+        "咖啡与预约会客",
+        "Coffee & reserved lounge"
+      ],
+      "poly": [
+        [
+          74,
+          10
+        ],
+        [
+          74,
+          18
+        ],
+        [
+          54,
+          18
+        ],
+        [
+          54,
+          10
+        ]
+      ],
+      "area": 160,
+      "kind": "open"
+    }
+  ],
+  "items": [
+    {
+      "id": "EQUIPMENT_RESERVE_59_-14",
+      "zone": "NORTH",
+      "rect": [
+        58,
+        -14.6,
+        60,
+        -13.4
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "EQUIPMENT_RESERVE_68_-14",
+      "zone": "NORTH",
+      "rect": [
+        67,
+        -14.6,
+        69,
+        -13.4
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "EQUIPMENT_RESERVE_59_14",
+      "zone": "SOUTH",
+      "rect": [
+        58,
+        13.4,
+        60,
+        14.6
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    },
+    {
+      "id": "EQUIPMENT_RESERVE_68_14",
+      "zone": "SOUTH",
+      "rect": [
+        67,
+        13.4,
+        69,
+        14.6
+      ],
+      "y": [
+        0,
+        3.25
+      ],
+      "dimensionBasis": "concept component geometry; manufacturer pending"
+    }
+  ],
+  "labels": [
+    {
+      "cn": "住客艺术休息",
+      "en": "Guest art lounge",
+      "at": [
+        50,
+        116.55,
+        0
+      ],
+      "zone": "WEST"
+    },
+    {
+      "cn": "酒店服务与安静会客",
+      "en": "Hotel service / quiet lounge",
+      "at": [
+        78,
+        116.55,
+        0
+      ],
+      "zone": "EAST"
+    },
+    {
+      "cn": "住客礼宾与清洁服务",
+      "en": "Guest concierge / clean service",
+      "at": [
+        64,
+        116.55,
+        -14
+      ],
+      "zone": "NORTH"
+    },
+    {
+      "cn": "咖啡与预约会客",
+      "en": "Coffee & reserved lounge",
+      "at": [
+        64,
+        116.55,
+        14
+      ],
+      "zone": "SOUTH"
+    }
+  ],
+  "routes": [
+    {
+      "id": "PUBLIC_RING",
+      "points": [
+        [
+          64,
+          3
+        ],
+        [
+          55,
+          3
+        ],
+        [
+          55,
+          -9
+        ],
+        [
+          73,
+          -9
+        ],
+        [
+          73,
+          9
+        ],
+        [
+          55,
+          9
+        ],
+        [
+          55,
+          3
+        ]
+      ]
+    }
+  ],
+  "doors": [],
+  "lightPoints": [
+    [
+      50,
+      2.92,
+      0,
+      3000
+    ],
+    [
+      78,
+      2.92,
+      0,
+      3000
+    ],
+    [
+      64,
+      2.92,
+      -14,
+      3000
+    ],
+    [
+      64,
+      2.92,
+      14,
+      3000
+    ]
+  ],
+  "workstations": [],
+  "adjustments": [],
+  "fixedWorkstations": 0,
+  "professionalApproval": false,
+  "starAccreditation": false,
+  "ring": [
+    54,
+    -10,
+    74,
+    10
+  ],
+  "reservationOnly": true
+}

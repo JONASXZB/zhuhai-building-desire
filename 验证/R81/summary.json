@@ -1,0 +1,42 @@
+{
+  "version": "R8.1",
+  "state": "COMPLETE_LOCAL",
+  "verified": {
+    "local-geometry": {
+      "passed": true,
+      "checks": 574
+    },
+    "routes": {
+      "passed": true,
+      "checks": 48
+    },
+    "preservation": {
+      "passed": true,
+      "checks": 69
+    },
+    "delivery": {
+      "passed": true,
+      "checks": 91
+    },
+    "local-browser": {
+      "passed": true,
+      "checks": 149
+    },
+    "offline-browser": {
+      "passed": true,
+      "checks": 55
+    }
+  },
+  "fixedWorkstations": {
+    "A2": 520,
+    "A1_13_15": 48
+  },
+  "staffRestaurant": {
+    "tower": "A2",
+    "floor": 4,
+    "seats": 48
+  },
+  "hotel_26_29_rooms_per_floor": 12,
+  "engineeringApproval": false,
+  "starAccreditation": false
+}

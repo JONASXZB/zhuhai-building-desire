@@ -81,7 +81,11 @@ jobs:
         run: |
           profile=runtime
           if [ "$VALIDATION_SCOPE" = full ]; then profile=full; fi
-          python3 scripts/assets.py --profile "$profile"
+          if [ -f 数据/R81/brief.json ]; then
+            node --input-type=module -e "import {restoreR81Inputs} from './scripts/build-web.mjs'; await restoreR81Inputs(process.cwd());"
+          else
+            python3 scripts/assets.py --profile "$profile"
+          fi
       - name: Prepare existing browser test runtime on CI only
         if: steps.scope.outputs.scope != 'syntax' && steps.scope.outputs.scope != 'local' && (github.event_name != 'workflow_dispatch' || inputs.browser)
         run: |
@@ -102,7 +106,7 @@ jobs:
         run: |
           echo '## HAIXU validation' >> "$GITHUB_STEP_SUMMARY"
           echo 'Model geometry checks are concept checks, not professional engineering approval.' >> "$GITHUB_STEP_SUMMARY"
-          for f in 验证/local-geometry.json 验证/preservation.json 验证/browser.json 验证/offline.json; do
+          for f in 验证/R81/local-geometry.json 验证/R81/preservation.json 验证/R81/local-browser.json 验证/R81/offline-browser.json; do
             if [ -f "$f" ]; then echo "Report: $f" >> "$GITHUB_STEP_SUMMARY"; fi
           done
       - name: Stage exactly the validated files for explicit release

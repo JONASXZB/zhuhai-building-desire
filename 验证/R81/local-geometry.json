@@ -1,0 +1,2552 @@
+{
+  "version": "R8.1",
+  "passed": true,
+  "checks": [
+    {
+      "id": "a2f3 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f3 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f3 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f3 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f3 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f3 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f3 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f3 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f3 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f4 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f4 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f4 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f4 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f4 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f4 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f4 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f4 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f4 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f5 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f5 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f5 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f5 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f5 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f5 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f5 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f5 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f5 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f6 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f6 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f6 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f6 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f6 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f6 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f6 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f6 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f6 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f7 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f7 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f7 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f7 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f7 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f7 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f7 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f7 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f7 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f8 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f8 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f8 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f8 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f8 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f8 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f8 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f8 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f8 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f9 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f9 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f9 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f9 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f9 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f9 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f9 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f9 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f9 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f10 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f10 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f10 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f10 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f10 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f10 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f10 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f10 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f10 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f11 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f11 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f11 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f11 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f11 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f11 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f11 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f11 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f11 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f12 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f12 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f12 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f12 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f12 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f12 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f12 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f12 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f12 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f13 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f13 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f13 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f13 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f13 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f13 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f13 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f13 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f13 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f14 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f14 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f14 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f14 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f14 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f14 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f14 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f14 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f14 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f15 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f15 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f15 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f15 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f15 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f15 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f15 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f15 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f15 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f16 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f16 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f16 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f16 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f16 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f16 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f16 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f16 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f16 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f17 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f17 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f17 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f17 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f17 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f17 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f17 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f17 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f17 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f18 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f18 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f18 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f18 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f18 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f18 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f18 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f18 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f18 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f19 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f19 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f19 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f19 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f19 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f19 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f19 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f19 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f19 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f20 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f20 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f20 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a2f20 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f20 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f20 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f20 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f20 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f20 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f21 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f21 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f21 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f21 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f21 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f21 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f25 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f25 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f25 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f25 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f25 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f25 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f30 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f30 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f30 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f30 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f30 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f30 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a1f13 area closure",
+      "pass": true
+    },
+    {
+      "id": "a1f13 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a1f13 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a1f13 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f13 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f13 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f13 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f13 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a1f13 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a1f14 area closure",
+      "pass": true
+    },
+    {
+      "id": "a1f14 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a1f14 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a1f14 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f14 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f14 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f14 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f14 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a1f14 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a1f15 area closure",
+      "pass": true
+    },
+    {
+      "id": "a1f15 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a1f15 actual amenity assets",
+      "pass": true
+    },
+    {
+      "id": "a1f15 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 PROJECT_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f15 PROJECT_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 MEET_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f15 MEET_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 FOCUS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f15 FOCUS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 WELLNESS_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a1f15 WELLNESS_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a1f15 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f26 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f26 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f26 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2601_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2601_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2602_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2602_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2603_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2603_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2604_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2604_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2605_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2605_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2606_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2606_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2607_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2607_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2608_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2608_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2609_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2609_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2610_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2610_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2611_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2611_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2612_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2612_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 LINEN_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 LINEN_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 CLEANER_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 CLEANER_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2601_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2601_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2602_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2602_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2603_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2603_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2604_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2604_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2605_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2605_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2606_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2606_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2607_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2607_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2608_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2608_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2609_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2609_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2610_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2610_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2611_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2611_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 2612_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f26 2612_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f26 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f26 12 rooms incl two suites",
+      "pass": true
+    },
+    {
+      "id": "a2f27 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f27 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f27 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2701_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2701_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2702_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2702_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2703_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2703_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2704_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2704_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2705_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2705_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2706_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2706_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2707_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2707_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2708_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2708_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2709_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2709_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2710_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2710_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2711_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2711_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2712_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2712_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 LINEN_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 LINEN_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 CLEANER_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 CLEANER_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2701_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2701_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2702_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2702_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2703_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2703_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2704_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2704_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2705_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2705_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2706_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2706_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2707_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2707_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2708_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2708_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2709_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2709_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2710_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2710_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2711_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2711_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 2712_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f27 2712_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f27 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f27 12 rooms incl two suites",
+      "pass": true
+    },
+    {
+      "id": "a2f28 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f28 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f28 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2801_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2801_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2802_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2802_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2803_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2803_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2804_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2804_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2805_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2805_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2806_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2806_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2807_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2807_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2808_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2808_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2809_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2809_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2810_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2810_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2811_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2811_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2812_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2812_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 LINEN_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 LINEN_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 CLEANER_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 CLEANER_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2801_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2801_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2802_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2802_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2803_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2803_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2804_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2804_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2805_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2805_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2806_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2806_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2807_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2807_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2808_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2808_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2809_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2809_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2810_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2810_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2811_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2811_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 2812_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f28 2812_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f28 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f28 12 rooms incl two suites",
+      "pass": true
+    },
+    {
+      "id": "a2f29 area closure",
+      "pass": true
+    },
+    {
+      "id": "a2f29 retained 256m2 core",
+      "pass": true
+    },
+    {
+      "id": "a2f29 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2901_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2901_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2902_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2902_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2903_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2903_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2904_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2904_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2905_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2905_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2906_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2906_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2907_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2907_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2908_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2908_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2909_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2909_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2910_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2910_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2911_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2911_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2912_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2912_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 LINEN_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 LINEN_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 CLEANER_ENTRY width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 CLEANER_ENTRY open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2901_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2901_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2902_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2902_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2903_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2903_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2904_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2904_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2905_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2905_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2906_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2906_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2907_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2907_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2908_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2908_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2909_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2909_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2910_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2910_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2911_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2911_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 2912_BATH_DOOR width",
+      "pass": true
+    },
+    {
+      "id": "a2f29 2912_BATH_DOOR open leaf clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "a2f29 finite nonzero geometry",
+      "pass": true
+    },
+    {
+      "id": "a2f29 12 rooms incl two suites",
+      "pass": true
+    },
+    {
+      "id": "link13 area closure",
+      "pass": true
+    },
+    {
+      "id": "link13 asset zone / column / core",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "link13 furniture component separation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "link13 GLB header & readback",
+      "pass": true
+    },
+    {
+      "id": "link13 finite nonzero geometry",
+      "pass": true
+    }
+  ],
+  "issues": [],
+  "verificationBoundary": "Component bounding boxes, floor containment, door open-leaf geometry, area arithmetic and GLB re-read. Professional egress, loads, acoustic isolation, real equipment operating envelopes and service logistics are pending.",
+  "professionalApproval": false,
+  "starAccreditation": false
+}

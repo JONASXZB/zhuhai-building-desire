@@ -1,0 +1,723 @@
+{
+  "version": "R8.1",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Original nodes retained",
+      "pass": true
+    },
+    {
+      "id": "Original meshes retained",
+      "pass": true
+    },
+    {
+      "id": "Original accessors retained",
+      "pass": true
+    },
+    {
+      "id": "Original bufferViews retained",
+      "pass": true
+    },
+    {
+      "id": "Original materials retained",
+      "pass": true
+    },
+    {
+      "id": "Original textures retained",
+      "pass": true
+    },
+    {
+      "id": "Original images retained",
+      "pass": true
+    },
+    {
+      "id": "Original samplers retained",
+      "pass": true
+    },
+    {
+      "id": "Original binary prefix unchanged",
+      "pass": true
+    },
+    {
+      "id": "a2f3 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f4 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f5 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f6 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f7 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f8 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f9 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f10 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f11 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f12 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f13 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f14 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f15 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f16 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f17 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f18 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f19 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f20 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f21 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f25 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f30 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a1f13 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a1f14 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a1f15 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f26 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f27 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f28 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f29 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "link13 active fitout reachable",
+      "pass": true
+    },
+    {
+      "id": "a2f3 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f4 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f5 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f6 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f7 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f8 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f9 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f10 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f11 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f12 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f13 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f14 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f15 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f16 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f17 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f18 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f19 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f20 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f21 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f25 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f30 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a1f13 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a1f14 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a1f15 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f26 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f27 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f28 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "a2f29 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "link13 core structure facade nodes retained",
+      "pass": true
+    },
+    {
+      "id": "Frozen 模型/海序_R8.0_完整双塔模型.glb",
+      "pass": true
+    },
+    {
+      "id": "Frozen R8.0_README.md",
+      "pass": true
+    }
+  ],
+  "retained": [
+    {
+      "id": "a2f3",
+      "activeParent": 57025,
+      "originalChildrenPreserved": [
+        57026,
+        57029,
+        57031,
+        57032,
+        57043
+      ],
+      "newRoots": [
+        85137
+      ]
+    },
+    {
+      "id": "a2f4",
+      "activeParent": 57157,
+      "originalChildrenPreserved": [
+        57158,
+        57161,
+        57163,
+        57164,
+        57175
+      ],
+      "newRoots": [
+        86154
+      ]
+    },
+    {
+      "id": "a2f5",
+      "activeParent": 57289,
+      "originalChildrenPreserved": [
+        57290,
+        57293,
+        57295,
+        57296,
+        57307
+      ],
+      "newRoots": [
+        87150
+      ]
+    },
+    {
+      "id": "a2f6",
+      "activeParent": 57421,
+      "originalChildrenPreserved": [
+        57422,
+        57425,
+        57427,
+        57428,
+        57439
+      ],
+      "newRoots": [
+        88848
+      ]
+    },
+    {
+      "id": "a2f7",
+      "activeParent": 57553,
+      "originalChildrenPreserved": [
+        57554,
+        57557,
+        57559,
+        57560,
+        57571
+      ],
+      "newRoots": [
+        90546
+      ]
+    },
+    {
+      "id": "a2f8",
+      "activeParent": 57685,
+      "originalChildrenPreserved": [
+        57686,
+        57689,
+        57691,
+        57692,
+        57703
+      ],
+      "newRoots": [
+        92123
+      ]
+    },
+    {
+      "id": "a2f9",
+      "activeParent": 57817,
+      "originalChildrenPreserved": [
+        57818,
+        57821,
+        57823,
+        57824,
+        57835
+      ],
+      "newRoots": [
+        93700
+      ]
+    },
+    {
+      "id": "a2f10",
+      "activeParent": 57949,
+      "originalChildrenPreserved": [
+        57950,
+        57953,
+        57955,
+        57956,
+        57967
+      ],
+      "newRoots": [
+        95277
+      ]
+    },
+    {
+      "id": "a2f11",
+      "activeParent": 58081,
+      "originalChildrenPreserved": [
+        58082,
+        58085,
+        58087,
+        58088,
+        58099
+      ],
+      "newRoots": [
+        96854
+      ]
+    },
+    {
+      "id": "a2f12",
+      "activeParent": 58213,
+      "originalChildrenPreserved": [
+        58214,
+        58217,
+        58219,
+        58220,
+        58231
+      ],
+      "newRoots": [
+        98431
+      ]
+    },
+    {
+      "id": "a2f13",
+      "activeParent": 58345,
+      "originalChildrenPreserved": [
+        58346,
+        58349,
+        58351,
+        58352,
+        58365
+      ],
+      "newRoots": [
+        100008
+      ]
+    },
+    {
+      "id": "a2f14",
+      "activeParent": 58479,
+      "originalChildrenPreserved": [
+        58480,
+        58483,
+        58485,
+        58486,
+        58497
+      ],
+      "newRoots": [
+        101588
+      ]
+    },
+    {
+      "id": "a2f15",
+      "activeParent": 58611,
+      "originalChildrenPreserved": [
+        58612,
+        58615,
+        58617,
+        58618,
+        58629
+      ],
+      "newRoots": [
+        103165
+      ]
+    },
+    {
+      "id": "a2f16",
+      "activeParent": 58743,
+      "originalChildrenPreserved": [
+        58744,
+        58747,
+        58749,
+        58750,
+        58761
+      ],
+      "newRoots": [
+        104742
+      ]
+    },
+    {
+      "id": "a2f17",
+      "activeParent": 58875,
+      "originalChildrenPreserved": [
+        58876,
+        58879,
+        58881,
+        58882,
+        58893
+      ],
+      "newRoots": [
+        106319
+      ]
+    },
+    {
+      "id": "a2f18",
+      "activeParent": 59007,
+      "originalChildrenPreserved": [
+        59008,
+        59011,
+        59013,
+        59014,
+        59025
+      ],
+      "newRoots": [
+        107896
+      ]
+    },
+    {
+      "id": "a2f19",
+      "activeParent": 59139,
+      "originalChildrenPreserved": [
+        59140,
+        59143,
+        59145,
+        59146,
+        59157
+      ],
+      "newRoots": [
+        109473
+      ]
+    },
+    {
+      "id": "a2f20",
+      "activeParent": 59271,
+      "originalChildrenPreserved": [
+        59272,
+        59275,
+        59277,
+        59278,
+        59289
+      ],
+      "newRoots": [
+        111050
+      ]
+    },
+    {
+      "id": "a2f21",
+      "activeParent": 59403,
+      "originalChildrenPreserved": [
+        59404,
+        59407,
+        59409,
+        59410,
+        59421
+      ],
+      "newRoots": [
+        112627
+      ]
+    },
+    {
+      "id": "a2f25",
+      "activeParent": 59937,
+      "originalChildrenPreserved": [
+        59938,
+        59941,
+        59943,
+        59944,
+        59957
+      ],
+      "newRoots": [
+        112846
+      ]
+    },
+    {
+      "id": "a2f30",
+      "activeParent": 60599,
+      "originalChildrenPreserved": [
+        60600,
+        60603,
+        60605,
+        60606,
+        60617
+      ],
+      "newRoots": [
+        113157
+      ]
+    },
+    {
+      "id": "a1f13",
+      "activeParent": 31732,
+      "originalChildrenPreserved": [
+        31733,
+        31764,
+        31875,
+        32080,
+        45470
+      ],
+      "newRoots": [
+        113212
+      ]
+    },
+    {
+      "id": "a1f14",
+      "activeParent": 32210,
+      "originalChildrenPreserved": [
+        32211,
+        32243,
+        32354,
+        32565,
+        45739
+      ],
+      "newRoots": [
+        114471
+      ]
+    },
+    {
+      "id": "a1f15",
+      "activeParent": 32717,
+      "originalChildrenPreserved": [
+        32718,
+        32749,
+        32860,
+        46008,
+        40951
+      ],
+      "newRoots": [
+        115727
+      ]
+    },
+    {
+      "id": "a2f26",
+      "activeParent": 60071,
+      "originalChildrenPreserved": [
+        60072,
+        60075,
+        60077,
+        60078,
+        60089
+      ],
+      "newRoots": [
+        116983
+      ]
+    },
+    {
+      "id": "a2f27",
+      "activeParent": 60203,
+      "originalChildrenPreserved": [
+        60204,
+        60207,
+        60209,
+        60210,
+        60221
+      ],
+      "newRoots": [
+        118409
+      ]
+    },
+    {
+      "id": "a2f28",
+      "activeParent": 60335,
+      "originalChildrenPreserved": [
+        60336,
+        60339,
+        60341,
+        60342,
+        60353
+      ],
+      "newRoots": [
+        119835
+      ]
+    },
+    {
+      "id": "a2f29",
+      "activeParent": 60467,
+      "originalChildrenPreserved": [
+        60468,
+        60471,
+        60473,
+        60474,
+        60485
+      ],
+      "newRoots": [
+        121261
+      ]
+    },
+    {
+      "id": "link13",
+      "activeParent": 54129,
+      "originalChildrenPreserved": [
+        54130,
+        54172,
+        54175,
+        54194,
+        54207
+      ],
+      "newRoots": [
+        122687
+      ]
+    }
+  ],
+  "changedActiveParents": [
+    57025,
+    57157,
+    57289,
+    57421,
+    57553,
+    57685,
+    57817,
+    57949,
+    58081,
+    58213,
+    58345,
+    58479,
+    58611,
+    58743,
+    58875,
+    59007,
+    59139,
+    59271,
+    59403,
+    59937,
+    60599,
+    31732,
+    32210,
+    32717,
+    60071,
+    60203,
+    60335,
+    60467,
+    54129
+  ],
+  "geometrySHA": "bf0cd2027c372e2454e07c0c09465ca9e7e4501a1e854b9f1a31f6dfd90e991e",
+  "professionalApproval": false
+}

@@ -1,0 +1,198 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "id": "a2f3 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f3 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f4 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f4 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f5 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f5 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f6 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f6 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f7 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f7 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f8 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f8 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f9 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f9 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f10 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f10 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f11 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f11 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f12 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f12 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f13 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f13 2.4m bridge approach clear",
+      "pass": true
+    },
+    {
+      "id": "a2f13 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f14 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f14 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f15 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f15 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f16 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f16 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f17 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f17 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f18 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f18 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f19 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f19 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f20 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f20 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a2f21 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f25 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a2f30 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a1f13 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a1f13 2.4m bridge approach clear",
+      "pass": true
+    },
+    {
+      "id": "a1f13 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a1f14 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a1f14 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "a1f15 2m ring furniture clear",
+      "pass": true
+    },
+    {
+      "id": "a1f15 public entry to open pantry / lounge",
+      "pass": true
+    },
+    {
+      "id": "link13 2.4m bridge approach clear",
+      "pass": true
+    }
+  ],
+  "boundary": "Concept clear floor strips and component footprints; existing core doors, accessible travel, fire exits and operational routing require professional review."
+}

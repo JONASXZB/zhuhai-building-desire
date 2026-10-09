@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import {restoreViewerInputs,validateWebAssets} from './build-web.mjs';
+import {restoreViewerInputs,validateWebAssets,restoreR81Inputs} from './build-web.mjs';
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(),'haixu-web-'));
   t.after(()=>fs.rm(root,{recursive:true,force:true}));
@@ -61,3 +61,7 @@ test('R8 viewer inputs restore both sample floors without changing R79',async t=
  assert.deepEqual(await fs.readFile(path.join(root,'模型/A2-26f-r80.glb')),bytes);
  assert.equal((await fs.readdir(path.join(root,'模型'))).length,4);
 });
+
+ test('R81 restores frozen R80 only and protects edited inputs',async t=>{
+ const {root,bytes,name}=await fixture(t);await fs.mkdir(path.join(root,'基线/R80'),{recursive:true});await fs.writeFile(path.join(root,'基线/R80/manifest.json'),JSON.stringify({files:[{path:'模型/R80.glb',sha256:name.slice(0,64)}]}));await restoreR81Inputs(root);assert.deepEqual(await fs.readFile(path.join(root,'模型/R80.glb')),bytes);await fs.writeFile(path.join(root,'模型/R80.glb'),'user edit');await assert.rejects(restoreR81Inputs(root),/Preserve changed R80 input/);
+ });

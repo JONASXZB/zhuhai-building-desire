@@ -1,0 +1,228 @@
+{
+  "version": "R8.1",
+  "mode": "OFFLINE",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Special loaded",
+      "pass": true
+    },
+    {
+      "id": "a2f4 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f14 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a1f13 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "a2f27 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "link13 actual floor GLB visible",
+      "pass": true
+    },
+    {
+      "id": "walls false",
+      "pass": true
+    },
+    {
+      "id": "walls true",
+      "pass": true
+    },
+    {
+      "id": "glass false",
+      "pass": true
+    },
+    {
+      "id": "glass true",
+      "pass": true
+    },
+    {
+      "id": "furniture false",
+      "pass": true
+    },
+    {
+      "id": "furniture true",
+      "pass": true
+    },
+    {
+      "id": "ceiling false",
+      "pass": true
+    },
+    {
+      "id": "ceiling true",
+      "pass": true
+    },
+    {
+      "id": "core false",
+      "pass": true
+    },
+    {
+      "id": "core true",
+      "pass": true
+    },
+    {
+      "id": "toilets false",
+      "pass": true
+    },
+    {
+      "id": "toilets true",
+      "pass": true
+    },
+    {
+      "id": "mep false",
+      "pass": true
+    },
+    {
+      "id": "mep true",
+      "pass": true
+    },
+    {
+      "id": "routes false",
+      "pass": true
+    },
+    {
+      "id": "routes true",
+      "pass": true
+    },
+    {
+      "id": "labels false",
+      "pass": true
+    },
+    {
+      "id": "labels true",
+      "pass": true
+    },
+    {
+      "id": "risk false",
+      "pass": true
+    },
+    {
+      "id": "risk true",
+      "pass": true
+    },
+    {
+      "id": "clearances false",
+      "pass": true
+    },
+    {
+      "id": "clearances true",
+      "pass": true
+    },
+    {
+      "id": "Lighting with ceiling",
+      "pass": true
+    },
+    {
+      "id": "Button top",
+      "pass": true
+    },
+    {
+      "id": "Button persp",
+      "pass": true
+    },
+    {
+      "id": "Button night",
+      "pass": true
+    },
+    {
+      "id": "Button day",
+      "pass": true
+    },
+    {
+      "id": "Door false",
+      "pass": true
+    },
+    {
+      "id": "Door true",
+      "pass": true
+    },
+    {
+      "id": "Main R81 ready",
+      "pass": true
+    },
+    {
+      "id": "Legacy restaurant 64 seats retained",
+      "pass": true
+    },
+    {
+      "id": "Staff restaurant 48 seats",
+      "pass": true
+    },
+    {
+      "id": "Actual active HQ fitout, not inactive retained nodes",
+      "pass": true
+    },
+    {
+      "id": "Main a2f4",
+      "pass": true
+    },
+    {
+      "id": "Main a2f14",
+      "pass": true
+    },
+    {
+      "id": "Main a2f27",
+      "pass": true
+    },
+    {
+      "id": "Main rental13",
+      "pass": true
+    },
+    {
+      "id": "Main link13",
+      "pass": true
+    },
+    {
+      "id": "Main hotel",
+      "pass": true
+    },
+    {
+      "id": "Main bar",
+      "pass": true
+    },
+    {
+      "id": "Main whole",
+      "pass": true
+    },
+    {
+      "id": "Floor specialist retained",
+      "pass": true
+    },
+    {
+      "id": "Planning updated / crown reserved",
+      "pass": true
+    },
+    {
+      "id": "Current floor labels near physical floor",
+      "pass": true
+    },
+    {
+      "id": "Room doors and component selection available",
+      "pass": true
+    },
+    {
+      "id": "29 updated drawings",
+      "pass": true
+    },
+    {
+      "id": "Current drawings have floor metadata",
+      "pass": true
+    },
+    {
+      "id": "Bridge has HQ description and defined drawing",
+      "pass": true
+    },
+    {
+      "id": "No browser errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

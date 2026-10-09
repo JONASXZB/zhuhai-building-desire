@@ -1,0 +1,26 @@
+{
+  "version": "R8.0",
+  "commit": "fa5aaf6a5381311a59bb2cbd7964b9114e09d1fa",
+  "files": [
+    {
+      "path": "发布/data.js",
+      "sha256": "9f8573b95a79820d3840b72fc9df435a92392055510a9241999b781635f04c0c"
+    },
+    {
+      "path": "发布/index.html",
+      "sha256": "4a5b4001d1ebb0c6c59d224b32eb756f9f56e43ddbfa16ae5bede9c56bdfb801"
+    },
+    {
+      "path": "发布/drawings-index.js",
+      "sha256": "52f4877e6e31ab0e5145d2f8d023b31bbc3c0aef2043fafa6f4b5d1604615533"
+    },
+    {
+      "path": "模型/海序_R8.0_完整双塔模型.glb",
+      "sha256": "1c7ba85a31d8f0bad557a9a4f145c3195028170f535bddac3d38187e1e878987"
+    },
+    {
+      "path": "R8.0_README.md",
+      "sha256": "d555a842f4f839d02e097cb2c1b5f8d033fd6fa3b905cee3802d303a092bac79"
+    }
+  ]
+}
