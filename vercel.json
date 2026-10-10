@@ -1,5 +1,6 @@
 {
   "framework": null,
+  "ignoreCommand": "python3 scripts/skip-unchanged-web.py",
   "installCommand": "npm ci --no-audit --no-fund",
   "buildCommand": "npm run build:web",
   "outputDirectory": "发布",

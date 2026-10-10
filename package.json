@@ -7,6 +7,7 @@
   "scripts": {
     "build:web": "node scripts/build-web.mjs",
     "test:web": "node --test scripts/test-web.mjs scripts/test-browser-profile.mjs",
+    "test:sync": "python3 scripts/test-daily-sync.py",
     "build:local": "node \u6e90\u6587\u4ef6/build-r81.mjs",
     "validate:local": "node \u6e90\u6587\u4ef6/validate-r81.mjs && node \u6e90\u6587\u4ef6/r81-check-routes.mjs",
     "integrate": "node \u6e90\u6587\u4ef6/r81-integrate.mjs",
