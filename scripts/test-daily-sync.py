@@ -53,6 +53,22 @@ class DailySyncTests(unittest.TestCase):
             p = Path(t)/'a'; p.write_text('old'); old = sync.digest(p)
             p.write_text('new'); self.assertNotEqual(old, sync.digest(p))
 
+    def test_git_text_line_endings_do_not_create_empty_commits(self):
+        import hashlib
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t)/'table.csv'
+            data = b'x' * (1024 * 1024 - 1) + b'\r\nlast\r\n'
+            p.write_bytes(data)
+            self.assertEqual(sync.digest(p), hashlib.sha256(data.replace(b'\r\n', b'\n')).hexdigest())
+            old = sync.digest(p); p.write_bytes(data.replace(b'\r\n', b'\n'))
+            self.assertEqual(old, sync.digest(p))
+
+    def test_binary_hash_never_normalizes_line_endings(self):
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t)/'model.glb'; p.write_bytes(b'glTF\r\n')
+            old = sync.digest(p); p.write_bytes(b'glTF\n')
+            self.assertNotEqual(old, sync.digest(p))
+
     def test_version_downgrade_rejected_before_sync(self):
         with tempfile.TemporaryDirectory() as t:
             root = Path(t); source=root/'source';source.mkdir()

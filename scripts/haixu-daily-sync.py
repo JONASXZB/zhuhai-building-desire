@@ -22,9 +22,19 @@ def digest(path):
     if getattr(path.stat(), 'st_flags', 0) & 0x40000000:
         raise SyncError('Drive file is online-only; make source available offline: ' + path.name)
     h = hashlib.sha256()
+    # Match the project's explicit .gitattributes eol=lf rules.
+    text = path.suffix in {'.mjs', '.py', '.json', '.yml', '.md', '.csv'}
+    tail = b''
     with path.open('rb') as f:
         for block in iter(lambda: f.read(1024 * 1024), b''):
+            if text:
+                block = tail + block
+                tail = b'\r' if block.endswith(b'\r') else b''
+                if tail:
+                    block = block[:-1]
+                block = block.replace(b'\r\n', b'\n')
             h.update(block)
+    h.update(tail)
     return h.hexdigest()
 
 
