@@ -1,0 +1,1067 @@
+{
+  "version": "R8.2.2",
+  "sourceVersion": "R8.2.1",
+  "sourceSHA": "91c59f98021c15b4aea75791067426d236c64c7d02bc810b6781a36c445749f5",
+  "changes": [
+    {
+      "floor": "a2f3",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f3",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f4",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f4",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f5",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f5",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f5",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f5",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Low-power network equipment reservation; no server-room claim"
+    },
+    {
+      "floor": "a2f6",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f6",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f6",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f6",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Low-power network equipment reservation; no server-room claim"
+    },
+    {
+      "floor": "a2f7",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f7",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f7",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f7",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f8",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f8",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f8",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f8",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f9",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f9",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f9",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f9",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f10",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f10",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f10",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f10",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f11",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f11",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f11",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f11",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f12",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f12",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f12",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f12",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f13",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f13",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f13",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f13",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f14",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f14",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f14",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f14",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f15",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f15",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f15",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f15",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f16",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f16",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f16",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f16",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f17",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f17",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f17",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f17",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide lockable HR / legal / financial record storage"
+    },
+    {
+      "floor": "a2f17",
+      "id": "CONFIDENTIAL_ROOMS",
+      "action": "local material substitution",
+      "before": "Clear meeting/project glass",
+      "after": {
+        "panels": 16,
+        "glazing": "privacy-diffusing"
+      },
+      "reason": "Protect sensitive HR, finance and legal discussions without changing the open team areas"
+    },
+    {
+      "floor": "a2f18",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f18",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f18",
+      "id": "PROJECT_DISCUSSION",
+      "action": "translate",
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        -0.8
+      ],
+      "reason": "Keep mobile whiteboard clear of the internal project-room entrance approach"
+    },
+    {
+      "floor": "a2f18",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f18",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide lockable HR / legal / financial record storage"
+    },
+    {
+      "floor": "a2f18",
+      "id": "CONFIDENTIAL_ROOMS",
+      "action": "local material substitution",
+      "before": "Clear meeting/project glass",
+      "after": {
+        "panels": 16,
+        "glazing": "privacy-diffusing"
+      },
+      "reason": "Protect sensitive HR, finance and legal discussions without changing the open team areas"
+    },
+    {
+      "floor": "a2f19",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f19",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f19",
+      "id": "PROJECT_DISCUSSION",
+      "action": "translate",
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        -0.8
+      ],
+      "reason": "Keep mobile whiteboard clear of the internal project-room entrance approach"
+    },
+    {
+      "floor": "a2f19",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f19",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a2f20",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f20",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f20",
+      "id": "PROJECT_DISCUSSION",
+      "action": "translate",
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        -0.8
+      ],
+      "reason": "Keep mobile whiteboard clear of the internal project-room entrance approach"
+    },
+    {
+      "floor": "a2f20",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f20",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Provide project equipment and archive storage"
+    },
+    {
+      "floor": "a1f13",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a1f13",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a1f13",
+      "id": "PROJECT_DISCUSSION",
+      "action": "translate",
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        -0.3
+      ],
+      "reason": "Retain all chairs while clearing the 1.2m entry turning probe"
+    },
+    {
+      "floor": "a1f13",
+      "id": "PROJECT_DISCUSSION_WHITEBOARD",
+      "action": "rotate and relocate",
+      "before": {
+        "side": "entry",
+        "local": [
+          0,
+          2.08
+        ]
+      },
+      "after": {
+        "side": "east",
+        "local": [
+          3.25,
+          0
+        ],
+        "rotation": 90
+      },
+      "reason": "Small A1 project rooms retain seating; side-wall board leaves the entry open without moving structure"
+    },
+    {
+      "floor": "a1f14",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a1f14",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a1f14",
+      "id": "PROJECT_DISCUSSION",
+      "action": "translate",
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        -0.3
+      ],
+      "reason": "Retain all chairs while clearing the 1.2m entry turning probe"
+    },
+    {
+      "floor": "a1f14",
+      "id": "PROJECT_DISCUSSION_WHITEBOARD",
+      "action": "rotate and relocate",
+      "before": {
+        "side": "entry",
+        "local": [
+          0,
+          2.08
+        ]
+      },
+      "after": {
+        "side": "east",
+        "local": [
+          3.25,
+          0
+        ],
+        "rotation": 90
+      },
+      "reason": "Small A1 project rooms retain seating; side-wall board leaves the entry open without moving structure"
+    },
+    {
+      "floor": "a1f15",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a1f15",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a1f15",
+      "id": "PROJECT_DISCUSSION",
+      "action": "translate",
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        -0.3
+      ],
+      "reason": "Retain all chairs while clearing the 1.2m entry turning probe"
+    },
+    {
+      "floor": "a1f15",
+      "id": "PROJECT_DISCUSSION_WHITEBOARD",
+      "action": "rotate and relocate",
+      "before": {
+        "side": "entry",
+        "local": [
+          0,
+          2.08
+        ]
+      },
+      "after": {
+        "side": "east",
+        "local": [
+          3.25,
+          0
+        ],
+        "rotation": 90
+      },
+      "reason": "Small A1 project rooms retain seating; side-wall board leaves the entry open without moving structure"
+    }
+  ],
+  "professionalApproval": false
+}

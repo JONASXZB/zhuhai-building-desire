@@ -1,0 +1,1371 @@
+{
+  "version": "R8.2.2",
+  "passed": true,
+  "scope": "21 office/community/hardware layers; actual door sweeps, shared glass, room containment and selected 1.2m approach probes. This is not full route or engineering certification.",
+  "checks": [
+    {
+      "id": "a2f3 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f4 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f5 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f5 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f6 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f6 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f7 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f7 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f8 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f8 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f9 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f9 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f10 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f10 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f11 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f11 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f12 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f12 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f13 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f13 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f14 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f14 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f15 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f15 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f16 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f16 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f17 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f17 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f18 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f18 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f19 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f19 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a2f20 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / 1.2m focus side approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / two shared seats, no fixed headcount inflation",
+      "pass": true
+    },
+    {
+      "id": "a2f20 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a1f13 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a1f14 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "a1f15 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / project room entry approach 1.2m probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / original dimensions and purpose retained",
+      "pass": true
+    },
+    {
+      "id": "Immutable original nodes",
+      "pass": true
+    },
+    {
+      "id": "Immutable original meshes",
+      "pass": true
+    },
+    {
+      "id": "Immutable original accessors",
+      "pass": true
+    },
+    {
+      "id": "Immutable original bufferViews",
+      "pass": true
+    },
+    {
+      "id": "Immutable original materials",
+      "pass": true
+    },
+    {
+      "id": "Immutable original textures",
+      "pass": true
+    },
+    {
+      "id": "Immutable original images",
+      "pass": true
+    },
+    {
+      "id": "Immutable original samplers",
+      "pass": true
+    },
+    {
+      "id": "Original binary prefix preserved",
+      "pass": true
+    },
+    {
+      "id": "Read source SHA",
+      "pass": true
+    }
+  ],
+  "reports": [
+    {
+      "id": "a2f3",
+      "fixedWorkstations": 0,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f4",
+      "fixedWorkstations": 0,
+      "assets": 19,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f5",
+      "fixedWorkstations": 36,
+      "assets": 21,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f6",
+      "fixedWorkstations": 36,
+      "assets": 21,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f7",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f8",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f9",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f10",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f11",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f12",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f13",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f14",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f15",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f16",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f17",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f18",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f19",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f20",
+      "fixedWorkstations": 32,
+      "assets": 20,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a1f13",
+      "fixedWorkstations": 16,
+      "assets": 22,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a1f14",
+      "fixedWorkstations": 16,
+      "assets": 22,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a1f15",
+      "fixedWorkstations": 16,
+      "assets": 22,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    }
+  ],
+  "professionalApproval": false,
+  "pending": [
+    "Full wheelchair routes and certified door clear width",
+    "Speech privacy and HVAC for enclosed focus rooms",
+    "Vendor equipment and cabinet opening envelopes",
+    "Structure / fire / full-height service lift / hotel operations unchanged pending specialist review"
+  ]
+}

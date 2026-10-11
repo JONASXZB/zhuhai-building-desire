@@ -1,0 +1,238 @@
+{
+  "sourceVersion": "R8.2.1",
+  "probes": [
+    {
+      "floor": "a2f3",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f5",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f6",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f7",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f8",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f9",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f10",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f11",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f12",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f13",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f14",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f15",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f16",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f17",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": []
+    },
+    {
+      "floor": "a2f18",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": [
+        "PROJECT_DISCUSSION"
+      ]
+    },
+    {
+      "floor": "a2f19",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": [
+        "PROJECT_DISCUSSION"
+      ]
+    },
+    {
+      "floor": "a2f20",
+      "width": 1.2,
+      "probe": [
+        57.6,
+        -12.549999999999999,
+        58.8,
+        -11.35
+      ],
+      "blockedBy": [
+        "PROJECT_DISCUSSION"
+      ]
+    },
+    {
+      "floor": "a1f13",
+      "width": 1.2,
+      "probe": [
+        -6.4,
+        -12.149999999999999,
+        -5.2,
+        -10.95
+      ],
+      "blockedBy": [
+        "PROJECT_DISCUSSION"
+      ]
+    },
+    {
+      "floor": "a1f14",
+      "width": 1.2,
+      "probe": [
+        -6.4,
+        -12.149999999999999,
+        -5.2,
+        -10.95
+      ],
+      "blockedBy": [
+        "PROJECT_DISCUSSION"
+      ]
+    },
+    {
+      "floor": "a1f15",
+      "width": 1.2,
+      "probe": [
+        -6.4,
+        -12.149999999999999,
+        -5.2,
+        -10.95
+      ],
+      "blockedBy": [
+        "PROJECT_DISCUSSION"
+      ]
+    }
+  ],
+  "scope": "Selected 1.2m interior turning/approach probes, not certified accessible routes"
+}

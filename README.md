@@ -1,3 +1,13 @@
+# 当前版本：HAIXU R8.2.2
+
+本轮检查21个办公/员工配套/国内硬件层，整理42处重复共享玻璃，修复6个项目室入口，完善16层双席专注和部门储物；17—18F增加私密玻璃。原结构、用途、固定工位及R8.2.1酒店修复保留。
+
+详细记录：[R8.2.2_修改记录.md](R8.2.2_修改记录.md)。快速入口：[docs/R822_CONTEXT.md](docs/R822_CONTEXT.md)。当前模型资源为数据/R822/build.json，离线入口“海序_R8.2.2_空间检查与优化_离线3D查看器.html”，随离线资源/专项查看器目录一起使用。
+
+npm run build:local → npm run validate:local → npm run integrate；界面修改仅npm run build:web。提交前npm run lint、npm test、npm run test:web、python3 scripts/test-workflow.py。专业复核仍待确认。
+
+---
+
 # 当前版本：HAIXU R8.2.1
 
 本轮只修复A2 26—29F酒店装修西移2m问题，并完善21F空中礼宾。四层各12间客房保留；原幕墙、柱、核心筒、电梯、楼梯及其他楼层资源不变。

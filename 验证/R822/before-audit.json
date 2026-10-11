@@ -1,0 +1,617 @@
+{
+  "version": "R8.2.2",
+  "sourceVersion": "R8.2.1",
+  "scope": "21 office/community/hardware floors with machine-readable current fitout data; not a whole-building professional audit",
+  "floors": [
+    {
+      "id": "a2f3",
+      "fixedWorkstations": 0,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 85950,
+          "b": 86000,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 85982,
+          "b": 86032,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f4",
+      "fixedWorkstations": 0,
+      "assets": 19,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 86946,
+          "b": 86996,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 86978,
+          "b": 87028,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f5",
+      "fixedWorkstations": 36,
+      "assets": 18,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 88644,
+          "b": 88694,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 88676,
+          "b": 88726,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f6",
+      "fixedWorkstations": 36,
+      "assets": 18,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 90342,
+          "b": 90392,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 90374,
+          "b": 90424,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f7",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 91919,
+          "b": 91969,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 91951,
+          "b": 92001,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f8",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 93496,
+          "b": 93546,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 93528,
+          "b": 93578,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f9",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 95073,
+          "b": 95123,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 95105,
+          "b": 95155,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f10",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 96650,
+          "b": 96700,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 96682,
+          "b": 96732,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f11",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 98227,
+          "b": 98277,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 98259,
+          "b": 98309,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f12",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 99804,
+          "b": 99854,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 99836,
+          "b": 99886,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f13",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 101381,
+          "b": 101431,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 101413,
+          "b": 101463,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f14",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 102961,
+          "b": 103011,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 102993,
+          "b": 103043,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f15",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 104538,
+          "b": 104588,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 104570,
+          "b": 104620,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f16",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 106115,
+          "b": 106165,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 106147,
+          "b": 106197,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f17",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 107692,
+          "b": 107742,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 107724,
+          "b": 107774,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f18",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 109269,
+          "b": 109319,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 109301,
+          "b": 109351,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f19",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 110846,
+          "b": 110896,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 110878,
+          "b": 110928,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2f20",
+      "fixedWorkstations": 32,
+      "assets": 17,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 112423,
+          "b": 112473,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 112455,
+          "b": 112505,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1f13",
+      "fixedWorkstations": 16,
+      "assets": 22,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 114264,
+          "b": 114314,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 114296,
+          "b": 114346,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1f14",
+      "fixedWorkstations": 16,
+      "assets": 22,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 115523,
+          "b": 115573,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 115555,
+          "b": 115605,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1f15",
+      "fixedWorkstations": 16,
+      "assets": 22,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": [
+        {
+          "a": 116779,
+          "b": 116829,
+          "names": [
+            "PROJECT smoke-blue partition",
+            "MEET smoke-blue partition"
+          ]
+        },
+        {
+          "a": 116811,
+          "b": 116861,
+          "names": [
+            "MEET smoke-blue partition",
+            "FOCUS smoke-blue partition"
+          ]
+        }
+      ]
+    }
+  ],
+  "professionalApproval": false
+}

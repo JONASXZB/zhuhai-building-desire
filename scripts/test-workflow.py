@@ -177,4 +177,11 @@ class ReleaseRecoveryTests(unittest.TestCase):
             self.assertEqual(publish_release.release_info('owner/repo','v1'),draft)
         self.assertNotIn('/tags/',read.call_args.args[0][-1])
 
+class R822Scope(unittest.TestCase):
+    def test_current_office_assets_are_validated_without_rebuilding_prior_floors(self):
+        text=(Path(__file__).parent/'run-workflow.py').read_text()
+        self.assertIn("数据/R822/build.json",text)
+        self.assertIn("源文件/test-r822-browser.mjs",text)
+        self.assertIn("hotel_fix or space_fix",text)
+
 unittest.main()

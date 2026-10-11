@@ -1,0 +1,1514 @@
+{
+  "tower": "A1",
+  "floor": 14,
+  "rootName": "Rental_14F",
+  "position": [
+    0,
+    51.599999999999994,
+    0
+  ],
+  "columns": [
+    {
+      "rect": [
+        -15.75,
+        -15.75,
+        -14.95,
+        -14.95
+      ],
+      "name": "Perimeter_column_176"
+    },
+    {
+      "rect": [
+        -15.75,
+        -8.4,
+        -14.95,
+        -7.6
+      ],
+      "name": "Perimeter_column_177"
+    },
+    {
+      "rect": [
+        -15.75,
+        -0.4,
+        -14.95,
+        0.4
+      ],
+      "name": "Perimeter_column_178"
+    },
+    {
+      "rect": [
+        -15.75,
+        7.6,
+        -14.95,
+        8.4
+      ],
+      "name": "Perimeter_column_179"
+    },
+    {
+      "rect": [
+        -15.75,
+        14.95,
+        -14.95,
+        15.75
+      ],
+      "name": "Perimeter_column_180"
+    },
+    {
+      "rect": [
+        -8.4,
+        -15.75,
+        -7.6,
+        -14.95
+      ],
+      "name": "Perimeter_column_181"
+    },
+    {
+      "rect": [
+        -8.4,
+        14.95,
+        -7.6,
+        15.75
+      ],
+      "name": "Perimeter_column_182"
+    },
+    {
+      "rect": [
+        -0.4,
+        -15.75,
+        0.4,
+        -14.95
+      ],
+      "name": "Perimeter_column_183"
+    },
+    {
+      "rect": [
+        -0.4,
+        14.95,
+        0.4,
+        15.75
+      ],
+      "name": "Perimeter_column_184"
+    },
+    {
+      "rect": [
+        7.6,
+        -15.75,
+        8.4,
+        -14.95
+      ],
+      "name": "Perimeter_column_185"
+    },
+    {
+      "rect": [
+        7.6,
+        14.95,
+        8.4,
+        15.75
+      ],
+      "name": "Perimeter_column_186"
+    },
+    {
+      "rect": [
+        14.95,
+        -15.75,
+        15.75,
+        -14.95
+      ],
+      "name": "Perimeter_column_187"
+    },
+    {
+      "rect": [
+        14.95,
+        -8.4,
+        15.75,
+        -7.6
+      ],
+      "name": "Perimeter_column_188"
+    },
+    {
+      "rect": [
+        14.95,
+        -0.4,
+        15.75,
+        0.4
+      ],
+      "name": "Perimeter_column_189"
+    },
+    {
+      "rect": [
+        14.95,
+        7.6,
+        15.75,
+        8.4
+      ],
+      "name": "Perimeter_column_190"
+    },
+    {
+      "rect": [
+        14.95,
+        14.95,
+        15.75,
+        15.75
+      ],
+      "name": "Perimeter_column_191"
+    }
+  ],
+  "children": [
+    {
+      "name": "14F_structure",
+      "category": "structure"
+    },
+    {
+      "name": "14F_core",
+      "category": "core"
+    },
+    {
+      "name": "14F_toilets",
+      "category": "toilets"
+    },
+    {
+      "name": "14F_walls",
+      "category": "walls"
+    },
+    {
+      "name": "14F_glass",
+      "category": "glass"
+    },
+    {
+      "name": "14F_furniture",
+      "category": "furniture"
+    },
+    {
+      "name": "14F_equipment",
+      "category": "equipment"
+    },
+    {
+      "name": "14F_ceiling",
+      "category": "ceiling"
+    },
+    {
+      "name": "14F_lighting",
+      "category": "lighting"
+    },
+    {
+      "name": "14F_mep",
+      "category": "mep"
+    },
+    {
+      "name": "14F_routes",
+      "category": "routes"
+    },
+    {
+      "name": "14F_clearances",
+      "category": "clearances"
+    },
+    {
+      "name": "CORE_R68_14F"
+    }
+  ],
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "area": 1024,
+  "elevation": 51.599999999999994,
+  "id": "a1f14",
+  "version": "R8.2.2",
+  "name": [
+    "futureAI国内硬件与机器人 14F",
+    "futureAI domestic hardware & robotics"
+  ],
+  "core": [
+    -8,
+    -8,
+    8,
+    8
+  ],
+  "zones": [
+    {
+      "id": "CORE",
+      "name": [
+        "原核心筒与本层卫生间",
+        "Retained core & toilets"
+      ],
+      "poly": [
+        [
+          -8,
+          -8
+        ],
+        [
+          8,
+          -8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          -8,
+          8
+        ]
+      ],
+      "area": 256,
+      "kind": "core"
+    },
+    {
+      "id": "RING",
+      "name": [
+        "公共环廊",
+        "Public circulation"
+      ],
+      "poly": [
+        [
+          -10,
+          -10
+        ],
+        [
+          10,
+          -10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          -10,
+          10
+        ]
+      ],
+      "holes": [
+        [
+          [
+            -8,
+            -8
+          ],
+          [
+            8,
+            -8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            -8,
+            8
+          ]
+        ]
+      ],
+      "area": 144,
+      "kind": "corridor"
+    },
+    {
+      "id": "W1",
+      "name": [
+        "硬件开发",
+        "Open project teams"
+      ],
+      "poly": [
+        [
+          -16,
+          -16
+        ],
+        [
+          -10,
+          -16
+        ],
+        [
+          -10,
+          -3
+        ],
+        [
+          -16,
+          -3
+        ]
+      ],
+      "area": 78,
+      "kind": "open"
+    },
+    {
+      "id": "CREATIVE",
+      "name": [
+        "创意协作空间",
+        "Creative collaboration"
+      ],
+      "poly": [
+        [
+          -10,
+          -3
+        ],
+        [
+          -10,
+          3
+        ],
+        [
+          -16,
+          3
+        ],
+        [
+          -16,
+          -3
+        ]
+      ],
+      "area": 36,
+      "kind": "open"
+    },
+    {
+      "id": "W2",
+      "name": [
+        "机器人集成",
+        "Robotics / project teams"
+      ],
+      "poly": [
+        [
+          -10,
+          3
+        ],
+        [
+          -10,
+          16
+        ],
+        [
+          -16,
+          16
+        ],
+        [
+          -16,
+          3
+        ]
+      ],
+      "area": 78,
+      "kind": "open"
+    },
+    {
+      "id": "E1",
+      "name": [
+        "开放研发团队",
+        "Open research teams"
+      ],
+      "poly": [
+        [
+          10,
+          -16
+        ],
+        [
+          16,
+          -16
+        ],
+        [
+          16,
+          -3
+        ],
+        [
+          10,
+          -3
+        ]
+      ],
+      "area": 78,
+      "kind": "open"
+    },
+    {
+      "id": "E2",
+      "name": [
+        "跨团队协作",
+        "Cross-team work"
+      ],
+      "poly": [
+        [
+          16,
+          3
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "area": 78,
+      "kind": "open"
+    },
+    {
+      "id": "ACCESS",
+      "name": [
+        "跨塔及后勤连接",
+        "Cross-tower / support passage"
+      ],
+      "poly": [
+        [
+          16,
+          -3
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          -3
+        ]
+      ],
+      "area": 36,
+      "kind": "corridor"
+    },
+    {
+      "id": "PROJECT",
+      "name": [
+        "内部项目室",
+        "Internal project room"
+      ],
+      "poly": [
+        [
+          -10,
+          -16
+        ],
+        [
+          -2,
+          -16
+        ],
+        [
+          -2,
+          -10
+        ],
+        [
+          -10,
+          -10
+        ]
+      ],
+      "area": 48,
+      "kind": "private",
+      "entry": [
+        [
+          -6.6,
+          -10
+        ],
+        [
+          -5.4,
+          -10
+        ]
+      ]
+    },
+    {
+      "id": "MEET",
+      "name": [
+        "内部会议",
+        "Internal meeting"
+      ],
+      "poly": [
+        [
+          -2,
+          -16
+        ],
+        [
+          6,
+          -16
+        ],
+        [
+          6,
+          -10
+        ],
+        [
+          -2,
+          -10
+        ]
+      ],
+      "area": 48,
+      "kind": "private",
+      "entry": [
+        [
+          1.4,
+          -10
+        ],
+        [
+          2.6,
+          -10
+        ]
+      ]
+    },
+    {
+      "id": "FOCUS",
+      "name": [
+        "安静专注与视频",
+        "Quiet focus & video"
+      ],
+      "poly": [
+        [
+          6,
+          -16
+        ],
+        [
+          10,
+          -16
+        ],
+        [
+          10,
+          -10
+        ],
+        [
+          6,
+          -10
+        ]
+      ],
+      "area": 24,
+      "kind": "private",
+      "entry": [
+        [
+          7.3,
+          -10
+        ],
+        [
+          8.5,
+          -10
+        ]
+      ]
+    },
+    {
+      "id": "PANTRY",
+      "name": [
+        "开放咖啡饮料吧",
+        "Open coffee & beverage pantry"
+      ],
+      "poly": [
+        [
+          -2,
+          10
+        ],
+        [
+          -2,
+          16
+        ],
+        [
+          -10,
+          16
+        ],
+        [
+          -10,
+          10
+        ]
+      ],
+      "area": 48,
+      "kind": "open"
+    },
+    {
+      "id": "LOUNGE",
+      "name": [
+        "员工休息客厅",
+        "Staff lounge"
+      ],
+      "poly": [
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          -2,
+          16
+        ],
+        [
+          -2,
+          10
+        ]
+      ],
+      "area": 36,
+      "kind": "open"
+    },
+    {
+      "id": "WELLNESS",
+      "name": [
+        "按摩与放松",
+        "Massage & relaxation"
+      ],
+      "poly": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "area": 36,
+      "kind": "private",
+      "entry": [
+        [
+          6.4,
+          10
+        ],
+        [
+          7.6,
+          10
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "COFFEE_BAR",
+      "zone": "PANTRY",
+      "rect": [
+        -7.9,
+        13.97,
+        -4.1,
+        14.805
+      ],
+      "y": [
+        0.01,
+        1.52
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "PANTRY_SOCIAL",
+      "zone": "PANTRY",
+      "rect": [
+        -7.655,
+        11.15,
+        -4.345,
+        12.85
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "LOUNGE_SOFA",
+      "zone": "LOUNGE",
+      "rect": [
+        -0.1625,
+        11.145,
+        2.1625,
+        13.825
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "MASSAGE_5.5",
+      "zone": "WELLNESS",
+      "rect": [
+        5.035,
+        12.73718,
+        5.965,
+        14.32
+      ],
+      "y": [
+        0.085,
+        1.26871
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "MASSAGE_8.2",
+      "zone": "WELLNESS",
+      "rect": [
+        7.735,
+        12.73718,
+        8.665,
+        14.32
+      ],
+      "y": [
+        0.085,
+        1.26871
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "CREATIVE_TABLE",
+      "zone": "CREATIVE",
+      "rect": [
+        -14.685,
+        -1.685,
+        -11.315,
+        2.1175
+      ],
+      "y": [
+        0,
+        2.12
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "DESIGN_POD_1",
+      "zone": "W1",
+      "rect": [
+        -13.77,
+        -14.552,
+        -12.23,
+        -11.448
+      ],
+      "operationRect": [
+        -14.5,
+        -14.9,
+        -11.5,
+        -11.1
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "DESIGN_POD_2",
+      "zone": "W1",
+      "rect": [
+        -13.77,
+        -8.552,
+        -12.23,
+        -5.448
+      ],
+      "operationRect": [
+        -14.5,
+        -8.9,
+        -11.5,
+        -5.1
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "DESIGN_POD_3",
+      "zone": "W2",
+      "rect": [
+        -13.77,
+        5.448,
+        -12.23,
+        8.552
+      ],
+      "operationRect": [
+        -14.5,
+        5.1,
+        -11.5,
+        8.9
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "DESIGN_POD_4",
+      "zone": "W2",
+      "rect": [
+        -13.77,
+        11.448,
+        -12.23,
+        14.552
+      ],
+      "operationRect": [
+        -14.5,
+        11.1,
+        -11.5,
+        14.9
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "DESIGN_POD_5",
+      "zone": "E1",
+      "rect": [
+        12.03,
+        -14.552,
+        13.57,
+        -11.448
+      ],
+      "operationRect": [
+        11.3,
+        -14.9,
+        14.3,
+        -11.1
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "DESIGN_POD_6",
+      "zone": "E1",
+      "rect": [
+        12.03,
+        -8.552,
+        13.57,
+        -5.448
+      ],
+      "operationRect": [
+        11.3,
+        -8.9,
+        14.3,
+        -5.1
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "DESIGN_POD_7",
+      "zone": "E2",
+      "rect": [
+        12.03,
+        5.448,
+        13.57,
+        8.552
+      ],
+      "operationRect": [
+        11.3,
+        5.1,
+        14.3,
+        8.9
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "DESIGN_POD_8",
+      "zone": "E2",
+      "rect": [
+        12.03,
+        11.448,
+        13.57,
+        14.552
+      ],
+      "operationRect": [
+        11.3,
+        11.1,
+        14.3,
+        14.9
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "ENGINEERING_W1",
+      "zone": "W1",
+      "rect": [
+        -14.125,
+        -5.152,
+        -11.875,
+        -3.35
+      ],
+      "y": [
+        0,
+        1.205
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "ENGINEERING_W2",
+      "zone": "W2",
+      "rect": [
+        -14.125,
+        3.148,
+        -11.875,
+        4.95
+      ],
+      "y": [
+        0,
+        1.89
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "ENGINEERING_E1",
+      "zone": "E1",
+      "rect": [
+        11.875,
+        -5.152,
+        14.125,
+        -3.35
+      ],
+      "y": [
+        0,
+        1.89
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "ENGINEERING_E2",
+      "zone": "E2",
+      "rect": [
+        11.875,
+        8.648,
+        14.125,
+        10.45
+      ],
+      "y": [
+        0,
+        1.205
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "ROBOT_DEMO_STATIC",
+      "zone": "E1",
+      "rect": [
+        12.435,
+        -10.46,
+        13.165,
+        -9.55
+      ],
+      "y": [
+        0.04,
+        0.63
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "PROJECT_DISCUSSION",
+      "zone": "PROJECT",
+      "rect": [
+        -7.285,
+        -15.685,
+        -2.3125,
+        -12.315
+      ],
+      "y": [
+        0,
+        2.12
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "INTERNAL_MEETING",
+      "zone": "MEET",
+      "rect": [
+        -0.605,
+        -14.655,
+        4.605,
+        -11.745
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    },
+    {
+      "id": "FOCUS_WORK",
+      "zone": "FOCUS",
+      "rect": [
+        7.23,
+        -14.022,
+        8.77,
+        -12.52
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "dimensionBasis": "Actual exported metre geometry; vendor and professional review pending"
+    }
+  ],
+  "labels": [
+    {
+      "cn": "硬件开发",
+      "en": "Open project teams",
+      "at": [
+        -13,
+        54.14999999999999,
+        -9.5
+      ],
+      "zone": "W1"
+    },
+    {
+      "cn": "创意协作空间",
+      "en": "Creative collaboration",
+      "at": [
+        -13,
+        54.14999999999999,
+        0
+      ],
+      "zone": "CREATIVE"
+    },
+    {
+      "cn": "机器人集成",
+      "en": "Robotics / project teams",
+      "at": [
+        -13,
+        54.14999999999999,
+        9.5
+      ],
+      "zone": "W2"
+    },
+    {
+      "cn": "开放研发团队",
+      "en": "Open research teams",
+      "at": [
+        13,
+        54.14999999999999,
+        -9.5
+      ],
+      "zone": "E1"
+    },
+    {
+      "cn": "跨团队协作",
+      "en": "Cross-team work",
+      "at": [
+        13,
+        54.14999999999999,
+        9.5
+      ],
+      "zone": "E2"
+    },
+    {
+      "cn": "内部项目室",
+      "en": "Internal project room",
+      "at": [
+        -6,
+        54.14999999999999,
+        -13
+      ],
+      "zone": "PROJECT"
+    },
+    {
+      "cn": "内部会议",
+      "en": "Internal meeting",
+      "at": [
+        2,
+        54.14999999999999,
+        -13
+      ],
+      "zone": "MEET"
+    },
+    {
+      "cn": "安静专注与视频",
+      "en": "Quiet focus & video",
+      "at": [
+        8,
+        54.14999999999999,
+        -13
+      ],
+      "zone": "FOCUS"
+    },
+    {
+      "cn": "开放咖啡饮料吧",
+      "en": "Open coffee & beverage pantry",
+      "at": [
+        -6,
+        54.14999999999999,
+        13
+      ],
+      "zone": "PANTRY"
+    },
+    {
+      "cn": "员工休息客厅",
+      "en": "Staff lounge",
+      "at": [
+        1,
+        54.14999999999999,
+        13
+      ],
+      "zone": "LOUNGE"
+    },
+    {
+      "cn": "按摩与放松",
+      "en": "Massage & relaxation",
+      "at": [
+        7,
+        54.14999999999999,
+        13
+      ],
+      "zone": "WELLNESS"
+    }
+  ],
+  "routes": [
+    {
+      "id": "PUBLIC_RING",
+      "points": [
+        [
+          0,
+          3
+        ],
+        [
+          -9,
+          3
+        ],
+        [
+          -9,
+          -9
+        ],
+        [
+          9,
+          -9
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          -9,
+          9
+        ],
+        [
+          -9,
+          3
+        ]
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "PROJECT_ENTRY",
+      "width": 1.1999999999999993,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        -6.6,
+        -10
+      ],
+      "shutEnd": [
+        -5.4,
+        -10
+      ],
+      "zone": "PROJECT"
+    },
+    {
+      "id": "MEET_ENTRY",
+      "width": 1.2000000000000002,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        1.4,
+        -10
+      ],
+      "shutEnd": [
+        2.6,
+        -10
+      ],
+      "zone": "MEET"
+    },
+    {
+      "id": "FOCUS_ENTRY",
+      "width": 1.2000000000000002,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        7.3,
+        -10
+      ],
+      "shutEnd": [
+        8.5,
+        -10
+      ],
+      "zone": "FOCUS"
+    },
+    {
+      "id": "WELLNESS_ENTRY",
+      "width": 1.1999999999999993,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        6.4,
+        10
+      ],
+      "shutEnd": [
+        7.6,
+        10
+      ],
+      "zone": "WELLNESS"
+    }
+  ],
+  "lightPoints": [
+    [
+      -13,
+      2.92,
+      -9.5,
+      3800
+    ],
+    [
+      -13,
+      2.92,
+      0,
+      3800
+    ],
+    [
+      -13,
+      2.92,
+      9.5,
+      3800
+    ],
+    [
+      13,
+      2.92,
+      -9.5,
+      3800
+    ],
+    [
+      13,
+      2.92,
+      9.5,
+      3800
+    ],
+    [
+      -6,
+      2.92,
+      -13,
+      3800
+    ],
+    [
+      2,
+      2.92,
+      -13,
+      3800
+    ],
+    [
+      8,
+      2.92,
+      -13,
+      3800
+    ],
+    [
+      -6,
+      2.92,
+      13,
+      3800
+    ],
+    [
+      1,
+      2.92,
+      13,
+      3800
+    ],
+    [
+      7,
+      2.92,
+      13,
+      3800
+    ]
+  ],
+  "workstations": [
+    {
+      "id": "DESIGN_POD_1",
+      "seats": 2,
+      "type": "FIXED",
+      "style": "paired curved engineering island",
+      "center": [
+        -13,
+        -13
+      ]
+    },
+    {
+      "id": "DESIGN_POD_2",
+      "seats": 2,
+      "type": "FIXED",
+      "style": "paired curved engineering island",
+      "center": [
+        -13,
+        -7
+      ]
+    },
+    {
+      "id": "DESIGN_POD_3",
+      "seats": 2,
+      "type": "FIXED",
+      "style": "paired curved engineering island",
+      "center": [
+        -13,
+        7
+      ]
+    },
+    {
+      "id": "DESIGN_POD_4",
+      "seats": 2,
+      "type": "FIXED",
+      "style": "paired curved engineering island",
+      "center": [
+        -13,
+        13
+      ]
+    },
+    {
+      "id": "DESIGN_POD_5",
+      "seats": 2,
+      "type": "FIXED",
+      "style": "paired curved engineering island",
+      "center": [
+        12.8,
+        -13
+      ]
+    },
+    {
+      "id": "DESIGN_POD_6",
+      "seats": 2,
+      "type": "FIXED",
+      "style": "paired curved engineering island",
+      "center": [
+        12.8,
+        -7
+      ]
+    },
+    {
+      "id": "DESIGN_POD_7",
+      "seats": 2,
+      "type": "FIXED",
+      "style": "paired curved engineering island",
+      "center": [
+        12.8,
+        7
+      ]
+    },
+    {
+      "id": "DESIGN_POD_8",
+      "seats": 2,
+      "type": "FIXED",
+      "style": "paired curved engineering island",
+      "center": [
+        12.8,
+        13
+      ]
+    }
+  ],
+  "adjustments": [],
+  "fixedWorkstations": 16,
+  "professionalApproval": false,
+  "starAccreditation": false,
+  "ring": [
+    -10,
+    -10,
+    10,
+    10
+  ],
+  "hardwareStations": 4,
+  "labLimitations": [
+    "software & low-power electronic prototype only",
+    "no heavy testing or wet lab",
+    "battery storage & ESD safety pending"
+  ],
+  "amenities": {
+    "coffeeMachine": true,
+    "beverageMachine": true,
+    "bar": true,
+    "spaciousPantryArea": 48,
+    "lounge": true,
+    "massageRecliners": 2,
+    "creativeSpace": true
+  },
+  "layoutChanges": [
+    {
+      "floor": "a1f14",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a1f14",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a1f14",
+      "id": "PROJECT_DISCUSSION",
+      "action": "translate",
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        -0.3
+      ],
+      "reason": "Retain all chairs while clearing the 1.2m entry turning probe"
+    },
+    {
+      "floor": "a1f14",
+      "id": "PROJECT_DISCUSSION_WHITEBOARD",
+      "action": "rotate and relocate",
+      "before": {
+        "side": "entry",
+        "local": [
+          0,
+          2.08
+        ]
+      },
+      "after": {
+        "side": "east",
+        "local": [
+          3.25,
+          0
+        ],
+        "rotation": 90
+      },
+      "reason": "Small A1 project rooms retain seating; side-wall board leaves the entry open without moving structure"
+    }
+  ],
+  "projectEntryReview": {
+    "approachClearanceTarget": 1.2,
+    "method": "Door-leaf sweep plus obstacle-free approach probe; clear hardware width remains vendor-dependent"
+  }
+}
