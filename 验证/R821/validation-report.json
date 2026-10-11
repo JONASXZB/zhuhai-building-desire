@@ -1,0 +1,418 @@
+{
+  "version": "R8.2.1",
+  "passed": true,
+  "floors": [
+    {
+      "floor": "a2f21",
+      "passed": true,
+      "checks": [
+        {
+          "id": "Declared area and floor datum",
+          "pass": true
+        },
+        {
+          "id": "All assets have unique readable geometry",
+          "pass": true
+        },
+        {
+          "id": "Every item inside retained facade polygon",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Every item inside its declared room / open zone",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Actual geometry matches metre-coordinate metadata",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furniture / retained-column triangle intersection",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No unexplained inter-asset volume overlap",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furnishing intrusion into nonstructural walls beyond 25mm attachment tolerance",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Gross zones close without double counting subzones",
+          "pass": true
+        },
+        {
+          "id": "Active exported dimensions finite and nonzero",
+          "pass": true
+        },
+        {
+          "id": "Six defined guest services",
+          "pass": true
+        },
+        {
+          "id": "Tea bar and luggage equipment actually exported",
+          "pass": true
+        },
+        {
+          "id": "21F concierge, reading, work, queue and 1.2m staff aisle clearance",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Retained 2m ring free of guest furnishings",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "assetCount": 34,
+      "doorCount": 6
+    },
+    {
+      "floor": "a2f26",
+      "passed": true,
+      "checks": [
+        {
+          "id": "Declared area and floor datum",
+          "pass": true
+        },
+        {
+          "id": "All assets have unique readable geometry",
+          "pass": true
+        },
+        {
+          "id": "Every item inside retained facade polygon",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Every item inside its declared room / open zone",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Actual geometry matches metre-coordinate metadata",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furniture / retained-column triangle intersection",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No unexplained inter-asset volume overlap",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furnishing intrusion into nonstructural walls beyond 25mm attachment tolerance",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Gross zones close without double counting subzones",
+          "pass": true
+        },
+        {
+          "id": "Active exported dimensions finite and nonzero",
+          "pass": true
+        },
+        {
+          "id": "Hotel root contains only identity TRS; stale matrix removed",
+          "pass": true
+        },
+        {
+          "id": "12 rooms, 2 corner suites and accessible concept retained",
+          "pass": true
+        },
+        {
+          "id": "Sampled room and bathroom door sweeps",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Retained 2m ring free of guest furnishings",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "assetCount": 88,
+      "doorCount": 32
+    },
+    {
+      "floor": "a2f27",
+      "passed": true,
+      "checks": [
+        {
+          "id": "Declared area and floor datum",
+          "pass": true
+        },
+        {
+          "id": "All assets have unique readable geometry",
+          "pass": true
+        },
+        {
+          "id": "Every item inside retained facade polygon",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Every item inside its declared room / open zone",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Actual geometry matches metre-coordinate metadata",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furniture / retained-column triangle intersection",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No unexplained inter-asset volume overlap",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furnishing intrusion into nonstructural walls beyond 25mm attachment tolerance",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Gross zones close without double counting subzones",
+          "pass": true
+        },
+        {
+          "id": "Active exported dimensions finite and nonzero",
+          "pass": true
+        },
+        {
+          "id": "Hotel root contains only identity TRS; stale matrix removed",
+          "pass": true
+        },
+        {
+          "id": "12 rooms, 2 corner suites and accessible concept retained",
+          "pass": true
+        },
+        {
+          "id": "Sampled room and bathroom door sweeps",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Retained 2m ring free of guest furnishings",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "assetCount": 88,
+      "doorCount": 32
+    },
+    {
+      "floor": "a2f28",
+      "passed": true,
+      "checks": [
+        {
+          "id": "Declared area and floor datum",
+          "pass": true
+        },
+        {
+          "id": "All assets have unique readable geometry",
+          "pass": true
+        },
+        {
+          "id": "Every item inside retained facade polygon",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Every item inside its declared room / open zone",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Actual geometry matches metre-coordinate metadata",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furniture / retained-column triangle intersection",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No unexplained inter-asset volume overlap",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furnishing intrusion into nonstructural walls beyond 25mm attachment tolerance",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Gross zones close without double counting subzones",
+          "pass": true
+        },
+        {
+          "id": "Active exported dimensions finite and nonzero",
+          "pass": true
+        },
+        {
+          "id": "Hotel root contains only identity TRS; stale matrix removed",
+          "pass": true
+        },
+        {
+          "id": "12 rooms, 2 corner suites and accessible concept retained",
+          "pass": true
+        },
+        {
+          "id": "Sampled room and bathroom door sweeps",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Retained 2m ring free of guest furnishings",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "assetCount": 88,
+      "doorCount": 32
+    },
+    {
+      "floor": "a2f29",
+      "passed": true,
+      "checks": [
+        {
+          "id": "Declared area and floor datum",
+          "pass": true
+        },
+        {
+          "id": "All assets have unique readable geometry",
+          "pass": true
+        },
+        {
+          "id": "Every item inside retained facade polygon",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Every item inside its declared room / open zone",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Actual geometry matches metre-coordinate metadata",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furniture / retained-column triangle intersection",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No unexplained inter-asset volume overlap",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "No furnishing intrusion into nonstructural walls beyond 25mm attachment tolerance",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Gross zones close without double counting subzones",
+          "pass": true
+        },
+        {
+          "id": "Active exported dimensions finite and nonzero",
+          "pass": true
+        },
+        {
+          "id": "Hotel root contains only identity TRS; stale matrix removed",
+          "pass": true
+        },
+        {
+          "id": "12 rooms, 2 corner suites and accessible concept retained",
+          "pass": true
+        },
+        {
+          "id": "Sampled room and bathroom door sweeps",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "id": "Retained 2m ring free of guest furnishings",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "assetCount": 88,
+      "doorCount": 32
+    }
+  ],
+  "checks": [
+    {
+      "id": "Immutable R8.2 nodes",
+      "pass": true
+    },
+    {
+      "id": "Immutable R8.2 meshes",
+      "pass": true
+    },
+    {
+      "id": "Immutable R8.2 accessors",
+      "pass": true
+    },
+    {
+      "id": "Immutable R8.2 bufferViews",
+      "pass": true
+    },
+    {
+      "id": "Immutable R8.2 materials",
+      "pass": true
+    },
+    {
+      "id": "Immutable R8.2 textures",
+      "pass": true
+    },
+    {
+      "id": "Immutable R8.2 images",
+      "pass": true
+    },
+    {
+      "id": "Immutable R8.2 samplers",
+      "pass": true
+    },
+    {
+      "id": "Unchanged binary resource prefix",
+      "pass": true
+    },
+    {
+      "id": "Whole SHA and GLB readback",
+      "pass": true
+    }
+  ],
+  "scope": "Actual world geometry, per-room containment, column triangles, asset volumes, sampled room doors and public ring; preserved facade and core resources",
+  "professionalApproval": false,
+  "pending": [
+    "Bridge supports and fire strategy",
+    "Actual facade maintenance and escape requirements",
+    "Manufacturer operating clearances",
+    "Tea-bar water drainage electrical and hygiene",
+    "Hotel linen / waste service lift",
+    "Structural loads and acoustic / accessibility / star assessment"
+  ]
+}

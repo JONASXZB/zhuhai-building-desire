@@ -1,0 +1,35 @@
+{
+  "version": "R8.2.1",
+  "status": "LOCAL_VERIFIED_READY_FOR_SYNC",
+  "geometryAndPreservationChecks": 80,
+  "localBrowserChecks": 76,
+  "offlineBrowserChecks": 76,
+  "unitTests": 12,
+  "webTests": 12,
+  "workflowTests": 14,
+  "syntaxFiles": 60,
+  "professionalApproval": false,
+  "changedFloors": [
+    "a2f21",
+    "a2f26",
+    "a2f27",
+    "a2f28",
+    "a2f29"
+  ],
+  "originalVersionPreserved": true,
+  "driveModified": false,
+  "pending": [
+    "桥廊结构及消防",
+    "服务电梯与酒店后勤",
+    "茶吧给排水、电力及食品卫生",
+    "厂家门框五金净宽及设备尺寸",
+    "结构、声学、无障碍及酒店星级评定"
+  ],
+  "reports": [
+    "local-geometry.json",
+    "validation-report.json",
+    "preservation.json",
+    "local-browser.json",
+    "offline-browser.json"
+  ]
+}

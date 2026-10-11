@@ -54,11 +54,12 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   await restoreViewerInputs(root);
   await restoreR80Baseline(root);
   await restoreR81Inputs(root);
+  const r821=await fs.stat(path.join(root,'数据/R821/build.json')).then(()=>true,()=>false);
   const r82=await fs.stat(path.join(root,'数据/R82/build.json')).then(()=>true,()=>false);
-  execFileSync(process.execPath,[path.join(root,'源文件',r82?'build-viewer-r82.mjs':'build-viewer-r81.mjs')],{cwd:root,stdio:'inherit'});
+  execFileSync(process.execPath,[path.join(root,'源文件',r821?'build-viewer-r821.mjs':r82?'build-viewer-r82.mjs':'build-viewer-r81.mjs')],{cwd:root,stdio:'inherit'});
   const count = await validateWebAssets(root);
   await fs.writeFile(path.join(root,'发布/deployment.json'),JSON.stringify({
-    version:r82?'R8.2':'R8.1',project:'haixu-building-explorer-2',
+    version:r821?'R8.2.1':r82?'R8.2':'R8.1',project:'haixu-building-explorer-2',
     commit:process.env.VERCEL_GIT_COMMIT_SHA || execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),
     staticModels:count,build:'viewer only; committed model geometry unchanged'
   },null,2)+'\n');

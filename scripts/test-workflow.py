@@ -19,6 +19,21 @@ class WorkflowTests(unittest.TestCase):
             self.assertNotIn(('npm','run','build:local'),calls)
             self.assertNotIn(('npm','run','integrate'),calls)
 
+    def test_r821_prefers_scoped_hotel_validation_without_whole_generation(self):
+        spec=importlib.util.spec_from_file_location('hotel_workflow',Path(__file__).with_name('run-workflow.py'))
+        workflow=importlib.util.module_from_spec(spec);spec.loader.exec_module(workflow)
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            for v in ['R82','R821']:
+                (root/('数据/'+v)).mkdir(parents=True)
+                (root/('数据/'+v+'/build.json')).write_text('{}')
+            with patch.object(workflow,'ROOT',root),patch.object(workflow,'run') as run:
+                workflow.pipeline('floor',False)
+                calls=[c.args for c in run.call_args_list]
+            self.assertIn(('npm','test'),calls)
+            self.assertNotIn(('npm','run','build:local'),calls)
+            self.assertNotIn(('npm','run','integrate'),calls)
+
     def test_unicode_git_paths_select_geometry_and_ui_scopes(self):
         script=Path(__file__).with_name('detect-scope.py').resolve()
         for filename,expected in [('数据/楼层.json','floor'),('源文件/界面.mjs','ui')]:

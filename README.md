@@ -1,3 +1,13 @@
+# 当前版本：HAIXU R8.2.1
+
+本轮只修复A2 26—29F酒店装修西移2m问题，并完善21F空中礼宾。四层各12间客房保留；原幕墙、柱、核心筒、电梯、楼梯及其他楼层资源不变。
+
+入口：`海序_R8.2.1_酒店边界与21F礼宾_离线3D查看器.html`（与`离线资源/`及`专项查看器/`一起保存）。线上发布仍由GitHub main自动部署至 https://haixu-building-explorer-2.vercel.app 。
+
+请先读 [本轮成果与验证](R8.2.1_README.md)及[最短上下文](docs/R821_CONTEXT.md)。界面修改只运行`npm run build:web`；几何改动先`npm run build:local`和`npm run validate:local`，通过后再`npm run integrate`一次。以下内容是保留的历史说明。
+
+---
+
 # 当前版本：HAIXU R8.2
 
 A2为futureAI集团全球总部与高端hospitality；A1为商务办公与商务酒店，13—15F为国内硬件机器人部门。R7.9、R8.0冻结保留。
