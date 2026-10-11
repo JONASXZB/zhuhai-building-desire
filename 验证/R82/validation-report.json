@@ -1,0 +1,192 @@
+{
+  "version": "R8.2",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Current whole digest",
+      "pass": true
+    },
+    {
+      "id": "Local checks passed",
+      "pass": true
+    },
+    {
+      "id": "R81 source hash",
+      "pass": true
+    },
+    {
+      "id": "Readback preservation nodes",
+      "pass": true
+    },
+    {
+      "id": "Readback preservation meshes",
+      "pass": true
+    },
+    {
+      "id": "Readback preservation accessors",
+      "pass": true
+    },
+    {
+      "id": "Readback preservation bufferViews",
+      "pass": true
+    },
+    {
+      "id": "Readback preservation materials",
+      "pass": true
+    },
+    {
+      "id": "Readback preservation textures",
+      "pass": true
+    },
+    {
+      "id": "Readback preservation images",
+      "pass": true
+    },
+    {
+      "id": "Readback preservation samplers",
+      "pass": true
+    },
+    {
+      "id": "Original binary exact prefix",
+      "pass": true
+    },
+    {
+      "id": "All exported accessor limits finite",
+      "pass": true
+    },
+    {
+      "id": "a2f2 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f5 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f6 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f7 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f8 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f9 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f10 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f11 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f12 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f13 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f14 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f15 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f16 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f17 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f18 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f19 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "a2f20 readable GLB",
+      "pass": true
+    },
+    {
+      "id": "Dining service pass sampled full oriented door sweep clear",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Dining service pass opens into kitchen",
+      "pass": true
+    },
+    {
+      "id": "R82_DIRTY_DISH_RETURN sampled full oriented door sweep clear",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "R82_DIRTY_DISH_RETURN opens into kitchen",
+      "pass": true
+    },
+    {
+      "id": "Two independent portals",
+      "pass": true
+    },
+    {
+      "id": "CLEAN_FOOD_PASS actual mesh clearance at declared width",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRTY_DISH_RETURN actual mesh clearance at declared width",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "64 restaurant seats retained",
+      "pass": true
+    },
+    {
+      "id": "Four 8-seat private rooms retained",
+      "pass": true
+    },
+    {
+      "id": "HQ 520 desks retained",
+      "pass": true
+    },
+    {
+      "id": "48 staff seats retained",
+      "pass": true
+    },
+    {
+      "id": "All retained hotel rooms remain 12",
+      "pass": true
+    },
+    {
+      "id": "Both shaft candidates explicitly not built",
+      "pass": true
+    },
+    {
+      "id": "B1 B2 candidate interfaces evaluated",
+      "pass": true
+    },
+    {
+      "id": "No false engineering accreditation",
+      "pass": true
+    }
+  ],
+  "scope": "GLB readback, immutable resources, new kitchen door sweeps and route envelopes, declared furniture/counts; concept geometry only",
+  "pending": "Bridge supports/fire, 120m refuge/firefighter lift strategy, actual traffic, shafts/pits, MEP, food safety, acoustic material and load verification"
+}

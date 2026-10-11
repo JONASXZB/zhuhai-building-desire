@@ -1,0 +1,31 @@
+{
+  "version": "R8.1",
+  "commit": "5831ba93e04c62d91f22bffabf912e1bfb788be6",
+  "files": [
+    {
+      "path": "发布/data.js",
+      "sha256": "c510662a5543380f5ab5f57ff473aadb9fb1bbd9ec53e8933e4709c28c267d41",
+      "frozen": "基线/R81/data.js"
+    },
+    {
+      "path": "发布/index.html",
+      "sha256": "9d4782e0353e2d337a90459d29654dbfd76bc047d10e93bc663129f0ad55a59c",
+      "frozen": "基线/R81/index.html"
+    },
+    {
+      "path": "发布/drawings-index.js",
+      "sha256": "178658426ea1abd7c6f7f4c9857c276a3139e4106faa8c1714946b96a1e9c5f9",
+      "frozen": "基线/R81/drawings-index.js"
+    },
+    {
+      "path": "发布/special/r81-special-data.js",
+      "sha256": "6ac301d063e4ab5ec501db1483746999e8b6c04b08e3e7d44aa9ac0110d6e516",
+      "frozen": "基线/R81/r81-special-data.js"
+    },
+    {
+      "path": "R8.1_README.md",
+      "sha256": "5d7719853c601143873e400eeef3640bfddd4115b26affb91128430d05c10208",
+      "frozen": "基线/R81/R8.1_README.md"
+    }
+  ]
+}

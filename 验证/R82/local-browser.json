@@ -1,0 +1,520 @@
+{
+  "version": "R8.2",
+  "mode": "LOCAL",
+  "passed": true,
+  "checks": [
+    {
+      "id": "R82 special loaded",
+      "pass": true
+    },
+    {
+      "id": "New clean and return doors in GLB",
+      "pass": true
+    },
+    {
+      "id": "walls false",
+      "pass": true
+    },
+    {
+      "id": "walls true",
+      "pass": true
+    },
+    {
+      "id": "glass false",
+      "pass": true
+    },
+    {
+      "id": "glass true",
+      "pass": true
+    },
+    {
+      "id": "furniture false",
+      "pass": true
+    },
+    {
+      "id": "furniture true",
+      "pass": true
+    },
+    {
+      "id": "ceiling false",
+      "pass": true
+    },
+    {
+      "id": "ceiling true",
+      "pass": true
+    },
+    {
+      "id": "core false",
+      "pass": true
+    },
+    {
+      "id": "core true",
+      "pass": true
+    },
+    {
+      "id": "toilets false",
+      "pass": true
+    },
+    {
+      "id": "toilets true",
+      "pass": true
+    },
+    {
+      "id": "mep false",
+      "pass": true
+    },
+    {
+      "id": "mep true",
+      "pass": true
+    },
+    {
+      "id": "routes false",
+      "pass": true
+    },
+    {
+      "id": "routes true",
+      "pass": true
+    },
+    {
+      "id": "labels false",
+      "pass": true
+    },
+    {
+      "id": "labels true",
+      "pass": true
+    },
+    {
+      "id": "risk false",
+      "pass": true
+    },
+    {
+      "id": "risk true",
+      "pass": true
+    },
+    {
+      "id": "clearances false",
+      "pass": true
+    },
+    {
+      "id": "clearances true",
+      "pass": true
+    },
+    {
+      "id": "Door positions false",
+      "pass": true
+    },
+    {
+      "id": "Door positions true",
+      "pass": true
+    },
+    {
+      "id": "Study shafts toggle, not built",
+      "pass": true
+    },
+    {
+      "id": "Service envelope toggle",
+      "pass": true
+    },
+    {
+      "id": "Full HQ lunch visibly rejected",
+      "pass": true
+    },
+    {
+      "id": "40 percent reservation scenario fits",
+      "pass": true
+    },
+    {
+      "id": "View/light top",
+      "pass": true
+    },
+    {
+      "id": "View/light persp",
+      "pass": true
+    },
+    {
+      "id": "View/light night",
+      "pass": true
+    },
+    {
+      "id": "View/light day",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f4",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f14",
+      "pass": true
+    },
+    {
+      "id": "Acoustic clouds physically present and ceiling toggle",
+      "pass": true
+    },
+    {
+      "id": "Acoustic zones toggle",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f13",
+      "pass": true
+    },
+    {
+      "id": "Special floor link13",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f26",
+      "pass": true
+    },
+    {
+      "id": "R82 main loaded",
+      "pass": true
+    },
+    {
+      "id": "Main view whole",
+      "pass": true
+    },
+    {
+      "id": "Main view r6local",
+      "pass": true
+    },
+    {
+      "id": "Main view r6podium",
+      "pass": true
+    },
+    {
+      "id": "Main view r5ground",
+      "pass": true
+    },
+    {
+      "id": "Main view section",
+      "pass": true
+    },
+    {
+      "id": "Main view floorcut",
+      "pass": true
+    },
+    {
+      "id": "Main view b2",
+      "pass": true
+    },
+    {
+      "id": "Main view b1",
+      "pass": true
+    },
+    {
+      "id": "Main view ground",
+      "pass": true
+    },
+    {
+      "id": "Main view store",
+      "pass": true
+    },
+    {
+      "id": "Main view cafe",
+      "pass": true
+    },
+    {
+      "id": "Main view restaurant2",
+      "pass": true
+    },
+    {
+      "id": "Main view conference3",
+      "pass": true
+    },
+    {
+      "id": "Main view wellness4",
+      "pass": true
+    },
+    {
+      "id": "Main view innovation5",
+      "pass": true
+    },
+    {
+      "id": "Main view innovation6",
+      "pass": true
+    },
+    {
+      "id": "Main view client7",
+      "pass": true
+    },
+    {
+      "id": "Main view research8",
+      "pass": true
+    },
+    {
+      "id": "Main view office",
+      "pass": true
+    },
+    {
+      "id": "Main view hotel21",
+      "pass": true
+    },
+    {
+      "id": "Main view hotel",
+      "pass": true
+    },
+    {
+      "id": "Main view hotel23",
+      "pass": true
+    },
+    {
+      "id": "Main view hotel24",
+      "pass": true
+    },
+    {
+      "id": "Main view bar",
+      "pass": true
+    },
+    {
+      "id": "Main view roof",
+      "pass": true
+    },
+    {
+      "id": "Main view rental9",
+      "pass": true
+    },
+    {
+      "id": "Main view rental10",
+      "pass": true
+    },
+    {
+      "id": "Main view rental11",
+      "pass": true
+    },
+    {
+      "id": "Main view rental13",
+      "pass": true
+    },
+    {
+      "id": "Main view rental14",
+      "pass": true
+    },
+    {
+      "id": "Main view rental15",
+      "pass": true
+    },
+    {
+      "id": "Main view rental16",
+      "pass": true
+    },
+    {
+      "id": "Main view rental17",
+      "pass": true
+    },
+    {
+      "id": "Main view rental18",
+      "pass": true
+    },
+    {
+      "id": "Main view rental19",
+      "pass": true
+    },
+    {
+      "id": "Main view rental20",
+      "pass": true
+    },
+    {
+      "id": "Main view corestack",
+      "pass": true
+    },
+    {
+      "id": "Main view lifts",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f1",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f2",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f3",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f4",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f5",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f6",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f7",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f8",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f9",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f10",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f11",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f12",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f13",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f14",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f15",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f16",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f17",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f18",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f19",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f20",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f21",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f22",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f23",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f24",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f25",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f26",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f27",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f28",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f29",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f30",
+      "pass": true
+    },
+    {
+      "id": "Main view a2core",
+      "pass": true
+    },
+    {
+      "id": "Main view a2whole",
+      "pass": true
+    },
+    {
+      "id": "Main view link13",
+      "pass": true
+    },
+    {
+      "id": "Main view link22",
+      "pass": true
+    },
+    {
+      "id": "Main view link23",
+      "pass": true
+    },
+    {
+      "id": "Main view link24",
+      "pass": true
+    },
+    {
+      "id": "Main view link25",
+      "pass": true
+    },
+    {
+      "id": "Main view a1whole",
+      "pass": true
+    },
+    {
+      "id": "Main view campus",
+      "pass": true
+    },
+    {
+      "id": "Main view a2b1",
+      "pass": true
+    },
+    {
+      "id": "Main view a2b2",
+      "pass": true
+    },
+    {
+      "id": "R82 main specialist link",
+      "pass": true
+    },
+    {
+      "id": "Main real dirty door exists",
+      "pass": true
+    },
+    {
+      "id": "Existing 22F hotel preserved",
+      "pass": true
+    },
+    {
+      "id": "Floor study overlays hidden in whole view",
+      "pass": true
+    },
+    {
+      "id": "31 review floors available",
+      "pass": true
+    },
+    {
+      "id": "No accreditation fabricated",
+      "pass": true
+    },
+    {
+      "id": "No browser runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

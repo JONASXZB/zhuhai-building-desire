@@ -1,0 +1,6888 @@
+[
+  {
+    "id": "a2f5",
+    "panels": [
+      {
+        "id": "AC_5_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_18",
+        "rect": [
+          81.89,
+          -14.85,
+          82.61,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_19",
+        "rect": [
+          82.79,
+          -14.85,
+          83.51,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_20",
+        "rect": [
+          83.69000000000001,
+          -14.85,
+          84.41000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_21",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_22",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_23",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_24",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_25",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_26",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f6",
+    "panels": [
+      {
+        "id": "AC_6_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_18",
+        "rect": [
+          81.89,
+          -14.85,
+          82.61,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_19",
+        "rect": [
+          82.79,
+          -14.85,
+          83.51,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_20",
+        "rect": [
+          83.69000000000001,
+          -14.85,
+          84.41000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_21",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_22",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_23",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_24",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_25",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_6_26",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f7",
+    "panels": [
+      {
+        "id": "AC_7_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_18",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_19",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_20",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_21",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_22",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_7_23",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f8",
+    "panels": [
+      {
+        "id": "AC_8_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_18",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_19",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_20",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_21",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_22",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_8_23",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f9",
+    "panels": [
+      {
+        "id": "AC_9_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_18",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_19",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_20",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_21",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_22",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_9_23",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f10",
+    "panels": [
+      {
+        "id": "AC_10_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_18",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_19",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_20",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_21",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_22",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_10_23",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f11",
+    "panels": [
+      {
+        "id": "AC_11_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_18",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_19",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_20",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_21",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_22",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_11_23",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f12",
+    "panels": [
+      {
+        "id": "AC_12_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_18",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_19",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_20",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_21",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_22",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_12_23",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f13",
+    "panels": [
+      {
+        "id": "AC_13_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_6",
+        "rect": [
+          48.74,
+          7.15,
+          49.46,
+          8.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_7",
+        "rect": [
+          49.64,
+          7.15,
+          50.36,
+          8.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_8",
+        "rect": [
+          50.54,
+          7.15,
+          51.26,
+          8.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_12",
+        "rect": [
+          75.54,
+          -14.85,
+          76.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_13",
+        "rect": [
+          76.44000000000001,
+          -14.85,
+          77.16000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_14",
+        "rect": [
+          77.34000000000002,
+          -14.85,
+          78.06000000000002,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_15",
+        "rect": [
+          75.54,
+          -7.85,
+          76.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_16",
+        "rect": [
+          76.44000000000001,
+          -7.85,
+          77.16000000000001,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_17",
+        "rect": [
+          77.34000000000002,
+          -7.85,
+          78.06000000000002,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_18",
+        "rect": [
+          75.54,
+          6.15,
+          76.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_19",
+        "rect": [
+          76.44000000000001,
+          6.15,
+          77.16000000000001,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_20",
+        "rect": [
+          77.34000000000002,
+          6.15,
+          78.06000000000002,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_21",
+        "rect": [
+          75.54,
+          13.15,
+          76.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_22",
+        "rect": [
+          76.44000000000001,
+          13.15,
+          77.16000000000001,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_13_23",
+        "rect": [
+          77.34000000000002,
+          13.15,
+          78.06000000000002,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f14",
+    "panels": [
+      {
+        "id": "AC_14_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_12",
+        "rect": [
+          75.54,
+          -14.85,
+          76.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_13",
+        "rect": [
+          76.44000000000001,
+          -14.85,
+          77.16000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_14",
+        "rect": [
+          77.34000000000002,
+          -14.85,
+          78.06000000000002,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_15",
+        "rect": [
+          75.54,
+          -7.85,
+          76.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_16",
+        "rect": [
+          76.44000000000001,
+          -7.85,
+          77.16000000000001,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_17",
+        "rect": [
+          77.34000000000002,
+          -7.85,
+          78.06000000000002,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_18",
+        "rect": [
+          75.54,
+          6.15,
+          76.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_19",
+        "rect": [
+          76.44000000000001,
+          6.15,
+          77.16000000000001,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_20",
+        "rect": [
+          77.34000000000002,
+          6.15,
+          78.06000000000002,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_21",
+        "rect": [
+          75.54,
+          13.15,
+          76.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_22",
+        "rect": [
+          76.44000000000001,
+          13.15,
+          77.16000000000001,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_14_23",
+        "rect": [
+          77.34000000000002,
+          13.15,
+          78.06000000000002,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f15",
+    "panels": [
+      {
+        "id": "AC_15_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_12",
+        "rect": [
+          75.54,
+          -14.85,
+          76.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_13",
+        "rect": [
+          76.44000000000001,
+          -14.85,
+          77.16000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_14",
+        "rect": [
+          77.34000000000002,
+          -14.85,
+          78.06000000000002,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_15",
+        "rect": [
+          75.54,
+          -7.85,
+          76.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_16",
+        "rect": [
+          76.44000000000001,
+          -7.85,
+          77.16000000000001,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_17",
+        "rect": [
+          77.34000000000002,
+          -7.85,
+          78.06000000000002,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_18",
+        "rect": [
+          75.54,
+          6.15,
+          76.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_19",
+        "rect": [
+          76.44000000000001,
+          6.15,
+          77.16000000000001,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_20",
+        "rect": [
+          77.34000000000002,
+          6.15,
+          78.06000000000002,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_21",
+        "rect": [
+          75.54,
+          13.15,
+          76.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_22",
+        "rect": [
+          76.44000000000001,
+          13.15,
+          77.16000000000001,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_15_23",
+        "rect": [
+          77.34000000000002,
+          13.15,
+          78.06000000000002,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f16",
+    "panels": [
+      {
+        "id": "AC_16_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_12",
+        "rect": [
+          75.54,
+          -14.85,
+          76.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_13",
+        "rect": [
+          76.44000000000001,
+          -14.85,
+          77.16000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_14",
+        "rect": [
+          77.34000000000002,
+          -14.85,
+          78.06000000000002,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_15",
+        "rect": [
+          75.54,
+          -7.85,
+          76.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_16",
+        "rect": [
+          76.44000000000001,
+          -7.85,
+          77.16000000000001,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_17",
+        "rect": [
+          77.34000000000002,
+          -7.85,
+          78.06000000000002,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_18",
+        "rect": [
+          75.54,
+          6.15,
+          76.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_19",
+        "rect": [
+          76.44000000000001,
+          6.15,
+          77.16000000000001,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_20",
+        "rect": [
+          77.34000000000002,
+          6.15,
+          78.06000000000002,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_21",
+        "rect": [
+          75.54,
+          13.15,
+          76.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_22",
+        "rect": [
+          76.44000000000001,
+          13.15,
+          77.16000000000001,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_16_23",
+        "rect": [
+          77.34000000000002,
+          13.15,
+          78.06000000000002,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f17",
+    "panels": [
+      {
+        "id": "AC_17_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_12",
+        "rect": [
+          75.54,
+          -14.85,
+          76.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_13",
+        "rect": [
+          76.44000000000001,
+          -14.85,
+          77.16000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_14",
+        "rect": [
+          77.34000000000002,
+          -14.85,
+          78.06000000000002,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_15",
+        "rect": [
+          75.54,
+          -7.85,
+          76.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_16",
+        "rect": [
+          76.44000000000001,
+          -7.85,
+          77.16000000000001,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_17",
+        "rect": [
+          77.34000000000002,
+          -7.85,
+          78.06000000000002,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_18",
+        "rect": [
+          75.54,
+          6.15,
+          76.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_19",
+        "rect": [
+          76.44000000000001,
+          6.15,
+          77.16000000000001,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_20",
+        "rect": [
+          77.34000000000002,
+          6.15,
+          78.06000000000002,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_21",
+        "rect": [
+          75.54,
+          13.15,
+          76.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_22",
+        "rect": [
+          76.44000000000001,
+          13.15,
+          77.16000000000001,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_17_23",
+        "rect": [
+          77.34000000000002,
+          13.15,
+          78.06000000000002,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f18",
+    "panels": [
+      {
+        "id": "AC_18_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_12",
+        "rect": [
+          75.54,
+          -14.85,
+          76.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_13",
+        "rect": [
+          76.44000000000001,
+          -14.85,
+          77.16000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_14",
+        "rect": [
+          77.34000000000002,
+          -14.85,
+          78.06000000000002,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_15",
+        "rect": [
+          75.54,
+          -7.85,
+          76.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_16",
+        "rect": [
+          76.44000000000001,
+          -7.85,
+          77.16000000000001,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_17",
+        "rect": [
+          77.34000000000002,
+          -7.85,
+          78.06000000000002,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_18",
+        "rect": [
+          75.54,
+          6.15,
+          76.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_19",
+        "rect": [
+          76.44000000000001,
+          6.15,
+          77.16000000000001,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_20",
+        "rect": [
+          77.34000000000002,
+          6.15,
+          78.06000000000002,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_21",
+        "rect": [
+          75.54,
+          13.15,
+          76.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_22",
+        "rect": [
+          76.44000000000001,
+          13.15,
+          77.16000000000001,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_18_23",
+        "rect": [
+          77.34000000000002,
+          13.15,
+          78.06000000000002,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f19",
+    "panels": [
+      {
+        "id": "AC_19_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_12",
+        "rect": [
+          75.54,
+          -14.85,
+          76.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_13",
+        "rect": [
+          76.44000000000001,
+          -14.85,
+          77.16000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_14",
+        "rect": [
+          77.34000000000002,
+          -14.85,
+          78.06000000000002,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_15",
+        "rect": [
+          75.54,
+          -7.85,
+          76.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_16",
+        "rect": [
+          76.44000000000001,
+          -7.85,
+          77.16000000000001,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_17",
+        "rect": [
+          77.34000000000002,
+          -7.85,
+          78.06000000000002,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_18",
+        "rect": [
+          75.54,
+          6.15,
+          76.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_19",
+        "rect": [
+          76.44000000000001,
+          6.15,
+          77.16000000000001,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_20",
+        "rect": [
+          77.34000000000002,
+          6.15,
+          78.06000000000002,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_21",
+        "rect": [
+          75.54,
+          13.15,
+          76.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_22",
+        "rect": [
+          76.44000000000001,
+          13.15,
+          77.16000000000001,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_19_23",
+        "rect": [
+          77.34000000000002,
+          13.15,
+          78.06000000000002,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  {
+    "id": "a2f20",
+    "panels": [
+      {
+        "id": "AC_20_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_12",
+        "rect": [
+          75.54,
+          -14.85,
+          76.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_13",
+        "rect": [
+          76.44000000000001,
+          -14.85,
+          77.16000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_14",
+        "rect": [
+          77.34000000000002,
+          -14.85,
+          78.06000000000002,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_15",
+        "rect": [
+          75.54,
+          -7.85,
+          76.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_16",
+        "rect": [
+          76.44000000000001,
+          -7.85,
+          77.16000000000001,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_17",
+        "rect": [
+          77.34000000000002,
+          -7.85,
+          78.06000000000002,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_18",
+        "rect": [
+          75.54,
+          6.15,
+          76.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_19",
+        "rect": [
+          76.44000000000001,
+          6.15,
+          77.16000000000001,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_20",
+        "rect": [
+          77.34000000000002,
+          6.15,
+          78.06000000000002,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_21",
+        "rect": [
+          75.54,
+          13.15,
+          76.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_22",
+        "rect": [
+          76.44000000000001,
+          13.15,
+          77.16000000000001,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_20_23",
+        "rect": [
+          77.34000000000002,
+          13.15,
+          78.06000000000002,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  }
+]

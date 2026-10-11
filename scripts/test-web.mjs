@@ -65,3 +65,14 @@ test('R8 viewer inputs restore both sample floors without changing R79',async t=
  test('R81 restores frozen R80 only and protects edited inputs',async t=>{
  const {root,bytes,name}=await fixture(t);await fs.mkdir(path.join(root,'基线/R80'),{recursive:true});await fs.writeFile(path.join(root,'基线/R80/manifest.json'),JSON.stringify({files:[{path:'模型/R80.glb',sha256:name.slice(0,64)}]}));await restoreR81Inputs(root);assert.deepEqual(await fs.readFile(path.join(root,'模型/R80.glb')),bytes);await fs.writeFile(path.join(root,'模型/R80.glb'),'user edit');await assert.rejects(restoreR81Inputs(root),/Preserve changed R80 input/);
  });
+
+test('R82 viewer never restores its patched whole model under the frozen R81 filename',async t=>{
+ const {root,bytes,name}=await fixture(t);
+ await fs.mkdir(path.join(root,'基线/R80'),{recursive:true});
+ await fs.mkdir(path.join(root,'基线/R81'),{recursive:true});
+ await fs.writeFile(path.join(root,'基线/R80/manifest.json'),JSON.stringify({files:[]}));
+ await fs.writeFile(path.join(root,'基线/R81/data.js'),'window.ASSETS='+JSON.stringify({'whole.glb':'/assets/'+name})+';window.R81_DATA={};');
+ await fs.writeFile(path.join(root,'发布/data.js'),'window.ASSETS={"whole.glb":"/assets/'+('0'.repeat(64))+'.glb"};window.R81_DATA={};window.R82_DATA={};');
+ await restoreR81Inputs(root);
+ assert.deepEqual(await fs.readFile(path.join(root,'模型/海序_R8.1_完整双塔模型.glb')),bytes);
+});

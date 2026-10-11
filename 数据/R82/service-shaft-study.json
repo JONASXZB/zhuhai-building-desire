@@ -1,0 +1,665 @@
+{
+  "candidates": [
+    {
+      "id": "SV1",
+      "rect": [
+        69,
+        -16,
+        72,
+        -13
+      ],
+      "proposal": "north non-core support zone",
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "SV2",
+      "rect": [
+        69,
+        -7.5,
+        72,
+        -4.5
+      ],
+      "proposal": "existing-core alternative",
+      "status": "UNRESOLVED"
+    }
+  ],
+  "floors": [
+    {
+      "candidate": "SV1",
+      "floor": 1,
+      "conflicts": [
+        "SERVICE-DESK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 2,
+      "conflicts": [
+        "K-PASS"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 3,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 4,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 5,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 6,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 7,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 8,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 9,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 10,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 11,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 12,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 13,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 14,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 15,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 16,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 17,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 18,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 19,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 20,
+      "conflicts": [
+        "FOCUS_WORK"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 21,
+      "conflicts": [],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "SPACE_ONLY_NOT_BUILDABLE",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 25,
+      "conflicts": [],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "SPACE_ONLY_NOT_BUILDABLE",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 30,
+      "conflicts": [],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "SPACE_ONLY_NOT_BUILDABLE",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 26,
+      "conflicts": [
+        "2606_BED"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 27,
+      "conflicts": [
+        "2706_BED"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 28,
+      "conflicts": [
+        "2806_BED"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV1",
+      "floor": 29,
+      "conflicts": [
+        "2906_BED"
+      ],
+      "coreConflict": false,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 1,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 2,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 3,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 4,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 5,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 6,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 7,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 8,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 9,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 10,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 11,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 12,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 13,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 14,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 15,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 16,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 17,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 18,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 19,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 20,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 21,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 25,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 30,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 26,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 27,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 28,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    },
+    {
+      "candidate": "SV2",
+      "floor": 29,
+      "conflicts": [],
+      "coreConflict": true,
+      "slabOpeningRequired": true,
+      "status": "CONFLICT",
+      "note": "structure, shafts, stairs, headroom, pit and landing access not approved"
+    }
+  ],
+  "underground": [
+    {
+      "candidate": "SV1",
+      "level": "B1",
+      "hits": [
+        {
+          "node": "A2 B1 structural floor with aligned shafts and ramp void",
+          "category": "slabs"
+        },
+        {
+          "node": "A2 raised core island",
+          "category": "slabs"
+        }
+      ],
+      "totalHits": 2,
+      "pitAndFoundation": "UNRESOLVED",
+      "action": "No basement slab, column, drive aisle or parking space moved"
+    },
+    {
+      "candidate": "SV2",
+      "level": "B1",
+      "hits": [
+        {
+          "node": "A2 B1 structural floor with aligned shafts and ramp void",
+          "category": "slabs"
+        },
+        {
+          "node": "A2 raised core island",
+          "category": "slabs"
+        },
+        {
+          "node": "A2_core_static__walls__Warm_light-grey_plaster_1",
+          "category": "walls"
+        },
+        {
+          "node": "A2_core_static__stairs__A1_style_core_limestone_1",
+          "category": "stairs"
+        },
+        {
+          "node": "A2_core_static__stairs__Brushed_champagne_1",
+          "category": "stairs"
+        },
+        {
+          "node": "A2_core_static__stairs__Dark_metal_1",
+          "category": "stairs"
+        }
+      ],
+      "totalHits": 6,
+      "pitAndFoundation": "UNRESOLVED",
+      "action": "No basement slab, column, drive aisle or parking space moved"
+    },
+    {
+      "candidate": "SV1",
+      "level": "B2",
+      "hits": [
+        {
+          "node": "A2 B2 structural floor with aligned shafts and ramp void",
+          "category": "slabs"
+        },
+        {
+          "node": "A2 raised core island",
+          "category": "slabs"
+        }
+      ],
+      "totalHits": 2,
+      "pitAndFoundation": "UNRESOLVED",
+      "action": "No basement slab, column, drive aisle or parking space moved"
+    },
+    {
+      "candidate": "SV2",
+      "level": "B2",
+      "hits": [
+        {
+          "node": "A2 B2 structural floor with aligned shafts and ramp void",
+          "category": "slabs"
+        },
+        {
+          "node": "A2 raised core island",
+          "category": "slabs"
+        },
+        {
+          "node": "A2_core_static__walls__Warm_light-grey_plaster_1",
+          "category": "walls"
+        },
+        {
+          "node": "A2_core_static__stairs__A1_style_core_limestone_1",
+          "category": "stairs"
+        },
+        {
+          "node": "A2_core_static__stairs__Brushed_champagne_1",
+          "category": "stairs"
+        },
+        {
+          "node": "A2_core_static__stairs__Dark_metal_1",
+          "category": "stairs"
+        }
+      ],
+      "totalHits": 6,
+      "pitAndFoundation": "UNRESOLVED",
+      "action": "No basement slab, column, drive aisle or parking space moved"
+    }
+  ],
+  "built": false
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "520 people on one floor",
+    "actual": "520 fixed desks across 16 A2 office floors; 48 additional A1 domestic desks"
+  },
+  {
+    "claim": "187.9m² tea lounge",
+    "actual": "82.8m² LOUNGE plus separate 105.12m² SOUTH_DINING; do not merge room areas"
+  },
+  {
+    "claim": "zero parking data",
+    "actual": "Current viewer records 204 concept spaces across the joined basements; statutory allocation/EV/accessibility inventory still needs reconciliation"
+  },
+  {
+    "claim": "five lifts definitely insufficient",
+    "actual": "Capacity and actual waiting time unknown; scenario arithmetic includes RTT150 and one-car-out demand shortfalls"
+  },
+  {
+    "claim": "1.6m private doors / STC50 are mandatory",
+    "actual": "Design targets cannot substitute applicable requirements; retain 1.4m doors pending trolley, acoustic and fire review"
+  }
+]

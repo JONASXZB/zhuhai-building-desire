@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "result": {
+    "canvas": true,
+    "modelKeys": [
+      "hotel_all.glb",
+      "f21.glb",
+      "f22.glb",
+      "f23.glb",
+      "f24.glb"
+    ],
+    "dataset": {}
+  },
+  "errors": [],
+  "networkBlocked": true
+}

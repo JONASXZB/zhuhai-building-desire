@@ -1,0 +1,23 @@
+{
+  "version": "R8.2",
+  "geometryChecks": 45,
+  "localBrowserChecks": 128,
+  "offlineBrowserChecks": 63,
+  "legacyOfflineSmoke": "PASS",
+  "unitTests": 8,
+  "webAndProfileTests": 12,
+  "workflowTests": 13,
+  "syntaxFiles": 52,
+  "staticModels": 110,
+  "engineeringApproval": false,
+  "starAccreditation": false,
+  "localCommands": [
+    "npm run lint",
+    "npm test",
+    "npm run test:web",
+    "python3 scripts/test-workflow.py",
+    "npm run build:web",
+    "CI=true node 源文件/test-r82-browser.mjs --offline"
+  ],
+  "pnpmBoundary": "Local corepack ProxyAgent fails; equivalent existing npm scripts used without installing or altering proxy settings."
+}

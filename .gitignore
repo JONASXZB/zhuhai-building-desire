@@ -26,3 +26,8 @@ __pycache__/
 海序_R8.0_双塔总部与酒店样板_离线3D查看器.html
 
 海序_R8.1_futureAI总部与静澜酒店_离线3D查看器.html
+
+模型/R82/*.glb
+海序_R8.2_交通后勤与声学_离线3D查看器.html
+output/playwright/
+离线资源/

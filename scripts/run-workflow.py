@@ -12,6 +12,32 @@ def pipeline(scope, browser=False):
     run(sys.executable,'scripts/test-workflow.py')
     if scope == 'syntax':
         return
+    if (ROOT/'数据/R82/build.json').exists():
+        run('npm','run','build:web')
+        run('npm','test')
+        run('npm','run','test:web')
+        if scope == 'full':
+            run('npm','run','build:offline:r82')
+        if browser:
+            import urllib.request
+            server = subprocess.Popen([sys.executable,'-m','http.server','8779','--bind','127.0.0.1','--directory','发布'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+            try:
+                for i in range(30):
+                    if server.poll() is not None:
+                        raise RuntimeError('Preview server failed to start; check port 8779')
+                    try:
+                        with urllib.request.urlopen('http://127.0.0.1:8779/',timeout=1):
+                            break
+                    except OSError:
+                        time.sleep(.2)
+                else:
+                    raise RuntimeError('Preview server not ready')
+                run('npm','run','test:browser:r82')
+                if scope == 'full':
+                    run('node','源文件/test-r82-browser.mjs','--offline')
+            finally:
+                server.terminate();server.wait(timeout=10)
+        return
     if scope == 'local':
         run('npm','run','build:local')
         run('npm','run','validate:local')

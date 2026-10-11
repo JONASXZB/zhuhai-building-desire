@@ -1,0 +1,617 @@
+{
+  "routeAudits": [
+    {
+      "floor": "a2f5",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f6",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f7",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f8",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f9",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f10",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f11",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f12",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f13",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f14",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f15",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f16",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f17",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f18",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f19",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    },
+    {
+      "floor": "a2f20",
+      "designRingWidths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "checkedRouteWidth": 1.8,
+      "collisions": [],
+      "route": {
+        "id": "R82_RING_CHECK",
+        "width": 1.8,
+        "points": [
+          [
+            55,
+            -9
+          ],
+          [
+            73,
+            -9
+          ],
+          [
+            73,
+            9
+          ],
+          [
+            55,
+            9
+          ],
+          [
+            55,
+            -9
+          ]
+        ]
+      },
+      "scope": "plan furniture and column rectangles; excludes door force, smoke, fire ratings, exit capacity and measured dimensions"
+    }
+  ],
+  "bridge": {
+    "width": 2.4,
+    "itemsClear": true,
+    "egressApproved": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "removed": [
+    {
+      "path": "\u53d1\u5e03/assets/29cd2f01f2f6c5019d7b3e25f2f74ed08489aba00887f9ce18c3d2dc8e381154.glb",
+      "bytes": 948020,
+      "reason": "task-created superseded R82 build; never committed or referenced by final build"
+    },
+    {
+      "path": "\u53d1\u5e03/assets/4f189e0cf6bd9f71e2ba3f2a0250a6cb04ee09ca91b4eac40d023ccb5deab095.glb",
+      "bytes": 948016,
+      "reason": "task-created superseded R82 build; never committed or referenced by final build"
+    },
+    {
+      "path": "\u53d1\u5e03/assets/a1342ec96badb365db0554caba5ea511643048af77cea76513f28f4b5a2d563b.glb",
+      "bytes": 75583644,
+      "reason": "task-created superseded R82 build; never committed or referenced by final build"
+    },
+    {
+      "path": "\u53d1\u5e03/assets/c5536041063f6597977b9144b6ce65119bea5c897443a4293e26f0a010880b4c.glb",
+      "bytes": 75682156,
+      "reason": "task-created superseded R82 build; never committed or referenced by final build"
+    },
+    {
+      "path": "\u53d1\u5e03/assets/cb0f819eadf32d68f82e4f037e9c082bbbc9f579315b63d749ccf6eb8e19316d.glb",
+      "bytes": 75682156,
+      "reason": "task-created superseded R82 build; never committed or referenced by final build"
+    }
+  ],
+  "historyChanged": false
+}

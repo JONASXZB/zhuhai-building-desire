@@ -23,7 +23,7 @@ export async function restoreR80Baseline(base){
 }
 export async function restoreR81Inputs(base){
  let m;try{m=JSON.parse(await fs.readFile(path.join(base,'基线/R80/manifest.json'),'utf8'))}catch(e){if(e.code==='ENOENT')return;throw e}
- const copies=m.files.filter(f=>f.path.endsWith('.glb'));let current;try{current=await fs.readFile(path.join(base,'发布/data.js'),'utf8')}catch(e){if(e.code!=='ENOENT')throw e}if(current?.includes('window.R81_DATA=')){const a=JSON.parse(current.match(/window.ASSETS=(\{.*?\});/s)[1]);copies.push({path:'模型/海序_R8.1_完整双塔模型.glb',sha256:path.basename(a['whole.glb'],'.glb')});}
+ const copies=m.files.filter(f=>f.path.endsWith('.glb'));let current;try{current=await fs.readFile(path.join(base,'发布/data.js'),'utf8')}catch(e){if(e.code!=='ENOENT')throw e}if(current?.includes('window.R82_DATA='))current=await fs.readFile(path.join(base,'基线/R81/data.js'),'utf8');if(current?.includes('window.R81_DATA=')){const a=JSON.parse(current.match(/window.ASSETS=(\{.*?\});/s)[1]);copies.push({path:'模型/海序_R8.1_完整双塔模型.glb',sha256:path.basename(a['whole.glb'],'.glb')});}
  for(const f of copies){const bytes=await fs.readFile(path.join(base,'发布/assets',f.sha256+'.glb'));if(hash(bytes)!==f.sha256)throw Error('Frozen R80 input checksum');const dest=path.join(base,f.path);let old;try{old=await fs.readFile(dest)}catch(e){if(e.code!=='ENOENT')throw e}if(old&&hash(old)!==f.sha256)throw Error('Preserve changed R80 input');if(!old){await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,bytes)}}
 }
 export async function validateWebAssets(base) {
@@ -54,10 +54,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   await restoreViewerInputs(root);
   await restoreR80Baseline(root);
   await restoreR81Inputs(root);
-  execFileSync(process.execPath,[path.join(root,'源文件/build-viewer-r81.mjs')],{cwd:root,stdio:'inherit'});
+  const r82=await fs.stat(path.join(root,'数据/R82/build.json')).then(()=>true,()=>false);
+  execFileSync(process.execPath,[path.join(root,'源文件',r82?'build-viewer-r82.mjs':'build-viewer-r81.mjs')],{cwd:root,stdio:'inherit'});
   const count = await validateWebAssets(root);
   await fs.writeFile(path.join(root,'发布/deployment.json'),JSON.stringify({
-    version:'R8.1',project:'haixu-building-explorer-2',
+    version:r82?'R8.2':'R8.1',project:'haixu-building-explorer-2',
     commit:process.env.VERCEL_GIT_COMMIT_SHA || execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),
     staticModels:count,build:'viewer only; committed model geometry unchanged'
   },null,2)+'\n');

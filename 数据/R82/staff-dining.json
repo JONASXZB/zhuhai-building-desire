@@ -1,0 +1,152 @@
+{
+  "status": "BOOKING_TEST_NOT_OPERATING_APPROVAL",
+  "opening": "11:30–13:30",
+  "eatingMinutesAssumed": 20,
+  "clearResetMinutesAssumed": 4,
+  "default": {
+    "population": 520,
+    "participation": 0.4,
+    "demand": 208,
+    "seats": 48,
+    "slotMinutes": 24,
+    "windowMinutes": 120,
+    "slots": 5,
+    "capacity": 240,
+    "neededSlots": 5,
+    "requiredWindowMinutes": 120,
+    "unserved": 0,
+    "fits": true,
+    "allocations": [
+      42,
+      42,
+      42,
+      41,
+      41
+    ],
+    "assumptionOnly": true,
+    "kitchenThroughputVerified": false
+  },
+  "scenarios": [
+    {
+      "population": 520,
+      "participation": 0.4,
+      "demand": 208,
+      "seats": 48,
+      "slotMinutes": 24,
+      "windowMinutes": 120,
+      "slots": 5,
+      "capacity": 240,
+      "neededSlots": 5,
+      "requiredWindowMinutes": 120,
+      "unserved": 0,
+      "fits": true,
+      "allocations": [
+        42,
+        42,
+        42,
+        41,
+        41
+      ],
+      "assumptionOnly": true,
+      "kitchenThroughputVerified": false
+    },
+    {
+      "population": 520,
+      "participation": 0.5,
+      "demand": 260,
+      "seats": 48,
+      "slotMinutes": 24,
+      "windowMinutes": 120,
+      "slots": 5,
+      "capacity": 240,
+      "neededSlots": 6,
+      "requiredWindowMinutes": 144,
+      "unserved": 20,
+      "fits": false,
+      "allocations": [
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "assumptionOnly": true,
+      "kitchenThroughputVerified": false
+    },
+    {
+      "population": 520,
+      "participation": 1,
+      "demand": 520,
+      "seats": 48,
+      "slotMinutes": 24,
+      "windowMinutes": 120,
+      "slots": 5,
+      "capacity": 240,
+      "neededSlots": 11,
+      "requiredWindowMinutes": 264,
+      "unserved": 280,
+      "fits": false,
+      "allocations": [
+        104,
+        104,
+        104,
+        104,
+        104
+      ],
+      "assumptionOnly": true,
+      "kitchenThroughputVerified": false
+    },
+    {
+      "population": 568,
+      "participation": 0.4,
+      "demand": 228,
+      "seats": 48,
+      "slotMinutes": 24,
+      "windowMinutes": 120,
+      "slots": 5,
+      "capacity": 240,
+      "neededSlots": 5,
+      "requiredWindowMinutes": 120,
+      "unserved": 0,
+      "fits": true,
+      "allocations": [
+        46,
+        46,
+        46,
+        45,
+        45
+      ],
+      "assumptionOnly": true,
+      "kitchenThroughputVerified": false
+    },
+    {
+      "population": 568,
+      "participation": 0.5,
+      "demand": 284,
+      "seats": 48,
+      "slotMinutes": 24,
+      "windowMinutes": 120,
+      "slots": 5,
+      "capacity": 240,
+      "neededSlots": 6,
+      "requiredWindowMinutes": 144,
+      "unserved": 44,
+      "fits": false,
+      "allocations": [
+        57,
+        57,
+        57,
+        57,
+        56
+      ],
+      "assumptionOnly": true,
+      "kitchenThroughputVerified": false
+    }
+  ],
+  "rules": [
+    "Five 24-minute reservation slots; maximum 48 diners per slot",
+    "No promise of lunch for all 520 HQ staff",
+    "A1 domestic staff, visitors and contractor demand are additional; reservation total must stay within 240 seats per window",
+    "Food production, dishwasher throughput and actual dining duration require operator measurement"
+  ]
+}

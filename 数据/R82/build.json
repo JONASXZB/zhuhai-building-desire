@@ -1,0 +1,147 @@
+{
+  "version": "R8.2",
+  "sourceWhole": "/assets/bf0cd2027c372e2454e07c0c09465ca9e7e4501a1e854b9f1a31f6dfd90e991e.glb",
+  "whole": "/assets/58818015ebe4003539af08fc6540b679934bc97b427f7b865ec0633f086b270d.glb",
+  "assetUpdates": {
+    "a2f2": "/assets/53e34706b751d5320f75586b117c6ba4c2368d1ec4e8e850bd60767ed78c55fb.glb",
+    "a2f5": "/assets/062158725f60e81b6377d66fa4cc462b8ec5db899aa8d52d732ea7e49ef1c407.glb",
+    "a2f6": "/assets/77ac9e1bfbca85fb42b060d66ac076e1d68955cef8ef1bdc66aa1881a33be4e2.glb",
+    "a2f7": "/assets/26bcc1078d2f35287fba27021cc10b05c4a63e149b779f34bf6526e10e9c76fa.glb",
+    "a2f8": "/assets/46b3e1fc363533aee43eb71d665123b6c8d40cabac383ba522a5d8be1eace11a.glb",
+    "a2f9": "/assets/3ce68cb42db10be112081e8fc168c5f73c6bb167bcff77b2c7455a2c9abd7bbd.glb",
+    "a2f10": "/assets/a331c3997fda4f5532197e072796532115cb35d71b590d0368e119d5539e03a7.glb",
+    "a2f11": "/assets/3e68ce106dd625ac6d07a027b7193f278e94016fcf5344aecaff3f9bd11c3710.glb",
+    "a2f12": "/assets/37f8f09b017ed2b1fbe0167ac5adc08299a1de72d0c26c74cc69044ada55434e.glb",
+    "a2f13": "/assets/2357b7f0935a38c441f4dd763b9c3199fff5f23eb87714c5cb3073dc4adf0f16.glb",
+    "a2f14": "/assets/5f0b5d6283b208fb222bd495614dfd127c1ad3441141039d2f4ff0347741d10e.glb",
+    "a2f15": "/assets/0190a201c9bbfc04af7866467a5ed9afd300ba980497e4a98315bd928df5d35f.glb",
+    "a2f16": "/assets/4cbc855e222edaab8acffd620992ef0006832d3d12c9959ba55cdd88cb5af171.glb",
+    "a2f17": "/assets/1bc66f3a6f0bfc1075908967e3716167ea9c19db19ec50185b81bc24c7038132.glb",
+    "a2f18": "/assets/f2b9bedd90623dde281b399e093affd67221ad64fe5d3fc5701239810f471347.glb",
+    "a2f19": "/assets/5cf1e7cae7edfaf3d8ed1e366c2a1108e5eba6310d200085c2a6776625cf90bd.glb",
+    "a2f20": "/assets/acc2096773067d3850e05f7367b9202c9e281ea388e73fb380e659337d324efb.glb"
+  },
+  "patched": [
+    {
+      "id": "a2f2",
+      "parent": 56893,
+      "newRoots": [
+        122742
+      ]
+    },
+    {
+      "id": "a2f5",
+      "parent": 57289,
+      "newRoots": [
+        122765
+      ]
+    },
+    {
+      "id": "a2f6",
+      "parent": 57421,
+      "newRoots": [
+        122794
+      ]
+    },
+    {
+      "id": "a2f7",
+      "parent": 57553,
+      "newRoots": [
+        122823
+      ]
+    },
+    {
+      "id": "a2f8",
+      "parent": 57685,
+      "newRoots": [
+        122849
+      ]
+    },
+    {
+      "id": "a2f9",
+      "parent": 57817,
+      "newRoots": [
+        122875
+      ]
+    },
+    {
+      "id": "a2f10",
+      "parent": 57949,
+      "newRoots": [
+        122901
+      ]
+    },
+    {
+      "id": "a2f11",
+      "parent": 58081,
+      "newRoots": [
+        122927
+      ]
+    },
+    {
+      "id": "a2f12",
+      "parent": 58213,
+      "newRoots": [
+        122953
+      ]
+    },
+    {
+      "id": "a2f13",
+      "parent": 58345,
+      "newRoots": [
+        122979
+      ]
+    },
+    {
+      "id": "a2f14",
+      "parent": 58479,
+      "newRoots": [
+        123005
+      ]
+    },
+    {
+      "id": "a2f15",
+      "parent": 58611,
+      "newRoots": [
+        123031
+      ]
+    },
+    {
+      "id": "a2f16",
+      "parent": 58743,
+      "newRoots": [
+        123057
+      ]
+    },
+    {
+      "id": "a2f17",
+      "parent": 58875,
+      "newRoots": [
+        123083
+      ]
+    },
+    {
+      "id": "a2f18",
+      "parent": 59007,
+      "newRoots": [
+        123109
+      ]
+    },
+    {
+      "id": "a2f19",
+      "parent": 59139,
+      "newRoots": [
+        123135
+      ]
+    },
+    {
+      "id": "a2f20",
+      "parent": 59271,
+      "newRoots": [
+        123161
+      ]
+    }
+  ],
+  "acousticPanelCount": 390,
+  "professionalApproval": false
+}

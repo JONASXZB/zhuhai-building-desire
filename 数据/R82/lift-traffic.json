@@ -1,0 +1,100 @@
+{
+  "status": "PENDING_SPECIALIST_CALCULATION",
+  "population": 520,
+  "officeFloors": 16,
+  "grouping": {
+    "HQ": [
+      1,
+      2,
+      3
+    ],
+    "hotel": [
+      4,
+      5
+    ],
+    "service": "UNRESOLVED"
+  },
+  "manufacturer": {
+    "ratedLoadKg": null,
+    "speedMps": null,
+    "accelerationMps2": null,
+    "doorCycleSeconds": null
+  },
+  "cases": [
+    {
+      "cars": 3,
+      "condition": "three HQ cars",
+      "assumedEffectivePersons": 12,
+      "assumedRTTSeconds": 90,
+      "handling5min": 120,
+      "idealDepartureIntervalSeconds": 30,
+      "assumedDemand5min": 78,
+      "arithmeticDemandCovered": true,
+      "actualWaitingTimeSeconds": null,
+      "certified": false
+    },
+    {
+      "cars": 3,
+      "condition": "three HQ cars",
+      "assumedEffectivePersons": 12,
+      "assumedRTTSeconds": 120,
+      "handling5min": 90,
+      "idealDepartureIntervalSeconds": 40,
+      "assumedDemand5min": 78,
+      "arithmeticDemandCovered": true,
+      "actualWaitingTimeSeconds": null,
+      "certified": false
+    },
+    {
+      "cars": 3,
+      "condition": "three HQ cars",
+      "assumedEffectivePersons": 12,
+      "assumedRTTSeconds": 150,
+      "handling5min": 72,
+      "idealDepartureIntervalSeconds": 50,
+      "assumedDemand5min": 78,
+      "arithmeticDemandCovered": false,
+      "actualWaitingTimeSeconds": null,
+      "certified": false
+    },
+    {
+      "cars": 2,
+      "condition": "one HQ car unavailable",
+      "assumedEffectivePersons": 12,
+      "assumedRTTSeconds": 90,
+      "handling5min": 80,
+      "idealDepartureIntervalSeconds": 45,
+      "assumedDemand5min": 78,
+      "arithmeticDemandCovered": true,
+      "actualWaitingTimeSeconds": null,
+      "certified": false
+    },
+    {
+      "cars": 2,
+      "condition": "one HQ car unavailable",
+      "assumedEffectivePersons": 12,
+      "assumedRTTSeconds": 120,
+      "handling5min": 60,
+      "idealDepartureIntervalSeconds": 60,
+      "assumedDemand5min": 78,
+      "arithmeticDemandCovered": false,
+      "actualWaitingTimeSeconds": null,
+      "certified": false
+    },
+    {
+      "cars": 2,
+      "condition": "one HQ car unavailable",
+      "assumedEffectivePersons": 12,
+      "assumedRTTSeconds": 150,
+      "handling5min": 48,
+      "idealDepartureIntervalSeconds": 75,
+      "assumedDemand5min": 78,
+      "arithmeticDemandCovered": false,
+      "actualWaitingTimeSeconds": null,
+      "certified": false
+    }
+  ],
+  "hotelPopulation": null,
+  "realWaitingTime": null,
+  "approved": false
+}

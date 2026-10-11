@@ -1,0 +1,242 @@
+[
+  {
+    "floor": 13,
+    "id": "ENGINEERING_W1",
+    "rect": [
+      -14.125,
+      -5.152,
+      -11.875,
+      -3.35
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 13,
+    "id": "ENGINEERING_W2",
+    "rect": [
+      -14.125,
+      3.148,
+      -11.875,
+      4.95
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 13,
+    "id": "ENGINEERING_E1",
+    "rect": [
+      11.875,
+      -5.152,
+      14.125,
+      -3.35
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 13,
+    "id": "ENGINEERING_E2",
+    "rect": [
+      11.875,
+      8.648,
+      14.125,
+      10.45
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 13,
+    "id": "ROBOT_DEMO_STATIC",
+    "rect": [
+      12.435,
+      -10.46,
+      13.165,
+      -9.55
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 14,
+    "id": "ENGINEERING_W1",
+    "rect": [
+      -14.125,
+      -5.152,
+      -11.875,
+      -3.35
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 14,
+    "id": "ENGINEERING_W2",
+    "rect": [
+      -14.125,
+      3.148,
+      -11.875,
+      4.95
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 14,
+    "id": "ENGINEERING_E1",
+    "rect": [
+      11.875,
+      -5.152,
+      14.125,
+      -3.35
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 14,
+    "id": "ENGINEERING_E2",
+    "rect": [
+      11.875,
+      8.648,
+      14.125,
+      10.45
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 14,
+    "id": "ROBOT_DEMO_STATIC",
+    "rect": [
+      12.435,
+      -10.46,
+      13.165,
+      -9.55
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 15,
+    "id": "ENGINEERING_W1",
+    "rect": [
+      -14.125,
+      -5.152,
+      -11.875,
+      -3.35
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 15,
+    "id": "ENGINEERING_W2",
+    "rect": [
+      -14.125,
+      3.148,
+      -11.875,
+      4.95
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 15,
+    "id": "ENGINEERING_E1",
+    "rect": [
+      11.875,
+      -5.152,
+      14.125,
+      -3.35
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 15,
+    "id": "ENGINEERING_E2",
+    "rect": [
+      11.875,
+      8.648,
+      14.125,
+      10.45
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  },
+  {
+    "floor": 15,
+    "id": "ROBOT_DEMO_STATIC",
+    "rect": [
+      12.435,
+      -10.46,
+      13.165,
+      -9.55
+    ],
+    "equipmentWeightKg": null,
+    "dynamicLoad": null,
+    "ESD": null,
+    "localExhaust": null,
+    "status": "PENDING_VENDOR_AND_STRUCTURAL_DATA",
+    "modelUse": "static/lightweight concept only"
+  }
+]

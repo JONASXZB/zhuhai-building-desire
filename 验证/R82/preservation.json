@@ -1,0 +1,67 @@
+{
+  "version": "R8.2",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Original nodes unchanged except identified parent child lists",
+      "pass": true
+    },
+    {
+      "id": "Original meshes unchanged except identified parent child lists",
+      "pass": true
+    },
+    {
+      "id": "Original accessors unchanged except identified parent child lists",
+      "pass": true
+    },
+    {
+      "id": "Original bufferViews unchanged except identified parent child lists",
+      "pass": true
+    },
+    {
+      "id": "Original materials unchanged except identified parent child lists",
+      "pass": true
+    },
+    {
+      "id": "Original textures unchanged except identified parent child lists",
+      "pass": true
+    },
+    {
+      "id": "Original images unchanged except identified parent child lists",
+      "pass": true
+    },
+    {
+      "id": "Original samplers unchanged except identified parent child lists",
+      "pass": true
+    },
+    {
+      "id": "Original binary prefix retained exactly",
+      "pass": true
+    }
+  ],
+  "mutableParents": [
+    78992,
+    78994,
+    80543,
+    56893,
+    57289,
+    57421,
+    57553,
+    57685,
+    57817,
+    57949,
+    58081,
+    58213,
+    58345,
+    58479,
+    58611,
+    58743,
+    58875,
+    59007,
+    59139,
+    59271
+  ],
+  "sourceSHA": "bf0cd2027c372e2454e07c0c09465ca9e7e4501a1e854b9f1a31f6dfd90e991e",
+  "geometrySHA": "58818015ebe4003539af08fc6540b679934bc97b427f7b865ec0633f086b270d",
+  "untouched": "A1, all hotels, B1/B2, core, stairs, lifts, structure and facade retain original nodes and binary geometry"
+}

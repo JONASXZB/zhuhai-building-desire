@@ -1,0 +1,260 @@
+{
+  "version": "R8.2",
+  "mode": "OFFLINE",
+  "passed": true,
+  "checks": [
+    {
+      "id": "R82 special loaded",
+      "pass": true
+    },
+    {
+      "id": "New clean and return doors in GLB",
+      "pass": true
+    },
+    {
+      "id": "walls false",
+      "pass": true
+    },
+    {
+      "id": "walls true",
+      "pass": true
+    },
+    {
+      "id": "glass false",
+      "pass": true
+    },
+    {
+      "id": "glass true",
+      "pass": true
+    },
+    {
+      "id": "furniture false",
+      "pass": true
+    },
+    {
+      "id": "furniture true",
+      "pass": true
+    },
+    {
+      "id": "ceiling false",
+      "pass": true
+    },
+    {
+      "id": "ceiling true",
+      "pass": true
+    },
+    {
+      "id": "core false",
+      "pass": true
+    },
+    {
+      "id": "core true",
+      "pass": true
+    },
+    {
+      "id": "toilets false",
+      "pass": true
+    },
+    {
+      "id": "toilets true",
+      "pass": true
+    },
+    {
+      "id": "mep false",
+      "pass": true
+    },
+    {
+      "id": "mep true",
+      "pass": true
+    },
+    {
+      "id": "routes false",
+      "pass": true
+    },
+    {
+      "id": "routes true",
+      "pass": true
+    },
+    {
+      "id": "labels false",
+      "pass": true
+    },
+    {
+      "id": "labels true",
+      "pass": true
+    },
+    {
+      "id": "risk false",
+      "pass": true
+    },
+    {
+      "id": "risk true",
+      "pass": true
+    },
+    {
+      "id": "clearances false",
+      "pass": true
+    },
+    {
+      "id": "clearances true",
+      "pass": true
+    },
+    {
+      "id": "Door positions false",
+      "pass": true
+    },
+    {
+      "id": "Door positions true",
+      "pass": true
+    },
+    {
+      "id": "Study shafts toggle, not built",
+      "pass": true
+    },
+    {
+      "id": "Service envelope toggle",
+      "pass": true
+    },
+    {
+      "id": "Full HQ lunch visibly rejected",
+      "pass": true
+    },
+    {
+      "id": "40 percent reservation scenario fits",
+      "pass": true
+    },
+    {
+      "id": "View/light top",
+      "pass": true
+    },
+    {
+      "id": "View/light persp",
+      "pass": true
+    },
+    {
+      "id": "View/light night",
+      "pass": true
+    },
+    {
+      "id": "View/light day",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f4",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f14",
+      "pass": true
+    },
+    {
+      "id": "Acoustic clouds physically present and ceiling toggle",
+      "pass": true
+    },
+    {
+      "id": "Acoustic zones toggle",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f13",
+      "pass": true
+    },
+    {
+      "id": "Special floor link13",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f26",
+      "pass": true
+    },
+    {
+      "id": "R82 main loaded",
+      "pass": true
+    },
+    {
+      "id": "Main view whole",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f2",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f4",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f5",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f14",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f20",
+      "pass": true
+    },
+    {
+      "id": "Main view a2f26",
+      "pass": true
+    },
+    {
+      "id": "Main view rental13",
+      "pass": true
+    },
+    {
+      "id": "Main view link13",
+      "pass": true
+    },
+    {
+      "id": "Main view hotel",
+      "pass": true
+    },
+    {
+      "id": "Main view hotel23",
+      "pass": true
+    },
+    {
+      "id": "Main view bar",
+      "pass": true
+    },
+    {
+      "id": "Main view b1",
+      "pass": true
+    },
+    {
+      "id": "Main view b2",
+      "pass": true
+    },
+    {
+      "id": "R82 main specialist link",
+      "pass": true
+    },
+    {
+      "id": "Main real dirty door exists",
+      "pass": true
+    },
+    {
+      "id": "Existing 22F hotel preserved",
+      "pass": true
+    },
+    {
+      "id": "Floor study overlays hidden in whole view",
+      "pass": true
+    },
+    {
+      "id": "31 review floors available",
+      "pass": true
+    },
+    {
+      "id": "No accreditation fabricated",
+      "pass": true
+    },
+    {
+      "id": "No browser runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

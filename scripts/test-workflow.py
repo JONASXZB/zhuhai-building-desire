@@ -6,6 +6,19 @@ import assets
 import os, sys
 
 class WorkflowTests(unittest.TestCase):
+    def test_r82_scope_reuses_committed_geometry_without_rebuilding_r81(self):
+        spec=importlib.util.spec_from_file_location('scoped_workflow',Path(__file__).with_name('run-workflow.py'))
+        workflow=importlib.util.module_from_spec(spec);spec.loader.exec_module(workflow)
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);(root/'数据/R82').mkdir(parents=True);(root/'数据/R82/build.json').write_text('{}')
+            with patch.object(workflow,'ROOT',root),patch.object(workflow,'run') as run:
+                workflow.pipeline('floor',False)
+                calls=[c.args for c in run.call_args_list]
+            self.assertIn(('npm','run','build:web'),calls)
+            self.assertIn(('npm','test'),calls)
+            self.assertNotIn(('npm','run','build:local'),calls)
+            self.assertNotIn(('npm','run','integrate'),calls)
+
     def test_unicode_git_paths_select_geometry_and_ui_scopes(self):
         script=Path(__file__).with_name('detect-scope.py').resolve()
         for filename,expected in [('数据/楼层.json','floor'),('源文件/界面.mjs','ui')]:
