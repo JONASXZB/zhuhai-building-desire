@@ -184,4 +184,18 @@ class R822Scope(unittest.TestCase):
         self.assertIn("源文件/test-r822-browser.mjs",text)
         self.assertIn("hotel_fix or space_fix",text)
 
+# R8.2.3 must continue validating committed models without rebuilding the towers.
+class R823Workflow(unittest.TestCase):
+    def test_r823_committed_resource_scope(self):
+        spec=importlib.util.spec_from_file_location('office_workflow',Path(__file__).with_name('run-workflow.py'))
+        w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);(root/'数据/R823').mkdir(parents=True);(root/'数据/R823/build.json').write_text('{}')
+            with patch.object(w,'ROOT',root),patch.object(w,'run') as run:
+                w.pipeline('floor',False)
+                calls=[c.args for c in run.call_args_list]
+            self.assertIn(('npm','test'),calls)
+            self.assertNotIn(('npm','run','build:local'),calls)
+            self.assertNotIn(('npm','run','integrate'),calls)
+
 unittest.main()

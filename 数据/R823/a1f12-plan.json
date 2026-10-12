@@ -1,0 +1,64 @@
+{
+  "id": "a1f12",
+  "tower": "A1",
+  "floor": 12,
+  "name": [
+    "办公样板层",
+    "Office sample floor"
+  ],
+  "area": 1024,
+  "elevation": 43.8,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "F12_-_sample_office_-_local_floor_origin",
+  "viewId": "office",
+  "coreSource": "CORE_R68_12F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 73,
+    "legacyChairDetails": 0,
+    "deskDetails": 45,
+    "materialNodes": 33,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 0,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -11.055,
+        46.449999999999996,
+        -11.870000000000001
+      ],
+      "target": [
+        -13.455,
+        44.66,
+        -10.97
+      ]
+    }
+  }
+}

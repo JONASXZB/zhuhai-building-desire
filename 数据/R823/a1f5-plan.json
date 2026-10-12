@@ -1,0 +1,64 @@
+{
+  "id": "a1f5",
+  "tower": "A1",
+  "floor": 5,
+  "name": [
+    "科技企业独立套房",
+    "Independent innovation suites"
+  ],
+  "area": 1024,
+  "elevation": 16.5,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "05F_Innovation_Suites",
+  "viewId": "innovation5",
+  "coreSource": "CORE_R68_05F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 93,
+    "legacyChairDetails": 0,
+    "deskDetails": 56,
+    "materialNodes": 2083,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 0,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -13.6,
+        19.15,
+        -14.55
+      ],
+      "target": [
+        -12.7,
+        17.36,
+        -13.2
+      ]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "a1f9",
+  "tower": "A1",
+  "floor": 9,
+  "name": [
+    "成长型企业总部·商务运营",
+    "Retained independent office layout"
+  ],
+  "area": 1024,
+  "elevation": 32.1,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [
+    {
+      "cn": "team",
+      "en": "TEAM",
+      "at": [
+        -13.9,
+        33.7,
+        -13.8
+      ]
+    },
+    {
+      "cn": "director",
+      "en": "DIRECTOR",
+      "at": [
+        7,
+        33.7,
+        12.9
+      ]
+    },
+    {
+      "cn": "meeting",
+      "en": "MEETING",
+      "at": [
+        -13,
+        33.7,
+        -7
+      ]
+    },
+    {
+      "cn": "project",
+      "en": "PROJECT",
+      "at": [
+        -13,
+        33.7,
+        -1
+      ]
+    },
+    {
+      "cn": "client",
+      "en": "CLIENT",
+      "at": [
+        -1,
+        33.7,
+        13.25
+      ]
+    },
+    {
+      "cn": "collab",
+      "en": "COLLAB",
+      "at": [
+        13,
+        33.7,
+        -6
+      ]
+    },
+    {
+      "cn": "focus",
+      "en": "FOCUS",
+      "at": [
+        11.9,
+        33.7,
+        -0.6
+      ]
+    }
+  ],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "Rental_09F",
+  "viewId": "rental9",
+  "coreSource": "CORE_R68_09F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 0,
+    "legacyChairDetails": 69,
+    "deskDetails": 38,
+    "materialNodes": 61,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 126,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -14.55,
+        34.75,
+        -14.55
+      ],
+      "target": [
+        -13.9,
+        32.96,
+        -13.8
+      ]
+    }
+  }
+}

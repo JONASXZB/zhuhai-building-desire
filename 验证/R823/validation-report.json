@@ -1,0 +1,2239 @@
+{
+  "version": "R8.2.3",
+  "passed": true,
+  "checks": [
+    {
+      "id": "a1f5 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 93,
+        "legacy": 0,
+        "deskDetails": 56
+      }
+    },
+    {
+      "id": "a1f5 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f5 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f6 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 93,
+        "legacy": 0,
+        "deskDetails": 56
+      }
+    },
+    {
+      "id": "a1f6 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f6 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f7 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 68,
+        "legacy": 0,
+        "deskDetails": 35
+      }
+    },
+    {
+      "id": "a1f7 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f7 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f8 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 75,
+        "legacy": 0,
+        "deskDetails": 41
+      }
+    },
+    {
+      "id": "a1f8 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f8 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f9 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 0,
+        "legacy": 69,
+        "deskDetails": 38
+      }
+    },
+    {
+      "id": "a1f9 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f9 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f10 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 0,
+        "legacy": 50,
+        "deskDetails": 26
+      }
+    },
+    {
+      "id": "a1f10 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f10 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f11 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 0,
+        "legacy": 68,
+        "deskDetails": 32
+      }
+    },
+    {
+      "id": "a1f11 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f11 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f12 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 73,
+        "legacy": 0,
+        "deskDetails": 45
+      }
+    },
+    {
+      "id": "a1f12 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f12 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f13 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 45,
+        "legacy": 0,
+        "deskDetails": 17
+      }
+    },
+    {
+      "id": "a1f13 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f13 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f13 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 45,
+        "legacy": 0,
+        "deskDetails": 17
+      }
+    },
+    {
+      "id": "a1f14 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f14 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f14 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 45,
+        "legacy": 0,
+        "deskDetails": 17
+      }
+    },
+    {
+      "id": "a1f15 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f15 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f15 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 0,
+        "legacy": 64,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a1f16 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f16 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f17 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 0,
+        "legacy": 68,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a1f17 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f17 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f18 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 0,
+        "legacy": 52,
+        "deskDetails": 20
+      }
+    },
+    {
+      "id": "a1f18 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f18 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f19 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 0,
+        "legacy": 32,
+        "deskDetails": 14
+      }
+    },
+    {
+      "id": "a1f19 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f19 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a1f20 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 0,
+        "legacy": 56,
+        "deskDetails": 37
+      }
+    },
+    {
+      "id": "a1f20 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a1f20 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f5 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 62,
+        "legacy": 0,
+        "deskDetails": 38
+      }
+    },
+    {
+      "id": "a2f5 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f5 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f5 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f5 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 62,
+        "legacy": 0,
+        "deskDetails": 38
+      }
+    },
+    {
+      "id": "a2f6 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f6 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f6 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f6 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f7 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f7 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f7 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f7 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f8 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f8 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f8 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f8 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f9 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f9 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f9 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f9 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f10 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f10 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f10 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f10 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f11 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f11 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f11 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f11 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f12 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f12 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f12 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f12 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f13 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f13 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f13 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f13 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f14 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f14 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f14 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f14 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f15 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f15 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f15 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f15 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f16 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f16 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f16 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f16 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f17 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f17 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f17 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f17 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f18 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f18 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f18 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f18 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f19 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f19 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f19 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f19 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / duplicateGlassPanels",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / original furniture poses retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / refinements inside existing horizontal bays and 1.30m furniture-height limit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / chairs and task details actually exported",
+      "pass": true,
+      "detail": {
+        "chairs": 58,
+        "legacy": 0,
+        "deskDetails": 34
+      }
+    },
+    {
+      "id": "a2f20 / immutable floor size and datum",
+      "pass": true
+    },
+    {
+      "id": "a2f20 / original workstation metadata preserved",
+      "pass": true
+    },
+    {
+      "id": "a2f20 / LOW_LIBRARY operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / LOW_LIBRARY operating probe 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / TEAM_RETREAT operating probe 0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / two shared seats inside team zone",
+      "pass": true
+    },
+    {
+      "id": "a2f20 / 1.2m defined team-retreat approach",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Unmodified source nodes",
+      "pass": true
+    },
+    {
+      "id": "Unmodified source meshes",
+      "pass": true
+    },
+    {
+      "id": "Unmodified source accessors",
+      "pass": true
+    },
+    {
+      "id": "Unmodified source bufferViews",
+      "pass": true
+    },
+    {
+      "id": "Unmodified source materials",
+      "pass": true
+    },
+    {
+      "id": "Unmodified source textures",
+      "pass": true
+    },
+    {
+      "id": "Unmodified source images",
+      "pass": true
+    },
+    {
+      "id": "Unmodified source samplers",
+      "pass": true
+    },
+    {
+      "id": "Original binary prefix retained",
+      "pass": true
+    },
+    {
+      "id": "Source exact SHA",
+      "pass": true
+    },
+    {
+      "id": "32 independent office floors",
+      "pass": true
+    },
+    {
+      "id": "Fixed HQ workforce remains 520 + 48",
+      "pass": true
+    },
+    {
+      "id": "New node transforms finite",
+      "pass": true
+    }
+  ],
+  "reports": [
+    {
+      "id": "a1f13",
+      "fixedWorkstations": 16,
+      "assets": 24,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a1f14",
+      "fixedWorkstations": 16,
+      "assets": 24,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a1f15",
+      "fixedWorkstations": 16,
+      "assets": 24,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f5",
+      "fixedWorkstations": 36,
+      "assets": 24,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f6",
+      "fixedWorkstations": 36,
+      "assets": 24,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f7",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f8",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f9",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f10",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f11",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f12",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f13",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f14",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f15",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f16",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f17",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f18",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f19",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f20",
+      "fixedWorkstations": 32,
+      "assets": 23,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    }
+  ],
+  "scope": "32 office floors: detailed room/door/new operating probes on 19 HQ/hardware floors; retained-pose and existing-furniture-bay review on the other 13 A1 floors. Not full professional certification.",
+  "pending": [
+    "Manufacturer furniture bay and chair adjustment requirements",
+    "Speech privacy, task illumination and HVAC calculations",
+    "Legacy tenant floor full egress / accessibility review",
+    "Bridge structure, full-height service lift and hotel operations unchanged"
+  ],
+  "professionalApproval": false
+}

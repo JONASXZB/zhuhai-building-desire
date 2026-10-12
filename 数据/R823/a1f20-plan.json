@@ -1,0 +1,128 @@
+{
+  "id": "a1f20",
+  "tower": "A1",
+  "floor": 20,
+  "name": [
+    "安静行政与楼宇运营办公",
+    "Retained independent office layout"
+  ],
+  "area": 1024,
+  "elevation": 75,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [
+    {
+      "cn": "admin",
+      "en": "ADMIN",
+      "at": [
+        -14.7,
+        76.6,
+        -12.625
+      ]
+    },
+    {
+      "cn": "property",
+      "en": "PROPERTY",
+      "at": [
+        -12,
+        76.6,
+        13.6
+      ]
+    },
+    {
+      "cn": "hotel-admin",
+      "en": "HOTEL-ADMIN",
+      "at": [
+        -6.7,
+        76.6,
+        13.375
+      ]
+    },
+    {
+      "cn": "pantry",
+      "en": "PANTRY",
+      "at": [
+        11,
+        76.6,
+        15
+      ]
+    },
+    {
+      "cn": "meeting",
+      "en": "MEETING",
+      "at": [
+        -13,
+        76.6,
+        -6
+      ]
+    },
+    {
+      "cn": "duty",
+      "en": "DUTY",
+      "at": [
+        -14.5,
+        76.6,
+        1
+      ]
+    },
+    {
+      "cn": "store",
+      "en": "STORE",
+      "at": [
+        -12.8,
+        76.6,
+        8
+      ]
+    }
+  ],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "Rental_20F",
+  "viewId": "rental20",
+  "coreSource": "CORE_R68_20F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 0,
+    "legacyChairDetails": 56,
+    "deskDetails": 37,
+    "materialNodes": 64,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 104,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -13.799999999999999,
+        77.65,
+        -10.225
+      ],
+      "target": [
+        -14.7,
+        75.86,
+        -12.625
+      ]
+    }
+  }
+}

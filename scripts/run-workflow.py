@@ -12,14 +12,15 @@ def pipeline(scope, browser=False):
     run(sys.executable,'scripts/test-workflow.py')
     if scope == 'syntax':
         return
-    if (ROOT/'数据/R822/build.json').exists() or (ROOT/'数据/R821/build.json').exists() or (ROOT/'数据/R82/build.json').exists():
+    if (ROOT/'数据/R823/build.json').exists() or (ROOT/'数据/R822/build.json').exists() or (ROOT/'数据/R821/build.json').exists() or (ROOT/'数据/R82/build.json').exists():
         hotel_fix = (ROOT/'数据/R821/build.json').exists()
         space_fix = (ROOT/'数据/R822/build.json').exists()
+        design_fix = (ROOT/'数据/R823/build.json').exists()
         run('npm','run','build:web')
         run('npm','test')
         run('npm','run','test:web')
         if scope == 'full':
-            run('npm','run','build:offline' if hotel_fix or space_fix else 'build:offline:r82')
+            run('npm','run','build:offline' if hotel_fix or space_fix or design_fix else 'build:offline:r82')
         if browser:
             import urllib.request
             server = subprocess.Popen([sys.executable,'-m','http.server','8779','--bind','127.0.0.1','--directory','发布'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
@@ -34,9 +35,9 @@ def pipeline(scope, browser=False):
                         time.sleep(.2)
                 else:
                     raise RuntimeError('Preview server not ready')
-                run('npm','run','test:browser' if hotel_fix or space_fix else 'test:browser:r82')
+                run('npm','run','test:browser' if hotel_fix or space_fix or design_fix else 'test:browser:r82')
                 if scope == 'full':
-                    run('node','源文件/test-r822-browser.mjs' if space_fix else '源文件/test-r821-browser.mjs' if hotel_fix else '源文件/test-r82-browser.mjs','--offline')
+                    run('node','源文件/test-r823-browser.mjs' if design_fix else '源文件/test-r822-browser.mjs' if space_fix else '源文件/test-r821-browser.mjs' if hotel_fix else '源文件/test-r82-browser.mjs','--offline')
             finally:
                 server.terminate();server.wait(timeout=10)
         return

@@ -1,0 +1,431 @@
+[
+  {
+    "id": "a1f5",
+    "name": "05F_Innovation_Suites",
+    "r": 8286,
+    "chairs": 96,
+    "desks": 56,
+    "chairNames": [
+      "Task_chair_Director",
+      "Chair"
+    ],
+    "deskNames": [
+      "Workstation_A_Director",
+      "Workstation_A_Open_1"
+    ]
+  },
+  {
+    "id": "a1f6",
+    "name": "06F_Instance",
+    "r": 11284,
+    "chairs": 96,
+    "desks": 56,
+    "chairNames": [
+      "Task_chair_Director_3",
+      "Chair_37"
+    ],
+    "deskNames": [
+      "Workstation_D_Director",
+      "Workstation_D_Open_1"
+    ]
+  },
+  {
+    "id": "a1f7",
+    "name": "07F_Client_Business",
+    "r": 19773,
+    "chairs": 71,
+    "desks": 35,
+    "chairNames": [
+      "Task_chair_7F-001",
+      "Task_chair_7F-002"
+    ],
+    "deskNames": [
+      "Workstation_业务团队1_7F-001",
+      "Workstation_业务团队1_7F-002"
+    ]
+  },
+  {
+    "id": "a1f8",
+    "name": "08F_Research_Management",
+    "r": 21891,
+    "chairs": 76,
+    "desks": 41,
+    "chairNames": [
+      "Task_chair_8F-001",
+      "Task_chair_8F-002"
+    ],
+    "deskNames": [
+      "Workstation_研发团队1_8F-001",
+      "Workstation_研发团队1_8F-002"
+    ]
+  },
+  {
+    "id": "a1f9",
+    "name": "Rental_09F",
+    "r": 30181,
+    "chairs": 0,
+    "desks": 0,
+    "chairNames": [],
+    "deskNames": []
+  },
+  {
+    "id": "a1f10",
+    "name": "Rental_10F",
+    "r": 30712,
+    "chairs": 0,
+    "desks": 0,
+    "chairNames": [],
+    "deskNames": []
+  },
+  {
+    "id": "a1f11",
+    "name": "Rental_11F",
+    "r": 31212,
+    "chairs": 0,
+    "desks": 0,
+    "chairNames": [],
+    "deskNames": []
+  },
+  {
+    "id": "a1f12",
+    "name": "F12_-_sample_office_-_local_floor_origin",
+    "r": 2588,
+    "chairs": 75,
+    "desks": 0,
+    "chairNames": [
+      "Task_chair_1",
+      "Task_chair_2"
+    ],
+    "deskNames": []
+  },
+  {
+    "id": "a1f13",
+    "name": "Rental_13F",
+    "r": 31732,
+    "chairs": 46,
+    "desks": 17,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a1f14",
+    "name": "Rental_14F",
+    "r": 32210,
+    "chairs": 46,
+    "desks": 17,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a1f15",
+    "name": "Rental_15F",
+    "r": 32717,
+    "chairs": 46,
+    "desks": 17,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a1f16",
+    "name": "Rental_16F",
+    "r": 35547,
+    "chairs": 0,
+    "desks": 0,
+    "chairNames": [],
+    "deskNames": []
+  },
+  {
+    "id": "a1f17",
+    "name": "Rental_17F",
+    "r": 33551,
+    "chairs": 0,
+    "desks": 0,
+    "chairNames": [],
+    "deskNames": []
+  },
+  {
+    "id": "a1f18",
+    "name": "Rental_18F",
+    "r": 34078,
+    "chairs": 0,
+    "desks": 0,
+    "chairNames": [],
+    "deskNames": []
+  },
+  {
+    "id": "a1f19",
+    "name": "Rental_19F",
+    "r": 34579,
+    "chairs": 0,
+    "desks": 0,
+    "chairNames": [],
+    "deskNames": []
+  },
+  {
+    "id": "a1f20",
+    "name": "Rental_20F",
+    "r": 35048,
+    "chairs": 0,
+    "desks": 0,
+    "chairNames": [],
+    "deskNames": []
+  },
+  {
+    "id": "a2f5",
+    "name": "A2_05F",
+    "r": 57289,
+    "chairs": 63,
+    "desks": 38,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f6",
+    "name": "A2_06F",
+    "r": 57421,
+    "chairs": 63,
+    "desks": 38,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f7",
+    "name": "A2_07F",
+    "r": 57553,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f8",
+    "name": "A2_08F",
+    "r": 57685,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f9",
+    "name": "A2_09F",
+    "r": 57817,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f10",
+    "name": "A2_10F",
+    "r": 57949,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f11",
+    "name": "A2_11F",
+    "r": 58081,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f12",
+    "name": "A2_12F",
+    "r": 58213,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f13",
+    "name": "A2_13F",
+    "r": 58345,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f14",
+    "name": "A2_14F",
+    "r": 58479,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f15",
+    "name": "A2_15F",
+    "r": 58611,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f16",
+    "name": "A2_16F",
+    "r": 58743,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f17",
+    "name": "A2_17F",
+    "r": 58875,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f18",
+    "name": "A2_18F",
+    "r": 59007,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f19",
+    "name": "A2_19F",
+    "r": 59139,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  },
+  {
+    "id": "a2f20",
+    "name": "A2_20F",
+    "r": 59271,
+    "chairs": 59,
+    "desks": 34,
+    "chairNames": [
+      "Chair",
+      "Chair"
+    ],
+    "deskNames": [
+      "Petal height-adjustable workstation",
+      "Petal height-adjustable workstation"
+    ]
+  }
+]

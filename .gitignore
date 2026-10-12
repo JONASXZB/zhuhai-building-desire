@@ -39,3 +39,9 @@ output/playwright/
 模型/R822/
 验证/R822/post-publish*.json
 海序_R8.2.2*离线3D查看器.html
+
+模型/R823/
+海序_R8.2.3*离线3D查看器.html
+验证/R823/post-publish*.json
+
+发布/assets/e0d8e2e08b59a083b8c336088afa75a1e606b265158d777948061fa671abf951.glb

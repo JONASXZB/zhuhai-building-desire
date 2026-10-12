@@ -1,0 +1,128 @@
+{
+  "id": "a1f10",
+  "tower": "A1",
+  "floor": 10,
+  "name": [
+    "成长型企业总部·产品研发",
+    "Retained independent office layout"
+  ],
+  "area": 1024,
+  "elevation": 36,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [
+    {
+      "cn": "rd",
+      "en": "RD",
+      "at": [
+        -13.9,
+        37.6,
+        -14.5
+      ]
+    },
+    {
+      "cn": "project",
+      "en": "PROJECT",
+      "at": [
+        -11,
+        37.6,
+        13
+      ]
+    },
+    {
+      "cn": "sprint",
+      "en": "SPRINT",
+      "at": [
+        -2.55,
+        37.6,
+        11.5
+      ]
+    },
+    {
+      "cn": "lead",
+      "en": "LEAD",
+      "at": [
+        7,
+        37.6,
+        13.6
+      ]
+    },
+    {
+      "cn": "pantry",
+      "en": "PANTRY",
+      "at": [
+        13,
+        37.6,
+        15
+      ]
+    },
+    {
+      "cn": "meeting",
+      "en": "MEETING",
+      "at": [
+        -13,
+        37.6,
+        -6.5
+      ]
+    },
+    {
+      "cn": "secure",
+      "en": "SECURE",
+      "at": [
+        -13.9,
+        37.6,
+        -1.5
+      ]
+    }
+  ],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "Rental_10F",
+  "viewId": "rental10",
+  "coreSource": "CORE_R68_10F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 0,
+    "legacyChairDetails": 50,
+    "deskDetails": 26,
+    "materialNodes": 64,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 90,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -14.55,
+        38.65,
+        -13.6
+      ],
+      "target": [
+        -13.9,
+        36.86,
+        -14.5
+      ]
+    }
+  }
+}

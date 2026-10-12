@@ -1,0 +1,128 @@
+{
+  "id": "a1f17",
+  "tower": "A1",
+  "floor": 17,
+  "name": [
+    "科技企业成长套房",
+    "Retained independent office layout"
+  ],
+  "area": 1024,
+  "elevation": 63.3,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [
+    {
+      "cn": "a-team",
+      "en": "A-TEAM",
+      "at": [
+        -14.7,
+        64.89999999999999,
+        -12.625
+      ]
+    },
+    {
+      "cn": "shared-focus",
+      "en": "SHARED-FOCUS",
+      "at": [
+        -0.5,
+        64.89999999999999,
+        -13
+      ]
+    },
+    {
+      "cn": "b-team",
+      "en": "B-TEAM",
+      "at": [
+        7.3,
+        64.89999999999999,
+        -13.375
+      ]
+    },
+    {
+      "cn": "a-open",
+      "en": "A-OPEN",
+      "at": [
+        -11,
+        64.89999999999999,
+        13
+      ]
+    },
+    {
+      "cn": "shared",
+      "en": "SHARED",
+      "at": [
+        -1,
+        64.89999999999999,
+        13
+      ]
+    },
+    {
+      "cn": "b-open",
+      "en": "B-OPEN",
+      "at": [
+        5.3,
+        64.89999999999999,
+        13.375
+      ]
+    },
+    {
+      "cn": "a-chief",
+      "en": "A-CHIEF",
+      "at": [
+        -13,
+        64.89999999999999,
+        -6.4
+      ]
+    }
+  ],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "Rental_17F",
+  "viewId": "rental17",
+  "coreSource": "CORE_R68_17F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 0,
+    "legacyChairDetails": 68,
+    "deskDetails": 34,
+    "materialNodes": 64,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 116,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -13.799999999999999,
+        65.95,
+        -10.225
+      ],
+      "target": [
+        -14.7,
+        64.16,
+        -12.625
+      ]
+    }
+  }
+}

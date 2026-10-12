@@ -1,0 +1,128 @@
+{
+  "id": "a1f11",
+  "tower": "A1",
+  "floor": 11,
+  "name": [
+    "专业服务·两家独立企业",
+    "Retained independent office layout"
+  ],
+  "area": 1024,
+  "elevation": 39.9,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [
+    {
+      "cn": "a-team",
+      "en": "A-TEAM",
+      "at": [
+        -14.7,
+        41.5,
+        -12.625
+      ]
+    },
+    {
+      "cn": "b-team",
+      "en": "B-TEAM",
+      "at": [
+        1.3,
+        41.5,
+        -13.375
+      ]
+    },
+    {
+      "cn": "a-reception",
+      "en": "A-RECEPTION",
+      "at": [
+        -12,
+        41.5,
+        11.6
+      ]
+    },
+    {
+      "cn": "shared",
+      "en": "SHARED",
+      "at": [
+        0,
+        41.5,
+        13
+      ]
+    },
+    {
+      "cn": "b-reception",
+      "en": "B-RECEPTION",
+      "at": [
+        12,
+        41.5,
+        11.6
+      ]
+    },
+    {
+      "cn": "a-chief",
+      "en": "A-CHIEF",
+      "at": [
+        -13,
+        41.5,
+        -6.4
+      ]
+    },
+    {
+      "cn": "a-meet",
+      "en": "A-MEET",
+      "at": [
+        -13,
+        41.5,
+        -0.5
+      ]
+    }
+  ],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "Rental_11F",
+  "viewId": "rental11",
+  "coreSource": "CORE_R68_11F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 0,
+    "legacyChairDetails": 68,
+    "deskDetails": 32,
+    "materialNodes": 64,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 117,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -13.799999999999999,
+        42.55,
+        -10.225
+      ],
+      "target": [
+        -14.7,
+        40.76,
+        -12.625
+      ]
+    }
+  }
+}

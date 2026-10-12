@@ -1,0 +1,64 @@
+{
+  "id": "a1f8",
+  "tower": "A1",
+  "floor": 8,
+  "name": [
+    "科技公司华南分部｜研发管理",
+    "South China research office"
+  ],
+  "area": 1024,
+  "elevation": 28.2,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "08F_Research_Management",
+  "viewId": "research8",
+  "coreSource": "CORE_R68_08F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 75,
+    "legacyChairDetails": 0,
+    "deskDetails": 41,
+    "materialNodes": 1556,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 0,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -14.3,
+        30.849999999999998,
+        -14.55
+      ],
+      "target": [
+        -13.4,
+        29.06,
+        -13.25
+      ]
+    }
+  }
+}

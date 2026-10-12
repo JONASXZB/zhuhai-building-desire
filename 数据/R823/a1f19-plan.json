@@ -1,0 +1,128 @@
+{
+  "id": "a1f19",
+  "tower": "A1",
+  "floor": 19,
+  "name": [
+    "高管与战略办公",
+    "Retained independent office layout"
+  ],
+  "area": 1024,
+  "elevation": 71.1,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [
+    {
+      "cn": "e1",
+      "en": "E1",
+      "at": [
+        -12,
+        72.69999999999999,
+        -12.4
+      ]
+    },
+    {
+      "cn": "e2",
+      "en": "E2",
+      "at": [
+        -4,
+        72.69999999999999,
+        -12.4
+      ]
+    },
+    {
+      "cn": "e3",
+      "en": "E3",
+      "at": [
+        4,
+        72.69999999999999,
+        -12.4
+      ]
+    },
+    {
+      "cn": "e4",
+      "en": "E4",
+      "at": [
+        12,
+        72.69999999999999,
+        -12.4
+      ]
+    },
+    {
+      "cn": "board",
+      "en": "BOARD",
+      "at": [
+        -8,
+        72.69999999999999,
+        13
+      ]
+    },
+    {
+      "cn": "reception",
+      "en": "RECEPTION",
+      "at": [
+        4,
+        72.69999999999999,
+        11.6
+      ]
+    },
+    {
+      "cn": "pantry",
+      "en": "PANTRY",
+      "at": [
+        12,
+        72.69999999999999,
+        15
+      ]
+    }
+  ],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "Rental_19F",
+  "viewId": "rental19",
+  "coreSource": "CORE_R68_19F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 0,
+    "legacyChairDetails": 32,
+    "deskDetails": 14,
+    "materialNodes": 64,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 58,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -12.9,
+        73.75,
+        -14.55
+      ],
+      "target": [
+        -12,
+        71.96,
+        -12.4
+      ]
+    }
+  }
+}

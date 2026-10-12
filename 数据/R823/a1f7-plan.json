@@ -1,0 +1,64 @@
+{
+  "id": "a1f7",
+  "tower": "A1",
+  "floor": 7,
+  "name": [
+    "科技公司华南分部｜客户业务",
+    "South China business office"
+  ],
+  "area": 1024,
+  "elevation": 24.3,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "07F_Client_Business",
+  "viewId": "client7",
+  "coreSource": "CORE_R68_07F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 68,
+    "legacyChairDetails": 0,
+    "deskDetails": 35,
+    "materialNodes": 1399,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 0,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -14.3,
+        26.95,
+        10.1
+      ],
+      "target": [
+        -13.4,
+        25.16,
+        12.5
+      ]
+    }
+  }
+}

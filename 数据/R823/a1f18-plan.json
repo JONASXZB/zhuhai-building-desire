@@ -1,0 +1,128 @@
+{
+  "id": "a1f18",
+  "tower": "A1",
+  "floor": 18,
+  "name": [
+    "跨境商务与专业服务套房",
+    "Retained independent office layout"
+  ],
+  "area": 1024,
+  "elevation": 67.2,
+  "height": 3.9,
+  "polygon": [
+    [
+      -16,
+      -16
+    ],
+    [
+      16,
+      -16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      -16,
+      16
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "doors": [],
+  "routes": [],
+  "labels": [
+    {
+      "cn": "a-team",
+      "en": "A-TEAM",
+      "at": [
+        -13.9,
+        68.8,
+        -14.5
+      ]
+    },
+    {
+      "cn": "b-team",
+      "en": "B-TEAM",
+      "at": [
+        2.1,
+        68.8,
+        -14.5
+      ]
+    },
+    {
+      "cn": "a-chief",
+      "en": "A-CHIEF",
+      "at": [
+        -12,
+        68.8,
+        13.6
+      ]
+    },
+    {
+      "cn": "video",
+      "en": "VIDEO",
+      "at": [
+        -3,
+        68.8,
+        13
+      ]
+    },
+    {
+      "cn": "booking",
+      "en": "BOOKING",
+      "at": [
+        3.5,
+        68.8,
+        13
+      ]
+    },
+    {
+      "cn": "b-chief",
+      "en": "B-CHIEF",
+      "at": [
+        12,
+        68.8,
+        13.6
+      ]
+    },
+    {
+      "cn": "a-meet",
+      "en": "A-MEET",
+      "at": [
+        -13,
+        68.8,
+        -6.5
+      ]
+    }
+  ],
+  "fixedWorkstations": null,
+  "version": "R8.2.3",
+  "rootName": "Rental_18F",
+  "viewId": "rental18",
+  "coreSource": "CORE_R68_18F",
+  "officeDesignScope": "Furniture refinement only; existing tenant plan retained",
+  "sharedCollaborationSeatsAdded": 0,
+  "furnitureUpgrade": {
+    "chairAssemblies": 0,
+    "legacyChairDetails": 52,
+    "deskDetails": 20,
+    "materialNodes": 64,
+    "conceptDimensions": true
+  },
+  "retainedOfficeItemCount": 90,
+  "focusViews": {
+    "WORKSTATION": {
+      "position": [
+        -14.55,
+        69.85000000000001,
+        -13.6
+      ],
+      "target": [
+        -13.9,
+        68.06,
+        -14.5
+      ]
+    }
+  }
+}

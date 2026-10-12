@@ -1,0 +1,508 @@
+{
+  "version": "R8.2.3",
+  "mode": "LOCAL",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Special initializes without error",
+      "pass": true
+    },
+    {
+      "id": "32 changed office floors available",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f5",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f6",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f7",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f8",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f9",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f10",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f11",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f12",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f13",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f14",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f15",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f16",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f17",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f18",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f19",
+      "pass": true
+    },
+    {
+      "id": "Special floor a1f20",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f5",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f6",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f7",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f8",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f9",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f10",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f11",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f12",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f13",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f14",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f15",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f16",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f17",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f18",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f19",
+      "pass": true
+    },
+    {
+      "id": "Special floor a2f20",
+      "pass": true
+    },
+    {
+      "id": "Focus seats and storage physically present",
+      "pass": true
+    },
+    {
+      "id": "Special layer walls false",
+      "pass": true
+    },
+    {
+      "id": "Special layer walls true",
+      "pass": true
+    },
+    {
+      "id": "Special layer glass false",
+      "pass": true
+    },
+    {
+      "id": "Special layer glass true",
+      "pass": true
+    },
+    {
+      "id": "Special layer furniture false",
+      "pass": true
+    },
+    {
+      "id": "Special layer furniture true",
+      "pass": true
+    },
+    {
+      "id": "Special layer ceiling false",
+      "pass": true
+    },
+    {
+      "id": "Special layer ceiling true",
+      "pass": true
+    },
+    {
+      "id": "Special layer core false",
+      "pass": true
+    },
+    {
+      "id": "Special layer core true",
+      "pass": true
+    },
+    {
+      "id": "Special layer toilets false",
+      "pass": true
+    },
+    {
+      "id": "Special layer toilets true",
+      "pass": true
+    },
+    {
+      "id": "Special layer mep false",
+      "pass": true
+    },
+    {
+      "id": "Special layer mep true",
+      "pass": true
+    },
+    {
+      "id": "Special layer routes false",
+      "pass": true
+    },
+    {
+      "id": "Special layer routes true",
+      "pass": true
+    },
+    {
+      "id": "Special layer labels false",
+      "pass": true
+    },
+    {
+      "id": "Special layer labels true",
+      "pass": true
+    },
+    {
+      "id": "Special layer risk false",
+      "pass": true
+    },
+    {
+      "id": "Special layer risk true",
+      "pass": true
+    },
+    {
+      "id": "Special layer clearances false",
+      "pass": true
+    },
+    {
+      "id": "Special layer clearances true",
+      "pass": true
+    },
+    {
+      "id": "View / light night",
+      "pass": true
+    },
+    {
+      "id": "View / light day",
+      "pass": true
+    },
+    {
+      "id": "View / light top",
+      "pass": true
+    },
+    {
+      "id": "View / light persp",
+      "pass": true
+    },
+    {
+      "id": "Focus W1",
+      "pass": true
+    },
+    {
+      "id": "Focus RETREAT",
+      "pass": true
+    },
+    {
+      "id": "Focus CREATIVE",
+      "pass": true
+    },
+    {
+      "id": "Focus MEET",
+      "pass": true
+    },
+    {
+      "id": "Focus FOCUS",
+      "pass": true
+    },
+    {
+      "id": "Two shared focus seats remain visible in capacity text",
+      "pass": true
+    },
+    {
+      "id": "Master current version",
+      "pass": true
+    },
+    {
+      "id": "Master floor innovation5",
+      "pass": true
+    },
+    {
+      "id": "Master floor innovation6",
+      "pass": true
+    },
+    {
+      "id": "Master floor client7",
+      "pass": true
+    },
+    {
+      "id": "Master floor research8",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental9",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental10",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental11",
+      "pass": true
+    },
+    {
+      "id": "Master floor office",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental13",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental14",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental15",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental16",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental17",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental18",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental19",
+      "pass": true
+    },
+    {
+      "id": "Master floor rental20",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f5",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f6",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f7",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f8",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f9",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f10",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f11",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f12",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f13",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f14",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f15",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f16",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f17",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f18",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f19",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f20",
+      "pass": true
+    },
+    {
+      "id": "Master floor whole",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2whole",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f21",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f26",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f27",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f28",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f29",
+      "pass": true
+    },
+    {
+      "id": "Master floor a2f2",
+      "pass": true
+    },
+    {
+      "id": "Master floor hotel",
+      "pass": true
+    },
+    {
+      "id": "Master floor bar",
+      "pass": true
+    },
+    {
+      "id": "Master floor b1",
+      "pass": true
+    },
+    {
+      "id": "Master floor b2",
+      "pass": true
+    },
+    {
+      "id": "Master two-person team retreat present by stable asset ID",
+      "pass": true
+    },
+    {
+      "id": "Current specialist link",
+      "pass": true
+    },
+    {
+      "id": "Master layer glass false",
+      "pass": true
+    },
+    {
+      "id": "Master layer glass true",
+      "pass": true
+    },
+    {
+      "id": "Master layer walls false",
+      "pass": true
+    },
+    {
+      "id": "Master layer walls true",
+      "pass": true
+    },
+    {
+      "id": "Master layer furniture false",
+      "pass": true
+    },
+    {
+      "id": "Master layer furniture true",
+      "pass": true
+    },
+    {
+      "id": "Master layer ceiling false",
+      "pass": true
+    },
+    {
+      "id": "Master layer ceiling true",
+      "pass": true
+    },
+    {
+      "id": "R8.2.1 hotel containment retained",
+      "pass": true
+    },
+    {
+      "id": "21F guest amenities retained",
+      "pass": true
+    },
+    {
+      "id": "No runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

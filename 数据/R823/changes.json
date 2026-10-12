@@ -1,0 +1,1040 @@
+{
+  "version": "R8.2.3",
+  "baseline": "R8.2.2",
+  "scope": [
+    "a1f5",
+    "a1f6",
+    "a1f7",
+    "a1f8",
+    "a1f9",
+    "a1f10",
+    "a1f11",
+    "a1f12",
+    "a1f13",
+    "a1f14",
+    "a1f15",
+    "a1f16",
+    "a1f17",
+    "a1f18",
+    "a1f19",
+    "a1f20",
+    "a2f5",
+    "a2f6",
+    "a2f7",
+    "a2f8",
+    "a2f9",
+    "a2f10",
+    "a2f11",
+    "a2f12",
+    "a2f13",
+    "a2f14",
+    "a2f15",
+    "a2f16",
+    "a2f17",
+    "a2f18",
+    "a2f19",
+    "a2f20"
+  ],
+  "changes": [
+    {
+      "floor": "a1f5",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 93,
+      "legacyChairDetails": 0,
+      "deskDetails": 56,
+      "materialNodes": 2083,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f6",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 93,
+      "legacyChairDetails": 0,
+      "deskDetails": 56,
+      "materialNodes": 2083,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f7",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 68,
+      "legacyChairDetails": 0,
+      "deskDetails": 35,
+      "materialNodes": 1399,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f8",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 75,
+      "legacyChairDetails": 0,
+      "deskDetails": 41,
+      "materialNodes": 1556,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f9",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 0,
+      "legacyChairDetails": 69,
+      "deskDetails": 38,
+      "materialNodes": 61,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f10",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 0,
+      "legacyChairDetails": 50,
+      "deskDetails": 26,
+      "materialNodes": 64,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f11",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 0,
+      "legacyChairDetails": 68,
+      "deskDetails": 32,
+      "materialNodes": 64,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f12",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 73,
+      "legacyChairDetails": 0,
+      "deskDetails": 45,
+      "materialNodes": 33,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f13",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 45,
+      "legacyChairDetails": 0,
+      "deskDetails": 17,
+      "materialNodes": 990,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f13",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a1f13",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a1f13",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a1f14",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 45,
+      "legacyChairDetails": 0,
+      "deskDetails": 17,
+      "materialNodes": 990,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f14",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a1f14",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a1f14",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a1f15",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 45,
+      "legacyChairDetails": 0,
+      "deskDetails": 17,
+      "materialNodes": 990,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f15",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a1f15",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a1f15",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a1f16",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 0,
+      "legacyChairDetails": 64,
+      "deskDetails": 34,
+      "materialNodes": 66,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f17",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 0,
+      "legacyChairDetails": 68,
+      "deskDetails": 34,
+      "materialNodes": 64,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f18",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 0,
+      "legacyChairDetails": 52,
+      "deskDetails": 20,
+      "materialNodes": 64,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f19",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 0,
+      "legacyChairDetails": 32,
+      "deskDetails": 14,
+      "materialNodes": 64,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a1f20",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 0,
+      "legacyChairDetails": 56,
+      "deskDetails": 37,
+      "materialNodes": 64,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f5",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 62,
+      "legacyChairDetails": 0,
+      "deskDetails": 38,
+      "materialNodes": 1409,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f5",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f5",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f5",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f5",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f6",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 62,
+      "legacyChairDetails": 0,
+      "deskDetails": 38,
+      "materialNodes": 1409,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f6",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f6",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f6",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f6",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f7",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f7",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f7",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f7",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f7",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f8",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f8",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f8",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f8",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f8",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f9",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f9",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f9",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f9",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f9",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f10",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f10",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f10",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f10",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f10",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f11",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f11",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f11",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f11",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f11",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f12",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f12",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f12",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f12",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f12",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f13",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f13",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f13",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f13",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f13",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        81.25,
+        3.2,
+        84.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f14",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f14",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f14",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f14",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f14",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        81.25,
+        3.2,
+        84.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f15",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f15",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f15",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f15",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f15",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        81.25,
+        3.2,
+        84.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f16",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f16",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f16",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f16",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f16",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        81.25,
+        3.2,
+        84.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f17",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f17",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f17",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f17",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f17",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        81.25,
+        3.2,
+        84.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f18",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f18",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f18",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f18",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f18",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        80.25,
+        3.2,
+        83.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f19",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f19",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f19",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f19",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f19",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        80.25,
+        3.2,
+        83.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    },
+    {
+      "floor": "a2f20",
+      "id": "FURNITURE_SYSTEM",
+      "action": "refine original placements",
+      "chairAssemblies": 58,
+      "legacyChairDetails": 0,
+      "deskDetails": 34,
+      "materialNodes": 1272,
+      "conceptDimensions": true
+    },
+    {
+      "floor": "a2f20",
+      "id": "LOW_LIBRARY",
+      "action": "add",
+      "zone": "CREATIVE",
+      "intent": "Low natural-wood reference library with greenery; no full-height blockage of glazing"
+    },
+    {
+      "floor": "a2f20",
+      "id": "CURVED_MEETING_SURFACE",
+      "action": "replace tabletop only",
+      "zone": "MEET",
+      "seatPositions": "retained",
+      "dimensions": "original tabletop footprint",
+      "intent": "Screen-side curve; AV and final chair facing remain subject to coordination"
+    },
+    {
+      "floor": "a2f20",
+      "id": "HYBRID_VIDEO",
+      "action": "add",
+      "zone": "MEET",
+      "intent": "Screen-facing hybrid video wall with camera and soundbar; vendor and acoustic conditions pending"
+    },
+    {
+      "floor": "a2f20",
+      "id": "TEAM_RETREAT",
+      "action": "add",
+      "zone": "E2",
+      "sharedSeats": 2,
+      "fixedWorkstationsAdded": 0,
+      "operationRect": [
+        80.25,
+        3.2,
+        83.64999999999999,
+        6
+      ],
+      "approachWidth": 1.2
+    }
+  ],
+  "fixedHeadquartersWorkstations": 520,
+  "fixedDomesticWorkstations": 48,
+  "professionalApproval": false
+}
