@@ -25,6 +25,11 @@ test('fresh clone restores only two existing viewer input models',async t=>{
   assert.deepEqual(await fs.readFile(path.join(root,'模型/A2-1f-r79.glb')),bytes);
   assert.equal((await fs.readdir(path.join(root,'模型'))).length,2);
 });
+test('preflight checks binary integrity while final validation rejects stale viewer references',async t=>{
+ const {root}=await fixture(t);await fs.writeFile(path.join(root,'发布/data.js'),'window.ASSETS={whole:"/assets/'+ '0'.repeat(64)+'.glb"};');
+ assert.equal(await validateWebAssets(root,{checkReferences:false}),1);
+ await assert.rejects(validateWebAssets(root),/Missing referenced model/);
+});
 test('changed local input is preserved',async t=>{
   const {root}=await fixture(t);await restoreViewerInputs(root);
   const p=path.join(root,'模型/A2-1f-r79.glb');await fs.writeFile(p,'local edit');

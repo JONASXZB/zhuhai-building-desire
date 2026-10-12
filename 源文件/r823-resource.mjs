@@ -3,8 +3,8 @@ import path from 'node:path';
 import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 const sha=b=>createHash('sha256').update(b).digest('hex');
-export async function restoreR823Whole(root){
-  const metadata=path.join(root,'数据/R823/build.json');
+export async function restoreR823Whole(root,metadataPath='数据/R823/build.json'){
+  const metadata=path.join(root,metadataPath);
   let spec;
   try{spec=JSON.parse(await fs.readFile(metadata,'utf8'));}catch(e){if(e.code==='ENOENT')return false;throw e;}
   if(!spec.wholeCompressedSource)return false;

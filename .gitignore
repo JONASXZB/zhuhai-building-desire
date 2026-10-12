@@ -45,3 +45,17 @@ output/playwright/
 验证/R823/post-publish*.json
 
 发布/assets/e0d8e2e08b59a083b8c336088afa75a1e606b265158d777948061fa671abf951.glb
+
+发布/assets/b8129c4209de751b95b2e2a7c5ac3feb0bee7bcc3714ba9062326f3f4c29ee20.glb
+
+模型/R824/
+海序_R8.2.4*离线3D查看器.html
+验证/R824/post-publish*.json
+
+发布/assets/5b270ef6f7ebfe9a15d45c724da317fa138ef474a42f7f8fb0c8cfedcf05c4e4.glb
+
+发布/assets/07ed46a519f6c02c5da1e4cd9da77d48e828051cf674a30fe4fbb569f3a8c80d.glb
+
+发布/assets/c8b3ce80a919b07f95b5c5f9dcde5e21d5e2af686cce712e7fadd544e61c5063.glb
+
+验证/R824/browser-failure.json

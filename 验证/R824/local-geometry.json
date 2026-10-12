@@ -1,0 +1,9175 @@
+{
+  "version": "R8.2.4",
+  "passed": true,
+  "checks": [
+    {
+      "id": "a1f5 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        14.1395,
+        -13.7825,
+        15.5605,
+        -12.165
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        9.575,
+        -15.165,
+        11.325,
+        -13.675
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -11.225,
+        -15.15,
+        -9.675,
+        -13.91
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -13.9995,
+        -14.275,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -13.55,
+        11.24,
+        -11.29,
+        11.86
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        14.25,
+        11.3005,
+        15.45,
+        11.77
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        8.16702,
+        10.6418,
+        9.42155,
+        11.3616
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        -12.125,
+        13.5005,
+        -10.975,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        12.05,
+        10.7505,
+        13.25,
+        11.22
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        -7.23298,
+        -11.9082,
+        -5.97845,
+        -11.1884
+      ]
+    },
+    {
+      "id": "a1f5 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f5 useful additions",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "id": "a1f6 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        9.575,
+        -15.165,
+        11.325,
+        -13.675
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        14.25,
+        -13.9995,
+        15.45,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -11.9,
+        -15.16,
+        -9.64,
+        -14.54
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -13.9995,
+        -14.275,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        14.21702,
+        10.6418,
+        15.47155,
+        11.3616
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        -12.15,
+        13.5005,
+        -10.95,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        -13.55,
+        11.24,
+        -11.29,
+        11.86
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        12.075,
+        10.7505,
+        13.225,
+        11.22
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        8.16702,
+        10.6418,
+        9.42155,
+        11.3616
+      ]
+    },
+    {
+      "id": "a1f6 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f6 useful additions",
+      "pass": true,
+      "detail": 9
+    },
+    {
+      "id": "a1f7 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.4605,
+        -15.4325,
+        -13.0395,
+        -13.815
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.175,
+        -12.415,
+        -13.425,
+        -10.925
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        9.125,
+        -15.15,
+        10.675,
+        -13.91
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        14.275,
+        -13.9995,
+        15.425,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.1,
+        -9.11,
+        -11.84,
+        -8.49
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.45,
+        10.7505,
+        -14.25,
+        11.22
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        -6.13298,
+        -15.2082,
+        -4.87845,
+        -14.4884
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.5605,
+        1.6175,
+        -14.1395,
+        3.235
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        8.475,
+        -12.415,
+        10.225,
+        -10.925
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.075,
+        -3.6,
+        -13.525,
+        -2.36
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        14.275,
+        -11.2495,
+        15.425,
+        -10.78
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        -6.36,
+        -12.94,
+        -5.74
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        12.05,
+        -11.2495,
+        13.25,
+        -10.78
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.38298,
+        6.7918,
+        -13.12845,
+        7.5116
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        11.3895,
+        3.8175,
+        12.8105,
+        5.435
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_15 inside declared space",
+      "pass": true,
+      "detail": [
+        -12.975,
+        1.335,
+        -11.225,
+        2.825
+      ]
+    },
+    {
+      "id": "a1f7 / AMENITY_15 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 / AMENITY_15 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f7 useful additions",
+      "pass": true,
+      "detail": 16
+    },
+    {
+      "id": "a1f8 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        13.425,
+        12.885,
+        15.175,
+        14.375
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.45,
+        13.5005,
+        -14.25,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        10.69,
+        -12.94,
+        11.31
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -11.2495,
+        -14.275,
+        -10.78
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -11.775,
+        12.35,
+        -10.225,
+        13.59
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        13.0395,
+        -9.3825,
+        14.4605,
+        -7.765
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        14.21702,
+        10.6418,
+        15.47155,
+        11.3616
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.075,
+        6.835,
+        -12.325,
+        8.325
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        12.05,
+        10.7505,
+        13.25,
+        11.22
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        4.05,
+        14.54,
+        6.31,
+        15.16
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -5.7495,
+        -14.275,
+        -5.28
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        3.625,
+        11.8,
+        5.175,
+        13.04
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        -12.2605,
+        3.2675,
+        -10.8395,
+        4.885
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        -3.38298,
+        14.4918,
+        -2.12845,
+        15.2116
+      ]
+    },
+    {
+      "id": "a1f8 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f8 useful additions",
+      "pass": true,
+      "detail": 14
+    },
+    {
+      "id": "a1f9 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        11.3895,
+        7.6675,
+        12.8105,
+        9.285
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        4.725,
+        14,
+        6.275,
+        15.24
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.325,
+        14.6005,
+        -13.175,
+        15.07
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        12.34,
+        -12.94,
+        12.96
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        -12.15,
+        14.6005,
+        -10.95,
+        15.07
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        13.11702,
+        -9.1582,
+        14.37155,
+        -8.4384
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        -0.7105,
+        -14.3325,
+        0.7105,
+        -12.715
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        7.475,
+        10.7,
+        9.025,
+        11.94
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        14.275,
+        -11.2495,
+        15.425,
+        -10.78
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        -11.31,
+        -12.94,
+        -10.69
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        12.05,
+        -11.2495,
+        13.25,
+        -10.78
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        -11.63298,
+        12.2918,
+        -10.37845,
+        13.0116
+      ]
+    },
+    {
+      "id": "a1f9 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f9 useful additions",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "id": "a1f10 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        13.425,
+        3.535,
+        15.175,
+        5.025
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        14.25,
+        13.5005,
+        15.45,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        -11.31,
+        -12.94,
+        -10.69
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        13.5005,
+        -14.275,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.075,
+        10.7,
+        -13.525,
+        11.94
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.6105,
+        -15.4325,
+        -9.1895,
+        -13.815
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        14.21702,
+        -11.9082,
+        15.47155,
+        -11.1884
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        13.425,
+        -3.065,
+        15.175,
+        -1.575
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        13.15,
+        8.5505,
+        14.35,
+        9.02
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        10.65,
+        -11.31,
+        12.91,
+        -10.69
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        6.025,
+        14.6005,
+        7.175,
+        15.07
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.675,
+        -12.4,
+        -9.125,
+        -11.16
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        -8.4105,
+        12.6175,
+        -6.9895,
+        14.235
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.38298,
+        7.8918,
+        -13.12845,
+        8.6116
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        12.325,
+        0.785,
+        14.075,
+        2.275
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_15 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.45,
+        5.8005,
+        -14.25,
+        6.27
+      ]
+    },
+    {
+      "id": "a1f10 / AMENITY_15 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 / AMENITY_15 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f10 useful additions",
+      "pass": true,
+      "detail": 16
+    },
+    {
+      "id": "a1f11 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        14.1395,
+        12.6175,
+        15.5605,
+        14.235
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        5.175,
+        13.435,
+        6.925,
+        14.925
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.125,
+        -12.4,
+        -8.575,
+        -11.16
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        13.5005,
+        -14.275,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.1,
+        -9.11,
+        -11.84,
+        -8.49
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.45,
+        -13.9995,
+        -14.25,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.48298,
+        11.1918,
+        -14.22845,
+        11.9116
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        8.6395,
+        12.6175,
+        10.0605,
+        14.235
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        -6.925,
+        13.435,
+        -5.175,
+        14.925
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.125,
+        10.7,
+        -8.575,
+        11.94
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        14.275,
+        10.7505,
+        15.425,
+        11.22
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        -5.26,
+        -12.94,
+        -4.64
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        -9.95,
+        13.5005,
+        -8.75,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        14.21702,
+        -4.7582,
+        15.47155,
+        -4.0384
+      ]
+    },
+    {
+      "id": "a1f11 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f11 useful additions",
+      "pass": true,
+      "detail": 14
+    },
+    {
+      "id": "a1f12 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        13.425,
+        11.785,
+        15.175,
+        13.275
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        -11.6,
+        14.6005,
+        -10.4,
+        15.07
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        9.59,
+        -12.94,
+        10.21
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        14.275,
+        -10.1495,
+        15.425,
+        -9.68
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        13.525,
+        9.05,
+        15.075,
+        10.29
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.0605,
+        11.5175,
+        -8.6395,
+        13.135
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.48298,
+        -9.7082,
+        -14.22845,
+        -8.9884
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        10.675,
+        9.035,
+        12.425,
+        10.525
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        12.05,
+        -9.5995,
+        13.25,
+        -9.13
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        -13,
+        -9.66,
+        -10.74,
+        -9.04
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -4.6495,
+        -14.275,
+        -4.18
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        -7.375,
+        11.8,
+        -5.825,
+        13.04
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        4.2395,
+        12.0675,
+        5.6605,
+        13.685
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        -13.83298,
+        -7.5082,
+        -12.57845,
+        -6.7884
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        1.325,
+        11.785,
+        3.075,
+        13.275
+      ]
+    },
+    {
+      "id": "a1f12 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f12 useful additions",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "id": "a1f13 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        13.7395,
+        4.1175,
+        15.1605,
+        5.735
+      ]
+    },
+    {
+      "id": "a1f13 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.45,
+        10.5005,
+        -14.25,
+        10.97
+      ]
+    },
+    {
+      "id": "a1f13 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.48298,
+        -10.8082,
+        -14.22845,
+        -10.0884
+      ]
+    },
+    {
+      "id": "a1f13 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        11.125,
+        5.5505,
+        12.275,
+        6.02
+      ]
+    },
+    {
+      "id": "a1f13 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f13 useful additions",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "id": "a1f14 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        14.425,
+        -10.6995,
+        15.575,
+        -10.23
+      ]
+    },
+    {
+      "id": "a1f14 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        1.81702,
+        14.6418,
+        3.07155,
+        15.3616
+      ]
+    },
+    {
+      "id": "a1f14 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        13,
+        3.84,
+        15.26,
+        4.46
+      ]
+    },
+    {
+      "id": "a1f14 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        -9.425,
+        -13.9995,
+        -8.275,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f14 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        10.51702,
+        -10.8082,
+        11.77155,
+        -10.0884
+      ]
+    },
+    {
+      "id": "a1f14 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f14 useful additions",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "id": "a1f15 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -11.575,
+        14.9005,
+        -10.425,
+        15.37
+      ]
+    },
+    {
+      "id": "a1f15 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        -11.31,
+        -12.94,
+        -10.69
+      ]
+    },
+    {
+      "id": "a1f15 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        1.85,
+        14.7505,
+        3.05,
+        15.22
+      ]
+    },
+    {
+      "id": "a1f15 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        -9.48298,
+        12.4418,
+        -8.22845,
+        13.1616
+      ]
+    },
+    {
+      "id": "a1f15 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        14.4,
+        -13.9995,
+        15.6,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f15 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.48298,
+        9.8418,
+        -14.22845,
+        10.5616
+      ]
+    },
+    {
+      "id": "a1f15 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f15 useful additions",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "id": "a1f16 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.175,
+        12.335,
+        -13.425,
+        13.825
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        14.25,
+        13.5005,
+        15.45,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        11.2,
+        11.24,
+        13.46,
+        11.86
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -11.7995,
+        -14.275,
+        -11.33
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -12.325,
+        10.7,
+        -10.775,
+        11.94
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        8.6395,
+        12.6175,
+        10.0605,
+        14.235
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        5.41702,
+        14.4918,
+        6.67155,
+        15.2116
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        -5.275,
+        13.435,
+        -3.525,
+        14.925
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.45,
+        5.8005,
+        -14.25,
+        6.27
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        7.35,
+        -11.31,
+        9.61,
+        -10.69
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        -8.275,
+        13.5005,
+        -7.125,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        -2.425,
+        14,
+        -0.875,
+        15.24
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        5.8895,
+        11.5175,
+        7.3105,
+        13.135
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        -8.88298,
+        -11.9082,
+        -7.62845,
+        -11.1884
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        -2.525,
+        11.235,
+        -0.775,
+        12.725
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_15 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.45,
+        -4.0995,
+        -14.25,
+        -3.63
+      ]
+    },
+    {
+      "id": "a1f16 / AMENITY_15 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 / AMENITY_15 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f16 useful additions",
+      "pass": true,
+      "detail": 16
+    },
+    {
+      "id": "a1f17 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.5605,
+        12.6175,
+        -14.1395,
+        14.235
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        -8.575,
+        12.885,
+        -6.825,
+        14.375
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.125,
+        -12.4,
+        -8.575,
+        -11.16
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -13.9995,
+        -14.275,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        10.69,
+        -12.94,
+        11.31
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        14.25,
+        10.7505,
+        15.45,
+        11.22
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.38298,
+        -9.1582,
+        -13.12845,
+        -8.4384
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        14.1395,
+        4.9175,
+        15.5605,
+        6.535
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        -5.275,
+        13.435,
+        -3.525,
+        14.925
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        1.975,
+        14,
+        3.525,
+        15.24
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -6.8495,
+        -14.275,
+        -6.38
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        11.75,
+        8.49,
+        14.01,
+        9.11
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.45,
+        -5.1995,
+        -14.25,
+        -4.73
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        14.21702,
+        -4.7582,
+        15.47155,
+        -4.0384
+      ]
+    },
+    {
+      "id": "a1f17 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f17 useful additions",
+      "pass": true,
+      "detail": 14
+    },
+    {
+      "id": "a1f18 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.175,
+        12.885,
+        -13.425,
+        14.375
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        14.25,
+        -13.9995,
+        15.45,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        10.1,
+        14.54,
+        12.36,
+        15.16
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        14.275,
+        12.9505,
+        15.425,
+        13.42
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.675,
+        -15.15,
+        -9.125,
+        -13.91
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        5.3395,
+        -15.4325,
+        6.7605,
+        -13.815
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        14.21702,
+        10.6418,
+        15.47155,
+        11.3616
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        9.025,
+        11.785,
+        10.775,
+        13.275
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        14.25,
+        -12.3495,
+        15.45,
+        -11.88
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.2,
+        -11.31,
+        -12.94,
+        -10.69
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        10.7505,
+        -14.275,
+        11.22
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.675,
+        -12.4,
+        -9.125,
+        -11.16
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.6105,
+        12.0675,
+        -9.1895,
+        13.685
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        12.01702,
+        -11.3582,
+        13.27155,
+        -10.6384
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        -7.475,
+        12.885,
+        -5.725,
+        14.375
+      ]
+    },
+    {
+      "id": "a1f18 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f18 useful additions",
+      "pass": true,
+      "detail": 15
+    },
+    {
+      "id": "a1f19 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        13.0395,
+        -15.4325,
+        14.4605,
+        -13.815
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.175,
+        12.885,
+        -13.425,
+        14.375
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.525,
+        -15.15,
+        -12.975,
+        -13.91
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        14.275,
+        13.5005,
+        15.425,
+        13.97
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -11.9,
+        -15.16,
+        -9.64,
+        -14.54
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        14.25,
+        11.8505,
+        15.45,
+        12.32
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.48298,
+        -12.4582,
+        -14.22845,
+        -11.7384
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        9.7395,
+        -15.4325,
+        11.1605,
+        -13.815
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.775,
+        -12.965,
+        -9.025,
+        -11.475
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        12.975,
+        7.95,
+        14.525,
+        9.19
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        10.7505,
+        -14.275,
+        11.22
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        -4.75,
+        14.54,
+        -2.49,
+        15.16
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        -13.25,
+        -11.2495,
+        -12.05,
+        -10.78
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        9.26702,
+        13.3918,
+        10.52155,
+        14.1116
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        13.0395,
+        -9.3825,
+        14.4605,
+        -7.765
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_15 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.075,
+        -9.115,
+        -12.325,
+        -7.625
+      ]
+    },
+    {
+      "id": "a1f19 / AMENITY_15 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 / AMENITY_15 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f19 useful additions",
+      "pass": true,
+      "detail": 16
+    },
+    {
+      "id": "a1f20 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        13.425,
+        12.885,
+        15.175,
+        14.375
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        13.15,
+        -15.0995,
+        14.35,
+        -14.63
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        -14.1,
+        14.54,
+        -11.84,
+        15.16
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.425,
+        -13.9995,
+        -14.275,
+        -13.53
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.075,
+        11.8,
+        -13.525,
+        13.04
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        14.1395,
+        -13.2325,
+        15.5605,
+        -11.615
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        14.21702,
+        10.6418,
+        15.47155,
+        11.3616
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        10.125,
+        -15.165,
+        11.875,
+        -13.675
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        -10.5,
+        12.9505,
+        -9.3,
+        13.42
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        10.65,
+        -12.41,
+        12.91,
+        -11.79
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        13.175,
+        8.5505,
+        14.325,
+        9.02
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        12.975,
+        -9.1,
+        14.525,
+        -7.86
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        -15.5605,
+        4.9175,
+        -14.1395,
+        6.535
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        7.61702,
+        -14.1082,
+        8.87155,
+        -13.3884
+      ]
+    },
+    {
+      "id": "a1f20 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a1f20 useful additions",
+      "pass": true,
+      "detail": 14
+    },
+    {
+      "id": "a2f5 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        67.9395,
+        -12.9325,
+        69.3605,
+        -11.315
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        71.575,
+        13.035,
+        73.325,
+        14.525
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        83.725,
+        -11,
+        85.275,
+        -9.76
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        46.575,
+        17.6505,
+        47.725,
+        18.12
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        46.8,
+        -18.16,
+        49.06,
+        -17.54
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        65.85,
+        17.5005,
+        67.05,
+        17.97
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        54.51702,
+        15.1918,
+        55.77155,
+        15.9116
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        83.625,
+        14.285,
+        85.375,
+        15.775
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        59.325,
+        -12.1,
+        60.875,
+        -10.86
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        68.075,
+        -18.0995,
+        69.225,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        82.8,
+        -17.5495,
+        84,
+        -17.08
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        46.51702,
+        10.9418,
+        47.77155,
+        11.6616
+      ]
+    },
+    {
+      "id": "a2f5 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5 useful additions",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "id": "a2f6 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        71.575,
+        13.035,
+        73.325,
+        14.525
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        82.8,
+        -17.5495,
+        84,
+        -17.08
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        46.8,
+        17.59,
+        49.06,
+        18.21
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        48.225,
+        -11.4995,
+        49.375,
+        -11.03
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        65.675,
+        16.9,
+        67.225,
+        18.14
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        54.4395,
+        14.4175,
+        55.8605,
+        16.035
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        83.625,
+        14.285,
+        85.375,
+        15.775
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        54.55,
+        -18.0995,
+        55.75,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        67.2,
+        -12.66,
+        69.46,
+        -12.04
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        69.125,
+        14.2005,
+        70.275,
+        14.67
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        83.725,
+        -11,
+        85.275,
+        -9.76
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        50.36702,
+        -11.6082,
+        51.62155,
+        -10.8884
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        62.825,
+        16.885,
+        64.575,
+        18.375
+      ]
+    },
+    {
+      "id": "a2f6 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6 useful additions",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "id": "a2f7 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        83.7895,
+        -14.0325,
+        85.2105,
+        -12.415
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        65.875,
+        17.5005,
+        67.025,
+        17.97
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        54.8,
+        15.24,
+        57.06,
+        15.86
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        83.86702,
+        14.7918,
+        85.12155,
+        15.5116
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        71.675,
+        13.6,
+        73.225,
+        14.84
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        83.925,
+        -10.9495,
+        85.075,
+        -10.48
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        46.8,
+        17.59,
+        49.06,
+        18.21
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        46.55,
+        -18.0995,
+        47.75,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        62.51702,
+        17.3918,
+        63.77155,
+        18.1116
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        58.2895,
+        14.4175,
+        59.7105,
+        16.035
+      ]
+    },
+    {
+      "id": "a2f7 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7 useful additions",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "id": "a2f8 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        46.55,
+        -18.0995,
+        47.75,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        65,
+        17.44,
+        67.26,
+        18.06
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        54.575,
+        15.3005,
+        55.725,
+        15.77
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        83.7895,
+        14.0175,
+        85.2105,
+        15.635
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        54.51702,
+        -18.2082,
+        55.77155,
+        -17.4884
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        71.85,
+        14.2005,
+        73.05,
+        14.67
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        83.05,
+        -13.76,
+        85.31,
+        -13.14
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        46.575,
+        17.6505,
+        47.725,
+        18.12
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        62.4395,
+        16.6175,
+        63.8605,
+        18.235
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        56.71702,
+        15.1918,
+        57.97155,
+        15.9116
+      ]
+    },
+    {
+      "id": "a2f8 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8 useful additions",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "id": "a2f9 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        65.575,
+        16.885,
+        67.325,
+        18.375
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        54.925,
+        14.7,
+        56.475,
+        15.94
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        83.05,
+        14.84,
+        85.31,
+        15.46
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        54.55,
+        -18.0995,
+        55.75,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        68.01702,
+        -18.2082,
+        69.27155,
+        -17.4884
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        71.7395,
+        13.3175,
+        73.1605,
+        14.935
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        83.625,
+        -13.765,
+        85.375,
+        -12.275
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        48.225,
+        -11.4995,
+        49.375,
+        -11.03
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        57.85,
+        15.3005,
+        59.05,
+        15.77
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        81.0395,
+        16.7675,
+        82.4605,
+        18.385
+      ]
+    },
+    {
+      "id": "a2f9 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9 useful additions",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "id": "a2f10 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        65.575,
+        16.885,
+        67.325,
+        18.375
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        54.55,
+        15.3005,
+        55.75,
+        15.77
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        83.925,
+        14.9005,
+        85.075,
+        15.37
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        59.325,
+        -12.1,
+        60.875,
+        -10.86
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        67.9395,
+        -12.9325,
+        69.3605,
+        -11.315
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        71.81702,
+        14.0918,
+        73.07155,
+        14.8116
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        83.625,
+        -13.765,
+        85.375,
+        -12.275
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        46.55,
+        17.6505,
+        47.75,
+        18.12
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        46.8,
+        -18.16,
+        49.06,
+        -17.54
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        62.575,
+        17.5005,
+        63.725,
+        17.97
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        57.125,
+        14.7,
+        58.675,
+        15.94
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        81.66702,
+        16.9918,
+        82.92155,
+        17.7116
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_15 inside declared space",
+      "pass": true,
+      "detail": [
+        68.05,
+        -18.0995,
+        69.25,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f10 / AMENITY_15 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / AMENITY_15 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10 useful additions",
+      "pass": true,
+      "detail": 13
+    },
+    {
+      "id": "a2f11 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        54.4395,
+        14.4175,
+        55.8605,
+        16.035
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        83.725,
+        14.3,
+        85.275,
+        15.54
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        54.575,
+        -18.0995,
+        55.725,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        67.2,
+        -12.66,
+        69.46,
+        -12.04
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        71.85,
+        14.2005,
+        73.05,
+        14.67
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        83.86702,
+        -14.3582,
+        85.12155,
+        -13.6384
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        65.675,
+        16.9,
+        67.225,
+        18.14
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        57.325,
+        15.3005,
+        58.475,
+        15.77
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        81.15,
+        17.6505,
+        82.35,
+        18.12
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        56.71702,
+        -18.2082,
+        57.97155,
+        -17.4884
+      ]
+    },
+    {
+      "id": "a2f11 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11 useful additions",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "id": "a2f12 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        83.9,
+        14.9005,
+        85.1,
+        15.37
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        54.8,
+        -18.16,
+        57.06,
+        -17.54
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        68.075,
+        -18.0995,
+        69.225,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        71.675,
+        13.6,
+        73.225,
+        14.84
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        83.7895,
+        -14.0325,
+        85.2105,
+        -12.415
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        46.51702,
+        17.5418,
+        47.77155,
+        18.2616
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        65.85,
+        17.5005,
+        67.05,
+        17.97
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        54.8,
+        15.24,
+        57.06,
+        15.86
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        80.975,
+        17.05,
+        82.525,
+        18.29
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        62.51702,
+        -18.2082,
+        63.77155,
+        -17.4884
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        68.825,
+        13.035,
+        70.575,
+        14.525
+      ]
+    },
+    {
+      "id": "a2f12 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12 useful additions",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "id": "a2f13 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        82.6895,
+        12.9175,
+        84.1105,
+        14.535
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        59.775,
+        -12.115,
+        61.525,
+        -10.625
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        67.875,
+        -12.65,
+        69.425,
+        -11.41
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        71.875,
+        14.2005,
+        73.025,
+        14.67
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        81.95,
+        -12.66,
+        84.21,
+        -12.04
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        46.55,
+        17.6505,
+        47.75,
+        18.12
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        46.51702,
+        -18.2082,
+        47.77155,
+        -17.4884
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        65.7395,
+        16.6175,
+        67.1605,
+        18.235
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        54.825,
+        14.685,
+        56.575,
+        16.175
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        81.175,
+        16.0005,
+        82.325,
+        16.47
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        54.8,
+        -18.16,
+        57.06,
+        -17.54
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        68.05,
+        -18.0995,
+        69.25,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        69.61702,
+        14.0918,
+        70.87155,
+        14.8116
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        79.9395,
+        -15.6825,
+        81.3605,
+        -14.065
+      ]
+    },
+    {
+      "id": "a2f13 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13 useful additions",
+      "pass": true,
+      "detail": 14
+    },
+    {
+      "id": "a2f14 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        59.775,
+        -12.115,
+        61.525,
+        -10.625
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        68.05,
+        -18.0995,
+        69.25,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        71,
+        14.14,
+        73.26,
+        14.76
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        83.375,
+        -12.0495,
+        84.525,
+        -11.58
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        65.81702,
+        17.3918,
+        67.07155,
+        18.1116
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        54.825,
+        14.685,
+        56.575,
+        16.175
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        78.1,
+        17.59,
+        80.36,
+        18.21
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        54.575,
+        -18.0995,
+        55.725,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        67.875,
+        -12.65,
+        69.425,
+        -11.41
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        77.26702,
+        -18.2082,
+        78.52155,
+        -17.4884
+      ]
+    },
+    {
+      "id": "a2f14 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14 useful additions",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "id": "a2f15 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        67.9395,
+        -12.9325,
+        69.3605,
+        -11.315
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        71.575,
+        13.035,
+        73.325,
+        14.525
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        82.625,
+        -12.65,
+        84.175,
+        -11.41
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        46.575,
+        17.6505,
+        47.725,
+        18.12
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        47.9,
+        -11.56,
+        50.16,
+        -10.94
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        65.85,
+        17.5005,
+        67.05,
+        17.97
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        54.51702,
+        15.1918,
+        55.77155,
+        15.9116
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        82.525,
+        13.185,
+        84.275,
+        14.675
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        59.325,
+        -12.1,
+        60.875,
+        -10.86
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        68.075,
+        -18.0995,
+        69.225,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        77.3,
+        -18.0995,
+        78.5,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        48.71702,
+        17.5418,
+        49.97155,
+        18.2616
+      ]
+    },
+    {
+      "id": "a2f15 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15 useful additions",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "id": "a2f16 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        71.575,
+        13.035,
+        73.325,
+        14.525
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        82.8,
+        -12.5995,
+        84,
+        -12.13
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        46.8,
+        17.59,
+        49.06,
+        18.21
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        46.575,
+        -18.0995,
+        47.725,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        65.675,
+        16.9,
+        67.225,
+        18.14
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        54.4395,
+        14.4175,
+        55.8605,
+        16.035
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        82.525,
+        13.185,
+        84.275,
+        14.675
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        54.55,
+        -18.0995,
+        55.75,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        67.2,
+        -12.66,
+        69.46,
+        -12.04
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        69.125,
+        14.2005,
+        70.275,
+        14.67
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        79.875,
+        -15.4,
+        81.425,
+        -14.16
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        48.71702,
+        -18.2082,
+        49.97155,
+        -17.4884
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        62.825,
+        16.885,
+        64.575,
+        18.375
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_15 inside declared space",
+      "pass": true,
+      "detail": [
+        57.3,
+        15.3005,
+        58.5,
+        15.77
+      ]
+    },
+    {
+      "id": "a2f16 / AMENITY_15 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / AMENITY_15 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16 useful additions",
+      "pass": true,
+      "detail": 14
+    },
+    {
+      "id": "a2f17 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_0 inside declared space",
+      "pass": true,
+      "detail": [
+        82.6895,
+        -12.9325,
+        84.1105,
+        -11.315
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_0 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_0 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        65.875,
+        17.5005,
+        67.025,
+        17.97
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        54.8,
+        15.24,
+        57.06,
+        15.86
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        82.76702,
+        13.6918,
+        84.02155,
+        14.4116
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        71.675,
+        13.6,
+        73.225,
+        14.84
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        77.325,
+        -18.0995,
+        78.475,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_11 inside declared space",
+      "pass": true,
+      "detail": [
+        46.8,
+        17.59,
+        49.06,
+        18.21
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_11 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_11 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        46.55,
+        -18.0995,
+        47.75,
+        -17.63
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        62.51702,
+        17.3918,
+        63.77155,
+        18.1116
+      ]
+    },
+    {
+      "id": "a2f17 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17 useful additions",
+      "pass": true,
+      "detail": 9
+    },
+    {
+      "id": "a2f18 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_1 inside declared space",
+      "pass": true,
+      "detail": [
+        48.2,
+        -11.5995,
+        49.4,
+        -11.13
+      ]
+    },
+    {
+      "id": "a2f18 / AMENITY_1 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_1 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_3 inside declared space",
+      "pass": true,
+      "detail": [
+        54.575,
+        14.7505,
+        55.725,
+        15.22
+      ]
+    },
+    {
+      "id": "a2f18 / AMENITY_3 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_3 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        81.5895,
+        11.8175,
+        83.0105,
+        13.435
+      ]
+    },
+    {
+      "id": "a2f18 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        54.51702,
+        -17.2082,
+        55.77155,
+        -16.4884
+      ]
+    },
+    {
+      "id": "a2f18 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        71.85,
+        13.1005,
+        73.05,
+        13.57
+      ]
+    },
+    {
+      "id": "a2f18 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_9 inside declared space",
+      "pass": true,
+      "detail": [
+        80.85,
+        -11.66,
+        83.11,
+        -11.04
+      ]
+    },
+    {
+      "id": "a2f18 / AMENITY_9 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_9 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        46.575,
+        10.5005,
+        47.725,
+        10.97
+      ]
+    },
+    {
+      "id": "a2f18 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_13 inside declared space",
+      "pass": true,
+      "detail": [
+        56.71702,
+        14.0918,
+        57.97155,
+        14.8116
+      ]
+    },
+    {
+      "id": "a2f18 / AMENITY_13 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / AMENITY_13 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18 useful additions",
+      "pass": true,
+      "detail": 8
+    },
+    {
+      "id": "a2f19 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_2 inside declared space",
+      "pass": true,
+      "detail": [
+        54.925,
+        13.6,
+        56.475,
+        14.84
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_2 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_2 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_4 inside declared space",
+      "pass": true,
+      "detail": [
+        80.85,
+        13.19,
+        83.11,
+        13.81
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_4 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_5 inside declared space",
+      "pass": true,
+      "detail": [
+        54.55,
+        -17.0995,
+        55.75,
+        -16.63
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_5 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_5 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_6 inside declared space",
+      "pass": true,
+      "detail": [
+        68.01702,
+        -17.2082,
+        69.27155,
+        -16.4884
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_6 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_6 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_7 inside declared space",
+      "pass": true,
+      "detail": [
+        71.7395,
+        12.2175,
+        73.1605,
+        13.835
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_7 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_7 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_8 inside declared space",
+      "pass": true,
+      "detail": [
+        81.425,
+        -11.665,
+        83.175,
+        -10.175
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_8 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_8 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_10 inside declared space",
+      "pass": true,
+      "detail": [
+        46.575,
+        -11.0495,
+        47.725,
+        -10.58
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_10 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_10 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        57.85,
+        14.7505,
+        59.05,
+        15.22
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_12 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_14 inside declared space",
+      "pass": true,
+      "detail": [
+        81.5895,
+        10.1675,
+        83.0105,
+        11.785
+      ]
+    },
+    {
+      "id": "a2f19 / AMENITY_14 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / AMENITY_14 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19 useful additions",
+      "pass": true,
+      "detail": 9
+    },
+    {
+      "id": "a2f20 datum / outer shell",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 protected core / structure / facade remains active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_0_DESK inside declared space",
+      "pass": true,
+      "detail": [
+        47.85,
+        -17.075,
+        51,
+        -13.99
+      ]
+    },
+    {
+      "id": "a2f20 / DIRECTOR_0_DESK physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_0_DESK local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_1_DESK inside declared space",
+      "pass": true,
+      "detail": [
+        47.85,
+        -12.075,
+        51,
+        -8.99
+      ]
+    },
+    {
+      "id": "a2f20 / DIRECTOR_1_DESK physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_1_DESK local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_2_DESK inside declared space",
+      "pass": true,
+      "detail": [
+        47.85,
+        -7.075,
+        51,
+        -3.99
+      ]
+    },
+    {
+      "id": "a2f20 / DIRECTOR_2_DESK physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_2_DESK local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_3_DESK inside declared space",
+      "pass": true,
+      "detail": [
+        47.85,
+        3.925,
+        51,
+        7.01
+      ]
+    },
+    {
+      "id": "a2f20 / DIRECTOR_3_DESK physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_3_DESK local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_4_DESK inside declared space",
+      "pass": true,
+      "detail": [
+        47.85,
+        8.925,
+        51,
+        12.01
+      ]
+    },
+    {
+      "id": "a2f20 / DIRECTOR_4_DESK physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_4_DESK local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_5_DESK inside declared space",
+      "pass": true,
+      "detail": [
+        47.85,
+        13.925,
+        51,
+        17.01
+      ]
+    },
+    {
+      "id": "a2f20 / DIRECTOR_5_DESK physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / DIRECTOR_5_DESK local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / CEO_DESK inside declared space",
+      "pass": true,
+      "detail": [
+        56.95,
+        -15.975,
+        60.1,
+        -12.89
+      ]
+    },
+    {
+      "id": "a2f20 / CEO_DESK physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / CEO_DESK local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / CTO_DESK inside declared space",
+      "pass": true,
+      "detail": [
+        70.7,
+        -15.575,
+        73.85,
+        -12.49
+      ]
+    },
+    {
+      "id": "a2f20 / CTO_DESK physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / CTO_DESK local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / BOARDROOM_16 inside declared space",
+      "pass": true,
+      "detail": [
+        77.015,
+        6.595,
+        79.685,
+        14.005
+      ]
+    },
+    {
+      "id": "a2f20 / BOARDROOM_16 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / BOARDROOM_16 local operating probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / STRATEGY_12 inside declared space",
+      "pass": true,
+      "detail": [
+        64.665,
+        -17.165,
+        67.335,
+        -11.235
+      ]
+    },
+    {
+      "id": "a2f20 / STRATEGY_12 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / BOARD_AV inside declared space",
+      "pass": true,
+      "detail": [
+        77.245,
+        17.5635,
+        79.455,
+        17.6375
+      ]
+    },
+    {
+      "id": "a2f20 / BOARD_AV physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / ASSISTANTS inside declared space",
+      "pass": true,
+      "detail": [
+        77.4,
+        -2.883,
+        80.6,
+        -1.85
+      ]
+    },
+    {
+      "id": "a2f20 / ASSISTANTS physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / VIP_LOUNGE_A inside declared space",
+      "pass": true,
+      "detail": [
+        77.125,
+        -11.965,
+        78.875,
+        -10.475
+      ]
+    },
+    {
+      "id": "a2f20 / VIP_LOUNGE_A physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / VIP_LOUNGE_B inside declared space",
+      "pass": true,
+      "detail": [
+        80.125,
+        -7.165,
+        81.875,
+        -5.675
+      ]
+    },
+    {
+      "id": "a2f20 / VIP_LOUNGE_B physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / VIP_COLLAB inside declared space",
+      "pass": true,
+      "detail": [
+        77.2895,
+        -7.0825,
+        78.7105,
+        -5.465
+      ]
+    },
+    {
+      "id": "a2f20 / VIP_COLLAB physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / CEO_GUESTS inside declared space",
+      "pass": true,
+      "detail": [
+        54.375,
+        -17.465,
+        56.125,
+        -15.975
+      ]
+    },
+    {
+      "id": "a2f20 / CEO_GUESTS physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / EXEC_LIBRARY inside declared space",
+      "pass": true,
+      "detail": [
+        47.725,
+        -0.765,
+        49.475,
+        0.725
+      ]
+    },
+    {
+      "id": "a2f20 / EXEC_LIBRARY physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / EXEC_ARCHIVE inside declared space",
+      "pass": true,
+      "detail": [
+        50.425,
+        -2.2495,
+        51.575,
+        -1.78
+      ]
+    },
+    {
+      "id": "a2f20 / EXEC_ARCHIVE physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / EXEC_PANTRY_PERCH inside declared space",
+      "pass": true,
+      "detail": [
+        57.1,
+        13.99,
+        59.36,
+        14.61
+      ]
+    },
+    {
+      "id": "a2f20 / EXEC_PANTRY_PERCH physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / EXEC_LOUNGE inside declared space",
+      "pass": true,
+      "detail": [
+        64.125,
+        13.535,
+        65.875,
+        15.025
+      ]
+    },
+    {
+      "id": "a2f20 / EXEC_LOUNGE physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / CEO_MEETING_4 inside declared space",
+      "pass": true,
+      "detail": [
+        59.35,
+        -12.25,
+        60.65,
+        -11.45
+      ]
+    },
+    {
+      "id": "a2f20 / CEO_MEETING_4 physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / CTO_ARCHIVE inside declared space",
+      "pass": true,
+      "detail": [
+        72.625,
+        -16.4995,
+        73.775,
+        -16.03
+      ]
+    },
+    {
+      "id": "a2f20 / CTO_ARCHIVE physical collision",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / room audit zoneOutside",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / room audit metadataMismatch",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / room audit wallHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / room audit columnHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / room audit overlaps",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 / room audit doorHits",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 floor finish stays outside circulation and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20 useful additions",
+      "pass": true,
+      "detail": 26
+    },
+    {
+      "id": "Executive floor eight offices / ten staff positions",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "16 boardroom seats / 12 strategy seats",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive area budget closed",
+      "pass": true,
+      "detail": 1342
+    },
+    {
+      "id": "Director doors enter dedicated corridors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route EXEC_ARRIVAL / 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route EXEC_ARRIVAL / 2",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route EXEC_ARRIVAL / 3",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route BOARD_ARRIVAL / 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route BOARD_ARRIVAL / 2",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route BOARD_ARRIVAL / 3",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route WEST_DIRECTORS / 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route WEST_DIRECTORS / 2",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Executive open-door route WEST_DIRECTORS_S / 1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Preserved original nodes",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Preserved original meshes",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Preserved original accessors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Preserved original bufferViews",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Preserved original materials",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Preserved original textures",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Preserved original images",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Preserved original samplers",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Original binary prefix retained",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Original exact source SHA",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "32 independently different office layouts",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "All transforms finite",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "reports": [
+    {
+      "id": "a1f13",
+      "fixedWorkstations": 16,
+      "assets": 28,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a1f14",
+      "fixedWorkstations": 16,
+      "assets": 29,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a1f15",
+      "fixedWorkstations": 16,
+      "assets": 30,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f5",
+      "fixedWorkstations": 36,
+      "assets": 36,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f6",
+      "fixedWorkstations": 36,
+      "assets": 37,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f7",
+      "fixedWorkstations": 32,
+      "assets": 33,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f8",
+      "fixedWorkstations": 32,
+      "assets": 33,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f9",
+      "fixedWorkstations": 32,
+      "assets": 33,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f10",
+      "fixedWorkstations": 32,
+      "assets": 36,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f11",
+      "fixedWorkstations": 32,
+      "assets": 33,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f12",
+      "fixedWorkstations": 32,
+      "assets": 34,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f13",
+      "fixedWorkstations": 32,
+      "assets": 37,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f14",
+      "fixedWorkstations": 32,
+      "assets": 33,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f15",
+      "fixedWorkstations": 32,
+      "assets": 35,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f16",
+      "fixedWorkstations": 32,
+      "assets": 37,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f17",
+      "fixedWorkstations": 32,
+      "assets": 32,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f18",
+      "fixedWorkstations": 32,
+      "assets": 31,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f19",
+      "fixedWorkstations": 32,
+      "assets": 32,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    },
+    {
+      "id": "a2f20",
+      "fixedWorkstations": 10,
+      "assets": 25,
+      "zoneOutside": [],
+      "metadataMismatch": [],
+      "wallHits": [],
+      "columnHits": [],
+      "overlaps": [],
+      "doorHits": [],
+      "duplicateGlassPanels": []
+    }
+  ],
+  "scope": "New amenities and relocated team modules on 32 office floors; A2 20F executive fitout; existing hotel/commercial/basements unchanged.",
+  "pending": [
+    "Full accessible / egress route engineering",
+    "Furniture manufacturer operating and adjustment ranges",
+    "Interior sound privacy / task illumination / ventilation",
+    "Executive staffing and access management",
+    "Existing bridge structure and service lifts remain unresolved"
+  ],
+  "professionalApproval": false
+}

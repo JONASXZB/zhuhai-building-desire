@@ -1,0 +1,11 @@
+import {gzipSync} from 'node:zlib';
+import fs from 'node:fs/promises';import crypto from 'node:crypto';
+const root=import.meta.dirname+'/..',get=async p=>JSON.parse(await fs.readFile(root+'/'+p));
+if(!(await get('验证/R824/local-geometry.json')).passed)throw Error('Local geometry gate required');
+const patch=await get('数据/R824/patch.json'),plans=await get('数据/R824/plans.json');
+const asset=async file=>{const bytes=await fs.readFile(file),url='/assets/'+crypto.createHash('sha256').update(bytes).digest('hex')+'.glb';await fs.writeFile(root+'/发布'+url,bytes);return url;};
+await fs.copyFile(root+'/模型/R824/patch-preview.glb',root+'/模型/R824/海序_R8.2.4_完整双塔模型.glb');
+const whole=await asset(root+'/模型/R824/海序_R8.2.4_完整双塔模型.glb'),assetUpdates={};for(const p of plans)assetUpdates[p.id]=await asset(root+'/模型/R824/'+p.id+'.glb');
+const wholeCompressedSource='数据/R824/whole-source.glb.gz';await fs.writeFile(root+'/'+wholeCompressedSource,gzipSync(await fs.readFile(root+'/发布'+whole)));
+await fs.writeFile(root+'/数据/R824/build.json',JSON.stringify({...patch,version:'R8.2.4',whole,assetUpdates,wholeCompressedSource},null,2)+'\n');const ig=root+'/.gitignore',line='发布'+whole;if(!(await fs.readFile(ig,'utf8')).includes(line))await fs.appendFile(ig,'\n'+line+'\n');
+console.log(JSON.stringify({stage:'INTEGRATED',whole,changedFloors:plans.length,originalBinaryPreserved:true}));

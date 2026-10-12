@@ -1,0 +1,546 @@
+[
+  {
+    "id": "a1f5",
+    "theme": "投资协作套房",
+    "variant": 0,
+    "angleDeg": 0,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a1f6",
+    "theme": "产品与软件套房",
+    "variant": 1,
+    "angleDeg": 22.5,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a1f7",
+    "theme": "客户业务团队",
+    "variant": 2,
+    "angleDeg": -22.5,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a1f8",
+    "theme": "研发管理团队",
+    "variant": 3,
+    "angleDeg": 45,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a1f9",
+    "theme": "创意产品办公",
+    "variant": 4,
+    "angleDeg": -45,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a1f10",
+    "theme": "区域商务办公",
+    "variant": 5,
+    "angleDeg": 0,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a1f11",
+    "theme": "专业服务办公",
+    "variant": 0,
+    "angleDeg": 22.5,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a1f12",
+    "theme": "舒适办公样板",
+    "variant": 1,
+    "angleDeg": -22.5,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a1f13",
+    "theme": "机器人硬件研发",
+    "variant": 2,
+    "angleDeg": 45,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a1f14",
+    "theme": "硬件产品验证",
+    "variant": 3,
+    "angleDeg": -45,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a1f15",
+    "theme": "国内产品工程",
+    "variant": 4,
+    "angleDeg": 0,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a1f16",
+    "theme": "futureAI业务分部",
+    "variant": 5,
+    "angleDeg": 22.5,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a1f17",
+    "theme": "成长企业套房",
+    "variant": 0,
+    "angleDeg": -22.5,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a1f18",
+    "theme": "国际专业服务",
+    "variant": 1,
+    "angleDeg": 45,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a1f19",
+    "theme": "战略管理办公",
+    "variant": 2,
+    "angleDeg": -45,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a1f20",
+    "theme": "行政服务办公",
+    "variant": 3,
+    "angleDeg": 0,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a2f5",
+    "theme": "平台工程｜专注研读",
+    "variant": 3,
+    "angleDeg": 0,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a2f6",
+    "theme": "云基础设施｜联合调度",
+    "variant": 4,
+    "angleDeg": 22.5,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a2f7",
+    "theme": "算法研究｜安静研究",
+    "variant": 5,
+    "angleDeg": -22.5,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a2f8",
+    "theme": "应用研发｜快速协作",
+    "variant": 0,
+    "angleDeg": 45,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a2f9",
+    "theme": "产品设计｜材料与创意",
+    "variant": 1,
+    "angleDeg": -45,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a2f10",
+    "theme": "产品工程｜项目迭代",
+    "variant": 2,
+    "angleDeg": 0,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a2f11",
+    "theme": "AI研发｜团队社区",
+    "variant": 3,
+    "angleDeg": 22.5,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a2f12",
+    "theme": "算法产品｜跨职能工作",
+    "variant": 4,
+    "angleDeg": -22.5,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a2f13",
+    "theme": "全球总部｜连接协同",
+    "variant": 5,
+    "angleDeg": 45,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a2f14",
+    "theme": "工程研发｜技术工作室",
+    "variant": 0,
+    "angleDeg": -45,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a2f15",
+    "theme": "产品验证｜轻型样机",
+    "variant": 1,
+    "angleDeg": 0,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a2f16",
+    "theme": "跨团队协作｜工作坊",
+    "variant": 2,
+    "angleDeg": 22.5,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a2f17",
+    "theme": "人力资源｜交流与访谈",
+    "variant": 3,
+    "angleDeg": -22.5,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 14,
+    "executive": false
+  },
+  {
+    "id": "a2f18",
+    "theme": "财务法务｜私密专注",
+    "variant": 4,
+    "angleDeg": 45,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 15,
+    "executive": false
+  },
+  {
+    "id": "a2f19",
+    "theme": "国际业务｜远程协同",
+    "variant": 5,
+    "angleDeg": -45,
+    "amenityTypes": [
+      "studio",
+      "reading",
+      "social",
+      "storage",
+      "bench",
+      "display",
+      "green"
+    ],
+    "targetAdditions": 16,
+    "executive": false
+  },
+  {
+    "id": "a2f20",
+    "theme": "董事会与高级管理层",
+    "variant": 0,
+    "angleDeg": 0,
+    "amenityTypes": [
+      "reading",
+      "display",
+      "bench",
+      "storage",
+      "social",
+      "studio",
+      "green"
+    ],
+    "targetAdditions": 9,
+    "executive": true
+  }
+]

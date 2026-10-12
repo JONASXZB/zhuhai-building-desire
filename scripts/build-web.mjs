@@ -26,7 +26,7 @@ export async function restoreR81Inputs(base){
  const copies=m.files.filter(f=>f.path.endsWith('.glb'));let current;try{current=await fs.readFile(path.join(base,'发布/data.js'),'utf8')}catch(e){if(e.code!=='ENOENT')throw e}if(current?.includes('window.R82_DATA='))current=await fs.readFile(path.join(base,'基线/R81/data.js'),'utf8');if(current?.includes('window.R81_DATA=')){const a=JSON.parse(current.match(/window.ASSETS=(\{.*?\});/s)[1]);copies.push({path:'模型/海序_R8.1_完整双塔模型.glb',sha256:path.basename(a['whole.glb'],'.glb')});}
  for(const f of copies){const bytes=await fs.readFile(path.join(base,'发布/assets',f.sha256+'.glb'));if(hash(bytes)!==f.sha256)throw Error('Frozen R80 input checksum');const dest=path.join(base,f.path);let old;try{old=await fs.readFile(dest)}catch(e){if(e.code!=='ENOENT')throw e}if(old&&hash(old)!==f.sha256)throw Error('Preserve changed R80 input');if(!old){await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,bytes)}}
 }
-export async function validateWebAssets(base) {
+export async function validateWebAssets(base, {checkReferences = true} = {}) {
   const published = path.join(base, '发布');
   const folder = path.join(published, 'assets');
   const names = await fs.readdir(folder);
@@ -39,7 +39,7 @@ export async function validateWebAssets(base) {
     if (hash(bytes) !== name.slice(0,64)) throw new Error('Static asset checksum: '+name);
     assets.add(name);
   }
-  for (const dir of [published,path.join(published,'special')]) {
+  for (const dir of checkReferences ? [published,path.join(published,'special')] : []) {
     for (const name of await fs.readdir(dir)) {
       if (!/\.(js|html)$/.test(name)) continue;
       const text = await fs.readFile(path.join(dir,name),'utf8');
@@ -50,19 +50,22 @@ export async function validateWebAssets(base) {
   return assets.size;
 }
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root,'数据/R824/build.json');
   await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root);
-  await validateWebAssets(root);
+  // Previous generated data may reference an archived iteration; validate fresh references after rebuilding.
+  await validateWebAssets(root,{checkReferences:false});
   await restoreViewerInputs(root);
   await restoreR80Baseline(root);
   await restoreR81Inputs(root);
+  const r824=await fs.stat(path.join(root,'数据/R824/build.json')).then(()=>true,()=>false);
   const r823=await fs.stat(path.join(root,'数据/R823/build.json')).then(()=>true,()=>false);
   const r822=await fs.stat(path.join(root,'数据/R822/build.json')).then(()=>true,()=>false);
   const r821=await fs.stat(path.join(root,'数据/R821/build.json')).then(()=>true,()=>false);
   const r82=await fs.stat(path.join(root,'数据/R82/build.json')).then(()=>true,()=>false);
-  execFileSync(process.execPath,[path.join(root,'源文件',r823?'build-viewer-r823.mjs':r822?'build-viewer-r822.mjs':r821?'build-viewer-r821.mjs':r82?'build-viewer-r82.mjs':'build-viewer-r81.mjs')],{cwd:root,stdio:'inherit'});
+  execFileSync(process.execPath,[path.join(root,'源文件',r824?'build-viewer-r824.mjs':r823?'build-viewer-r823.mjs':r822?'build-viewer-r822.mjs':r821?'build-viewer-r821.mjs':r82?'build-viewer-r82.mjs':'build-viewer-r81.mjs')],{cwd:root,stdio:'inherit'});
   const count = await validateWebAssets(root);
   await fs.writeFile(path.join(root,'发布/deployment.json'),JSON.stringify({
-    version:r823?'R8.2.3':r822?'R8.2.2':r821?'R8.2.1':r82?'R8.2':'R8.1',project:'haixu-building-explorer-2',
+    version:r824?'R8.2.4':r823?'R8.2.3':r822?'R8.2.2':r821?'R8.2.1':r82?'R8.2':'R8.1',project:'haixu-building-explorer-2',
     commit:process.env.VERCEL_GIT_COMMIT_SHA || execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),
     staticModels:count,build:'viewer only; committed model geometry unchanged'
   },null,2)+'\n');
