@@ -4,5 +4,7 @@
   "realFreshCheckoutRestore": true,
   "bytes": 78254636,
   "sha256": "e0d8e2e08b59a083b8c336088afa75a1e606b265158d777948061fa671abf951",
-  "noGeometryChanges": true
+  "noGeometryChanges": true,
+  "freshWebBuild": true,
+  "originalBackupRetained": true
 }

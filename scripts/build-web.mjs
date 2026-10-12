@@ -50,12 +50,12 @@ export async function validateWebAssets(base) {
   return assets.size;
 }
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root);
   await validateWebAssets(root);
   await restoreViewerInputs(root);
   await restoreR80Baseline(root);
   await restoreR81Inputs(root);
   const r823=await fs.stat(path.join(root,'数据/R823/build.json')).then(()=>true,()=>false);
-  if(r823)await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root);
   const r822=await fs.stat(path.join(root,'数据/R822/build.json')).then(()=>true,()=>false);
   const r821=await fs.stat(path.join(root,'数据/R821/build.json')).then(()=>true,()=>false);
   const r82=await fs.stat(path.join(root,'数据/R82/build.json')).then(()=>true,()=>false);
