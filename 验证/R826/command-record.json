@@ -1,7 +1,7 @@
 {
   "version": "R8.2.6",
   "taskStarted": "2026-10-13",
-  "recordedAt": "2026-10-14T16:22:32.109326+08:00",
+  "recordedAt": "2026-10-14T21:17:43.471452+08:00",
   "baselineCommit": "92b9a5d3288350ca6e24bb5de6158632d537242a",
   "branch": "codex/r826-p0-implementation",
   "validatedWholeSHA": "8eef36260e767de192984ba95b0072f394e9b09c47d0f19079885be59c8f6dcb",
@@ -59,7 +59,7 @@
     {
       "command": "python3 scripts/test-workflow.py",
       "result": "PASS",
-      "details": "17 tests"
+      "details": "20 tests; audit follow-up scope and manifest regressions"
     },
     {
       "command": "python3 scripts/check-workflow.py",
@@ -114,5 +114,14 @@
     "Initialization timeout before first-frame readiness guard",
     "CI narrow viewport required opening the info panel before clicking its details tab"
   ],
-  "originalResourcesDeleted": false
+  "originalResourcesDeleted": false,
+  "auditFollowup": {
+    "sourceFileId": "19d5MxAoieCfOAMsdBhl55CQKFawaj1Ab",
+    "pagesReadAndRendered": 5,
+    "findingsReviewed": 16,
+    "ciDefectsFixed": 2,
+    "npmAndPnpmChecksRepeated": true,
+    "geometryChanged": false,
+    "plan": "docs/R826_深度诊断报告对照与后续改进计划.md"
+  }
 }

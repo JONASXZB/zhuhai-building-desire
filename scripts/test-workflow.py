@@ -1,11 +1,50 @@
 """Test integrity restoration, edit protection, and scope boundaries using tiny fixtures."""
 from pathlib import Path
-import contextlib, hashlib, io, json, tempfile, unittest, importlib.util, subprocess
+import contextlib, hashlib, io, json, tempfile, unittest, importlib.util, subprocess, runpy
 from unittest.mock import patch
 import assets
 import os, sys
 
 class WorkflowTests(unittest.TestCase):
+    def detect_scope(self, paths):
+        script=Path(__file__).with_name('detect-scope.py').resolve()
+        with tempfile.TemporaryDirectory() as d:
+            output=Path(d)/'scope.txt'
+            with patch.dict(os.environ,{'BASE_SHA':'fixture-base','REQUESTED_SCOPE':'auto','GITHUB_OUTPUT':str(output)}), \
+                 patch('subprocess.check_output',return_value=('\0'.join(paths)+'\0').encode()), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                runpy.run_path(str(script),run_name='__main__')
+            return output.read_text().strip()
+
+    def test_versioned_model_sources_select_floor_scope(self):
+        sources=['build-r79','integrate-r79','build-r80','r80-shell','r80-plan','r80-integrate',
+                 'build-r81','r81-kit','r81-integrate','r81-check-routes','r81-audit-baseline','build-r82','r82-geometry',
+                 'build-r821','r821-geometry','r821-lounge','build-r822','integrate-r822','r822-components',
+                 'build-r823','integrate-r823','r823-components','r823-textures','r823-resource',
+                 'r822-audit','build-r824','integrate-r824','r824-components','build-r826','integrate-r826',
+                 'validate-r826','r826-shaft','r826-bridge','build-r827','r827-shaft']
+        for name in sources:
+            with self.subTest(source=name):
+                self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=floor')
+
+    def test_viewer_sources_are_not_misclassified_as_model_changes(self):
+        sources=['r81-ui','r82-special-viewer','r824-special-viewer','r826-ui',
+                 'r826-special-viewer','build-viewer-r826','r826-render-readiness','r826-plan-annotations']
+        for name in sources:
+            with self.subTest(source=name):
+                self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=ui')
+        self.assertEqual(self.detect_scope(['源文件/r826-ui.mjs','源文件/r826-shaft.mjs']),'scope=floor')
+        self.assertEqual(self.detect_scope(['docs/r826-shaft.mjs']),'scope=syntax')
+        self.assertEqual(self.detect_scope(['源文件/r826-shaft.mjs.md']),'scope=syntax')
+
+    def test_ci_restores_r81_inputs_using_existing_plan_manifest(self):
+        root=Path(__file__).resolve().parents[1]
+        workflow=(root/'.github/workflows/haixu.yml').read_text()
+        self.assertTrue((root/'数据/R81/plans.json').is_file())
+        self.assertIn('if [ -f 数据/R81/plans.json ]; then',workflow)
+        self.assertNotIn('数据/R81/brief.json',workflow)
+        self.assertIn('await restoreR81Inputs(process.cwd());',workflow)
+
     def test_r82_scope_reuses_committed_geometry_without_rebuilding_r81(self):
         spec=importlib.util.spec_from_file_location('scoped_workflow',Path(__file__).with_name('run-workflow.py'))
         workflow=importlib.util.module_from_spec(spec);spec.loader.exec_module(workflow)

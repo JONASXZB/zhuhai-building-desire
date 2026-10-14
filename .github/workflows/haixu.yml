@@ -81,7 +81,7 @@ jobs:
         run: |
           profile=runtime
           if [ "$VALIDATION_SCOPE" = full ]; then profile=full; fi
-          if [ -f 数据/R81/brief.json ]; then
+          if [ -f 数据/R81/plans.json ]; then
             node --input-type=module -e "import {restoreR81Inputs} from './scripts/build-web.mjs'; await restoreR81Inputs(process.cwd());"
           else
             python3 scripts/assets.py --profile "$profile"

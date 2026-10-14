@@ -12,6 +12,8 @@
 
 最短流程：`npm run build:local` → `npm run validate:local` → `npm run integrate` → `node 源文件/validate-r826.mjs` → `npm run draw` → `npm run build:web` → `npm run build:offline`；提交前运行 `npm run lint`、`npm test`、`npm run test:web` 及工作流检查。依赖仅在本轮新副本执行 `npm ci`，按原锁文件安装，依赖版本保持原锁文件的 three 0.180.0 与 esbuild 0.25.9；版本号同步为 8.2.6，package 脚本切换至 R826，依赖锁定版本保留，冻结基线及环境配置保留。
 
+2026-10-14 深度诊断报告已逐项核对：[16 项对照与后续改进计划](docs/R826_深度诊断报告对照与后续改进计划.md)。已覆盖项保留；本轮另修复版本化模型源码范围识别及 R81 恢复清单条件，工作流回归现为 20/20。独立前室、全楼 BFS、历史调整清单、同步与性能改进均按实际缺口列入计划，专业待确认。
+
 ---
 
 # 当前版本：HAIXU R8.2.4
