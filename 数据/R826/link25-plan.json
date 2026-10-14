@@ -1,0 +1,60 @@
+{
+  "id": "link25",
+  "viewId": "link25",
+  "tower": "LINK",
+  "floor": 25,
+  "elevation": 94.5,
+  "rootName": "LINK_25F",
+  "version": "R8.2.6",
+  "name": [
+    "桥廊方案 A 25F",
+    "Scheme A bridge 25F"
+  ],
+  "polygon": [
+    [
+      16,
+      -9
+    ],
+    [
+      46,
+      -9
+    ],
+    [
+      46,
+      -1
+    ],
+    [
+      16,
+      -1
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "columns": [],
+  "doors": [],
+  "routes": [],
+  "p0": {
+    "bridge": "bridge25",
+    "scheme": "A",
+    "notNecessaryEgress": true,
+    "note": "待结构/消防/电梯专业确认",
+    "shaft": "SV1"
+  },
+  "note": "桥廊不计为必要疏散出口；待结构/消防/电梯专业确认",
+  "floorRoot": 54442,
+  "p0Routes": [],
+  "focusViews": {
+    "SV1": {
+      "position": [
+        76,
+        102.5,
+        -9
+      ],
+      "target": [
+        70.5,
+        96,
+        -14.5
+      ]
+    }
+  }
+}

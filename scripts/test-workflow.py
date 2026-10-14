@@ -198,4 +198,22 @@ class R823Workflow(unittest.TestCase):
             self.assertNotIn(('npm','run','build:local'),calls)
             self.assertNotIn(('npm','run','integrate'),calls)
 
+class R826Workflow(unittest.TestCase):
+    def test_p0_full_validation_uses_current_offline_script_without_rebuilding_frozen_floors(self):
+        spec=importlib.util.spec_from_file_location('p0_workflow',Path(__file__).with_name('run-workflow.py'))
+        w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            for version in ['R824','R826']:
+                (root/('数据/'+version)).mkdir(parents=True)
+                (root/('数据/'+version+'/build.json')).write_text('{}')
+            with patch.object(w,'ROOT',root),patch.object(w,'run') as run:
+                w.pipeline('full',False)
+                calls=[c.args for c in run.call_args_list]
+            self.assertIn(('npm','run','build:web'),calls)
+            self.assertIn(('npm','test'),calls)
+            self.assertIn(('npm','run','build:offline'),calls)
+            self.assertNotIn(('npm','run','build:local'),calls)
+            self.assertNotIn(('npm','run','integrate'),calls)
+
 unittest.main()

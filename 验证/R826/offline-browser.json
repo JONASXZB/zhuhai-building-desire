@@ -1,0 +1,445 @@
+{
+  "version": "R8.2.6",
+  "mode": "OFFLINE",
+  "passed": true,
+  "checks": [
+    {
+      "id": "P0 specialist initializes",
+      "pass": true
+    },
+    {
+      "id": "Professional pending statement present",
+      "pass": true
+    },
+    {
+      "id": "Missing floor scope visible",
+      "pass": true
+    },
+    {
+      "id": "Bridge not necessary egress",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f1",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f2",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f3",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f4",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f5",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f6",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f7",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f8",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f9",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f10",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f11",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f12",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f13",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f14",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f15",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f16",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f17",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f18",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f19",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f20",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f21",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f25",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f30",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f26",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f27",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f28",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f29",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2b2",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2b1",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f22",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f23",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model a2f24",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model link22",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model link25",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist model p0overview",
+      "pass": true
+    },
+    {
+      "id": "Special focus p0overview",
+      "pass": true
+    },
+    {
+      "id": "Special focus link22",
+      "pass": true
+    },
+    {
+      "id": "Special focus link25",
+      "pass": true
+    },
+    {
+      "id": "Special focus a2f2",
+      "pass": true
+    },
+    {
+      "id": "Special focus a2f26",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer walls false",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer walls true",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer glass false",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer glass true",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer furniture false",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer furniture true",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer ceiling false",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer ceiling true",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer mep false",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer mep true",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer routes false",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer routes true",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer core false",
+      "pass": true
+    },
+    {
+      "id": "P0 specialist layer core true",
+      "pass": true
+    },
+    {
+      "id": "Master R826 current version",
+      "pass": true
+    },
+    {
+      "id": "Master R824 resource carried forward",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f1",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f2",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f3",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f4",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f5",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f6",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f7",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f8",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f9",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f10",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f11",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f12",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f13",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f14",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f15",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f16",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f17",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f18",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f19",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f20",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f21",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f25",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f30",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f26",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f27",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f28",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f29",
+      "pass": true
+    },
+    {
+      "id": "Master view a2b2",
+      "pass": true
+    },
+    {
+      "id": "Master view a2b1",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f22",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f23",
+      "pass": true
+    },
+    {
+      "id": "Master view a2f24",
+      "pass": true
+    },
+    {
+      "id": "Master view link22",
+      "pass": true
+    },
+    {
+      "id": "Master view link25",
+      "pass": true
+    },
+    {
+      "id": "Master view p0overview",
+      "pass": true
+    },
+    {
+      "id": "Master view whole",
+      "pass": true
+    },
+    {
+      "id": "Master view a2whole",
+      "pass": true
+    },
+    {
+      "id": "Master view b1",
+      "pass": true
+    },
+    {
+      "id": "Master view b2",
+      "pass": true
+    },
+    {
+      "id": "Latest P0 link from hotel",
+      "pass": true
+    },
+    {
+      "id": "Master shaft landing camera",
+      "pass": true
+    },
+    {
+      "id": "Updated P0 drawing loads",
+      "pass": true
+    },
+    {
+      "id": "Current floor clone matches latest whole shaft additions",
+      "pass": true
+    },
+    {
+      "id": "P0 overview is categorized as specialist rather than A1",
+      "pass": true
+    },
+    {
+      "id": "P0 overview has additive model geometry",
+      "pass": true
+    },
+    {
+      "id": "P0 overview includes both actual Scheme A truss roots",
+      "pass": true
+    },
+    {
+      "id": "Master bridge22 includes actual added truss",
+      "pass": true
+    },
+    {
+      "id": "Master bridge25 includes actual added truss",
+      "pass": true
+    },
+    {
+      "id": "No runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "professionalApproval": false
+}

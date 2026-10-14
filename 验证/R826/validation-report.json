@@ -1,0 +1,3832 @@
+{
+  "validatedWholeSHA": "8eef36260e767de192984ba95b0072f394e9b09c47d0f19079885be59c8f6dcb",
+  "version": "R8.2.6",
+  "baselineCommit": "92b9a5d",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Declared mutable nodes are original unique node IDs",
+      "pass": true
+    },
+    {
+      "id": "Original nodes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 141568,
+        "current": 142231,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original meshes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 10287,
+        "current": 10854,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original accessors resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 17057,
+        "current": 19312,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original bufferViews resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 17093,
+        "current": 19348,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original materials resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 2338,
+        "current": 2347,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original textures resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original images resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original samplers resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 31,
+        "current": 31,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original binary prefix retained",
+      "pass": true
+    },
+    {
+      "id": "Patch source hash identifies exact original binary",
+      "pass": true
+    },
+    {
+      "id": "Raw glTF transforms contain finite numeric components",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "R824 frozen whole matches commit92b9a5d",
+      "pass": true
+    },
+    {
+      "id": "All active transforms are finite",
+      "pass": true
+    },
+    {
+      "id": "Original furniture remains referenced after relocation",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "P0 additions introduce no replacement interior furniture",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "All 24 legacy SV1 conflicts have unique current-floor records",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F legacy conflict identity retained",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F relocation has a recorded action and clear concept probe",
+      "pass": true
+    },
+    {
+      "id": "22–24F remain explicitly unassessed",
+      "pass": true
+    },
+    {
+      "id": "SV1 remains the selected 3m × 3m envelope",
+      "pass": true
+    },
+    {
+      "id": "Shaft remains a concept pending professional confirmation",
+      "pass": true
+    },
+    {
+      "id": "User-authorized wet-zone redesign is restricted to four06rooms",
+      "pass": true
+    },
+    {
+      "id": "2606 wet zone stays in its original room and outsideSV1",
+      "pass": true
+    },
+    {
+      "id": "2706 wet zone stays in its original room and outsideSV1",
+      "pass": true
+    },
+    {
+      "id": "2806 wet zone stays in its original room and outsideSV1",
+      "pass": true
+    },
+    {
+      "id": "2906 wet zone stays in its original room and outsideSV1",
+      "pass": true
+    },
+    {
+      "id": "shaft independently generated concept geometry report passed",
+      "pass": true
+    },
+    {
+      "id": "shaft report does not claim professional approval",
+      "pass": true
+    },
+    {
+      "id": "bridge independently generated concept geometry report passed",
+      "pass": true
+    },
+    {
+      "id": "bridge report does not claim professional approval",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 1F original moved node stays active / 67617",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F original placement witness / 67617",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F current placement witness / 67617",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F moved furniture dimensions unchanged / 67617",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F movement remains on its original level / 67617",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F original moved node stays active / 67618",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F original placement witness / 67618",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F current placement witness / 67618",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F moved furniture dimensions unchanged / 67618",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F movement remains on its original level / 67618",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F original moved node stays active / 67619",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F original placement witness / 67619",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F current placement witness / 67619",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F moved furniture dimensions unchanged / 67619",
+      "pass": true
+    },
+    {
+      "id": "SV1 1F movement remains on its original level / 67619",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 2F original moved node stays active / 79749",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F original placement witness / 79749",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F current placement witness / 79749",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F moved furniture dimensions unchanged / 79749",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F movement remains on its original level / 79749",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F original moved node stays active / 79754",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F original placement witness / 79754",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F current placement witness / 79754",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F moved furniture dimensions unchanged / 79754",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F movement remains on its original level / 79754",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F original moved node stays active / 79716",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F original placement witness / 79716",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F current placement witness / 79716",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F moved furniture dimensions unchanged / 79716",
+      "pass": true
+    },
+    {
+      "id": "SV1 2F movement remains on its original level / 79716",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 3F original moved node stays active / 85900",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F original placement witness / 85900",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F current placement witness / 85900",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F moved furniture dimensions unchanged / 85900",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F movement remains on its original level / 85900",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F original moved node stays active / 85981",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F original placement witness / 85981",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F current placement witness / 85981",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F moved furniture dimensions unchanged / 85981",
+      "pass": true
+    },
+    {
+      "id": "SV1 3F movement remains on its original level / 85981",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 4F original moved node stays active / 86896",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F original placement witness / 86896",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F current placement witness / 86896",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F moved furniture dimensions unchanged / 86896",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F movement remains on its original level / 86896",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F original moved node stays active / 86977",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F original placement witness / 86977",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F current placement witness / 86977",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F moved furniture dimensions unchanged / 86977",
+      "pass": true
+    },
+    {
+      "id": "SV1 4F movement remains on its original level / 86977",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 5F original moved node stays active / 88594",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original placement witness / 88594",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F current placement witness / 88594",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F moved furniture dimensions unchanged / 88594",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F movement remains on its original level / 88594",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original moved node stays active / 123934",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original placement witness / 123934",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F current placement witness / 123934",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F moved furniture dimensions unchanged / 123934",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F movement remains on its original level / 123934",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original moved node stays active / 123964",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original placement witness / 123964",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F current placement witness / 123964",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F moved furniture dimensions unchanged / 123964",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F movement remains on its original level / 123964",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original moved node stays active / 88675",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original placement witness / 88675",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F current placement witness / 88675",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F moved furniture dimensions unchanged / 88675",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F movement remains on its original level / 88675",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original moved node stays active / 138308",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original placement witness / 138308",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F current placement witness / 138308",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F moved furniture dimensions unchanged / 138308",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F movement remains on its original level / 138308",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original moved node stays active / 138357",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F original placement witness / 138357",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F current placement witness / 138357",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F moved furniture dimensions unchanged / 138357",
+      "pass": true
+    },
+    {
+      "id": "SV1 5F movement remains on its original level / 138357",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 6F original moved node stays active / 90292",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original placement witness / 90292",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F current placement witness / 90292",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F moved furniture dimensions unchanged / 90292",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F movement remains on its original level / 90292",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original moved node stays active / 124002",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original placement witness / 124002",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F current placement witness / 124002",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F moved furniture dimensions unchanged / 124002",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F movement remains on its original level / 124002",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original moved node stays active / 124032",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original placement witness / 124032",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F current placement witness / 124032",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F moved furniture dimensions unchanged / 124032",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F movement remains on its original level / 124032",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original moved node stays active / 90373",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original placement witness / 90373",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F current placement witness / 90373",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F moved furniture dimensions unchanged / 90373",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F movement remains on its original level / 90373",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original moved node stays active / 138416",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F original placement witness / 138416",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F current placement witness / 138416",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F moved furniture dimensions unchanged / 138416",
+      "pass": true
+    },
+    {
+      "id": "SV1 6F movement remains on its original level / 138416",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 7F original moved node stays active / 91869",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F original placement witness / 91869",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F current placement witness / 91869",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F moved furniture dimensions unchanged / 91869",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F movement remains on its original level / 91869",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F original moved node stays active / 124070",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F original placement witness / 124070",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F current placement witness / 124070",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F moved furniture dimensions unchanged / 124070",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F movement remains on its original level / 124070",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F original moved node stays active / 124100",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F original placement witness / 124100",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F current placement witness / 124100",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F moved furniture dimensions unchanged / 124100",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F movement remains on its original level / 124100",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F original moved node stays active / 91950",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F original placement witness / 91950",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F current placement witness / 91950",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F moved furniture dimensions unchanged / 91950",
+      "pass": true
+    },
+    {
+      "id": "SV1 7F movement remains on its original level / 91950",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 8F original moved node stays active / 93446",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F original placement witness / 93446",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F current placement witness / 93446",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F moved furniture dimensions unchanged / 93446",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F movement remains on its original level / 93446",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F original moved node stays active / 124112",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F original placement witness / 124112",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F current placement witness / 124112",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F moved furniture dimensions unchanged / 124112",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F movement remains on its original level / 124112",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F original moved node stays active / 124142",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F original placement witness / 124142",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F current placement witness / 124142",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F moved furniture dimensions unchanged / 124142",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F movement remains on its original level / 124142",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F original moved node stays active / 93527",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F original placement witness / 93527",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F current placement witness / 93527",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F moved furniture dimensions unchanged / 93527",
+      "pass": true
+    },
+    {
+      "id": "SV1 8F movement remains on its original level / 93527",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 9F original moved node stays active / 95023",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original placement witness / 95023",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F current placement witness / 95023",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F moved furniture dimensions unchanged / 95023",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F movement remains on its original level / 95023",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original moved node stays active / 124154",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original placement witness / 124154",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F current placement witness / 124154",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F moved furniture dimensions unchanged / 124154",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F movement remains on its original level / 124154",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original moved node stays active / 124184",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original placement witness / 124184",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F current placement witness / 124184",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F moved furniture dimensions unchanged / 124184",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F movement remains on its original level / 124184",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original moved node stays active / 95104",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original placement witness / 95104",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F current placement witness / 95104",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F moved furniture dimensions unchanged / 95104",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F movement remains on its original level / 95104",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original moved node stays active / 138562",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F original placement witness / 138562",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F current placement witness / 138562",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F moved furniture dimensions unchanged / 138562",
+      "pass": true
+    },
+    {
+      "id": "SV1 9F movement remains on its original level / 138562",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 10F original moved node stays active / 96600",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original placement witness / 96600",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F current placement witness / 96600",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F moved furniture dimensions unchanged / 96600",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F movement remains on its original level / 96600",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original moved node stays active / 124196",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original placement witness / 124196",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F current placement witness / 124196",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F moved furniture dimensions unchanged / 124196",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F movement remains on its original level / 124196",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original moved node stays active / 124226",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original placement witness / 124226",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F current placement witness / 124226",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F moved furniture dimensions unchanged / 124226",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F movement remains on its original level / 124226",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original moved node stays active / 96681",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original placement witness / 96681",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F current placement witness / 96681",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F moved furniture dimensions unchanged / 96681",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F movement remains on its original level / 96681",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original moved node stays active / 138619",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original placement witness / 138619",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F current placement witness / 138619",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F moved furniture dimensions unchanged / 138619",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F movement remains on its original level / 138619",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original moved node stays active / 138660",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F original placement witness / 138660",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F current placement witness / 138660",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F moved furniture dimensions unchanged / 138660",
+      "pass": true
+    },
+    {
+      "id": "SV1 10F movement remains on its original level / 138660",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 11F original moved node stays active / 98177",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original placement witness / 98177",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F current placement witness / 98177",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F moved furniture dimensions unchanged / 98177",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F movement remains on its original level / 98177",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original moved node stays active / 124238",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original placement witness / 124238",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F current placement witness / 124238",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F moved furniture dimensions unchanged / 124238",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F movement remains on its original level / 124238",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original moved node stays active / 124268",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original placement witness / 124268",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F current placement witness / 124268",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F moved furniture dimensions unchanged / 124268",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F movement remains on its original level / 124268",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original moved node stays active / 98258",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original placement witness / 98258",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F current placement witness / 98258",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F moved furniture dimensions unchanged / 98258",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F movement remains on its original level / 98258",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original moved node stays active / 138682",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F original placement witness / 138682",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F current placement witness / 138682",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F moved furniture dimensions unchanged / 138682",
+      "pass": true
+    },
+    {
+      "id": "SV1 11F movement remains on its original level / 138682",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 12F original moved node stays active / 99754",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original placement witness / 99754",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F current placement witness / 99754",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F moved furniture dimensions unchanged / 99754",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F movement remains on its original level / 99754",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original moved node stays active / 124280",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original placement witness / 124280",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F current placement witness / 124280",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F moved furniture dimensions unchanged / 124280",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F movement remains on its original level / 124280",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original moved node stays active / 124310",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original placement witness / 124310",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F current placement witness / 124310",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F moved furniture dimensions unchanged / 124310",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F movement remains on its original level / 124310",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original moved node stays active / 99835",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original placement witness / 99835",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F current placement witness / 99835",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F moved furniture dimensions unchanged / 99835",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F movement remains on its original level / 99835",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original moved node stays active / 138723",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F original placement witness / 138723",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F current placement witness / 138723",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F moved furniture dimensions unchanged / 138723",
+      "pass": true
+    },
+    {
+      "id": "SV1 12F movement remains on its original level / 138723",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 13F original moved node stays active / 101331",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original placement witness / 101331",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F current placement witness / 101331",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F moved furniture dimensions unchanged / 101331",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F movement remains on its original level / 101331",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original moved node stays active / 124322",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original placement witness / 124322",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F current placement witness / 124322",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F moved furniture dimensions unchanged / 124322",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F movement remains on its original level / 124322",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original moved node stays active / 124352",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original placement witness / 124352",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F current placement witness / 124352",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F moved furniture dimensions unchanged / 124352",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F movement remains on its original level / 124352",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original moved node stays active / 101412",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original placement witness / 101412",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F current placement witness / 101412",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F moved furniture dimensions unchanged / 101412",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F movement remains on its original level / 101412",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original moved node stays active / 138783",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original placement witness / 138783",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F current placement witness / 138783",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F moved furniture dimensions unchanged / 138783",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F movement remains on its original level / 138783",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original moved node stays active / 138829",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F original placement witness / 138829",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F current placement witness / 138829",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F moved furniture dimensions unchanged / 138829",
+      "pass": true
+    },
+    {
+      "id": "SV1 13F movement remains on its original level / 138829",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 14F original moved node stays active / 102911",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original placement witness / 102911",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F current placement witness / 102911",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F moved furniture dimensions unchanged / 102911",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F movement remains on its original level / 102911",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original moved node stays active / 124364",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original placement witness / 124364",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F current placement witness / 124364",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F moved furniture dimensions unchanged / 124364",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F movement remains on its original level / 124364",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original moved node stays active / 124394",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original placement witness / 124394",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F current placement witness / 124394",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F moved furniture dimensions unchanged / 124394",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F movement remains on its original level / 124394",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original moved node stays active / 102992",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original placement witness / 102992",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F current placement witness / 102992",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F moved furniture dimensions unchanged / 102992",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F movement remains on its original level / 102992",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original moved node stays active / 138852",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original placement witness / 138852",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F current placement witness / 138852",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F moved furniture dimensions unchanged / 138852",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F movement remains on its original level / 138852",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original moved node stays active / 138886",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F original placement witness / 138886",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F current placement witness / 138886",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F moved furniture dimensions unchanged / 138886",
+      "pass": true
+    },
+    {
+      "id": "SV1 14F movement remains on its original level / 138886",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 15F original moved node stays active / 104488",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original placement witness / 104488",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F current placement witness / 104488",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F moved furniture dimensions unchanged / 104488",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F movement remains on its original level / 104488",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original moved node stays active / 124406",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original placement witness / 124406",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F current placement witness / 124406",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F moved furniture dimensions unchanged / 124406",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F movement remains on its original level / 124406",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original moved node stays active / 124436",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original placement witness / 124436",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F current placement witness / 124436",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F moved furniture dimensions unchanged / 124436",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F movement remains on its original level / 124436",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original moved node stays active / 104569",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original placement witness / 104569",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F current placement witness / 104569",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F moved furniture dimensions unchanged / 104569",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F movement remains on its original level / 104569",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original moved node stays active / 138895",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original placement witness / 138895",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F current placement witness / 138895",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F moved furniture dimensions unchanged / 138895",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F movement remains on its original level / 138895",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original moved node stays active / 138944",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F original placement witness / 138944",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F current placement witness / 138944",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F moved furniture dimensions unchanged / 138944",
+      "pass": true
+    },
+    {
+      "id": "SV1 15F movement remains on its original level / 138944",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 16F original moved node stays active / 106065",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original placement witness / 106065",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F current placement witness / 106065",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F moved furniture dimensions unchanged / 106065",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F movement remains on its original level / 106065",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original moved node stays active / 124448",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original placement witness / 124448",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F current placement witness / 124448",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F moved furniture dimensions unchanged / 124448",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F movement remains on its original level / 124448",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original moved node stays active / 124478",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original placement witness / 124478",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F current placement witness / 124478",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F moved furniture dimensions unchanged / 124478",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F movement remains on its original level / 124478",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original moved node stays active / 106146",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original placement witness / 106146",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F current placement witness / 106146",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F moved furniture dimensions unchanged / 106146",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F movement remains on its original level / 106146",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original moved node stays active / 139003",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F original placement witness / 139003",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F current placement witness / 139003",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F moved furniture dimensions unchanged / 139003",
+      "pass": true
+    },
+    {
+      "id": "SV1 16F movement remains on its original level / 139003",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 17F original moved node stays active / 107642",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F original placement witness / 107642",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F current placement witness / 107642",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F moved furniture dimensions unchanged / 107642",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F movement remains on its original level / 107642",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F original moved node stays active / 124490",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F original placement witness / 124490",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F current placement witness / 124490",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F moved furniture dimensions unchanged / 124490",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F movement remains on its original level / 124490",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F original moved node stays active / 124520",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F original placement witness / 124520",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F current placement witness / 124520",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F moved furniture dimensions unchanged / 124520",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F movement remains on its original level / 124520",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F original moved node stays active / 107723",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F original placement witness / 107723",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F current placement witness / 107723",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F moved furniture dimensions unchanged / 107723",
+      "pass": true
+    },
+    {
+      "id": "SV1 17F movement remains on its original level / 107723",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 18F original moved node stays active / 109219",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F original placement witness / 109219",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F current placement witness / 109219",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F moved furniture dimensions unchanged / 109219",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F movement remains on its original level / 109219",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F original moved node stays active / 124532",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F original placement witness / 124532",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F current placement witness / 124532",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F moved furniture dimensions unchanged / 124532",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F movement remains on its original level / 124532",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F original moved node stays active / 124562",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F original placement witness / 124562",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F current placement witness / 124562",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F moved furniture dimensions unchanged / 124562",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F movement remains on its original level / 124562",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F original moved node stays active / 109300",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F original placement witness / 109300",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F current placement witness / 109300",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F moved furniture dimensions unchanged / 109300",
+      "pass": true
+    },
+    {
+      "id": "SV1 18F movement remains on its original level / 109300",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 19F original moved node stays active / 110796",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original placement witness / 110796",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F current placement witness / 110796",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F moved furniture dimensions unchanged / 110796",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F movement remains on its original level / 110796",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original moved node stays active / 124574",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original placement witness / 124574",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F current placement witness / 124574",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F moved furniture dimensions unchanged / 124574",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F movement remains on its original level / 124574",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original moved node stays active / 124604",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original placement witness / 124604",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F current placement witness / 124604",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F moved furniture dimensions unchanged / 124604",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F movement remains on its original level / 124604",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original moved node stays active / 110877",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original placement witness / 110877",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F current placement witness / 110877",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F moved furniture dimensions unchanged / 110877",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F movement remains on its original level / 110877",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original moved node stays active / 139129",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F original placement witness / 139129",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F current placement witness / 139129",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F moved furniture dimensions unchanged / 139129",
+      "pass": true
+    },
+    {
+      "id": "SV1 19F movement remains on its original level / 139129",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 20F original moved node stays active / 139444",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F original placement witness / 139444",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F current placement witness / 139444",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F moved furniture dimensions unchanged / 139444",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F movement remains on its original level / 139444",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F original moved node stays active / 139390",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F original placement witness / 139390",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F current placement witness / 139390",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F moved furniture dimensions unchanged / 139390",
+      "pass": true
+    },
+    {
+      "id": "SV1 20F movement remains on its original level / 139390",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 117470",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 117470",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 117470",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 117470",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 117470",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 117449",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 117449",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 117449",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 117449",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 117449",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 117460",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 117460",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 117460",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 117460",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 117460",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 117461",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 117461",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 117461",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 117461",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 117461",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 117462",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 117462",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 117462",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 117462",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 117462",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 117496",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 117496",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 117496",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 117496",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 117496",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 118188",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 118188",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 118188",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 118188",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 118188",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 118199",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 118199",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 118199",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 118199",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 118199",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original moved node stays active / 118191",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F original placement witness / 118191",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F current placement witness / 118191",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F moved furniture dimensions unchanged / 118191",
+      "pass": true
+    },
+    {
+      "id": "SV1 26F movement remains on its original level / 118191",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 118896",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 118896",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 118896",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 118896",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 118896",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 118875",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 118875",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 118875",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 118875",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 118875",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 118886",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 118886",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 118886",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 118886",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 118886",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 118887",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 118887",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 118887",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 118887",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 118887",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 118888",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 118888",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 118888",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 118888",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 118888",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 118922",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 118922",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 118922",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 118922",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 118922",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 119614",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 119614",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 119614",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 119614",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 119614",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 119625",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 119625",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 119625",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 119625",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 119625",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original moved node stays active / 119617",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F original placement witness / 119617",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F current placement witness / 119617",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F moved furniture dimensions unchanged / 119617",
+      "pass": true
+    },
+    {
+      "id": "SV1 27F movement remains on its original level / 119617",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 120322",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 120322",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 120322",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 120322",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 120322",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 120301",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 120301",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 120301",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 120301",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 120301",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 120312",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 120312",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 120312",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 120312",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 120312",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 120313",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 120313",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 120313",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 120313",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 120313",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 120314",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 120314",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 120314",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 120314",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 120314",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 120348",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 120348",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 120348",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 120348",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 120348",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 121040",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 121040",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 121040",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 121040",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 121040",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 121051",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 121051",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 121051",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 121051",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 121051",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original moved node stays active / 121043",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F original placement witness / 121043",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F current placement witness / 121043",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F moved furniture dimensions unchanged / 121043",
+      "pass": true
+    },
+    {
+      "id": "SV1 28F movement remains on its original level / 121043",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F replay has an active floor root",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F actual occupied volume clears shaft probe",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 121748",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 121748",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 121748",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 121748",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 121748",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 121727",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 121727",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 121727",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 121727",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 121727",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 121738",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 121738",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 121738",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 121738",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 121738",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 121739",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 121739",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 121739",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 121739",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 121739",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 121740",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 121740",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 121740",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 121740",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 121740",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 121774",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 121774",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 121774",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 121774",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 121774",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 122466",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 122466",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 122466",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 122466",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 122466",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 122477",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 122477",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 122477",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 122477",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 122477",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original moved node stays active / 122469",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F original placement witness / 122469",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F current placement witness / 122469",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F moved furniture dimensions unchanged / 122469",
+      "pass": true
+    },
+    {
+      "id": "SV1 29F movement remains on its original level / 122469",
+      "pass": true
+    },
+    {
+      "id": "Daily freight floor 2F reaches SV1 without passenger lifts",
+      "pass": true
+    },
+    {
+      "id": "Daily freight floor 4F reaches SV1 without passenger lifts",
+      "pass": true
+    },
+    {
+      "id": "Daily freight floor 26F reaches SV1 without passenger lifts",
+      "pass": true
+    },
+    {
+      "id": "Daily freight floor 27F reaches SV1 without passenger lifts",
+      "pass": true
+    },
+    {
+      "id": "Daily freight floor 28F reaches SV1 without passenger lifts",
+      "pass": true
+    },
+    {
+      "id": "Daily freight floor 29F reaches SV1 without passenger lifts",
+      "pass": true
+    },
+    {
+      "id": "B1 unloading route reaches SV1",
+      "pass": true
+    },
+    {
+      "id": "B2 unloading route reaches SV1",
+      "pass": true
+    },
+    {
+      "id": "B2_UNLOADING_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "B2_UNLOADING_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "B2_UNLOADING_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B2_UNLOADING_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B2_UNLOADING_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B2_UNLOADING_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B2_UNLOADING_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B2_UNLOADING_TO_SV1 segment5 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B1_UNLOADING_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "B1_UNLOADING_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "B1_UNLOADING_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B1_UNLOADING_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B1_UNLOADING_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B1_UNLOADING_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B1_UNLOADING_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "B1_UNLOADING_TO_SV1 segment5 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "2F_CLEAN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "2F_CLEAN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "2F_CLEAN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "2F_CLEAN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "2F_DIRTY_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "2F_DIRTY_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "2F_DIRTY_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "2F_DIRTY_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "2F_DIRTY_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "2F_DIRTY_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_CLEAN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "4F_CLEAN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "4F_CLEAN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_CLEAN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_CLEAN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_CLEAN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_CLEAN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_CLEAN_TO_SV1 segment5 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_DIRTY_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "4F_DIRTY_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "4F_DIRTY_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_DIRTY_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_DIRTY_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_DIRTY_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F_DIRTY_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_CLEAN_LINEN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "26F_CLEAN_LINEN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "26F_CLEAN_LINEN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_CLEAN_LINEN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_CLEAN_LINEN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_CLEAN_LINEN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_CLEAN_LINEN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_USED_LINEN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "26F_USED_LINEN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "26F_USED_LINEN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_USED_LINEN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_USED_LINEN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_USED_LINEN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F_USED_LINEN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_CLEAN_LINEN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "27F_CLEAN_LINEN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "27F_CLEAN_LINEN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_CLEAN_LINEN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_CLEAN_LINEN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_CLEAN_LINEN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_CLEAN_LINEN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_USED_LINEN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "27F_USED_LINEN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "27F_USED_LINEN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_USED_LINEN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_USED_LINEN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_USED_LINEN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F_USED_LINEN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_CLEAN_LINEN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "28F_CLEAN_LINEN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "28F_CLEAN_LINEN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_CLEAN_LINEN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_CLEAN_LINEN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_CLEAN_LINEN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_CLEAN_LINEN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_USED_LINEN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "28F_USED_LINEN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "28F_USED_LINEN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_USED_LINEN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_USED_LINEN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_USED_LINEN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F_USED_LINEN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_CLEAN_LINEN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "29F_CLEAN_LINEN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "29F_CLEAN_LINEN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_CLEAN_LINEN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_CLEAN_LINEN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_CLEAN_LINEN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_CLEAN_LINEN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_USED_LINEN_TO_SV1 declared route width, headroom and elevations are finite",
+      "pass": true
+    },
+    {
+      "id": "29F_USED_LINEN_TO_SV1 daily freight concept route is clear without passenger lift",
+      "pass": true
+    },
+    {
+      "id": "29F_USED_LINEN_TO_SV1 segment0 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_USED_LINEN_TO_SV1 segment1 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_USED_LINEN_TO_SV1 segment2 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_USED_LINEN_TO_SV1 segment3 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F_USED_LINEN_TO_SV1 segment4 actual horizontal clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "All four legacy underground interfaces are retained",
+      "pass": true
+    },
+    {
+      "id": "Landing doors are expressed from B2 through30F",
+      "pass": true
+    },
+    {
+      "id": "Missing22–24F landing access is not declared covered",
+      "pass": true
+    },
+    {
+      "id": "Shaft slab/opening interfaces remain unresolved",
+      "pass": true
+    },
+    {
+      "id": "Bridge scheme A remains conceptual",
+      "pass": true
+    },
+    {
+      "id": "22F and25F scheme A both represented",
+      "pass": true
+    },
+    {
+      "id": "bridge22 30m truss / 2.5–3m concept height",
+      "pass": true
+    },
+    {
+      "id": "bridge22 both ends have bearing and joint expressions",
+      "pass": true
+    },
+    {
+      "id": "bridge22 two fire-plan separations do not claim necessary egress",
+      "pass": true
+    },
+    {
+      "id": "bridge22 measured2.4m pedestrian band and headroom",
+      "pass": true
+    },
+    {
+      "id": "bridge25 30m truss / 2.5–3m concept height",
+      "pass": true
+    },
+    {
+      "id": "bridge25 both ends have bearing and joint expressions",
+      "pass": true
+    },
+    {
+      "id": "bridge25 two fire-plan separations do not claim necessary egress",
+      "pass": true
+    },
+    {
+      "id": "bridge25 measured2.4m pedestrian band and headroom",
+      "pass": true
+    },
+    {
+      "id": "bridge22_INTERIOR independent current triangle clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge22_PORTAL_0 independent current triangle clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge22_PORTAL_1 independent current triangle clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge22_MEP independent current triangle clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge25_INTERIOR independent current triangle clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge25_PORTAL_0 independent current triangle clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge25_PORTAL_1 independent current triangle clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge25_MEP independent current triangle clearance",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Bridge clearance replay includes both ends, interiors and MEP bands",
+      "pass": true
+    },
+    {
+      "id": "Existing protected columns remain active",
+      "pass": true
+    },
+    {
+      "id": "bridge22 current steel members clear facade and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge22 current steel members clear every other occupied solid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge22 own deck support contacts are explicit concept interfaces",
+      "pass": true,
+      "detail": {
+        "contacts": [
+          {
+            "member": 142077,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142079,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142081,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142083,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142085,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142087,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142089,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142091,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142093,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142095,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142097,
+            "node": 142024,
+            "name": "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          }
+        ],
+        "professionalApproval": false
+      }
+    },
+    {
+      "id": "bridge25 current steel members clear facade and columns",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge25 current steel members clear every other occupied solid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge25 own deck support contacts are explicit concept interfaces",
+      "pass": true,
+      "detail": {
+        "contacts": [
+          {
+            "member": 142179,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142181,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142183,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142185,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142187,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142189,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142191,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142193,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142195,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142197,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          },
+          {
+            "member": 142199,
+            "node": 142025,
+            "name": "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认"
+          }
+        ],
+        "professionalApproval": false
+      }
+    },
+    {
+      "id": "Published whole hash and current version are correct",
+      "pass": true
+    }
+  ],
+  "scope": "Concept geometry, declared relocations and source preservation only",
+  "uncovered": [
+    {
+      "floor": 22,
+      "floorId": "a2f22",
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；仅加井道/厅门位置示意，未实施冲突消解或净空通过结论",
+      "note": "待结构/消防/电梯专业确认"
+    },
+    {
+      "floor": 23,
+      "floorId": "a2f23",
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；仅加井道/厅门位置示意，未实施冲突消解或净空通过结论",
+      "note": "待结构/消防/电梯专业确认"
+    },
+    {
+      "floor": 24,
+      "floorId": "a2f24",
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；仅加井道/厅门位置示意，未实施冲突消解或净空通过结论",
+      "note": "待结构/消防/电梯专业确认"
+    }
+  ],
+  "professionalApproval": false,
+  "pending": [
+    "SV1 floor slab openings and pit structure/waterproofing",
+    "Bridge reactions, differential movement, bearing selection and fire separation",
+    "Elevator vendor parameters and actual daily freight operation",
+    "22–24F complete plans and occupied-space clearance"
+  ],
+  "note": "待结构/消防/电梯专业确认"
+}

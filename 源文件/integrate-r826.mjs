@@ -1,0 +1,28 @@
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import {gzipSync} from 'node:zlib';
+import {read} from './glb-append.mjs';
+import {saveSubset} from './glb-subset.mjs';
+import {indexScene} from './r82-geometry.mjs';
+const root=import.meta.dirname+'/..',get=async p=>JSON.parse(await fs.readFile(root+'/'+p));
+const localGate=await get('验证/R826/local-geometry.json');
+if(!localGate.passed)throw Error('R826 local geometry gate required');
+const localBytes=await fs.readFile(root+'/模型/R826/patch-preview.glb');
+if(localGate.validatedWholeSHA!==crypto.createHash('sha256').update(localBytes).digest('hex'))throw Error('R826 local geometry gate is stale');
+const patch=await get('数据/R826/patch.json'),plans=await get('数据/R826/plans.json');
+const asset=async file=>{const b=await fs.readFile(file),url='/assets/'+crypto.createHash('sha256').update(b).digest('hex')+'.glb';await fs.writeFile(root+'/发布'+url,b);return url;};
+const wholeFile=root+'/模型/R826/海序_R8.2.6_完整双塔模型.glb';
+await fs.copyFile(root+'/模型/R826/patch-preview.glb',wholeFile);
+const whole=await asset(wholeFile),assetUpdates={};
+for(const p of plans)assetUpdates[p.id]=await asset(root+'/模型/R826/'+p.id+'.glb');
+const base=await read(root+'/发布'+patch.sourceWhole),part=await read(wholeFile),ix=indexScene(part.j);
+const additions=ix.active.filter(i=>i>=base.j.nodes.length&&!part.j.nodes[i].extras?.conceptPortal&&(!ix.active.includes(ix.parent.get(i))||ix.parent.get(i)<base.j.nodes.length));
+const overviewRootNames=additions.map(i=>part.j.nodes[i].name);
+for(const i of additions){const n=part.j.nodes[i];n.matrix=ix.world.get(i).toArray();delete n.translation;delete n.rotation;delete n.scale;}
+await saveSubset(root+'/模型/R826/p0overview.glb',part,additions);
+assetUpdates.p0overview=await asset(root+'/模型/R826/p0overview.glb');
+const wholeCompressedSource='数据/R826/whole-source.glb.gz';
+await fs.writeFile(root+'/'+wholeCompressedSource,gzipSync(await fs.readFile(wholeFile)));
+await fs.writeFile(root+'/数据/R826/build.json',JSON.stringify({...patch,version:'R8.2.6',whole,assetUpdates,wholeCompressedSource,overviewRootNames,professionalApproval:false},null,2)+'\n');
+const line='发布'+whole,ignore=root+'/.gitignore';if(!(await fs.readFile(ignore,'utf8')).includes(line))await fs.appendFile(ignore,'\n'+line+'\n');
+console.log(JSON.stringify({stage:'INTEGRATED',whole,floors:plans.length,retainedBaseline:true}));

@@ -49,7 +49,17 @@ export async function validateWebAssets(base, {checkReferences = true} = {}) {
   }
   return assets.size;
 }
+// The newest committed model wins; a P0 branch must never silently rebuild R824.
+export async function selectViewerVersion(base) {
+  for (const [key, version] of [['R826','R8.2.6'],['R824','R8.2.4'],['R823','R8.2.3'],['R822','R8.2.2'],['R821','R8.2.1'],['R82','R8.2']]) {
+    if (await fs.stat(path.join(base,'数据',key,'build.json')).then(()=>true,e=>{if(e.code==='ENOENT')return false;throw e;}))
+      return {key,version,builder:'build-viewer-'+key.toLowerCase()+'.mjs'};
+  }
+  return {key:'R81',version:'R8.1',builder:'build-viewer-r81.mjs'};
+}
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  const current = await selectViewerVersion(root);
+  await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root,'数据/R826/build.json');
   await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root,'数据/R824/build.json');
   await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root);
   // Previous generated data may reference an archived iteration; validate fresh references after rebuilding.
@@ -57,15 +67,10 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   await restoreViewerInputs(root);
   await restoreR80Baseline(root);
   await restoreR81Inputs(root);
-  const r824=await fs.stat(path.join(root,'数据/R824/build.json')).then(()=>true,()=>false);
-  const r823=await fs.stat(path.join(root,'数据/R823/build.json')).then(()=>true,()=>false);
-  const r822=await fs.stat(path.join(root,'数据/R822/build.json')).then(()=>true,()=>false);
-  const r821=await fs.stat(path.join(root,'数据/R821/build.json')).then(()=>true,()=>false);
-  const r82=await fs.stat(path.join(root,'数据/R82/build.json')).then(()=>true,()=>false);
-  execFileSync(process.execPath,[path.join(root,'源文件',r824?'build-viewer-r824.mjs':r823?'build-viewer-r823.mjs':r822?'build-viewer-r822.mjs':r821?'build-viewer-r821.mjs':r82?'build-viewer-r82.mjs':'build-viewer-r81.mjs')],{cwd:root,stdio:'inherit'});
+  execFileSync(process.execPath,[path.join(root,'源文件',current.builder)],{cwd:root,stdio:'inherit'});
   const count = await validateWebAssets(root);
   await fs.writeFile(path.join(root,'发布/deployment.json'),JSON.stringify({
-    version:r824?'R8.2.4':r823?'R8.2.3':r822?'R8.2.2':r821?'R8.2.1':r82?'R8.2':'R8.1',project:'haixu-building-explorer-2',
+    version:current.version,project:'haixu-building-explorer-2',
     commit:process.env.VERCEL_GIT_COMMIT_SHA || execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),
     staticModels:count,build:'viewer only; committed model geometry unchanged'
   },null,2)+'\n');

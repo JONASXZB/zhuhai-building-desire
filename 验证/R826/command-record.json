@@ -1,0 +1,118 @@
+{
+  "version": "R8.2.6",
+  "taskStarted": "2026-10-13",
+  "recordedAt": "2026-10-14T16:22:32.109326+08:00",
+  "baselineCommit": "92b9a5d3288350ca6e24bb5de6158632d537242a",
+  "branch": "codex/r826-p0-implementation",
+  "validatedWholeSHA": "8eef36260e767de192984ba95b0072f394e9b09c47d0f19079885be59c8f6dcb",
+  "commands": [
+    {
+      "command": "npm run build:local",
+      "result": "PASS",
+      "details": "24 original conflict rows; 34 floor/bridge assets"
+    },
+    {
+      "command": "npm run validate:local",
+      "result": "PASS",
+      "details": "880 checks"
+    },
+    {
+      "command": "npm run integrate",
+      "result": "PASS",
+      "details": "R824 baseline retained; exact local gate"
+    },
+    {
+      "command": "node 源文件/validate-r826.mjs",
+      "result": "PASS",
+      "details": "881 checks"
+    },
+    {
+      "command": "npm run draw",
+      "result": "PASS",
+      "details": "35 unique SVG drawings"
+    },
+    {
+      "command": "npm run build:web",
+      "result": "PASS",
+      "details": "latest R826 viewer; no geometry rebuild"
+    },
+    {
+      "command": "npm run build:offline",
+      "result": "PASS",
+      "details": "181 shared model assets; folder must stay together"
+    },
+    {
+      "command": "npm run lint",
+      "result": "PASS",
+      "details": "102 files"
+    },
+    {
+      "command": "npm test",
+      "result": "PASS",
+      "details": "17 unit tests plus 881 geometry/preservation checks"
+    },
+    {
+      "command": "npm run test:web",
+      "result": "PASS",
+      "details": "13 tests"
+    },
+    {
+      "command": "python3 scripts/test-workflow.py",
+      "result": "PASS",
+      "details": "17 tests"
+    },
+    {
+      "command": "python3 scripts/check-workflow.py",
+      "result": "PASS",
+      "details": "workflow/release boundary checks"
+    },
+    {
+      "command": "CI=true npm run test:browser",
+      "result": "PASS",
+      "details": "109 checks; no runtime errors"
+    },
+    {
+      "command": "CI=true npm run test:offline",
+      "result": "PASS",
+      "details": "109 checks; all HTTP requests aborted; no runtime errors"
+    },
+    {
+      "command": "pnpm lint",
+      "result": "PASS",
+      "details": "AGENTS requirement; 102 files"
+    },
+    {
+      "command": "pnpm test",
+      "result": "PASS",
+      "details": "AGENTS requirement; 17 tests + 881 checks"
+    }
+  ],
+  "browserProfile": {
+    "CI": true,
+    "viewport": {
+      "width": 960,
+      "height": 640
+    },
+    "pixelRatio": 0.75,
+    "renderer": "Chrome headless with standard SwiftShader flags"
+  },
+  "legacyConflictRows": {
+    "covered": 24,
+    "passed": 24
+  },
+  "uncoveredSV1Floors": [
+    22,
+    23,
+    24
+  ],
+  "bridgeChecks": 13,
+  "shaftChecks": 164,
+  "professionalApproval": false,
+  "note": "待结构/消防/电梯专业确认",
+  "deploymentEvidence": "post-publish-deployment.json is written only after exact commit readback; not inferred from local build",
+  "earlierBrowserRetries": [
+    "Initialization timeout before first-frame readiness guard",
+    "CI narrow viewport required opening the info panel before clicking its details tab"
+  ],
+  "originalResourcesDeleted": false
+}
