@@ -18,7 +18,7 @@ export function mountCampusNavigation({api,select}){
  function render(){
   const q=search.value.trim().toLowerCase();let rows=entries().filter(v=>(q||classify(v.id)===mode)&&(!q||(v.cn+' '+v.en+' '+badge(v.id)).toLowerCase().includes(q)));
   if(!q&&['a1','a2','links'].includes(mode))rows.sort((a,b)=>number(a.id)-number(b.id));
-  summary.textContent=q?`${rows.length} 个结果 · 跨塔搜索`:({overview:'从整体、塔楼到首层景观',a1:'A1 · 地下2层 / 地上25层',a2:'A2 · 瑞幸 / 酒店 / 顶级套房 / 高级会所',links:'13F及22—25F · 核心筒 / 双塔停车场',special:specialtyFiles.length+'个独立专项查看器及局部视图'})[mode];
+  summary.textContent=q?`${rows.length} 个结果 · 跨塔搜索`:({overview:'从整体、塔楼到首层景观',a1:'A1 · 地下2层 / 地上25层',a2:window.R827_DATA?'A2 · 商业餐饮 / 集团总部 / 高管 / 酒店':'A2 · 瑞幸 / 酒店 / 顶级套房 / 高级会所',links:'13F及22—25F · 核心筒 / 双塔停车场',special:specialtyFiles.length+'个独立专项查看器及局部视图'})[mode];
   nav.replaceChildren();if(!rows.length){const p=document.createElement('p');p.className='campus-summary';p.textContent='没有找到匹配项';nav.append(p)}
   for(const v of rows){const b=document.createElement('button');b.className='campus-view';b.dataset.campusView=v.id;b.classList.toggle('active',api.state.view===v.id);b.setAttribute('aria-current',api.state.view===v.id?'page':'false');
    const n=document.createElement('span');n.className='campus-number';n.textContent=badge(v.id);const text=document.createElement('span');text.className='campus-name';const cn=document.createElement('strong');cn.textContent=v.cn;const en=document.createElement('small');en.textContent=v.en;text.append(cn,en);b.append(n,text);

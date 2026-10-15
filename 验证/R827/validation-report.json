@@ -1,0 +1,391 @@
+{
+  "version": "R8.2.7",
+  "validatedWholeSHA": "fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Declared mutable nodes are original unique node IDs",
+      "pass": true
+    },
+    {
+      "id": "Original nodes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 142231,
+        "current": 142231,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original meshes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 10854,
+        "current": 10854,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original accessors resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 19312,
+        "current": 19312,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original bufferViews resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 19348,
+        "current": 19348,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original materials resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 2347,
+        "current": 2347,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original textures resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original images resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original samplers resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 31,
+        "current": 31,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original binary prefix retained",
+      "pass": true
+    },
+    {
+      "id": "Patch source hash identifies exact original binary",
+      "pass": true
+    },
+    {
+      "id": "Raw glTF transforms contain finite numeric components",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "All original non-bridge node references and transforms match frozen R824",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Accepted R826 binary library remains byte-identical",
+      "pass": true
+    },
+    {
+      "id": "Current shaft decision is withdrawn and freight closure is not claimed",
+      "pass": true
+    },
+    {
+      "id": "Every restored node is identified by the revision patch",
+      "pass": true
+    },
+    {
+      "id": "Rejected accepted additions no longer participate in scene traversal",
+      "pass": true
+    },
+    {
+      "id": "Recorded removed active nodes retain their resource entries",
+      "pass": true
+    },
+    {
+      "id": "Only retained bridge additions are active",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Active scene contains no rejected SV1 shaft, landing or dedicated route nodes",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Every active node has a finite world transform",
+      "pass": true
+    },
+    {
+      "id": "All 24 historical conflict floors now record baseline restoration only",
+      "pass": true
+    },
+    {
+      "id": "1F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "2F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "3F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "4F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "5F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "6F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "7F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "8F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "9F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "10F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "11F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "12F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "13F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "14F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "15F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "16F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "17F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "18F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "19F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "20F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "26F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "27F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "28F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "29F affected original geometry and placement restored",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "All four altered hotel wet rooms record baseline restoration",
+      "pass": true
+    },
+    {
+      "id": "32 former landing expressions and 14 dedicated freight routes are withdrawn",
+      "pass": true
+    },
+    {
+      "id": "22–24F coverage remains unassessed",
+      "pass": true
+    },
+    {
+      "id": "Current plan metadata contains no SV1 landing, route or relocation acceptance",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 500 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 574 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 586 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 59536 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 59542 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 59938 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 59944 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54209 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54254 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54258 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54262 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54266 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54443 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54489 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54493 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54497 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Retained bridge original node 54501 remains unchanged",
+      "pass": true
+    },
+    {
+      "id": "Frozen R824 restoration source matches baseline commit92b9a5d",
+      "pass": true
+    },
+    {
+      "id": "Accepted R826 source hash is exact",
+      "pass": true
+    },
+    {
+      "id": "Retained bridges pass all 13 current geometry checks",
+      "pass": true
+    },
+    {
+      "id": "Published R827 whole hash and withdrawn status are current",
+      "pass": true
+    }
+  ],
+  "shaftStatus": "WITHDRAWN",
+  "currentShaftAcceptance": "NOT_APPLICABLE_WITHDRAWN",
+  "uncovered": [
+    {
+      "floor": 22,
+      "floorId": "a2f22",
+      "status": "UNASSESSED",
+      "reason": "22—24F缺完整平面数据；本轮仅撤回SV1新增资源引用，不新增平面覆盖",
+      "note": "待结构/消防/电梯专业确认"
+    },
+    {
+      "floor": 23,
+      "floorId": "a2f23",
+      "status": "UNASSESSED",
+      "reason": "22—24F缺完整平面数据；本轮仅撤回SV1新增资源引用，不新增平面覆盖",
+      "note": "待结构/消防/电梯专业确认"
+    },
+    {
+      "floor": 24,
+      "floorId": "a2f24",
+      "status": "UNASSESSED",
+      "reason": "22—24F缺完整平面数据；本轮仅撤回SV1新增资源引用，不新增平面覆盖",
+      "note": "待结构/消防/电梯专业确认"
+    }
+  ],
+  "professionalApproval": false,
+  "pending": [
+    "后勤垂直运输方案需重新设计；当前不宣称客梯退出日常货运",
+    "22—24F完整平面仍未覆盖",
+    "保留桥廊结构、消防与电梯接口待专业确认"
+  ],
+  "note": "待结构/消防/电梯专业确认"
+}

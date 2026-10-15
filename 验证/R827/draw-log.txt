@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.7 draw
+> node 源文件/draw-r827.mjs
+
+{"version":"R8.2.7","drawings":35,"shaftDesign":"WITHDRAWN","conceptOnly":true}

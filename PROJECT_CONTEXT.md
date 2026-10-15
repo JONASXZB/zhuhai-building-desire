@@ -1,4 +1,16 @@
-# zhuhai building desire / HAIXU R7.9
+# zhuhai building desire / HAIXU R8.2.7
+
+当前入口：发布/index.html；当前数据：数据/R827/build.json。先读 docs/R827_CONTEXT.md 与 R8.2.7_修改记录.md。
+
+用户已撤回新增蓝色 SV1 货梯设计：恢复相关 R8.2.4 原布局，当前场景解除新增井道与相关移位引用，历史资源不删。22F/25F 桥廊保留，结构/消防/电梯待专业确认；22/23/24F 完整平面未覆盖。R826 24/24 是历史方案记录，不能作为当前货梯验收。
+
+当前 UI：r827-ui.mjs / r827-special-viewer.mjs / r827-viewer-shell.css；模型撤回：r827-withdrawal.mjs / build-r827.mjs / validate-r827.mjs。UI修改只build:web及build:offline，模型修改按local→validate→integrate。冻结R824/92b9a5d和历史文件保留。
+
+以下保留历史上下文，不作为当前构建命令。
+
+---
+
+# 历史上下文 / HAIXU R7.9
 
 当前入口：`发布/index.html`；独立离线入口：`海序_R7.9_A2礼宾与品鉴餐厅_离线3D查看器.html`。
 当前整栋：`模型/海序_R7.9_完整双塔模型.glb`。不可写基线：`基线/R78-whole.glb`。

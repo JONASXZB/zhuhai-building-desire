@@ -4,7 +4,8 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import {restoreViewerInputs,validateWebAssets,restoreR81Inputs} from './build-web.mjs';
+import {gzipSync} from 'node:zlib';
+import {restoreViewerInputs,validateWebAssets,restoreR81Inputs,selectViewerVersion,restoreCommittedWholeModels} from './build-web.mjs';
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(),'haixu-web-'));
   t.after(()=>fs.rm(root,{recursive:true,force:true}));
@@ -80,4 +81,46 @@ test('R82 viewer never restores its patched whole model under the frozen R81 fil
  await fs.writeFile(path.join(root,'发布/data.js'),'window.ASSETS={"whole.glb":"/assets/'+('0'.repeat(64))+'.glb"};window.R81_DATA={};window.R82_DATA={};');
  await restoreR81Inputs(root);
  assert.deepEqual(await fs.readFile(path.join(root,'模型/海序_R8.1_完整双塔模型.glb')),bytes);
+});
+
+test('R827 viewer takes precedence while R826 remains available without current metadata',async t=>{
+ const {root}=await fixture(t);
+ for(const key of ['R824','R826','R827']){
+  await fs.mkdir(path.join(root,'数据',key),{recursive:true});
+  await fs.writeFile(path.join(root,'数据',key,'build.json'),'{}');
+ }
+ assert.deepEqual(await selectViewerVersion(root),{key:'R827',version:'R8.2.7',builder:'build-viewer-r827.mjs'});
+ await fs.rm(path.join(root,'数据/R827'),{recursive:true});
+ assert.deepEqual(await selectViewerVersion(root),{key:'R826',version:'R8.2.6',builder:'build-viewer-r826.mjs'});
+});
+
+test('R827 fresh clone restores current and archived whole models while preserving edited resources',async t=>{
+ const {root,bytes}=await fixture(t),copies=[];
+ for(const [key,size] of [['R826',16],['R827',20]]){
+  const model=Buffer.alloc(size);bytes.copy(model);model.writeUInt32LE(size,8);
+  const digest=crypto.createHash('sha256').update(model).digest('hex');
+  const source='数据/'+key+'/whole-source.glb.gz',whole='assets/'+digest+'.glb';
+  await fs.mkdir(path.join(root,'数据',key),{recursive:true});
+  await fs.writeFile(path.join(root,source),gzipSync(model));
+  await fs.writeFile(path.join(root,'数据',key,'build.json'),JSON.stringify({whole,wholeCompressedSource:source}));
+  copies.push({key,model,target:path.join(root,'发布',whole)});
+ }
+ await restoreCommittedWholeModels(root);
+ for(const {model,target} of copies)assert.deepEqual(await fs.readFile(target),model);
+ await restoreCommittedWholeModels(root);
+ await fs.writeFile(copies[1].target,'local edit');
+ await assert.rejects(restoreCommittedWholeModels(root),/Refuse to replace changed published model/);
+ assert.equal(await fs.readFile(copies[1].target,'utf8'),'local edit');
+ assert.deepEqual(await fs.readFile(copies[0].target),copies[0].model);
+});
+
+test('R827 corrupted compressed source cannot create a published model',async t=>{
+ const {root}=await fixture(t),digest='0'.repeat(64);
+ await fs.mkdir(path.join(root,'数据/R827'),{recursive:true});
+ await fs.writeFile(path.join(root,'数据/R827/whole-source.glb.gz'),gzipSync(Buffer.from('changed source')));
+ await fs.writeFile(path.join(root,'数据/R827/build.json'),JSON.stringify({
+  whole:'assets/'+digest+'.glb',wholeCompressedSource:'数据/R827/whole-source.glb.gz'
+ }));
+ await assert.rejects(restoreCommittedWholeModels(root),/Restored model checksum differs/);
+ await assert.rejects(fs.access(path.join(root,'发布/assets',digest+'.glb')),e=>e.code==='ENOENT');
 });

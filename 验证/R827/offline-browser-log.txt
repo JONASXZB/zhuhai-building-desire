@@ -1,0 +1,6 @@
+
+> zhuhai-building-desire@8.2.7 test:offline
+> node 源文件/test-r827-browser.mjs --offline
+
+{"phase":"SPECIAL","checks":57}
+{"mode":"OFFLINE","passed":true,"checks":96,"failed":[],"errors":[]}

@@ -1,0 +1,1506 @@
+{
+  "tower": "A2",
+  "floor": 21,
+  "elevation": 78.9,
+  "polygon": [
+    [
+      46,
+      -18
+    ],
+    [
+      78,
+      -18
+    ],
+    [
+      84,
+      -12
+    ],
+    [
+      84,
+      14
+    ],
+    [
+      80,
+      18
+    ],
+    [
+      46,
+      18
+    ]
+  ],
+  "area": 1342,
+  "columns": [
+    {
+      "rect": [
+        46.875,
+        -12.225000381469727,
+        47.32500076293945,
+        -11.774999618530273
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        -8.225000381469727,
+        47.32500076293945,
+        -7.775000095367432
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        -0.22499999403953552,
+        47.32500076293945,
+        0.22499999403953552
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        7.775000095367432,
+        47.32500076293945,
+        8.225000381469727
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        13.774999618530273,
+        47.32500076293945,
+        14.225000381469727
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        52.775001525878906,
+        -17.325000762939453,
+        53.224998474121094,
+        -16.875
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        60.775001525878906,
+        -17.325000762939453,
+        61.224998474121094,
+        -16.875
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        72.7750015258789,
+        -17.325000762939453,
+        73.2249984741211,
+        -16.875
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        -8.225000381469727,
+        81.125,
+        -7.775000095367432
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        -0.22499999403953552,
+        81.125,
+        0.22499999403953552
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        7.775000095367432,
+        81.125,
+        8.225000381469727
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        11.774999618530273,
+        81.125,
+        12.225000381469727
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        72.7750015258789,
+        16.875,
+        73.2249984741211,
+        17.325000762939453
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        60.775001525878906,
+        16.875,
+        61.224998474121094,
+        17.325000762939453
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        52.775001525878906,
+        16.875,
+        53.224998474121094,
+        17.325000762939453
+      ],
+      "y": [
+        78.9,
+        82.62000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    }
+  ],
+  "children": [
+    {
+      "name": "structure_24",
+      "category": "structure"
+    },
+    {
+      "name": "slabs_20",
+      "category": "slabs"
+    },
+    {
+      "name": "core_24",
+      "category": "core"
+    },
+    {
+      "name": "glass_27",
+      "category": "glass"
+    },
+    {
+      "name": "routes_28",
+      "category": "routes"
+    },
+    {
+      "name": "A2_CORE_TEMPLATE_20"
+    }
+  ],
+  "position": [
+    0,
+    78.9,
+    0
+  ],
+  "coreBounds": [
+    54,
+    -8,
+    74,
+    8
+  ],
+  "id": "a2f21",
+  "version": "R8.2.7",
+  "name": [
+    "静澜空中礼宾与住客服务",
+    "STILLWAVE arrival & guest services"
+  ],
+  "core": [
+    56,
+    -8,
+    72,
+    8
+  ],
+  "zones": [
+    {
+      "id": "CORE",
+      "name": [
+        "原核心筒与本层卫生间",
+        "Retained core & toilets"
+      ],
+      "poly": [
+        [
+          56,
+          -8
+        ],
+        [
+          72,
+          -8
+        ],
+        [
+          72,
+          8
+        ],
+        [
+          56,
+          8
+        ]
+      ],
+      "area": 256,
+      "kind": "core"
+    },
+    {
+      "id": "RING",
+      "name": [
+        "公共环廊",
+        "Public circulation"
+      ],
+      "poly": [
+        [
+          54,
+          -10
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          74,
+          10
+        ],
+        [
+          54,
+          10
+        ]
+      ],
+      "holes": [
+        [
+          [
+            56,
+            -8
+          ],
+          [
+            72,
+            -8
+          ],
+          [
+            72,
+            8
+          ],
+          [
+            56,
+            8
+          ]
+        ]
+      ],
+      "area": 144,
+      "kind": "corridor"
+    },
+    {
+      "id": "WEST",
+      "name": [
+        "住客艺术休息",
+        "Guest art lounge"
+      ],
+      "poly": [
+        [
+          46,
+          -18
+        ],
+        [
+          54,
+          -18
+        ],
+        [
+          54,
+          18
+        ],
+        [
+          46,
+          18
+        ]
+      ],
+      "area": 288,
+      "kind": "open"
+    },
+    {
+      "id": "EAST",
+      "name": [
+        "酒店服务与安静会客",
+        "Hotel service / quiet lounge"
+      ],
+      "poly": [
+        [
+          74,
+          -18
+        ],
+        [
+          78,
+          -18
+        ],
+        [
+          84,
+          -12
+        ],
+        [
+          84,
+          14
+        ],
+        [
+          80,
+          18
+        ],
+        [
+          74,
+          18
+        ]
+      ],
+      "area": 334,
+      "kind": "open"
+    },
+    {
+      "id": "NORTH",
+      "name": [
+        "住客礼宾与清洁服务",
+        "Guest concierge / clean service"
+      ],
+      "poly": [
+        [
+          54,
+          -18
+        ],
+        [
+          74,
+          -18
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          54,
+          -10
+        ]
+      ],
+      "area": 160,
+      "kind": "open"
+    },
+    {
+      "id": "SOUTH",
+      "name": [
+        "咖啡与预约会客",
+        "Coffee & reserved lounge"
+      ],
+      "poly": [
+        [
+          74,
+          10
+        ],
+        [
+          74,
+          18
+        ],
+        [
+          54,
+          18
+        ],
+        [
+          54,
+          10
+        ]
+      ],
+      "area": 160,
+      "kind": "open"
+    }
+  ],
+  "items": [
+    {
+      "id": "GUEST_LOUNGE_50_-13",
+      "zone": "WEST",
+      "rect": [
+        48.8375,
+        -14.255,
+        51.1625,
+        -11.575
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 112629,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_LOUNGE_50_13",
+      "zone": "WEST",
+      "rect": [
+        48.8375,
+        11.745,
+        51.1625,
+        14.425
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 112660,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_LOUNGE_79_-12",
+      "zone": "EAST",
+      "rect": [
+        77.8375,
+        -13.255,
+        80.1625,
+        -10.575
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 112691,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_LOUNGE_79_12",
+      "zone": "EAST",
+      "rect": [
+        77.8375,
+        10.745,
+        80.1625,
+        13.425
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 112722,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_LOUNGE_64_14",
+      "zone": "SOUTH",
+      "rect": [
+        55.6375,
+        12.445,
+        57.9625,
+        15.125
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 112753,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "HOTEL_CONCIERGE",
+      "zone": "NORTH",
+      "rect": [
+        65.5,
+        -14.4,
+        68.5,
+        -13.6
+      ],
+      "y": [
+        0,
+        1.35
+      ],
+      "sourceNode": 112784,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "MATTE_ART",
+      "zone": "WEST",
+      "rect": [
+        49.2745,
+        -0.38,
+        50.7255,
+        0.38
+      ],
+      "y": [
+        0.02,
+        1.76614
+      ],
+      "sourceNode": 112787,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "CLEAN_LINEN",
+      "zone": "SOUTH",
+      "rect": [
+        57.6,
+        16.6205,
+        58.4,
+        17.35
+      ],
+      "y": [
+        0,
+        1.6
+      ],
+      "sourceNode": 112791,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "USED_LINEN",
+      "zone": "SOUTH",
+      "rect": [
+        69.6,
+        16.6205,
+        70.4,
+        17.35
+      ],
+      "y": [
+        0,
+        1.6
+      ],
+      "sourceNode": 112796,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "READING_LOUNGE_N",
+      "zone": "WEST",
+      "rect": [
+        48.8375,
+        -5.455,
+        51.1625,
+        -2.775
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123188,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "READING_LOUNGE_S",
+      "zone": "WEST",
+      "rect": [
+        48.8375,
+        2.945,
+        51.1625,
+        5.625
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123219,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_DESK_W_N",
+      "zone": "WEST",
+      "rect": [
+        48.75,
+        -8.59,
+        51.25,
+        -6.995
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123250,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_DESK_W_S",
+      "zone": "WEST",
+      "rect": [
+        48.75,
+        7.81,
+        51.25,
+        9.405
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123280,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "ART_LIBRARY_N",
+      "zone": "WEST",
+      "rect": [
+        52.45,
+        -5.825,
+        52.95,
+        -3.375
+      ],
+      "y": [
+        0.02,
+        1.855
+      ],
+      "sourceNode": 123310,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "ART_LIBRARY_S",
+      "zone": "WEST",
+      "rect": [
+        52.45,
+        3.375,
+        52.95,
+        5.825
+      ],
+      "y": [
+        0.02,
+        1.855
+      ],
+      "sourceNode": 123375,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_DESK_E_N",
+      "zone": "EAST",
+      "rect": [
+        77.35,
+        -5.89,
+        79.85,
+        -4.295
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123440,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_DESK_E_S",
+      "zone": "EAST",
+      "rect": [
+        77.35,
+        5.11,
+        79.85,
+        6.705
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123470,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "QUIET_LOUNGE_N",
+      "zone": "EAST",
+      "rect": [
+        80.4375,
+        -5.455,
+        82.7625,
+        -2.775
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123500,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "QUIET_LOUNGE_S",
+      "zone": "EAST",
+      "rect": [
+        80.4375,
+        2.945,
+        82.7625,
+        5.625
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123531,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "EAST_LIBRARY",
+      "zone": "EAST",
+      "rect": [
+        82.85,
+        -1.425,
+        83.35,
+        1.425
+      ],
+      "y": [
+        0.02,
+        1.855
+      ],
+      "sourceNode": 123562,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "CONCIERGE_CONSULTATION",
+      "zone": "NORTH",
+      "rect": [
+        55.7375,
+        -15.255,
+        58.0625,
+        -12.575
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123627,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "ARRIVAL_WAITING",
+      "zone": "NORTH",
+      "rect": [
+        61.6375,
+        -14.655,
+        63.9625,
+        -11.975
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123658,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "LUGGAGE_STORAGE",
+      "zone": "NORTH",
+      "rect": [
+        69.4,
+        -16.5725,
+        72.6,
+        -15.875
+      ],
+      "y": [
+        0,
+        1.8
+      ],
+      "sourceNode": 123689,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "HOTEL_ART_WALL",
+      "zone": "NORTH",
+      "rect": [
+        62.4,
+        -17.575,
+        67.6,
+        -17.37
+      ],
+      "y": [
+        0.05,
+        2.75
+      ],
+      "sourceNode": 123700,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "TEA_COFFEE_BAR",
+      "zone": "SOUTH",
+      "rect": [
+        61.8,
+        15.27,
+        66.2,
+        16.105
+      ],
+      "y": [
+        0.01,
+        1.52
+      ],
+      "sourceNode": 123709,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "TEA_BACKBAR",
+      "zone": "SOUTH",
+      "rect": [
+        61.8,
+        17.5005,
+        66.2,
+        17.77
+      ],
+      "y": [
+        0,
+        1.585
+      ],
+      "sourceNode": 123741,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "SOUTH_QUIET_LOUNGE",
+      "zone": "SOUTH",
+      "rect": [
+        69.1375,
+        12.245,
+        71.4625,
+        14.925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 123766,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "GUEST_WATER_POINT",
+      "zone": "SOUTH",
+      "rect": [
+        71.2,
+        15.81,
+        72.4,
+        16.35
+      ],
+      "y": [
+        0,
+        1.42
+      ],
+      "sourceNode": 123797,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "PLANT_1",
+      "zone": "WEST",
+      "rect": [
+        47.93702,
+        -16.3582,
+        48.65155,
+        -15.6384
+      ],
+      "y": [
+        0.01,
+        1.5495
+      ],
+      "sourceNode": 123804,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "PLANT_2",
+      "zone": "WEST",
+      "rect": [
+        47.93702,
+        15.6418,
+        48.65155,
+        16.3616
+      ],
+      "y": [
+        0.01,
+        1.5495
+      ],
+      "sourceNode": 123812,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "PLANT_3",
+      "zone": "WEST",
+      "rect": [
+        52.33702,
+        -11.1582,
+        53.05155,
+        -10.4384
+      ],
+      "y": [
+        0.01,
+        1.5495
+      ],
+      "sourceNode": 123820,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "PLANT_4",
+      "zone": "WEST",
+      "rect": [
+        52.33702,
+        10.4418,
+        53.05155,
+        11.1616
+      ],
+      "y": [
+        0.01,
+        1.5495
+      ],
+      "sourceNode": 123828,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "PLANT_5",
+      "zone": "EAST",
+      "rect": [
+        82.13702,
+        -8.3582,
+        82.85155,
+        -7.6384
+      ],
+      "y": [
+        0.01,
+        1.5495
+      ],
+      "sourceNode": 123836,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "PLANT_6",
+      "zone": "EAST",
+      "rect": [
+        82.13702,
+        7.6418,
+        82.85155,
+        8.3616
+      ],
+      "y": [
+        0.01,
+        1.5495
+      ],
+      "sourceNode": 123844,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    }
+  ],
+  "labels": [
+    {
+      "zone": "WEST",
+      "cn": "艺术阅读与休息",
+      "en": "ART LIBRARY & READING",
+      "at": [
+        50,
+        81.45,
+        0
+      ]
+    },
+    {
+      "zone": "EAST",
+      "cn": "住客办公与安静会客",
+      "en": "GUEST WORK & QUIET LOUNGE",
+      "at": [
+        79,
+        81.45,
+        0
+      ]
+    },
+    {
+      "zone": "NORTH",
+      "cn": "空中礼宾与行李寄存",
+      "en": "SKY CONCIERGE & LUGGAGE",
+      "at": [
+        64,
+        81.45,
+        -14
+      ]
+    },
+    {
+      "zone": "SOUTH",
+      "cn": "茶咖啡吧与住客休息",
+      "en": "TEA BAR & GUEST LOUNGE",
+      "at": [
+        64,
+        81.45,
+        14
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "PUBLIC_RING",
+      "width": 2,
+      "points": [
+        [
+          64,
+          3
+        ],
+        [
+          55,
+          3
+        ],
+        [
+          55,
+          -9
+        ],
+        [
+          73,
+          -9
+        ],
+        [
+          73,
+          9
+        ],
+        [
+          55,
+          9
+        ],
+        [
+          55,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "CONCIERGE_ARRIVAL",
+      "width": 1.2,
+      "points": [
+        [
+          64,
+          -9
+        ],
+        [
+          66.9,
+          -9
+        ],
+        [
+          66.9,
+          -12.5
+        ]
+      ]
+    },
+    {
+      "id": "TEA_GUEST_QUEUE",
+      "width": 1.2,
+      "points": [
+        [
+          64,
+          9
+        ],
+        [
+          64,
+          14.6
+        ]
+      ]
+    },
+    {
+      "id": "WEST_READING_ACCESS",
+      "width": 1.2,
+      "points": [
+        [
+          55,
+          1
+        ],
+        [
+          53.6,
+          1
+        ],
+        [
+          53.6,
+          -9.7
+        ],
+        [
+          50,
+          -9.7
+        ]
+      ]
+    },
+    {
+      "id": "EAST_WORK_ACCESS",
+      "width": 1.2,
+      "points": [
+        [
+          73,
+          0
+        ],
+        [
+          75.8,
+          0
+        ],
+        [
+          75.8,
+          9
+        ]
+      ]
+    },
+    {
+      "id": "TEA_STAFF_AISLE",
+      "width": 1.2,
+      "points": [
+        [
+          73,
+          9
+        ],
+        [
+          67.5,
+          9
+        ],
+        [
+          67.5,
+          16.82
+        ],
+        [
+          61.6,
+          16.82
+        ]
+      ]
+    }
+  ],
+  "doors": [],
+  "lightPoints": [
+    [
+      50,
+      2.92,
+      0,
+      3000
+    ],
+    [
+      79,
+      2.92,
+      0,
+      3000
+    ],
+    [
+      64,
+      2.92,
+      -14,
+      3000
+    ],
+    [
+      64,
+      2.92,
+      14,
+      3000
+    ],
+    [
+      50,
+      2.92,
+      -13,
+      3000
+    ],
+    [
+      50,
+      2.92,
+      -8.2,
+      3000
+    ],
+    [
+      50,
+      2.92,
+      -4.2,
+      3000
+    ],
+    [
+      50,
+      2.92,
+      4.2,
+      3000
+    ],
+    [
+      50,
+      2.92,
+      8.2,
+      3000
+    ],
+    [
+      50,
+      2.92,
+      13,
+      3000
+    ],
+    [
+      78.6,
+      2.92,
+      -5.5,
+      3000
+    ],
+    [
+      78.6,
+      2.92,
+      5.5,
+      3000
+    ],
+    [
+      81.6,
+      2.92,
+      -4.2,
+      3000
+    ],
+    [
+      81.6,
+      2.92,
+      4.2,
+      3000
+    ],
+    [
+      56.9,
+      2.92,
+      -14,
+      3000
+    ],
+    [
+      62.8,
+      2.92,
+      -13.4,
+      3000
+    ],
+    [
+      67,
+      2.92,
+      -14,
+      3000
+    ],
+    [
+      64,
+      2.92,
+      15.75,
+      3000
+    ],
+    [
+      56.8,
+      2.92,
+      13.7,
+      3000
+    ],
+    [
+      70.3,
+      2.92,
+      13.5,
+      3000
+    ]
+  ],
+  "workstations": [],
+  "adjustments": [
+    {
+      "id": "COFFEE_SERVICE",
+      "reason": "retained structural column",
+      "action": "not placed; capacity based on accepted furniture"
+    },
+    {
+      "id": "GUEST_LOUNGE_64_14",
+      "translation": [
+        -7.2,
+        0,
+        -0.3
+      ],
+      "reason": "Move retained seating aside to preserve tea-bar queue and staff aisle"
+    }
+  ],
+  "fixedWorkstations": 0,
+  "professionalApproval": false,
+  "starAccreditation": false,
+  "ring": [
+    54,
+    -10,
+    74,
+    10
+  ],
+  "serviceTransport": "UNRESOLVED / no operational full-height service lift",
+  "guestServices": [
+    "茶与咖啡服务",
+    "艺术阅读",
+    "住客办公",
+    "礼宾洽谈",
+    "行李寄存",
+    "公共休息"
+  ],
+  "amenitySubzones": [
+    {
+      "id": "READING",
+      "name": [
+        "艺术阅读",
+        "Art reading"
+      ],
+      "poly": [
+        [
+          48,
+          -6
+        ],
+        [
+          53.3,
+          -6
+        ],
+        [
+          53.3,
+          6
+        ],
+        [
+          48,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "GUEST_WORK",
+      "name": [
+        "住客办公",
+        "Guest workspace"
+      ],
+      "poly": [
+        [
+          76,
+          -8
+        ],
+        [
+          80.2,
+          -8
+        ],
+        [
+          80.2,
+          8
+        ],
+        [
+          76,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "TEA_BAR",
+      "name": [
+        "茶与咖啡吧",
+        "Tea & coffee bar"
+      ],
+      "poly": [
+        [
+          61.2,
+          15.2
+        ],
+        [
+          66.8,
+          15.2
+        ],
+        [
+          66.8,
+          18
+        ],
+        [
+          61.2,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "CONSULTATION",
+      "name": [
+        "礼宾洽谈",
+        "Concierge consultation"
+      ],
+      "poly": [
+        [
+          55.4,
+          -16
+        ],
+        [
+          58.4,
+          -16
+        ],
+        [
+          58.4,
+          -12
+        ],
+        [
+          55.4,
+          -12
+        ]
+      ]
+    }
+  ],
+  "note": "Amenity subzones are overlays inside existing gross zones, not additional floor area. No new operational kitchen. Water/drainage/electrical and hotel linen service pending specialist confirmation.",
+  "focusViews": {
+    "TEA_BAR": {
+      "position": [
+        60.8,
+        81.9,
+        11.8
+      ],
+      "target": [
+        64,
+        80,
+        15.75
+      ]
+    },
+    "READING": {
+      "position": [
+        52.1,
+        81.9,
+        8
+      ],
+      "target": [
+        50,
+        80,
+        4.2
+      ]
+    },
+    "GUEST_WORK": {
+      "position": [
+        75.1,
+        81.9,
+        9.6
+      ],
+      "target": [
+        78.6,
+        80,
+        5.5
+      ]
+    },
+    "CONSULTATION": {
+      "position": [
+        60.2,
+        81.9,
+        -10.6
+      ],
+      "target": [
+        56.9,
+        79.9,
+        -14
+      ]
+    }
+  },
+  "rootName": "A2_21F",
+  "viewId": "a2f21",
+  "p0": {
+    "shaftStatus": "WITHDRAWN",
+    "professionalApproval": false,
+    "note": "待结构/消防/电梯专业确认"
+  },
+  "floorRoot": 59403
+}

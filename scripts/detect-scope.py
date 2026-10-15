@@ -2,7 +2,7 @@
 import os, re, subprocess
 MODEL_SOURCE=re.compile(
     r'源文件/(?:(?:build|integrate|validate)-r[0-9]+|'
-    r'r[0-9]+-(?:shell|plan|integrate|geometry|components|textures|resource|kit|lounge|shaft|bridge|check-routes|audit(?:-baseline)?))\.mjs')
+    r'r[0-9]+-(?:shell|plan|integrate|geometry|components|textures|resource|kit|lounge|shaft|bridge|withdrawal|check-routes|audit(?:-baseline)?))\.mjs')
 requested=os.environ.get('REQUESTED_SCOPE','auto')
 base=os.environ.get('BASE_SHA','')
 if requested!='auto':

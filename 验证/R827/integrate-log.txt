@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.7 integrate
+> node 源文件/integrate-r827.mjs
+
+{"stage":"INTEGRATED","version":"R8.2.7","whole":"/assets/fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f.glb","floors":34,"shaftStatus":"WITHDRAWN","retainedBaseline":true}

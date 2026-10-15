@@ -22,14 +22,16 @@ class WorkflowTests(unittest.TestCase):
                  'build-r821','r821-geometry','r821-lounge','build-r822','integrate-r822','r822-components',
                  'build-r823','integrate-r823','r823-components','r823-textures','r823-resource',
                  'r822-audit','build-r824','integrate-r824','r824-components','build-r826','integrate-r826',
-                 'validate-r826','r826-shaft','r826-bridge','build-r827','r827-shaft']
+                 'validate-r826','r826-shaft','r826-bridge','build-r827','r827-shaft',
+                 'integrate-r827','validate-r827','r827-withdrawal']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=floor')
 
     def test_viewer_sources_are_not_misclassified_as_model_changes(self):
         sources=['r81-ui','r82-special-viewer','r824-special-viewer','r826-ui',
-                 'r826-special-viewer','build-viewer-r826','r826-render-readiness','r826-plan-annotations']
+                 'r826-special-viewer','build-viewer-r826','r826-render-readiness','r826-plan-annotations',
+                 'r827-ui','r827-special-viewer','build-viewer-r827']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=ui')
@@ -252,6 +254,29 @@ class R826Workflow(unittest.TestCase):
             self.assertIn(('npm','run','build:web'),calls)
             self.assertIn(('npm','test'),calls)
             self.assertIn(('npm','run','build:offline'),calls)
+            self.assertNotIn(('npm','run','build:local'),calls)
+            self.assertNotIn(('npm','run','integrate'),calls)
+
+class R827Workflow(unittest.TestCase):
+    def test_withdrawal_full_validation_prefers_r827_browser_and_preserves_frozen_models(self):
+        spec=importlib.util.spec_from_file_location('withdrawal_workflow',Path(__file__).with_name('run-workflow.py'))
+        w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            for version in ['R824','R826','R827']:
+                (root/('数据/'+version)).mkdir(parents=True)
+                (root/('数据/'+version+'/build.json')).write_text('{}')
+            with patch.object(w,'ROOT',root),patch.object(w,'run') as run, \
+                 patch('subprocess.Popen') as server,patch('urllib.request.urlopen'):
+                server.return_value.poll.return_value=None
+                w.pipeline('full',True)
+                calls=[c.args for c in run.call_args_list]
+            self.assertIn(('npm','run','build:web'),calls)
+            self.assertIn(('npm','test'),calls)
+            self.assertIn(('npm','run','build:offline'),calls)
+            self.assertIn(('npm','run','test:browser'),calls)
+            self.assertIn(('node','源文件/test-r827-browser.mjs','--offline'),calls)
+            self.assertNotIn(('node','源文件/test-r826-browser.mjs','--offline'),calls)
             self.assertNotIn(('npm','run','build:local'),calls)
             self.assertNotIn(('npm','run','integrate'),calls)
 

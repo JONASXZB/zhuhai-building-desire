@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {restoreR823Whole} from '../源文件/r823-resource.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -49,19 +50,21 @@ export async function validateWebAssets(base, {checkReferences = true} = {}) {
   }
   return assets.size;
 }
-// The newest committed model wins; a P0 branch must never silently rebuild R824.
+// The newest committed model wins; archived releases remain available to the viewer builders.
 export async function selectViewerVersion(base) {
-  for (const [key, version] of [['R826','R8.2.6'],['R824','R8.2.4'],['R823','R8.2.3'],['R822','R8.2.2'],['R821','R8.2.1'],['R82','R8.2']]) {
+  for (const [key, version] of [['R827','R8.2.7'],['R826','R8.2.6'],['R824','R8.2.4'],['R823','R8.2.3'],['R822','R8.2.2'],['R821','R8.2.1'],['R82','R8.2']]) {
     if (await fs.stat(path.join(base,'数据',key,'build.json')).then(()=>true,e=>{if(e.code==='ENOENT')return false;throw e;}))
       return {key,version,builder:'build-viewer-'+key.toLowerCase()+'.mjs'};
   }
   return {key:'R81',version:'R8.1',builder:'build-viewer-r81.mjs'};
 }
+export async function restoreCommittedWholeModels(base) {
+  for (const key of ['R827','R826','R824','R823'])
+    await restoreR823Whole(base,'数据/'+key+'/build.json');
+}
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   const current = await selectViewerVersion(root);
-  await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root,'数据/R826/build.json');
-  await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root,'数据/R824/build.json');
-  await (await import('../源文件/r823-resource.mjs')).restoreR823Whole(root);
+  await restoreCommittedWholeModels(root);
   // Previous generated data may reference an archived iteration; validate fresh references after rebuilding.
   await validateWebAssets(root,{checkReferences:false});
   await restoreViewerInputs(root);

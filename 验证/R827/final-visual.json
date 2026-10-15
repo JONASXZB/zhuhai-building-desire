@@ -1,0 +1,20 @@
+{
+  "version": "R8.2.7",
+  "actualReady": true,
+  "view": "a2f20",
+  "errors": [],
+  "renderCadence": {
+    "rendered": 8,
+    "skipped": 69,
+    "updates": 70,
+    "invalidations": 19,
+    "lastReason": "controls-change"
+  },
+  "captures": [
+    "预览图/R827/r827-final-desktop.png",
+    "预览图/R827/r827-final-mobile-layers.png"
+  ],
+  "visuallyReviewed": true,
+  "desktopModelVisible": true,
+  "mobileModelAndLayersVisible": true
+}

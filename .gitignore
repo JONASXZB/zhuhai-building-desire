@@ -65,6 +65,12 @@ output/playwright/
 验证/R826/browser-failure.json
 验证/R826/post-publish*.json
 
+# R827 current model is restored from its committed compressed source.
+模型/R827/
+海序_R8.2.7*离线3D查看器.html
+验证/R827/browser-failure.json
+验证/R827/post-publish*.json
+
 发布/assets/7912bbb67e693027973b55d87010d234d3a41b86b48d81d6e0a172ed9c079bad.glb
 
 发布/assets/7c8b3a55f753f4022be8170d580d52a25e010191feb9760f182e4ecc13c6ea44.glb
@@ -86,3 +92,5 @@ output/playwright/
 发布/assets/de66074cf257077c83a6e2281d683f9a8ef1397a872ee2a814ae2848c3039e6b.glb
 发布/assets/e37da3826689a0d03ae9bc18cd17f9f5acb94512b83095df3b41b3c73dd8b279.glb
 发布/assets/f08a47b5e910ac9ee393c17900cb1d2fd65c156a201c94c4c985b33baba48bbc.glb
+
+发布/assets/fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f.glb
