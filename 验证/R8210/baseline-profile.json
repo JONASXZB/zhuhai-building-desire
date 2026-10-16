@@ -1,0 +1,444 @@
+{
+  "version": "R8.2.9",
+  "counts": {
+    "glass": {
+      "total": 401,
+      "visible": 401,
+      "triangles": 13468,
+      "names": [
+        "Blue_green_glass_band",
+        "Blue_green_glass_band_1",
+        "Lobby_glazing_beside_open_portal",
+        "Lobby_glazing_beside_open_portal_1"
+      ]
+    },
+    "unclassified": {
+      "total": 9239,
+      "visible": 8065,
+      "triangles": 279125,
+      "names": [
+        "Horizontal_spandrel",
+        "Horizontal_spandrel_1",
+        "Horizontal_spandrel_2",
+        "Horizontal_spandrel_3_R6_remaining_0"
+      ]
+    },
+    "structure": {
+      "total": 1732,
+      "visible": 1732,
+      "triangles": 73368,
+      "names": [
+        "Perimeter_column_112",
+        "Perimeter_column_113",
+        "Perimeter_column_114",
+        "Perimeter_column_115"
+      ]
+    },
+    "core": {
+      "total": 620,
+      "visible": 620,
+      "triangles": 7824,
+      "names": [
+        "Lift_shaft_enclosure",
+        "Lift_landing_doors",
+        "Lift_door_split",
+        "Lift_call_panel"
+      ]
+    },
+    "walls": {
+      "total": 7148,
+      "visible": 7148,
+      "triangles": 120288,
+      "names": [
+        "Core_south_1",
+        "Single_shared_malefemale_wet_wall",
+        "West_WC_enclosure",
+        "East_WC_enclosure"
+      ]
+    },
+    "furniture": {
+      "total": 35202,
+      "visible": 34583,
+      "triangles": 2826727,
+      "names": [
+        "Pedestal",
+        "Oval_ceramic_bowl",
+        "Cistern",
+        "Seat_with_opening"
+      ]
+    },
+    "lighting": {
+      "total": 3265,
+      "visible": 3141,
+      "triangles": 95824,
+      "names": [
+        "male_linear_diffuser",
+        "female_linear_diffuser",
+        "E1_LED",
+        "male_linear_diffuser_1"
+      ]
+    },
+    "ceiling": {
+      "total": 988,
+      "visible": 187,
+      "triangles": 3252,
+      "names": [
+        "male_ceiling",
+        "female_ceiling",
+        "9F_shared_ceiling__Warm_light-grey_plaster",
+        "male_ceiling_1"
+      ]
+    },
+    "routes": {
+      "total": 1094,
+      "visible": 15,
+      "triangles": 180,
+      "names": [
+        "Shopping_and_checkout_route",
+        "Shopping_and_checkout_route_1",
+        "Shopping_and_checkout_route_2",
+        "Shopping_and_checkout_route_3"
+      ]
+    },
+    "clearances": {
+      "total": 186,
+      "visible": 2,
+      "triangles": 24,
+      "names": [
+        "MEP_reservation_300mm_concept_待结构消防电梯专业确认",
+        "MEP_reservation_300mm_concept_待结构消防电梯专业确认_1"
+      ]
+    },
+    "toilets": {
+      "total": 132,
+      "visible": 132,
+      "triangles": 2412,
+      "names": [
+        "WC_floor",
+        "WC_floor_1",
+        "WC_floor_2",
+        "WC_floor_3"
+      ]
+    },
+    "doors": {
+      "total": 682,
+      "visible": 682,
+      "triangles": 32808,
+      "names": [
+        "Door_leaf",
+        "Lever_handle",
+        "Access_reader",
+        "Door_leaf_1"
+      ]
+    },
+    "mep": {
+      "total": 563,
+      "visible": 544,
+      "triangles": 19404,
+      "names": [
+        "Fresh_air_routing_reservation",
+        "Fresh_air_routing_reservation_1",
+        "Fresh_air_routing_reservation_2",
+        "Fresh_air_routing_reservation_3"
+      ]
+    },
+    "stairs": {
+      "total": 4002,
+      "visible": 4002,
+      "triangles": 148368,
+      "names": [
+        "Tread_0_0",
+        "Riser_0_0",
+        "Tread_0_1",
+        "Riser_0_1"
+      ]
+    },
+    "equipment": {
+      "total": 1021,
+      "visible": 1021,
+      "triangles": 15444,
+      "names": [
+        "Distribution_panel",
+        "Panel_compartment",
+        "Breaker",
+        "Breaker_1"
+      ]
+    },
+    "risk": {
+      "total": 124,
+      "visible": 12,
+      "triangles": 144,
+      "names": [
+        "A1_10mm_illustrative_joint_dimension_待结构消防电梯专业确认",
+        "A2_10mm_illustrative_joint_dimension_待结构消防电梯专业确认",
+        "A1_fire_partition_plan_line_待结构消防电梯专业确认",
+        "A1_fire_partition_plan_line_待结构消防电梯专业确认_1"
+      ]
+    },
+    "signage": {
+      "total": 99,
+      "visible": 99,
+      "triangles": 37458,
+      "names": [
+        "09F_ELECTRICAL",
+        "10F_ELECTRICAL",
+        "11F_ELECTRICAL",
+        "13F_ELECTRICAL"
+      ]
+    },
+    "slabs": {
+      "total": 2005,
+      "visible": 2005,
+      "triangles": 29220,
+      "names": [
+        "Textile_finish_W1",
+        "Textile_finish_W1_1",
+        "Textile_finish_W1_2",
+        "Textile_finish_W1_3"
+      ]
+    },
+    "facade": {
+      "total": 3,
+      "visible": 3,
+      "triangles": 196,
+      "names": [
+        "R826_PORTAL_502_待结构消防电梯专业确认",
+        "R826_PORTAL_576_待结构消防电梯专业确认",
+        "R826_PORTAL_642_待结构消防电梯专业确认"
+      ]
+    },
+    "art": {
+      "total": 276,
+      "visible": 276,
+      "triangles": 10780,
+      "names": [
+        "Champagne_art_frame",
+        "Natural_pigment_art_ground",
+        "Tidal_relief_0",
+        "Tidal_relief_1"
+      ]
+    },
+    "fixtures": {
+      "total": 134,
+      "visible": 134,
+      "triangles": 4092,
+      "names": [
+        "Front_oak_counter_carcass",
+        "Pale_stone_front_worktop",
+        "Vertical_slatted_front",
+        "Vertical_slatted_front_1"
+      ]
+    },
+    "products": {
+      "total": 162,
+      "visible": 162,
+      "triangles": 9786,
+      "names": [
+        "Cup_body",
+        "Cup_rim",
+        "Cup_body_1",
+        "Cup_rim_1"
+      ]
+    },
+    "ground": {
+      "total": 26,
+      "visible": 26,
+      "triangles": 312,
+      "names": [
+        "R6_1F_lobby_floor",
+        "R6_step_free_entry_apron",
+        "R61_permeable_lightwell_walk",
+        "R61_walk_paver_joint"
+      ]
+    },
+    "platform": {
+      "total": 12,
+      "visible": 12,
+      "triangles": 144,
+      "names": [
+        "R6_2F_platform_0",
+        "R6_2F_platform_1",
+        "R6_2F_platform_2",
+        "R6_2F_platform_3"
+      ]
+    },
+    "transport": {
+      "total": 112,
+      "visible": 112,
+      "triangles": 2352,
+      "names": [
+        "R6_stair_0_0",
+        "R6_riser",
+        "R6_stair_0_1",
+        "R6_riser_1"
+      ]
+    },
+    "garden": {
+      "total": 9,
+      "visible": 9,
+      "triangles": 108,
+      "names": [
+        "R6_lightweight_planter_pending_load",
+        "Growing_substrate",
+        "R6_lightweight_planter_pending_load_1",
+        "Growing_substrate_1"
+      ]
+    },
+    "lifts": {
+      "total": 611,
+      "visible": 611,
+      "triangles": 21600,
+      "names": [
+        "A2-L1_landing_door",
+        "A2-L1_landing_door_1",
+        "A2-L1_destination_display",
+        "A2-L2_landing_door"
+      ]
+    },
+    "paving": {
+      "total": 6,
+      "visible": 6,
+      "triangles": 100,
+      "names": [
+        "A2_exterior_paving_with_actual_building_exclusion",
+        "North_pedestrian_connection_walking_finish",
+        "A1_north_approach_walking_finish",
+        "A2_east_garden_walk_walking_finish"
+      ]
+    },
+    "planting": {
+      "total": 135,
+      "visible": 135,
+      "triangles": 6240,
+      "names": [
+        "Trunk_1",
+        "Tree_canopy_1",
+        "Tree_canopy_1_1",
+        "Tree_canopy_2_1"
+      ]
+    },
+    "seating": {
+      "total": 24,
+      "visible": 24,
+      "triangles": 288,
+      "names": [
+        "A1-compatible_stone_seat",
+        "Seat_support",
+        "Seat_support_1",
+        "Walnut_back_rest"
+      ]
+    },
+    "roads": {
+      "total": 16,
+      "visible": 16,
+      "triangles": 192,
+      "names": [
+        "A2_B1_road",
+        "A2_B1_road_1",
+        "A2_B1_road_2",
+        "A2_B1_road_3"
+      ]
+    },
+    "signs": {
+      "total": 80,
+      "visible": 80,
+      "triangles": 920,
+      "names": [
+        "Arrow_stem",
+        "Arrow_tip",
+        "Arrow_tip_1",
+        "Arrow_stem_1"
+      ]
+    },
+    "bays": {
+      "total": 792,
+      "visible": 792,
+      "triangles": 92940,
+      "names": [
+        "120mm_bay_side_marking_1",
+        "120mm_bay_side_marking_1_1",
+        "Bay_rear_marking_1",
+        "Bay_entry_marking_1"
+      ]
+    }
+  },
+  "draw": {
+    "frame": 1,
+    "calls": 75032,
+    "triangles": 7735714,
+    "points": 0,
+    "lines": 24
+  },
+  "batch": {
+    "scannedMeshes": 70305,
+    "eligibleMeshes": 33198,
+    "groupCount": 596,
+    "groupedMeshes": 30862,
+    "prepareCount": 1,
+    "restoreCount": 1,
+    "activeGroups": 0,
+    "activeInstances": 0,
+    "lastGroups": 596,
+    "lastInstances": 30862,
+    "estimatedDrawCallsSaved": 30266,
+    "lastSkippedHidden": 0,
+    "lastSkippedMoved": 0,
+    "lastSkippedChanged": 0
+  },
+  "camera": {
+    "position": [
+      -172.99903098040267,
+      175.95941858764556,
+      -249.9987887255034
+    ],
+    "target": [
+      27,
+      55.959999999403955,
+      0
+    ]
+  },
+  "state": {
+    "view": "whole",
+    "labels": true,
+    "glass": true,
+    "ceiling": false,
+    "lighting": true,
+    "chandeliers": false,
+    "rotate": false,
+    "paused": false,
+    "walls": true,
+    "furniture": true,
+    "toilets": true,
+    "core": true,
+    "mep": true,
+    "routes": false,
+    "clearances": false,
+    "risk": false,
+    "permissions": false,
+    "night": false,
+    "equipment": true,
+    "combined": false,
+    "restaurantDoors": false,
+    "conferenceLayout": "classroom",
+    "conferenceSplit": false,
+    "conferenceDoors": false,
+    "coordination": false,
+    "publicWC": true,
+    "wcClearances": false,
+    "wcDoors": false,
+    "hospitalityArt": true,
+    "hospitalityRisk": false,
+    "coreStairs": true,
+    "coreElectrical": true,
+    "coreWalls": true,
+    "coreRisk": false,
+    "coreRoutes": false,
+    "coreClearances": false,
+    "coreDoors": false,
+    "coreLevel": "all",
+    "rentalDoors": false,
+    "slabs": true,
+    "coreCeiling": false,
+    "landscape": true
+  }
+}

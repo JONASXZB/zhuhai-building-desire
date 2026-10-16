@@ -1,4 +1,18 @@
-# zhuhai building desire / HAIXU R8.2.9
+# zhuhai building desire / HAIXU R8.2.10
+
+2026-10-16。继续解决R829整栋卡顿，分支`codex/r8210-whole-view-performance`，来源`2870693`。先读`docs/R8210_CONTEXT.md`、修改记录与整栋卡顿台账。
+
+当前默认总览是明确标注的建筑外观子集，远景不画室内；完整细节、单层、剖切和绘图沿原完整模型。`r8210-overview.mjs`安全合并派生代理并缓存，透明/实例/负det/自定义shader等共享原资源fallback；同步可逆绘制恢复原节点。`r8210-ui.mjs`仅在主scene+原camera+whole/a1whole/a2whole+auto启用。不要写自动恢复附近楼层或把外观表示称为完整内装。
+
+查看器`数据/R8210/viewer.json`，模型仍为R828，整栋SHA`33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b`。不重建/复制GLB，不改室内布局或原材质资源，R828/R829专项字节和历史入口保留。最短构建`build:web`→`build:offline`；禁止为本次纯UI改动重建模型/integrate/draw。
+
+同环境完整→外观采样：双塔0.18→7.33fps，A1/A2约12fps，拖动82.62→1.02秒，首帧17.17→8.22秒；显示细节不同，软件GPU仍7—12fps、完整细节及首次解析仍慢。提交前`pnpm lint`通过（146个MJS语法检查），`pnpm test`单元70/70与保留模型检查304/304通过；网页28/28、工作流29/29、workflow contract通过。本地真实浏览器212/212通过、运行时错误0。断网离线启动顺序已修复，完整复测214/214通过，运行时错误0。 GitHub推送、Vercel及完整CI结果分别见`验证/R8210/post-publish-*.json`，以同一精确提交读回为准。
+
+SV1撤回、22/23/24F完整平面未覆盖、桥廊不计必要疏散出口及专业待确认标注保留。以下为历史上下文，现行范围以R8210为准。
+
+---
+
+# 历史上下文 / HAIXU R8.2.9
 
 2026-10-16。用户反馈加载、切层和旋转均卡顿，本版只优化查看器并记录问题；分支 `codex/r829-viewer-performance`，来源R828/`5d856af`。先读 `docs/R829_CONTEXT.md`、`R8.2.9_修改记录.md` 和 `docs/R829_查看器卡顿问题与改进.md`。
 

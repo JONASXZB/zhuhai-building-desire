@@ -105,3 +105,8 @@ output/playwright/
 海序_R8.2.9*离线3D查看器.html
 验证/R829/browser-failure.json
 验证/R829/post-publish-*.json
+
+# R8210 is a viewer-only release; generated offline entry and publication receipts stay local.
+海序_R8.2.10*离线3D查看器.html
+验证/R8210/browser-failure.json
+验证/R8210/post-publish-*.json

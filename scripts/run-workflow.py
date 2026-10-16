@@ -24,13 +24,32 @@ def r829_viewer_enabled(root):
         raise RuntimeError('R829 pinned R828 model gate differs')
     return True
 
+def r8210_viewer_enabled(root):
+    manifest = root/'数据/R8210/viewer.json'
+    if not manifest.exists():
+        return False
+    spec = json.loads(manifest.read_text())
+    expected = '33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b'
+    if (spec.get('version') != 'R8.2.10' or spec.get('modelVersion') != 'R8.2.8' or
+        spec.get('modelBuild') != '数据/R828/build.json' or spec.get('wholeSHA') != expected or
+        spec.get('geometryRebuilt') is not False):
+        raise RuntimeError('Invalid R8210 viewer-only metadata')
+    model_path = root/spec['modelBuild']
+    if not model_path.is_file():
+        raise RuntimeError('R8210 requires the committed R828 model gate')
+    model = json.loads(model_path.read_text())
+    if model.get('version') != spec['modelVersion'] or model.get('whole') != '/assets/'+expected+'.glb':
+        raise RuntimeError('R8210 pinned R828 model gate differs')
+    return True
+
 def pipeline(scope, browser=False):
     run('npm','run','lint')
     run(sys.executable,'scripts/check-workflow.py')
     run(sys.executable,'scripts/test-workflow.py')
     if scope == 'syntax':
         return
-    viewer_fix = r829_viewer_enabled(ROOT)
+    whole_viewer_fix = r8210_viewer_enabled(ROOT)
+    viewer_fix = whole_viewer_fix or r829_viewer_enabled(ROOT)
     if viewer_fix or (ROOT/'数据/R828/build.json').exists() or (ROOT/'数据/R827/build.json').exists() or (ROOT/'数据/R826/build.json').exists() or (ROOT/'数据/R824/build.json').exists() or (ROOT/'数据/R823/build.json').exists() or (ROOT/'数据/R822/build.json').exists() or (ROOT/'数据/R821/build.json').exists() or (ROOT/'数据/R82/build.json').exists():
         hotel_fix = (ROOT/'数据/R821/build.json').exists()
         space_fix = (ROOT/'数据/R822/build.json').exists()
@@ -60,7 +79,7 @@ def pipeline(scope, browser=False):
                     raise RuntimeError('Preview server not ready')
                 run('npm','run','test:browser' if hotel_fix or space_fix or design_fix or distinct_fix or p0_fix or withdrawal_fix or interior_fix or viewer_fix else 'test:browser:r82')
                 if scope == 'full':
-                    run('node','源文件/test-r829-browser.mjs' if viewer_fix else '源文件/test-r828-browser.mjs' if interior_fix else '源文件/test-r827-browser.mjs' if withdrawal_fix else '源文件/test-r826-browser.mjs' if p0_fix else '源文件/test-r824-browser.mjs' if distinct_fix else '源文件/test-r823-browser.mjs' if design_fix else '源文件/test-r822-browser.mjs' if space_fix else '源文件/test-r821-browser.mjs' if hotel_fix else '源文件/test-r82-browser.mjs','--offline')
+                    run('node','源文件/test-r8210-browser.mjs' if whole_viewer_fix else '源文件/test-r829-browser.mjs' if viewer_fix else '源文件/test-r828-browser.mjs' if interior_fix else '源文件/test-r827-browser.mjs' if withdrawal_fix else '源文件/test-r826-browser.mjs' if p0_fix else '源文件/test-r824-browser.mjs' if distinct_fix else '源文件/test-r823-browser.mjs' if design_fix else '源文件/test-r822-browser.mjs' if space_fix else '源文件/test-r821-browser.mjs' if hotel_fix else '源文件/test-r82-browser.mjs','--offline')
             finally:
                 server.terminate();server.wait(timeout=10)
         return

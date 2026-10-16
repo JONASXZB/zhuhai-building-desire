@@ -1,0 +1,128 @@
+{
+  "version": "R8.2.10",
+  "baselineVersion": "R8.2.9",
+  "label": "before",
+  "offline": false,
+  "url": "http://127.0.0.1:8791/",
+  "method": "Same Chrome SwiftShader, 960x640, DPR1, fresh browser; real first frame, each whole/tower view rotation for approximately 3 seconds; eight pointer steps scheduled over800ms, actual acknowledgement can be slower. R829 full geometry vs explicitly labelled R8210 exterior subset; not equivalent displayed detail or a hardware FPS promise.",
+  "startup": {
+    "firstFrameMs": 17168.30000001192,
+    "calls": 75032,
+    "triangles": 7735714,
+    "hardware": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+  },
+  "records": [
+    {
+      "id": "whole",
+      "select": {
+        "elapsedMs": 859.6999999880791,
+        "calls": 75032,
+        "triangles": 7735714
+      },
+      "motion": {
+        "elapsedMs": 10833.100000023842,
+        "frames": 2,
+        "fps": 0.18461936103198515,
+        "p95FrameIntervalMs": 7308.600000023842,
+        "p95RenderMs": 7307.900000035763,
+        "calls": 75032,
+        "triangles": 7735714,
+        "ratios": [
+          1
+        ],
+        "longTasks": [
+          {
+            "start": 21868.30000001192,
+            "duration": 7308
+          },
+          {
+            "start": 29176.900000035763,
+            "duration": 3524
+          }
+        ]
+      },
+      "proof": {
+        "display": "full",
+        "controller": null,
+        "originalRootRestored": true
+      }
+    },
+    {
+      "id": "a1whole",
+      "select": {
+        "elapsedMs": 3570,
+        "calls": 47302,
+        "triangles": 3699744
+      },
+      "motion": {
+        "elapsedMs": 5153.299999952316,
+        "frames": 2,
+        "fps": 0.38810082859886014,
+        "p95FrameIntervalMs": 3418.5,
+        "p95RenderMs": 3417.800000011921,
+        "calls": 47302,
+        "triangles": 3699744,
+        "ratios": [
+          1
+        ],
+        "longTasks": [
+          {
+            "start": 39896,
+            "duration": 3418
+          },
+          {
+            "start": 43314.5,
+            "duration": 1734
+          }
+        ]
+      },
+      "proof": {
+        "display": "full",
+        "controller": null,
+        "originalRootRestored": true
+      }
+    },
+    {
+      "id": "a2whole",
+      "select": {
+        "elapsedMs": 1814.800000011921,
+        "calls": 26296,
+        "triangles": 4016414
+      },
+      "motion": {
+        "elapsedMs": 6038.5,
+        "frames": 2,
+        "fps": 0.33120808147718805,
+        "p95FrameIntervalMs": 4232.099999964237,
+        "p95RenderMs": 4231.300000011921,
+        "calls": 26296,
+        "triangles": 4016414,
+        "ratios": [
+          1
+        ],
+        "longTasks": [
+          {
+            "start": 50419.60000002384,
+            "duration": 4231
+          },
+          {
+            "start": 54651.5,
+            "duration": 1806
+          }
+        ]
+      },
+      "proof": {
+        "display": "full",
+        "controller": null,
+        "originalRootRestored": true
+      }
+    }
+  ],
+  "drag": {
+    "steps": 8,
+    "scheduledMs": 800,
+    "elapsedMs": 82615
+  },
+  "errors": [],
+  "measuredAt": "2026-10-16T08:09:07.069Z"
+}

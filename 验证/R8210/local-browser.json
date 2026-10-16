@@ -1,0 +1,1240 @@
+{
+  "version": "R8.2.10",
+  "mode": "LOCAL",
+  "passed": true,
+  "validatedWholeSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "checks": [
+    {
+      "id": "R8210 specialist preserves the current model and real performance controller",
+      "pass": true
+    },
+    {
+      "id": "Current specialist initializes without runtime error",
+      "pass": true
+    },
+    {
+      "id": "Rejected shaft is marked withdrawn rather than accepted",
+      "pass": true
+    },
+    {
+      "id": "Professional confirmation remains pending",
+      "pass": true
+    },
+    {
+      "id": "Retained bridges are not necessary egress",
+      "pass": true
+    },
+    {
+      "id": "22/23/24 floor coverage limit retained",
+      "pass": true
+    },
+    {
+      "id": "Every office floor has recorded interior changes",
+      "pass": true
+    },
+    {
+      "id": "Specialist offers one overview and every current floor, without duplicate resource menu",
+      "pass": true
+    },
+    {
+      "id": "Rapid specialist selections share loading and commit only the current model",
+      "pass": true,
+      "detail": {
+        "same": 1,
+        "id": "a2f20",
+        "active": 1
+      }
+    },
+    {
+      "id": "Current specialist view p0overview",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f1",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f2",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f3",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f4",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f5",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f5",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f5",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f6",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f6",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f6",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f7",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f7",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f7",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f8",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f8",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f8",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f9",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f9",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f9",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f10",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f10",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f10",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f11",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f11",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f11",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f12",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f12",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f12",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f13",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f13",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f13",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f14",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f14",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f14",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f15",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f15",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f15",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f16",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f16",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f16",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f17",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f17",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f17",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f18",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f18",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f18",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f19",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f19",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f19",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f20",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a2f20",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a2f20",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a2f21",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f25",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f30",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f26",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f27",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f28",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f29",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2b2",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2b1",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f22",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f23",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a2f24",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view link22",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view link25",
+      "pass": true
+    },
+    {
+      "id": "Current specialist view a1f5",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f5",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f5",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f6",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f6",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f6",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f7",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f7",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f7",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f8",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f8",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f8",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f9",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f9",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f9",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f10",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f10",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f10",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f11",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f11",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f11",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f12",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f12",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f12",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f13",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f13",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f13",
+      "pass": true,
+      "detail": {
+        "total": 4,
+        "visible": 4,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f14",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f14",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f14",
+      "pass": true,
+      "detail": {
+        "total": 8,
+        "visible": 8,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f15",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f15",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f15",
+      "pass": true,
+      "detail": {
+        "total": 4,
+        "visible": 4,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f16",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f16",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f16",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f17",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f17",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f17",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f18",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f18",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f18",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f19",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f19",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f19",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Current specialist view a1f20",
+      "pass": true
+    },
+    {
+      "id": "Specialist records actual changes a1f20",
+      "pass": true
+    },
+    {
+      "id": "Current office lighting is visible without ceiling a1f20",
+      "pass": true,
+      "detail": {
+        "total": 12,
+        "visible": 12,
+        "lighting": true,
+        "ceiling": false
+      }
+    },
+    {
+      "id": "Specialist lighting switches actual meshes independently a1f7",
+      "pass": true,
+      "detail": {
+        "off": {
+          "total": 12,
+          "visible": 0,
+          "lighting": false,
+          "ceiling": false
+        },
+        "on": {
+          "total": 12,
+          "visible": 12,
+          "lighting": true,
+          "ceiling": false
+        }
+      }
+    },
+    {
+      "id": "Interior near view targets current update a1f7",
+      "pass": true
+    },
+    {
+      "id": "Specialist lighting switches actual meshes independently a2f7",
+      "pass": true,
+      "detail": {
+        "off": {
+          "total": 12,
+          "visible": 0,
+          "lighting": false,
+          "ceiling": false
+        },
+        "on": {
+          "total": 12,
+          "visible": 12,
+          "lighting": true,
+          "ceiling": false
+        }
+      }
+    },
+    {
+      "id": "Interior near view targets current update a2f7",
+      "pass": true
+    },
+    {
+      "id": "Specialist lighting switches actual meshes independently a2f20",
+      "pass": true,
+      "detail": {
+        "off": {
+          "total": 12,
+          "visible": 0,
+          "lighting": false,
+          "ceiling": false
+        },
+        "on": {
+          "total": 12,
+          "visible": 12,
+          "lighting": true,
+          "ceiling": false
+        }
+      }
+    },
+    {
+      "id": "Interior near view targets current update a2f20",
+      "pass": true
+    },
+    {
+      "id": "Bridge near view targets bridge rather than former shaft",
+      "pass": true
+    },
+    {
+      "id": "Current plan loads through #drawing",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer walls false",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer walls true",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer glass false",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer glass true",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer furniture false",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer furniture true",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer ceiling false",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer ceiling true",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer mep false",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer mep true",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer routes false",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer routes true",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer core false",
+      "pass": true
+    },
+    {
+      "id": "Specialist layer core true",
+      "pass": true
+    },
+    {
+      "id": "R8210 main exposes its current viewer manifest",
+      "pass": true
+    },
+    {
+      "id": "R8210 keeps inactive models cached outside the render scene",
+      "pass": true
+    },
+    {
+      "id": "Main viewer uses R828 interior model and actual initialization",
+      "pass": true
+    },
+    {
+      "id": "Main whole asset matches current accepted interior build",
+      "pass": true
+    },
+    {
+      "id": "Removed SV1 UI cannot be activated from current page",
+      "pass": true
+    },
+    {
+      "id": "Default desktop canvas uses nearly full viewport",
+      "pass": true
+    },
+    {
+      "id": "Old shaft candidate data is disabled",
+      "pass": true
+    },
+    {
+      "id": "Whole exterior reduces real draw submissions and keeps an explicit display label",
+      "pass": true,
+      "detail": {
+        "exterior": {
+          "frame": 3,
+          "calls": 1337,
+          "triangles": 240310,
+          "points": 0,
+          "lines": 0
+        },
+        "full": {
+          "frame": 4,
+          "calls": 75032,
+          "triangles": 7735714,
+          "points": 0,
+          "lines": 24
+        },
+        "proxyMeshes": 603,
+        "restored": true,
+        "display": "exterior",
+        "status": "建筑外观 · 室内请选楼层，或切换完整细节",
+        "mode": "exterior"
+      }
+    },
+    {
+      "id": "Complete detail actually renders the preserved whole interior geometry",
+      "pass": true,
+      "detail": {
+        "exterior": {
+          "frame": 3,
+          "calls": 1337,
+          "triangles": 240310,
+          "points": 0,
+          "lines": 0
+        },
+        "full": {
+          "frame": 4,
+          "calls": 75032,
+          "triangles": 7735714,
+          "points": 0,
+          "lines": 24
+        },
+        "proxyMeshes": 603,
+        "restored": true,
+        "display": "exterior",
+        "status": "建筑外观 · 室内请选楼层，或切换完整细节",
+        "mode": "exterior"
+      }
+    },
+    {
+      "id": "Exterior render restores all original root references and scene order",
+      "pass": true,
+      "detail": {
+        "exterior": {
+          "frame": 3,
+          "calls": 1337,
+          "triangles": 240310,
+          "points": 0,
+          "lines": 0
+        },
+        "full": {
+          "frame": 4,
+          "calls": 75032,
+          "triangles": 7735714,
+          "points": 0,
+          "lines": 24
+        },
+        "proxyMeshes": 603,
+        "restored": true,
+        "display": "exterior",
+        "status": "建筑外观 · 室内请选楼层，或切换完整细节",
+        "mode": "exterior"
+      }
+    },
+    {
+      "id": "Static model yields frames without repeated heavy drawing",
+      "pass": true,
+      "detail": {
+        "before": {
+          "rendered": 4,
+          "skipped": 2,
+          "updates": 2,
+          "invalidations": 19,
+          "lastReason": "model-state"
+        },
+        "after": {
+          "rendered": 5,
+          "skipped": 3,
+          "updates": 4,
+          "invalidations": 20,
+          "lastReason": "api-state"
+        }
+      }
+    },
+    {
+      "id": "Current main view whole",
+      "pass": true
+    },
+    {
+      "id": "Exterior applies only to overview whole",
+      "pass": true,
+      "detail": {
+        "mode": "exterior",
+        "calls": 1337
+      }
+    },
+    {
+      "id": "Current main view a1whole",
+      "pass": true
+    },
+    {
+      "id": "Exterior applies only to overview a1whole",
+      "pass": true,
+      "detail": {
+        "mode": "exterior",
+        "calls": 915
+      }
+    },
+    {
+      "id": "Current main view a2whole",
+      "pass": true
+    },
+    {
+      "id": "Exterior applies only to overview a2whole",
+      "pass": true,
+      "detail": {
+        "mode": "exterior",
+        "calls": 264
+      }
+    },
+    {
+      "id": "Current main view a2f1",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f2",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f4",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f20",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f22",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f23",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f24",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f26",
+      "pass": true
+    },
+    {
+      "id": "Current main view link22",
+      "pass": true
+    },
+    {
+      "id": "Current main view link25",
+      "pass": true
+    },
+    {
+      "id": "Current main view p0overview",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f5",
+      "pass": true
+    },
+    {
+      "id": "Current main view a2f7",
+      "pass": true
+    },
+    {
+      "id": "Exterior applies only to overview a2f7",
+      "pass": true,
+      "detail": {
+        "mode": "full",
+        "calls": 492
+      }
+    },
+    {
+      "id": "Current main view a2f12",
+      "pass": true
+    },
+    {
+      "id": "Current main view innovation5",
+      "pass": true
+    },
+    {
+      "id": "Current main view client7",
+      "pass": true
+    },
+    {
+      "id": "Current main view office",
+      "pass": true
+    },
+    {
+      "id": "Current main view rental20",
+      "pass": true
+    },
+    {
+      "id": "A1 floor menu has no duplicate entries",
+      "pass": true
+    },
+    {
+      "id": "Main update list matches actual floor client7",
+      "pass": true
+    },
+    {
+      "id": "Main lighting switches actual meshes independently client7",
+      "pass": true,
+      "detail": {
+        "off": {
+          "total": 12,
+          "visible": 0,
+          "lighting": false,
+          "ceiling": false
+        },
+        "on": {
+          "total": 12,
+          "visible": 12,
+          "lighting": true,
+          "ceiling": false
+        }
+      }
+    },
+    {
+      "id": "Main interior focus uses current update client7",
+      "pass": true
+    },
+    {
+      "id": "Main update list matches actual floor a2f7",
+      "pass": true
+    },
+    {
+      "id": "Main lighting switches actual meshes independently a2f7",
+      "pass": true,
+      "detail": {
+        "off": {
+          "total": 12,
+          "visible": 0,
+          "lighting": false,
+          "ceiling": false
+        },
+        "on": {
+          "total": 12,
+          "visible": 12,
+          "lighting": true,
+          "ceiling": false
+        }
+      }
+    },
+    {
+      "id": "Main interior focus uses current update a2f7",
+      "pass": true
+    },
+    {
+      "id": "Main update list matches actual floor a2f20",
+      "pass": true
+    },
+    {
+      "id": "Main lighting switches actual meshes independently a2f20",
+      "pass": true,
+      "detail": {
+        "off": {
+          "total": 12,
+          "visible": 0,
+          "lighting": false,
+          "ceiling": false
+        },
+        "on": {
+          "total": 12,
+          "visible": 12,
+          "lighting": true,
+          "ceiling": false
+        }
+      }
+    },
+    {
+      "id": "Main interior focus uses current update a2f20",
+      "pass": true
+    },
+    {
+      "id": "Top floor selector uses actual headquarters purpose",
+      "pass": true
+    },
+    {
+      "id": "Staff restaurant is named in the main toolbar",
+      "pass": true
+    },
+    {
+      "id": "Hotel layer points to the current specialist",
+      "pass": true
+    },
+    {
+      "id": "Camera action #r827Top",
+      "pass": true
+    },
+    {
+      "id": "Camera action #r827Front",
+      "pass": true
+    },
+    {
+      "id": "Camera action #r827Perspective",
+      "pass": true
+    },
+    {
+      "id": "Camera action #r827Reset",
+      "pass": true
+    },
+    {
+      "id": "Current plan loads through #r827Plan",
+      "pass": true
+    },
+    {
+      "id": "Current plan loads through #r827Plan",
+      "pass": true
+    },
+    {
+      "id": "Legacy bridge link13 has a real drawing or explicitly unavailable plan",
+      "pass": true
+    },
+    {
+      "id": "Legacy bridge link23 has a real drawing or explicitly unavailable plan",
+      "pass": true
+    },
+    {
+      "id": "Legacy bridge link24 has a real drawing or explicitly unavailable plan",
+      "pass": true
+    },
+    {
+      "id": "Details retain withdrawal and engineering limits",
+      "pass": true
+    },
+    {
+      "id": "Whole scene has no active rejected shaft or landing meshes",
+      "pass": true
+    },
+    {
+      "id": "Mobile page does not overflow horizontally",
+      "pass": true
+    },
+    {
+      "id": "Mobile floor selectors remain available",
+      "pass": true
+    },
+    {
+      "id": "Mobile detail sheet gives the model its own space",
+      "pass": true,
+      "detail": {
+        "height": 280.53125,
+        "overlap": 0
+      }
+    },
+    {
+      "id": "Closing mobile details restores the canvas",
+      "pass": true
+    },
+    {
+      "id": "Explicit capture still yields a populated PNG without a persistent drawing buffer",
+      "pass": true,
+      "detail": 56994
+    },
+    {
+      "id": "No runtime errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "professionalApproval": false
+}

@@ -1,0 +1,384 @@
+{
+  "sha256": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "bytes": 107633092,
+  "definitionCounts": {
+    "nodes": 143249,
+    "meshes": 11507,
+    "materials": 2353,
+    "textures": 36,
+    "accessors": 21271
+  },
+  "activeCounts": {
+    "nodes": 87888,
+    "unreferencedNodes": 55361,
+    "uniqueMeshes": 6199,
+    "uniqueMaterials": 1898,
+    "uniquePrimitiveGeometry": 4030,
+    "meshNodes": 69959,
+    "primitiveDraws": 69959,
+    "triangles": 3996461,
+    "vertices": 9939229
+  },
+  "byInheritedCategory": [
+    {
+      "category": "furniture",
+      "meshNodes": 34606,
+      "primitiveDraws": 34606,
+      "triangles": 2827003,
+      "vertices": 7588089,
+      "uniqueMeshes": 3355
+    },
+    {
+      "category": "UNCLASSIFIED",
+      "meshNodes": 8860,
+      "primitiveDraws": 8860,
+      "triangles": 323377,
+      "vertices": 514403,
+      "uniqueMeshes": 616
+    },
+    {
+      "category": "stairs",
+      "meshNodes": 4002,
+      "primitiveDraws": 4002,
+      "triangles": 148368,
+      "vertices": 398232,
+      "uniqueMeshes": 22
+    },
+    {
+      "category": "walls",
+      "meshNodes": 7148,
+      "primitiveDraws": 7148,
+      "triangles": 120288,
+      "vertices": 266636,
+      "uniqueMeshes": 284
+    },
+    {
+      "category": "lighting",
+      "meshNodes": 3265,
+      "primitiveDraws": 3265,
+      "triangles": 115456,
+      "vertices": 213604,
+      "uniqueMeshes": 560
+    },
+    {
+      "category": "bays",
+      "meshNodes": 792,
+      "primitiveDraws": 792,
+      "triangles": 92940,
+      "vertices": 112832,
+      "uniqueMeshes": 120
+    },
+    {
+      "category": "structure",
+      "meshNodes": 1732,
+      "primitiveDraws": 1732,
+      "triangles": 73368,
+      "vertices": 192256,
+      "uniqueMeshes": 249
+    },
+    {
+      "category": "routes",
+      "meshNodes": 1067,
+      "primitiveDraws": 1067,
+      "triangles": 42708,
+      "vertices": 80732,
+      "uniqueMeshes": 85
+    },
+    {
+      "category": "signage",
+      "meshNodes": 99,
+      "primitiveDraws": 99,
+      "triangles": 37458,
+      "vertices": 112034,
+      "uniqueMeshes": 71
+    },
+    {
+      "category": "doors",
+      "meshNodes": 682,
+      "primitiveDraws": 682,
+      "triangles": 32808,
+      "vertices": 91860,
+      "uniqueMeshes": 13
+    },
+    {
+      "category": "slabs",
+      "meshNodes": 2005,
+      "primitiveDraws": 2005,
+      "triangles": 29220,
+      "vertices": 64020,
+      "uniqueMeshes": 189
+    },
+    {
+      "category": "products",
+      "meshNodes": 162,
+      "primitiveDraws": 162,
+      "triangles": 21812,
+      "vertices": 29318,
+      "uniqueMeshes": 52
+    },
+    {
+      "category": "lifts",
+      "meshNodes": 611,
+      "primitiveDraws": 611,
+      "triangles": 21600,
+      "vertices": 59040,
+      "uniqueMeshes": 29
+    },
+    {
+      "category": "mep",
+      "meshNodes": 563,
+      "primitiveDraws": 563,
+      "triangles": 19896,
+      "vertices": 34732,
+      "uniqueMeshes": 101
+    },
+    {
+      "category": "equipment",
+      "meshNodes": 1021,
+      "primitiveDraws": 1021,
+      "triangles": 15444,
+      "vertices": 29548,
+      "uniqueMeshes": 46
+    },
+    {
+      "category": "clearances",
+      "meshNodes": 186,
+      "primitiveDraws": 186,
+      "triangles": 13648,
+      "vertices": 23168,
+      "uniqueMeshes": 47
+    },
+    {
+      "category": "glass",
+      "meshNodes": 401,
+      "primitiveDraws": 401,
+      "triangles": 13468,
+      "vertices": 36732,
+      "uniqueMeshes": 56
+    },
+    {
+      "category": "art",
+      "meshNodes": 276,
+      "primitiveDraws": 276,
+      "triangles": 10780,
+      "vertices": 16597,
+      "uniqueMeshes": 14
+    },
+    {
+      "category": "ceiling",
+      "meshNodes": 1036,
+      "primitiveDraws": 1036,
+      "triangles": 10151,
+      "vertices": 20489,
+      "uniqueMeshes": 393
+    },
+    {
+      "category": "core",
+      "meshNodes": 620,
+      "primitiveDraws": 620,
+      "triangles": 7824,
+      "vertices": 16800,
+      "uniqueMeshes": 56
+    },
+    {
+      "category": "planting",
+      "meshNodes": 135,
+      "primitiveDraws": 135,
+      "triangles": 6240,
+      "vertices": 16980,
+      "uniqueMeshes": 6
+    },
+    {
+      "category": "fixtures",
+      "meshNodes": 134,
+      "primitiveDraws": 134,
+      "triangles": 4092,
+      "vertices": 4819,
+      "uniqueMeshes": 19
+    },
+    {
+      "category": "toilets",
+      "meshNodes": 132,
+      "primitiveDraws": 132,
+      "triangles": 2412,
+      "vertices": 4024,
+      "uniqueMeshes": 71
+    },
+    {
+      "category": "transport",
+      "meshNodes": 112,
+      "primitiveDraws": 112,
+      "triangles": 2352,
+      "vertices": 4144,
+      "uniqueMeshes": 7
+    },
+    {
+      "category": "risk",
+      "meshNodes": 124,
+      "primitiveDraws": 124,
+      "triangles": 1488,
+      "vertices": 2976,
+      "uniqueMeshes": 17
+    },
+    {
+      "category": "signs",
+      "meshNodes": 80,
+      "primitiveDraws": 80,
+      "triangles": 920,
+      "vertices": 1840,
+      "uniqueMeshes": 6
+    },
+    {
+      "category": "ground",
+      "meshNodes": 26,
+      "primitiveDraws": 26,
+      "triangles": 312,
+      "vertices": 624,
+      "uniqueMeshes": 3
+    },
+    {
+      "category": "seating",
+      "meshNodes": 24,
+      "primitiveDraws": 24,
+      "triangles": 288,
+      "vertices": 576,
+      "uniqueMeshes": 3
+    },
+    {
+      "category": "facade",
+      "meshNodes": 3,
+      "primitiveDraws": 3,
+      "triangles": 196,
+      "vertices": 588,
+      "uniqueMeshes": 3
+    },
+    {
+      "category": "roads",
+      "meshNodes": 16,
+      "primitiveDraws": 16,
+      "triangles": 192,
+      "vertices": 504,
+      "uniqueMeshes": 11
+    },
+    {
+      "category": "platform",
+      "meshNodes": 12,
+      "primitiveDraws": 12,
+      "triangles": 144,
+      "vertices": 288,
+      "uniqueMeshes": 3
+    },
+    {
+      "category": "garden",
+      "meshNodes": 9,
+      "primitiveDraws": 9,
+      "triangles": 108,
+      "vertices": 216,
+      "uniqueMeshes": 3
+    },
+    {
+      "category": "paving",
+      "meshNodes": 6,
+      "primitiveDraws": 6,
+      "triangles": 100,
+      "vertices": 240,
+      "uniqueMeshes": 2
+    },
+    {
+      "category": "cafe",
+      "meshNodes": 0,
+      "primitiveDraws": 0,
+      "triangles": 0,
+      "vertices": 0,
+      "uniqueMeshes": 0
+    },
+    {
+      "category": "reservations",
+      "meshNodes": 12,
+      "primitiveDraws": 12,
+      "triangles": 0,
+      "vertices": 288,
+      "uniqueMeshes": 3
+    },
+    {
+      "category": "ground_redesign",
+      "meshNodes": 0,
+      "primitiveDraws": 0,
+      "triangles": 0,
+      "vertices": 0,
+      "uniqueMeshes": 0
+    },
+    {
+      "category": "labels",
+      "meshNodes": 0,
+      "primitiveDraws": 0,
+      "triangles": 0,
+      "vertices": 0,
+      "uniqueMeshes": 0
+    },
+    {
+      "category": "landscape",
+      "meshNodes": 0,
+      "primitiveDraws": 0,
+      "triangles": 0,
+      "vertices": 0,
+      "uniqueMeshes": 0
+    },
+    {
+      "category": "corridor",
+      "meshNodes": 0,
+      "primitiveDraws": 0,
+      "triangles": 0,
+      "vertices": 0,
+      "uniqueMeshes": 0
+    }
+  ],
+  "byAlpha": [
+    {
+      "alphaMode": "BLEND",
+      "meshNodes": 2240,
+      "primitiveDraws": 2240,
+      "triangles": 77050,
+      "vertices": 145474
+    },
+    {
+      "alphaMode": "OPAQUE",
+      "meshNodes": 67719,
+      "primitiveDraws": 67719,
+      "triangles": 3907537,
+      "vertices": 9773875
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_emissive_strength",
+    "KHR_materials_unlit",
+    "EXT_mesh_gpu_instancing",
+    "KHR_materials_transmission",
+    "KHR_materials_volume"
+  ],
+  "extensionsRequired": [
+    "EXT_mesh_gpu_instancing"
+  ],
+  "lodNodes": [],
+  "note": "GLB metadata profile, not actual WebGL drawcalls; see baseline-profile and performance reports for runtime measurements.",
+  "conservativeShellCandidate": {
+    "note": "Read-only estimate; requires visual review before adoption; no source file modified",
+    "keepNamedAncestorRegex": "^(?:Facade_\\d+_F\\d+|A2_FUTURE_FACADE_RIBBONS|A2_120m_FACETED_CROWN|HAIXU_CAMPUS_LANDSCAPE_R71|Floor_slab_|Roof_deck_|Ground_structural_slab_|Parking_structural_slab_)",
+    "meshNodes": 4585,
+    "primitiveDraws": 4585,
+    "triangles": 128030,
+    "vertices": 322506,
+    "materials": 286,
+    "groupingReasons": {
+      "path": 490,
+      "slabs": 2005,
+      "roads": 16,
+      "platform": 12,
+      "structure": 1732,
+      "glass": 294,
+      "ground": 26,
+      "garden": 9,
+      "facade": 1
+    }
+  }
+}

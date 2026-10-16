@@ -34,7 +34,8 @@ class WorkflowTests(unittest.TestCase):
                  'r826-special-viewer','build-viewer-r826','r826-render-readiness','r826-plan-annotations',
                  'r827-ui','r827-special-viewer','build-viewer-r827',
                  'r828-ui','r828-special-viewer','build-viewer-r828',
-                 'r829-ui','r829-performance','r829-special-viewer','build-viewer-r829']
+                 'r829-ui','r829-performance','r829-special-viewer','build-viewer-r829',
+                 'r8210-ui','r8210-whole','build-viewer-r8210']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=ui')
@@ -387,5 +388,46 @@ class R829Workflow(unittest.TestCase):
             (root/'数据/R828/build.json').write_text(json.dumps({'version':'R8.2.8','whole':'/assets/'+('0'*64)+'.glb'}))
             with self.assertRaisesRegex(RuntimeError,'pinned R828 model gate differs'):
                 w.r829_viewer_enabled(root)
+
+class R8210Workflow(R829Workflow):
+    def fixture(self,root):
+        previous=super().fixture(root)
+        (root/'数据/R8210').mkdir(parents=True)
+        profile={**previous,'version':'R8.2.10'}
+        (root/'数据/R8210/viewer.json').write_text(json.dumps(profile))
+        return profile
+
+    def test_viewer_full_validation_prefers_r829_and_does_not_rebuild_geometry(self):
+        w=self.workflow()
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);self.fixture(root)
+            with patch.object(w,'ROOT',root),patch.object(w,'run') as run, \
+                 patch('subprocess.Popen') as server,patch('urllib.request.urlopen'):
+                server.return_value.poll.return_value=None
+                w.pipeline('full',True)
+                calls=[c.args for c in run.call_args_list]
+            for command in ['build:web','build:offline','test:web','test:browser']:
+                self.assertIn(('npm','run',command),calls)
+            self.assertIn(('npm','test'),calls)
+            self.assertIn(('node','源文件/test-r8210-browser.mjs','--offline'),calls)
+            self.assertNotIn(('node','源文件/test-r829-browser.mjs','--offline'),calls)
+            for command in ['build:local','validate:local','integrate','draw']:
+                self.assertNotIn(('npm','run',command),calls)
+
+    def test_viewer_requires_unchanged_r828_gate_and_explicit_geometry_false(self):
+        w=self.workflow()
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);profile=self.fixture(root)
+            self.assertTrue(w.r8210_viewer_enabled(root))
+            (root/'数据/R8210/viewer.json').write_text(json.dumps({**profile,'geometryRebuilt':True}))
+            with self.assertRaisesRegex(RuntimeError,'Invalid R8210 viewer-only metadata'):
+                w.r8210_viewer_enabled(root)
+            (root/'数据/R8210/viewer.json').write_text(json.dumps(profile))
+            (root/'数据/R828/build.json').unlink()
+            with self.assertRaisesRegex(RuntimeError,'requires the committed R828 model gate'):
+                w.r8210_viewer_enabled(root)
+            (root/'数据/R828/build.json').write_text(json.dumps({'version':'R8.2.8','whole':'/assets/'+('0'*64)+'.glb'}))
+            with self.assertRaisesRegex(RuntimeError,'pinned R828 model gate differs'):
+                w.r8210_viewer_enabled(root)
 
 unittest.main()

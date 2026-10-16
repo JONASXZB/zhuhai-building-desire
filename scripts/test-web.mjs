@@ -237,15 +237,52 @@ test('R829 restores only committed model generations and never invents R829 geom
   await assert.rejects(fs.access(path.join(root,'模型/R829')),e=>e.code==='ENOENT');
 });
 
-test('R829 package scripts run the new viewer checks and retain R828 history and geometry validation',async()=>{
+test('R829 package aliases retain the previous viewer checks and R828 geometry validation',async()=>{
   const root=path.resolve(import.meta.dirname,'..'),pkg=JSON.parse(await fs.readFile(path.join(root,'package.json'),'utf8'));
-  assert.equal(pkg.version,'8.2.9');
-  assert.equal(pkg.scripts['build:viewer'],'node 源文件/build-viewer-r829.mjs');
-  assert.equal(pkg.scripts['build:offline'],'python3 源文件/build-offline-r829.py');
-  assert.equal(pkg.scripts['test:browser'],'node 源文件/test-r829-browser.mjs');
-  assert.equal(pkg.scripts['test:offline'],'node 源文件/test-r829-browser.mjs --offline');
+  assert.equal(pkg.scripts['build:viewer:r829'],'node 源文件/build-viewer-r829.mjs');
+  assert.equal(pkg.scripts['build:offline:r829'],'python3 源文件/build-offline-r829.py');
+  assert.equal(pkg.scripts['test:browser:r829'],'node 源文件/test-r829-browser.mjs');
+  assert.equal(pkg.scripts['test:offline:r829'],'node 源文件/test-r829-browser.mjs --offline');
   assert.match(pkg.scripts.test,/scripts\/test-r829-\*\.mjs/);
   assert.match(pkg.scripts.test,/源文件\/validate-r828\.mjs$/);
   assert.equal(pkg.scripts['build:viewer:r828'],'node 源文件/build-viewer-r828.mjs');
   assert.equal(pkg.scripts['test:browser:r828'],'node 源文件/test-r828-browser.mjs');
+});
+
+async function viewer8210Fixture(root) {
+  const spec=await viewer829Fixture(root);
+  await fs.mkdir(path.join(root,'数据/R8210'),{recursive:true});
+  const current={...spec,version:'R8.2.10'};
+  await fs.writeFile(path.join(root,'数据/R8210/viewer.json'),JSON.stringify(current));
+  return current;
+}
+test('R8210 takes priority while preserving R829 fallback and the exact R828 model identity',async t=>{
+  const {root}=await fixture(t);await viewer8210Fixture(root);
+  assert.deepEqual(await selectViewerVersion(root),{key:'R8210',version:'R8.2.10',builder:'build-viewer-r8210.mjs'});
+  await fs.rm(path.join(root,'数据/R8210/viewer.json'));
+  assert.deepEqual(await selectViewerVersion(root),{key:'R829',version:'R8.2.9',builder:'build-viewer-r829.mjs'});
+});
+test('R8210 fails closed on altered model pins, flags, missing gates and malformed manifests',async t=>{
+  const {root}=await fixture(t),spec=await viewer8210Fixture(root),file=path.join(root,'数据/R8210/viewer.json');
+  for(const changed of [{version:'R8.2.9'},{modelVersion:'R8.2.7'},{modelBuild:'../outside.json'},
+      {wholeSHA:'0'.repeat(64)},{geometryRebuilt:true},{geometryRebuilt:0}]){
+    await fs.writeFile(file,JSON.stringify({...spec,...changed}));
+    await assert.rejects(selectViewerVersion(root),/Invalid R8210 viewer-only metadata/);
+  }
+  await fs.writeFile(file,'{malformed');await assert.rejects(selectViewerVersion(root),SyntaxError);
+  await fs.writeFile(file,JSON.stringify(spec));
+  const gate=path.join(root,'数据/R828/build.json');
+  await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/requires the committed R828 model gate/);
+  await fs.writeFile(gate,JSON.stringify({version:'R8.2.8',whole:'/assets/'+('0'.repeat(64))+'.glb'}));
+  await assert.rejects(selectViewerVersion(root),/R8210 pinned R828 model gate differs/);
+});
+test('R8210 current package scripts retain historical versions and never select a geometry builder',async()=>{
+  const root=path.resolve(import.meta.dirname,'..'),pkg=JSON.parse(await fs.readFile(path.join(root,'package.json'),'utf8'));
+  assert.equal(pkg.version,'8.2.10');
+  assert.equal(pkg.scripts['build:viewer'],'node 源文件/build-viewer-r8210.mjs');
+  assert.equal(pkg.scripts['build:offline'],'python3 源文件/build-offline-r8210.py');
+  assert.equal(pkg.scripts['test:browser'],'node 源文件/test-r8210-browser.mjs');
+  assert.equal(pkg.scripts['test:offline'],'node 源文件/test-r8210-browser.mjs --offline');
+  assert.match(pkg.scripts.test,/scripts\/test-r8210-\*\.mjs/);
+  assert.match(pkg.scripts.test,/源文件\/validate-r828\.mjs$/);
 });

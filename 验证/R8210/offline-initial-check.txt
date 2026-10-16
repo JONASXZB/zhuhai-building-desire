@@ -1,0 +1,5 @@
+{"phase":"SPECIAL","checks":147}
+{"phase":"MAIN_READY","checks":147}
+{"phase":"MAIN_VIEWS","checks":184}
+{"phase":"MAIN_INTERIOR","checks":194}
+{"mode":"OFFLINE","passed":false,"checks":214,"failed":[{"id":"R8210 specialist preserves the current model and real performance controller","pass":false},{"id":"No runtime errors","pass":false,"detail":["TypeError: Cannot read properties of undefined (reading 'then')"]}],"errors":["TypeError: Cannot read properties of undefined (reading 'then')"]}

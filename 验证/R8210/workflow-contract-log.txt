@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.10 workflow:check
+> python3 scripts/check-workflow.py
+
+{"workflowContract": "PASS", "releaseAssetPaths": 90, "pythonSyntax": "PASS", "uploadBoundaries": "PASS"}

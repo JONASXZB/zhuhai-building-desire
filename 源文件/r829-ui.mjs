@@ -8,7 +8,7 @@ export function mountR829({api}){
  const base=window.HAIXU_R828_UI,scene=api.models.whole.parent,cache=new T.Group();cache.name='R829_INACTIVE_MODEL_CACHE';
  const scope=createSceneModelScope({models:api.models,scene,cache}),lighting=createLightingIndex();
  function applyLighting(){lighting.apply(api.models[api.state.view],api.state.lighting);for(const selector of ['#r828Lighting','#lighting','[data-r7="lighting"]']){const e=document.querySelector(selector);if(e)e.checked=!!api.state.lighting;}}
- const render=api.renderer.render;api.renderer.render=function(scene,camera){scope.sync();const model=api.models[api.state.view];return model?getFurnitureBatches(model).render(()=>render.call(this,scene,camera)):render.call(this,scene,camera);};
+ const render=api.renderer.render;api.renderer.render=function(scene,camera){scope.sync();const model=api.models[api.state.view];const draw=()=>render.call(this,scene,camera),full=()=>model?getFurnitureBatches(model).render(draw):draw();return window.R8210_DATA&&window.HAIXU_R8210_UI?window.HAIXU_R8210_UI.render(model,scene,camera,draw,full):full();};
  base.renderCadence.setMinFrameInterval(0);
  const quality=attachAdaptiveQuality({renderer:api.renderer,controls:api.controls,root:document.querySelector('#stage'),cadence:base.renderCadence,isAnimating:()=>!!api.state.rotate&&!api.state.paused});
  const row=document.createElement('label');row.className='r828-lighting-control';row.innerHTML='<span>查看效果</span><select id="r829Quality" aria-label="查看效果"><option value="auto">流畅优先（停下后清晰）</option><option value="detail">细节优先</option></select>';document.querySelector('#viewControls').prepend(row);row.querySelector('select').onchange=e=>quality.setMode(e.target.value);

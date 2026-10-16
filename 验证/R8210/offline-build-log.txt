@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.10 build:offline
+> python3 源文件/build-offline-r8210.py
+
+{"offline": "/Users/jonas/Documents/设计/HAIXU_R8_2_6_P0实施_2026-10-13/zhuhai-building-desire/海序_R8.2.10_整栋流畅查看_离线3D查看器.html", "sharedAssets": 223, "manifestCounts": {"海序_R8.2.10_整栋流畅查看_专项查看器.html": 53, "海序_R8.2.10_整栋流畅查看_离线3D查看器.html": 223}, "MiB": 139.7, "requiresFolderTogether": true, "externalNetworkRequired": false, "assetLoading": "requested resource scripts only", "decompression": "on-demand gzip to Blob", "bootstrapEagerAssetScripts": 0, "bootstrapEagerDecompressions": 0, "runtimeReport": "window.HAIXU_OFFLINE_RUNTIME.report()"}
