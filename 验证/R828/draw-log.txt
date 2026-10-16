@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.8 draw
+> node 源文件/draw-r828.mjs
+
+{"version":"R8.2.8","plans":50,"drawings":51,"officeFloorsUpdated":32,"furnitureUpdates":91,"lightingGroups":91,"fixtureCount":273,"shaftStatus":"WITHDRAWN","professionalApproval":false}

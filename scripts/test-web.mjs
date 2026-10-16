@@ -124,3 +124,57 @@ test('R827 corrupted compressed source cannot create a published model',async t=
  await assert.rejects(restoreCommittedWholeModels(root),/Restored model checksum differs/);
  await assert.rejects(fs.access(path.join(root,'发布/assets',digest+'.glb')),e=>e.code==='ENOENT');
 });
+
+test('R828 current metadata takes precedence and its absence falls back to archived R827',async t=>{
+ const {root}=await fixture(t);
+ for(const key of ['R826','R827','R828']){
+  await fs.mkdir(path.join(root,'数据',key),{recursive:true});
+  await fs.writeFile(path.join(root,'数据',key,'build.json'),'{}');
+ }
+ assert.deepEqual(await selectViewerVersion(root),{key:'R828',version:'R8.2.8',builder:'build-viewer-r828.mjs'});
+ await fs.rm(path.join(root,'数据/R828'),{recursive:true});
+ assert.deepEqual(await selectViewerVersion(root),{key:'R827',version:'R8.2.7',builder:'build-viewer-r827.mjs'});
+});
+
+test('R828 fresh clone restores both versions and refuses to overwrite an edited current model',async t=>{
+ const {root,bytes}=await fixture(t),copies=[];
+ for(const [key,size] of [['R827',20],['R828',24]]){
+  const model=Buffer.alloc(size);bytes.copy(model);model.writeUInt32LE(size,8);
+  const digest=crypto.createHash('sha256').update(model).digest('hex');
+  const source='数据/'+key+'/whole-source.glb.gz',whole='assets/'+digest+'.glb';
+  await fs.mkdir(path.join(root,'数据',key),{recursive:true});
+  await fs.writeFile(path.join(root,source),gzipSync(model));
+  await fs.writeFile(path.join(root,'数据',key,'build.json'),JSON.stringify({whole,wholeCompressedSource:source}));
+  copies.push({model,target:path.join(root,'发布',whole)});
+ }
+ await restoreCommittedWholeModels(root);
+ for(const {model,target} of copies)assert.deepEqual(await fs.readFile(target),model);
+ await restoreCommittedWholeModels(root);
+ await fs.writeFile(copies[1].target,'edited current interior');
+ await assert.rejects(restoreCommittedWholeModels(root),/Refuse to replace changed published model/);
+ assert.equal(await fs.readFile(copies[1].target,'utf8'),'edited current interior');
+ assert.deepEqual(await fs.readFile(copies[0].target),copies[0].model);
+});
+
+test('R828 checksum mismatch fails closed without publishing a partial current model',async t=>{
+ const {root}=await fixture(t),digest='0'.repeat(64);
+ await fs.mkdir(path.join(root,'数据/R828'),{recursive:true});
+ await fs.writeFile(path.join(root,'数据/R828/whole-source.glb.gz'),gzipSync(Buffer.from('incorrect interior source')));
+ await fs.writeFile(path.join(root,'数据/R828/build.json'),JSON.stringify({
+  whole:'assets/'+digest+'.glb',wholeCompressedSource:'数据/R828/whole-source.glb.gz'
+ }));
+ await assert.rejects(restoreCommittedWholeModels(root),/Restored model checksum differs/);
+ await assert.rejects(fs.access(path.join(root,'发布/assets',digest+'.glb')),e=>e.code==='ENOENT');
+});
+
+test('R828 invalid gzip fails closed without replacing an archived model',async t=>{
+ const {root,bytes,name}=await fixture(t),digest='0'.repeat(64);
+ await fs.mkdir(path.join(root,'数据/R828'),{recursive:true});
+ await fs.writeFile(path.join(root,'数据/R828/whole-source.glb.gz'),'invalid gzip source');
+ await fs.writeFile(path.join(root,'数据/R828/build.json'),JSON.stringify({
+  whole:'assets/'+digest+'.glb',wholeCompressedSource:'数据/R828/whole-source.glb.gz'
+ }));
+ await assert.rejects(restoreCommittedWholeModels(root),{code:'Z_DATA_ERROR'});
+ await assert.rejects(fs.access(path.join(root,'发布/assets',digest+'.glb')),e=>e.code==='ENOENT');
+ assert.deepEqual(await fs.readFile(path.join(root,'发布/assets',name)),bytes);
+});

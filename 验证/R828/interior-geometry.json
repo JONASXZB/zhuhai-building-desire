@@ -1,0 +1,3293 @@
+{
+  "version": "R8.2.8",
+  "passed": true,
+  "validatedWholeSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "checks": [
+    {
+      "id": "Exactly 32 identified office floors receive actual current revision geometry",
+      "pass": true
+    },
+    {
+      "id": "Exactly 50 current plans retain tower aliases and unavailable-floor metadata",
+      "pass": true
+    },
+    {
+      "id": "Recorded furniture and real fixture counts match plan records",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f5_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f5_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f5_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f5_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f5_AMENITY_1_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f5_AMENITY_1_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f5_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f5_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f5_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f5_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f5_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f5_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f5_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f5_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f5_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f5_AMENITY_1_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f5_AMENITY_1_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f5_AMENITY_1_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f5_AMENITY_1_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f5_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f6_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f6_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f6_AMENITY_14_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f6_AMENITY_14_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f6_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f6_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f6_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f6_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f6_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f6_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f6_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f6_AMENITY_14_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f6_AMENITY_14_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f6_AMENITY_14_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f6_AMENITY_14_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f6_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f6_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f6_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f6_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f6_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f7_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f7_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f7_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f7_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f7_AMENITY_14_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f7_AMENITY_14_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f7_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f7_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f7_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f7_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f7_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f7_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f7_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f7_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f7_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f7_AMENITY_14_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f7_AMENITY_14_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f7_AMENITY_14_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f7_AMENITY_14_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f7_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f8_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f8_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f8_AMENITY_5_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f8_AMENITY_5_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f8_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f8_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f8_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f8_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f8_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f8_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f8_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f8_AMENITY_5_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f8_AMENITY_5_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f8_AMENITY_5_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f8_AMENITY_5_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f8_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f8_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f8_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f8_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f8_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f9_AMENITY_7_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f9_AMENITY_7_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f9_AMENITY_8_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f9_AMENITY_8_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f9_AMENITY_14_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f9_AMENITY_14_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f9_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f9_AMENITY_7_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f9_AMENITY_7_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f9_AMENITY_7_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f9_AMENITY_7_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f9_AMENITY_8_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f9_AMENITY_8_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f9_AMENITY_8_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f9_AMENITY_8_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f9_AMENITY_14_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f9_AMENITY_14_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f9_AMENITY_14_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f9_AMENITY_14_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f9_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f10_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f10_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f10_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f10_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f10_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f10_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f10_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f10_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f10_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f10_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f10_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f10_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f10_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f10_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f10_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f10_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f10_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f10_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f10_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f10_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f11_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f11_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f11_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f11_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f11_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f11_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f11_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f11_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f11_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f11_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f11_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f11_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f11_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f11_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f11_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f11_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f11_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f11_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f11_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f11_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f12_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f12_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f12_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f12_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f12_AMENITY_5_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f12_AMENITY_5_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f12_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f12_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f12_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f12_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f12_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f12_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f12_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f12_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f12_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f12_AMENITY_5_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f12_AMENITY_5_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f12_AMENITY_5_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f12_AMENITY_5_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f12_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f13_AMENITY_8_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f13_AMENITY_8_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f13_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f13_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f13_AMENITY_14_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f13_AMENITY_14_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f13_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f13_AMENITY_8_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f13_AMENITY_8_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f13_AMENITY_8_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f13_AMENITY_8_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f13_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f13_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f13_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f13_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f13_AMENITY_14_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f13_AMENITY_14_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f13_AMENITY_14_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f13_AMENITY_14_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f13_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f14_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f14_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f14_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f14_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f14_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f14_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f14_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f14_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f14_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f14_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f14_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f14_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f14_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f14_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f14_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f14_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f14_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f14_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f14_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f14_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f15_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f15_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f15_AMENITY_8_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f15_AMENITY_8_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f15_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f15_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f15_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f15_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f15_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f15_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f15_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f15_AMENITY_8_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f15_AMENITY_8_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f15_AMENITY_8_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f15_AMENITY_8_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f15_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f15_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f15_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f15_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f15_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f16_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f16_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f16_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f16_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f16_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f16_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f16_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f16_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f16_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f16_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f16_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f16_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f16_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f16_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f16_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f16_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f16_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f16_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f16_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f16_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f17_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f17_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f17_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f17_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f17_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f17_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f17_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f17_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f17_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f17_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f17_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f17_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f17_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f17_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f17_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f17_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f17_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f17_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f17_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f17_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f18_AMENITY_5_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f18_AMENITY_5_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f18_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f18_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f18_AMENITY_1_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f18_AMENITY_1_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f18_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f18_AMENITY_5_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f18_AMENITY_5_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f18_AMENITY_5_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f18_AMENITY_5_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f18_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f18_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f18_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f18_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f18_AMENITY_1_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f18_AMENITY_1_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f18_AMENITY_1_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f18_AMENITY_1_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f18_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f19_AMENITY_14_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f19_AMENITY_14_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f19_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f19_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f19_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f19_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f19_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f19_AMENITY_14_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f19_AMENITY_14_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f19_AMENITY_14_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f19_AMENITY_14_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f19_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f19_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f19_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f19_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f19_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f19_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f19_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f19_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f19_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f20_VIP_LOUNGE_A_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f20_VIP_LOUNGE_A_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f20_VIP_LOUNGE_B_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f20_VIP_LOUNGE_B_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a2f20_EXEC_LIBRARY_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a2f20_EXEC_LIBRARY_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a2f20_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a2f20_VIP_LOUNGE_A_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f20_VIP_LOUNGE_A_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f20_VIP_LOUNGE_A_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f20_VIP_LOUNGE_A_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f20_VIP_LOUNGE_B_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f20_VIP_LOUNGE_B_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f20_VIP_LOUNGE_B_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f20_VIP_LOUNGE_B_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a2f20_EXEC_LIBRARY_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a2f20_EXEC_LIBRARY_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f20_EXEC_LIBRARY_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a2f20_EXEC_LIBRARY_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2f20_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f5_AMENITY_1_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f5_AMENITY_1_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f5_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f5_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f5_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f5_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f5_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f5_AMENITY_1_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f5_AMENITY_1_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f5_AMENITY_1_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f5_AMENITY_1_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f5_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f5_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f5_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f5_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f5_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f5_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f5_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f5_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f5_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f6_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f6_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f6_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f6_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f6_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f6_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f6_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f6_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f6_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f6_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f6_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f6_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f6_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f6_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f6_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f6_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f6_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f6_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f6_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f6_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f7_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f7_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f7_AMENITY_14_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f7_AMENITY_14_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f7_AMENITY_15_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f7_AMENITY_15_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f7_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f7_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f7_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f7_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f7_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f7_AMENITY_14_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f7_AMENITY_14_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f7_AMENITY_14_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f7_AMENITY_14_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f7_AMENITY_15_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f7_AMENITY_15_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f7_AMENITY_15_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f7_AMENITY_15_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f7_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f8_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f8_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f8_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f8_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f8_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f8_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f8_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f8_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f8_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f8_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f8_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f8_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f8_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f8_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f8_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f8_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f8_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f8_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f8_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f8_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f9_AMENITY_7_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f9_AMENITY_7_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f9_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f9_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f9_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f9_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f9_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f9_AMENITY_7_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f9_AMENITY_7_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f9_AMENITY_7_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f9_AMENITY_7_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f9_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f9_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f9_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f9_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f9_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f9_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f9_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f9_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f9_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f10_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f10_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f10_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f10_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f10_AMENITY_7_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f10_AMENITY_7_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f10_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f10_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f10_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f10_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f10_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f10_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f10_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f10_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f10_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f10_AMENITY_7_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f10_AMENITY_7_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f10_AMENITY_7_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f10_AMENITY_7_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f10_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f11_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f11_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f11_AMENITY_7_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f11_AMENITY_7_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f11_AMENITY_8_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f11_AMENITY_8_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f11_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f11_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f11_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f11_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f11_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f11_AMENITY_7_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f11_AMENITY_7_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f11_AMENITY_7_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f11_AMENITY_7_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f11_AMENITY_8_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f11_AMENITY_8_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f11_AMENITY_8_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f11_AMENITY_8_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f11_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f12_AMENITY_5_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f12_AMENITY_5_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f12_AMENITY_7_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f12_AMENITY_7_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f12_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f12_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f12_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f12_AMENITY_5_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f12_AMENITY_5_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f12_AMENITY_5_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f12_AMENITY_5_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f12_AMENITY_7_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f12_AMENITY_7_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f12_AMENITY_7_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f12_AMENITY_7_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f12_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f12_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f12_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f12_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f12_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f13_AMENITY_10_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f13_AMENITY_10_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f13_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 3,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f13_AMENITY_10_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f13_AMENITY_10_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f13_AMENITY_10_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f13_AMENITY_10_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f13_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f14_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f14_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f14_AMENITY_10_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f14_AMENITY_10_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f14_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 6,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f14_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f14_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f14_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f14_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f14_AMENITY_10_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f14_AMENITY_10_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f14_AMENITY_10_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f14_AMENITY_10_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f14_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f15_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f15_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f15_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 3,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f15_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f15_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f15_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f15_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f15_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f16_AMENITY_12_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f16_AMENITY_12_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f16_AMENITY_14_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f16_AMENITY_14_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f16_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f16_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f16_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f16_AMENITY_12_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f16_AMENITY_12_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f16_AMENITY_12_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f16_AMENITY_12_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f16_AMENITY_14_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f16_AMENITY_14_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f16_AMENITY_14_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f16_AMENITY_14_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f16_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f16_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f16_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f16_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f16_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f17_AMENITY_1_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f17_AMENITY_1_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f17_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f17_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f17_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f17_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f17_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f17_AMENITY_1_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f17_AMENITY_1_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f17_AMENITY_1_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f17_AMENITY_1_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f17_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f17_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f17_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f17_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f17_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f17_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f17_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f17_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f17_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f18_AMENITY_0_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f18_AMENITY_0_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f18_AMENITY_4_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f18_AMENITY_4_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f18_AMENITY_7_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f18_AMENITY_7_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f18_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f18_AMENITY_0_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f18_AMENITY_0_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f18_AMENITY_0_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f18_AMENITY_0_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f18_AMENITY_4_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f18_AMENITY_4_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f18_AMENITY_4_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f18_AMENITY_4_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f18_AMENITY_7_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f18_AMENITY_7_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f18_AMENITY_7_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f18_AMENITY_7_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f18_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f19_AMENITY_15_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f19_AMENITY_15_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f19_AMENITY_1_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f19_AMENITY_1_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f19_AMENITY_2_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f19_AMENITY_2_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f19_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f19_AMENITY_15_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f19_AMENITY_15_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f19_AMENITY_15_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f19_AMENITY_15_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f19_AMENITY_1_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f19_AMENITY_1_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f19_AMENITY_1_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f19_AMENITY_1_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f19_AMENITY_2_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f19_AMENITY_2_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f19_AMENITY_2_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f19_AMENITY_2_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f19_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f20_AMENITY_7_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f20_AMENITY_7_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f20_AMENITY_9_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f20_AMENITY_9_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "R828_a1f20_AMENITY_11_ACTUAL_REPLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "R828_a1f20_AMENITY_11_TRIANGLES_BOUNDS_DOORS_ROUTES",
+      "pass": true,
+      "detail": {
+        "solidTriangleHits": [],
+        "operationTriangleHits": [],
+        "declaredRouteHits": [],
+        "conservativeDoorSwingHits": []
+      }
+    },
+    {
+      "id": "a1f20_CONCEPT_LIGHTING_AND_SEATS",
+      "pass": true,
+      "detail": {
+        "fixtures": 9,
+        "ceilingParents": [],
+        "fixtureGeometry": [
+          {
+            "id": "R828_a1f20_AMENITY_7_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f20_AMENITY_7_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f20_AMENITY_7_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f20_AMENITY_7_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f20_AMENITY_9_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f20_AMENITY_9_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f20_AMENITY_9_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f20_AMENITY_9_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          },
+          {
+            "id": "R828_a1f20_AMENITY_11_LIGHTING",
+            "fixtures": [
+              {
+                "id": "R828_a1f20_AMENITY_11_TASK",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f20_AMENITY_11_LINE_A",
+                "emitterTriangleFound": true
+              },
+              {
+                "id": "R828_a1f20_AMENITY_11_LINE_B",
+                "emitterTriangleFound": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1f20_HONEST_COVERAGE",
+      "pass": true
+    },
+    {
+      "id": "No photometric, professional or replacement freight approval is claimed",
+      "pass": true
+    }
+  ],
+  "professionalApproval": false
+}

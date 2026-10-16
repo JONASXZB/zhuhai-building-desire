@@ -1,0 +1,14 @@
+
+> zhuhai-building-desire@8.2.8 build:web
+> node scripts/build-web.mjs
+
+R8.1 main & lazy per-floor specialist rebuilt; no geometry rebuild
+{"version":"R8.2","viewerOnly":true,"plans":31,"geometryRebuilt":false}
+{"version":"R8.2.1","changedFloors":5,"geometryRebuilt":false}
+{"version":"R8.2.2","changedFloors":21,"geometryRebuilt":false}
+{"version":"R8.2.3","floors":32,"geometryRebuilt":false}
+{"version":"R8.2.4","floors":32,"geometryRebuilt":false}
+{"version":"R8.2.6","plans":34,"geometryRebuilt":false}
+{"version":"R8.2.7","plans":34,"shaftStatus":"WITHDRAWN","geometryRebuilt":false}
+{"version":"R8.2.8","plans":50,"shaftStatus":"WITHDRAWN","geometryRebuilt":false}
+{"webBuild":"PASS","staticModels":297,"geometryRebuilt":false}

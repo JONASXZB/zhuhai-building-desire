@@ -1,0 +1,535 @@
+{
+  "version": "R8.2.8",
+  "sourceWhole": "/assets/fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f.glb",
+  "sourceSHA": "fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f",
+  "sourceVersion": "R8.2.7",
+  "mutableNodes": [
+    87150,
+    88848,
+    90546,
+    92123,
+    93700,
+    95277,
+    96854,
+    98431,
+    100008,
+    101588,
+    103165,
+    104742,
+    106319,
+    107896,
+    109473,
+    111050,
+    8286,
+    11284,
+    19773,
+    21891,
+    30181,
+    30712,
+    31212,
+    2588,
+    113212,
+    114471,
+    115727,
+    35547,
+    33551,
+    34078,
+    34579,
+    35048
+  ],
+  "changedFloors": [
+    "a2f5",
+    "a2f6",
+    "a2f7",
+    "a2f8",
+    "a2f9",
+    "a2f10",
+    "a2f11",
+    "a2f12",
+    "a2f13",
+    "a2f14",
+    "a2f15",
+    "a2f16",
+    "a2f17",
+    "a2f18",
+    "a2f19",
+    "a2f20",
+    "a1f5",
+    "a1f6",
+    "a1f7",
+    "a1f8",
+    "a1f9",
+    "a1f10",
+    "a1f11",
+    "a1f12",
+    "a1f13",
+    "a1f14",
+    "a1f15",
+    "a1f16",
+    "a1f17",
+    "a1f18",
+    "a1f19",
+    "a1f20"
+  ],
+  "removedReferences": [
+    {
+      "oldNode": 138352,
+      "newNode": 142232,
+      "lightingNode": 142236
+    },
+    {
+      "oldNode": 138308,
+      "newNode": 142243,
+      "lightingNode": 142248
+    },
+    {
+      "oldNode": 138315,
+      "newNode": 142255,
+      "lightingNode": 142259
+    },
+    {
+      "oldNode": 138425,
+      "newNode": 142266,
+      "lightingNode": 142270
+    },
+    {
+      "oldNode": 138434,
+      "newNode": 142277,
+      "lightingNode": 142281
+    },
+    {
+      "oldNode": 138371,
+      "newNode": 142288,
+      "lightingNode": 142292
+    },
+    {
+      "oldNode": 138461,
+      "newNode": 142299,
+      "lightingNode": 142303
+    },
+    {
+      "oldNode": 138471,
+      "newNode": 142310,
+      "lightingNode": 142314
+    },
+    {
+      "oldNode": 138484,
+      "newNode": 142321,
+      "lightingNode": 142326
+    },
+    {
+      "oldNode": 138496,
+      "newNode": 142333,
+      "lightingNode": 142337
+    },
+    {
+      "oldNode": 138505,
+      "newNode": 142344,
+      "lightingNode": 142349
+    },
+    {
+      "oldNode": 138521,
+      "newNode": 142356,
+      "lightingNode": 142360
+    },
+    {
+      "oldNode": 138566,
+      "newNode": 142367,
+      "lightingNode": 142372
+    },
+    {
+      "oldNode": 138573,
+      "newNode": 142379,
+      "lightingNode": 142383
+    },
+    {
+      "oldNode": 138590,
+      "newNode": 142390,
+      "lightingNode": 142395
+    },
+    {
+      "oldNode": 138642,
+      "newNode": 142402,
+      "lightingNode": 142406
+    },
+    {
+      "oldNode": 138651,
+      "newNode": 142413,
+      "lightingNode": 142417
+    },
+    {
+      "oldNode": 138597,
+      "newNode": 142424,
+      "lightingNode": 142428
+    },
+    {
+      "oldNode": 138695,
+      "newNode": 142435,
+      "lightingNode": 142439
+    },
+    {
+      "oldNode": 138665,
+      "newNode": 142446,
+      "lightingNode": 142451
+    },
+    {
+      "oldNode": 138672,
+      "newNode": 142458,
+      "lightingNode": 142462
+    },
+    {
+      "oldNode": 138719,
+      "newNode": 142469,
+      "lightingNode": 142473
+    },
+    {
+      "oldNode": 138728,
+      "newNode": 142480,
+      "lightingNode": 142484
+    },
+    {
+      "oldNode": 138733,
+      "newNode": 142491,
+      "lightingNode": 142496
+    },
+    {
+      "oldNode": 138813,
+      "newNode": 142503,
+      "lightingNode": 142507
+    },
+    {
+      "oldNode": 138825,
+      "newNode": 142514,
+      "lightingNode": 142518
+    },
+    {
+      "oldNode": 138838,
+      "newNode": 142525,
+      "lightingNode": 142530
+    },
+    {
+      "oldNode": 138886,
+      "newNode": 142537,
+      "lightingNode": 142541
+    },
+    {
+      "oldNode": 138845,
+      "newNode": 142548,
+      "lightingNode": 142552
+    },
+    {
+      "oldNode": 138857,
+      "newNode": 142559,
+      "lightingNode": 142563
+    },
+    {
+      "oldNode": 138919,
+      "newNode": 142570,
+      "lightingNode": 142574
+    },
+    {
+      "oldNode": 138932,
+      "newNode": 142581,
+      "lightingNode": 142585
+    },
+    {
+      "oldNode": 138939,
+      "newNode": 142592,
+      "lightingNode": 142596
+    },
+    {
+      "oldNode": 138958,
+      "newNode": 142603,
+      "lightingNode": 142607
+    },
+    {
+      "oldNode": 138970,
+      "newNode": 142614,
+      "lightingNode": 142618
+    },
+    {
+      "oldNode": 138979,
+      "newNode": 142625,
+      "lightingNode": 142629
+    },
+    {
+      "oldNode": 139045,
+      "newNode": 142636,
+      "lightingNode": 142640
+    },
+    {
+      "oldNode": 139053,
+      "newNode": 142647,
+      "lightingNode": 142651
+    },
+    {
+      "oldNode": 139063,
+      "newNode": 142658,
+      "lightingNode": 142662
+    },
+    {
+      "oldNode": 139086,
+      "newNode": 142669,
+      "lightingNode": 142674
+    },
+    {
+      "oldNode": 139102,
+      "newNode": 142681,
+      "lightingNode": 142685
+    },
+    {
+      "oldNode": 139076,
+      "newNode": 142692,
+      "lightingNode": 142697
+    },
+    {
+      "oldNode": 139157,
+      "newNode": 142704,
+      "lightingNode": 142709
+    },
+    {
+      "oldNode": 139115,
+      "newNode": 142716,
+      "lightingNode": 142720
+    },
+    {
+      "oldNode": 139120,
+      "newNode": 142727,
+      "lightingNode": 142731
+    },
+    {
+      "oldNode": 139482,
+      "newNode": 142738,
+      "lightingNode": 142742
+    },
+    {
+      "oldNode": 139489,
+      "newNode": 142749,
+      "lightingNode": 142753
+    },
+    {
+      "oldNode": 139510,
+      "newNode": 142760,
+      "lightingNode": 142764
+    },
+    {
+      "oldNode": 137285,
+      "newNode": 142771,
+      "lightingNode": 142775
+    },
+    {
+      "oldNode": 137292,
+      "newNode": 142782,
+      "lightingNode": 142786
+    },
+    {
+      "oldNode": 137302,
+      "newNode": 142793,
+      "lightingNode": 142797
+    },
+    {
+      "oldNode": 137329,
+      "newNode": 142804,
+      "lightingNode": 142808
+    },
+    {
+      "oldNode": 137341,
+      "newNode": 142815,
+      "lightingNode": 142819
+    },
+    {
+      "oldNode": 137359,
+      "newNode": 142826,
+      "lightingNode": 142830
+    },
+    {
+      "oldNode": 137433,
+      "newNode": 142837,
+      "lightingNode": 142841
+    },
+    {
+      "oldNode": 137446,
+      "newNode": 142848,
+      "lightingNode": 142853
+    },
+    {
+      "oldNode": 137453,
+      "newNode": 142860,
+      "lightingNode": 142864
+    },
+    {
+      "oldNode": 137460,
+      "newNode": 142871,
+      "lightingNode": 142875
+    },
+    {
+      "oldNode": 137472,
+      "newNode": 142882,
+      "lightingNode": 142886
+    },
+    {
+      "oldNode": 137481,
+      "newNode": 142893,
+      "lightingNode": 142897
+    },
+    {
+      "oldNode": 137564,
+      "newNode": 142904,
+      "lightingNode": 142909
+    },
+    {
+      "oldNode": 137571,
+      "newNode": 142916,
+      "lightingNode": 142920
+    },
+    {
+      "oldNode": 137581,
+      "newNode": 142927,
+      "lightingNode": 142931
+    },
+    {
+      "oldNode": 137606,
+      "newNode": 142938,
+      "lightingNode": 142942
+    },
+    {
+      "oldNode": 137615,
+      "newNode": 142949,
+      "lightingNode": 142953
+    },
+    {
+      "oldNode": 137631,
+      "newNode": 142960,
+      "lightingNode": 142964
+    },
+    {
+      "oldNode": 137704,
+      "newNode": 142971,
+      "lightingNode": 142975
+    },
+    {
+      "oldNode": 137717,
+      "newNode": 142982,
+      "lightingNode": 142987
+    },
+    {
+      "oldNode": 137724,
+      "newNode": 142994,
+      "lightingNode": 142998
+    },
+    {
+      "oldNode": 137780,
+      "newNode": 143005,
+      "lightingNode": 143010
+    },
+    {
+      "oldNode": 137791,
+      "newNode": 143017,
+      "lightingNode": 143021
+    },
+    {
+      "oldNode": 137803,
+      "newNode": 143028,
+      "lightingNode": 143032
+    },
+    {
+      "oldNode": 137851,
+      "newNode": 143039,
+      "lightingNode": 143043
+    },
+    {
+      "oldNode": 137865,
+      "newNode": 143050,
+      "lightingNode": 143054
+    },
+    {
+      "oldNode": 137869,
+      "newNode": 143061,
+      "lightingNode": 143065
+    },
+    {
+      "oldNode": 137883,
+      "newNode": 143072,
+      "lightingNode": 143076
+    },
+    {
+      "oldNode": 137968,
+      "newNode": 143083,
+      "lightingNode": 143088
+    },
+    {
+      "oldNode": 137979,
+      "newNode": 143095,
+      "lightingNode": 143099
+    },
+    {
+      "oldNode": 137905,
+      "newNode": 143106,
+      "lightingNode": 143110
+    },
+    {
+      "oldNode": 137998,
+      "newNode": 143117,
+      "lightingNode": 143121
+    },
+    {
+      "oldNode": 138005,
+      "newNode": 143128,
+      "lightingNode": 143132
+    },
+    {
+      "oldNode": 138015,
+      "newNode": 143139,
+      "lightingNode": 143143
+    },
+    {
+      "oldNode": 138065,
+      "newNode": 143150,
+      "lightingNode": 143154
+    },
+    {
+      "oldNode": 138086,
+      "newNode": 143161,
+      "lightingNode": 143165
+    },
+    {
+      "oldNode": 138102,
+      "newNode": 143172,
+      "lightingNode": 143176
+    },
+    {
+      "oldNode": 138227,
+      "newNode": 143183,
+      "lightingNode": 143187
+    },
+    {
+      "oldNode": 138153,
+      "newNode": 143194,
+      "lightingNode": 143198
+    },
+    {
+      "oldNode": 138160,
+      "newNode": 143205,
+      "lightingNode": 143209
+    },
+    {
+      "oldNode": 138271,
+      "newNode": 143216,
+      "lightingNode": 143220
+    },
+    {
+      "oldNode": 138283,
+      "newNode": 143227,
+      "lightingNode": 143231
+    },
+    {
+      "oldNode": 138292,
+      "newNode": 143238,
+      "lightingNode": 143242
+    }
+  ],
+  "originalBinaryPreserved": true,
+  "shaftStatus": "WITHDRAWN",
+  "professionalApproval": false,
+  "note": "待结构/消防/电梯专业确认"
+}

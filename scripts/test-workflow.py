@@ -23,7 +23,8 @@ class WorkflowTests(unittest.TestCase):
                  'build-r823','integrate-r823','r823-components','r823-textures','r823-resource',
                  'r822-audit','build-r824','integrate-r824','r824-components','build-r826','integrate-r826',
                  'validate-r826','r826-shaft','r826-bridge','build-r827','r827-shaft',
-                 'integrate-r827','validate-r827','r827-withdrawal']
+                 'integrate-r827','validate-r827','r827-withdrawal',
+                 'build-r828','integrate-r828','validate-r828','r828-interior','r828-components']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=floor')
@@ -31,13 +32,17 @@ class WorkflowTests(unittest.TestCase):
     def test_viewer_sources_are_not_misclassified_as_model_changes(self):
         sources=['r81-ui','r82-special-viewer','r824-special-viewer','r826-ui',
                  'r826-special-viewer','build-viewer-r826','r826-render-readiness','r826-plan-annotations',
-                 'r827-ui','r827-special-viewer','build-viewer-r827']
+                 'r827-ui','r827-special-viewer','build-viewer-r827',
+                 'r828-ui','r828-special-viewer','build-viewer-r828']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=ui')
         self.assertEqual(self.detect_scope(['源文件/r826-ui.mjs','源文件/r826-shaft.mjs']),'scope=floor')
         self.assertEqual(self.detect_scope(['docs/r826-shaft.mjs']),'scope=syntax')
         self.assertEqual(self.detect_scope(['源文件/r826-shaft.mjs.md']),'scope=syntax')
+        self.assertEqual(self.detect_scope(['源文件/r828-ui.mjs','源文件/r828-interior.mjs']),'scope=floor')
+        self.assertEqual(self.detect_scope(['docs/r828-interior.mjs']),'scope=syntax')
+        self.assertEqual(self.detect_scope(['源文件/r828-interior.mjs.md']),'scope=syntax')
 
     def test_ci_restores_r81_inputs_using_existing_plan_manifest(self):
         root=Path(__file__).resolve().parents[1]
@@ -279,5 +284,45 @@ class R827Workflow(unittest.TestCase):
             self.assertNotIn(('node','源文件/test-r826-browser.mjs','--offline'),calls)
             self.assertNotIn(('npm','run','build:local'),calls)
             self.assertNotIn(('npm','run','integrate'),calls)
+
+class R828Workflow(unittest.TestCase):
+    def test_interior_full_validation_uses_r828_browser_without_rebuilding_archives(self):
+        spec=importlib.util.spec_from_file_location('interior_workflow',Path(__file__).with_name('run-workflow.py'))
+        w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+        for versions in [['R828'],['R824','R826','R827','R828']]:
+            with self.subTest(versions=versions),tempfile.TemporaryDirectory() as d:
+                root=Path(d)
+                for version in versions:
+                    (root/('数据/'+version)).mkdir(parents=True)
+                    (root/('数据/'+version+'/build.json')).write_text('{}')
+                with patch.object(w,'ROOT',root),patch.object(w,'run') as run, \
+                     patch('subprocess.Popen') as server,patch('urllib.request.urlopen'):
+                    server.return_value.poll.return_value=None
+                    w.pipeline('full',True)
+                    calls=[c.args for c in run.call_args_list]
+                self.assertIn(('npm','run','build:web'),calls)
+                self.assertIn(('npm','test'),calls)
+                self.assertIn(('npm','run','build:offline'),calls)
+                self.assertIn(('npm','run','test:browser'),calls)
+                self.assertIn(('node','源文件/test-r828-browser.mjs','--offline'),calls)
+                self.assertNotIn(('node','源文件/test-r827-browser.mjs','--offline'),calls)
+                self.assertNotIn(('npm','run','build:local'),calls)
+                self.assertNotIn(('npm','run','integrate'),calls)
+
+    def test_interior_floor_validation_checks_committed_geometry_without_offline_rebuild(self):
+        spec=importlib.util.spec_from_file_location('interior_floor_workflow',Path(__file__).with_name('run-workflow.py'))
+        w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);(root/'数据/R828').mkdir(parents=True)
+            (root/'数据/R828/build.json').write_text('{}')
+            with patch.object(w,'ROOT',root),patch.object(w,'run') as run:
+                w.pipeline('floor',False)
+                calls=[c.args for c in run.call_args_list]
+            self.assertIn(('npm','run','build:web'),calls)
+            self.assertIn(('npm','test'),calls)
+            self.assertIn(('npm','run','test:web'),calls)
+            self.assertNotIn(('npm','run','build:local'),calls)
+            self.assertNotIn(('npm','run','integrate'),calls)
+            self.assertNotIn(('npm','run','build:offline'),calls)
 
 unittest.main()

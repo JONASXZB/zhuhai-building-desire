@@ -1,4 +1,8 @@
-# zhuhai building desire / HAIXU R8.2.7
+# zhuhai building desire / HAIXU R8.2.8
+
+当前入口发布/index.html，当前数据数据/R828/build.json；先读docs/R828_CONTEXT.md与R8.2.8_修改记录.md。用户选办公家具/照明/配套：A1/A2 5—20F32层，91家具组、91灯组273灯位。旧配套解除引用不删资源，固定工位/结构/声明通道保留，SV1不恢复。照度/眩光/完整BFS未认证，22—24F完整平面仍未覆盖。当前分支codex/r828-interior-environment，R827/d8037ce及冻结R824保留。
+
+以下为R827历史上下文，当前版本以R828为准。
 
 当前入口：发布/index.html；当前数据：数据/R827/build.json。先读 docs/R827_CONTEXT.md 与 R8.2.7_修改记录.md。
 

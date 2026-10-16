@@ -1,0 +1,615 @@
+{
+  "version": "R8.2.8",
+  "sourceWhole": "/assets/fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f.glb",
+  "sourceSHA": "fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f",
+  "sourceVersion": "R8.2.7",
+  "mutableNodes": [
+    87150,
+    88848,
+    90546,
+    92123,
+    93700,
+    95277,
+    96854,
+    98431,
+    100008,
+    101588,
+    103165,
+    104742,
+    106319,
+    107896,
+    109473,
+    111050,
+    8286,
+    11284,
+    19773,
+    21891,
+    30181,
+    30712,
+    31212,
+    2588,
+    113212,
+    114471,
+    115727,
+    35547,
+    33551,
+    34078,
+    34579,
+    35048
+  ],
+  "changedFloors": [
+    "a2f5",
+    "a2f6",
+    "a2f7",
+    "a2f8",
+    "a2f9",
+    "a2f10",
+    "a2f11",
+    "a2f12",
+    "a2f13",
+    "a2f14",
+    "a2f15",
+    "a2f16",
+    "a2f17",
+    "a2f18",
+    "a2f19",
+    "a2f20",
+    "a1f5",
+    "a1f6",
+    "a1f7",
+    "a1f8",
+    "a1f9",
+    "a1f10",
+    "a1f11",
+    "a1f12",
+    "a1f13",
+    "a1f14",
+    "a1f15",
+    "a1f16",
+    "a1f17",
+    "a1f18",
+    "a1f19",
+    "a1f20"
+  ],
+  "removedReferences": [
+    {
+      "oldNode": 138352,
+      "newNode": 142232,
+      "lightingNode": 142236
+    },
+    {
+      "oldNode": 138308,
+      "newNode": 142243,
+      "lightingNode": 142248
+    },
+    {
+      "oldNode": 138315,
+      "newNode": 142255,
+      "lightingNode": 142259
+    },
+    {
+      "oldNode": 138425,
+      "newNode": 142266,
+      "lightingNode": 142270
+    },
+    {
+      "oldNode": 138434,
+      "newNode": 142277,
+      "lightingNode": 142281
+    },
+    {
+      "oldNode": 138371,
+      "newNode": 142288,
+      "lightingNode": 142292
+    },
+    {
+      "oldNode": 138461,
+      "newNode": 142299,
+      "lightingNode": 142303
+    },
+    {
+      "oldNode": 138471,
+      "newNode": 142310,
+      "lightingNode": 142314
+    },
+    {
+      "oldNode": 138484,
+      "newNode": 142321,
+      "lightingNode": 142326
+    },
+    {
+      "oldNode": 138496,
+      "newNode": 142333,
+      "lightingNode": 142337
+    },
+    {
+      "oldNode": 138505,
+      "newNode": 142344,
+      "lightingNode": 142349
+    },
+    {
+      "oldNode": 138521,
+      "newNode": 142356,
+      "lightingNode": 142360
+    },
+    {
+      "oldNode": 138566,
+      "newNode": 142367,
+      "lightingNode": 142372
+    },
+    {
+      "oldNode": 138573,
+      "newNode": 142379,
+      "lightingNode": 142383
+    },
+    {
+      "oldNode": 138590,
+      "newNode": 142390,
+      "lightingNode": 142395
+    },
+    {
+      "oldNode": 138642,
+      "newNode": 142402,
+      "lightingNode": 142406
+    },
+    {
+      "oldNode": 138651,
+      "newNode": 142413,
+      "lightingNode": 142417
+    },
+    {
+      "oldNode": 138597,
+      "newNode": 142424,
+      "lightingNode": 142428
+    },
+    {
+      "oldNode": 138695,
+      "newNode": 142435,
+      "lightingNode": 142439
+    },
+    {
+      "oldNode": 138665,
+      "newNode": 142446,
+      "lightingNode": 142451
+    },
+    {
+      "oldNode": 138672,
+      "newNode": 142458,
+      "lightingNode": 142462
+    },
+    {
+      "oldNode": 138719,
+      "newNode": 142469,
+      "lightingNode": 142473
+    },
+    {
+      "oldNode": 138728,
+      "newNode": 142480,
+      "lightingNode": 142484
+    },
+    {
+      "oldNode": 138733,
+      "newNode": 142491,
+      "lightingNode": 142496
+    },
+    {
+      "oldNode": 138813,
+      "newNode": 142503,
+      "lightingNode": 142507
+    },
+    {
+      "oldNode": 138825,
+      "newNode": 142514,
+      "lightingNode": 142518
+    },
+    {
+      "oldNode": 138838,
+      "newNode": 142525,
+      "lightingNode": 142530
+    },
+    {
+      "oldNode": 138886,
+      "newNode": 142537,
+      "lightingNode": 142541
+    },
+    {
+      "oldNode": 138845,
+      "newNode": 142548,
+      "lightingNode": 142552
+    },
+    {
+      "oldNode": 138857,
+      "newNode": 142559,
+      "lightingNode": 142563
+    },
+    {
+      "oldNode": 138919,
+      "newNode": 142570,
+      "lightingNode": 142574
+    },
+    {
+      "oldNode": 138932,
+      "newNode": 142581,
+      "lightingNode": 142585
+    },
+    {
+      "oldNode": 138939,
+      "newNode": 142592,
+      "lightingNode": 142596
+    },
+    {
+      "oldNode": 138958,
+      "newNode": 142603,
+      "lightingNode": 142607
+    },
+    {
+      "oldNode": 138970,
+      "newNode": 142614,
+      "lightingNode": 142618
+    },
+    {
+      "oldNode": 138979,
+      "newNode": 142625,
+      "lightingNode": 142629
+    },
+    {
+      "oldNode": 139045,
+      "newNode": 142636,
+      "lightingNode": 142640
+    },
+    {
+      "oldNode": 139053,
+      "newNode": 142647,
+      "lightingNode": 142651
+    },
+    {
+      "oldNode": 139063,
+      "newNode": 142658,
+      "lightingNode": 142662
+    },
+    {
+      "oldNode": 139086,
+      "newNode": 142669,
+      "lightingNode": 142674
+    },
+    {
+      "oldNode": 139102,
+      "newNode": 142681,
+      "lightingNode": 142685
+    },
+    {
+      "oldNode": 139076,
+      "newNode": 142692,
+      "lightingNode": 142697
+    },
+    {
+      "oldNode": 139157,
+      "newNode": 142704,
+      "lightingNode": 142709
+    },
+    {
+      "oldNode": 139115,
+      "newNode": 142716,
+      "lightingNode": 142720
+    },
+    {
+      "oldNode": 139120,
+      "newNode": 142727,
+      "lightingNode": 142731
+    },
+    {
+      "oldNode": 139482,
+      "newNode": 142738,
+      "lightingNode": 142742
+    },
+    {
+      "oldNode": 139489,
+      "newNode": 142749,
+      "lightingNode": 142753
+    },
+    {
+      "oldNode": 139510,
+      "newNode": 142760,
+      "lightingNode": 142764
+    },
+    {
+      "oldNode": 137285,
+      "newNode": 142771,
+      "lightingNode": 142775
+    },
+    {
+      "oldNode": 137292,
+      "newNode": 142782,
+      "lightingNode": 142786
+    },
+    {
+      "oldNode": 137302,
+      "newNode": 142793,
+      "lightingNode": 142797
+    },
+    {
+      "oldNode": 137329,
+      "newNode": 142804,
+      "lightingNode": 142808
+    },
+    {
+      "oldNode": 137341,
+      "newNode": 142815,
+      "lightingNode": 142819
+    },
+    {
+      "oldNode": 137359,
+      "newNode": 142826,
+      "lightingNode": 142830
+    },
+    {
+      "oldNode": 137433,
+      "newNode": 142837,
+      "lightingNode": 142841
+    },
+    {
+      "oldNode": 137446,
+      "newNode": 142848,
+      "lightingNode": 142853
+    },
+    {
+      "oldNode": 137453,
+      "newNode": 142860,
+      "lightingNode": 142864
+    },
+    {
+      "oldNode": 137460,
+      "newNode": 142871,
+      "lightingNode": 142875
+    },
+    {
+      "oldNode": 137472,
+      "newNode": 142882,
+      "lightingNode": 142886
+    },
+    {
+      "oldNode": 137481,
+      "newNode": 142893,
+      "lightingNode": 142897
+    },
+    {
+      "oldNode": 137564,
+      "newNode": 142904,
+      "lightingNode": 142909
+    },
+    {
+      "oldNode": 137571,
+      "newNode": 142916,
+      "lightingNode": 142920
+    },
+    {
+      "oldNode": 137581,
+      "newNode": 142927,
+      "lightingNode": 142931
+    },
+    {
+      "oldNode": 137606,
+      "newNode": 142938,
+      "lightingNode": 142942
+    },
+    {
+      "oldNode": 137615,
+      "newNode": 142949,
+      "lightingNode": 142953
+    },
+    {
+      "oldNode": 137631,
+      "newNode": 142960,
+      "lightingNode": 142964
+    },
+    {
+      "oldNode": 137704,
+      "newNode": 142971,
+      "lightingNode": 142975
+    },
+    {
+      "oldNode": 137717,
+      "newNode": 142982,
+      "lightingNode": 142987
+    },
+    {
+      "oldNode": 137724,
+      "newNode": 142994,
+      "lightingNode": 142998
+    },
+    {
+      "oldNode": 137780,
+      "newNode": 143005,
+      "lightingNode": 143010
+    },
+    {
+      "oldNode": 137791,
+      "newNode": 143017,
+      "lightingNode": 143021
+    },
+    {
+      "oldNode": 137803,
+      "newNode": 143028,
+      "lightingNode": 143032
+    },
+    {
+      "oldNode": 137851,
+      "newNode": 143039,
+      "lightingNode": 143043
+    },
+    {
+      "oldNode": 137865,
+      "newNode": 143050,
+      "lightingNode": 143054
+    },
+    {
+      "oldNode": 137869,
+      "newNode": 143061,
+      "lightingNode": 143065
+    },
+    {
+      "oldNode": 137883,
+      "newNode": 143072,
+      "lightingNode": 143076
+    },
+    {
+      "oldNode": 137968,
+      "newNode": 143083,
+      "lightingNode": 143088
+    },
+    {
+      "oldNode": 137979,
+      "newNode": 143095,
+      "lightingNode": 143099
+    },
+    {
+      "oldNode": 137905,
+      "newNode": 143106,
+      "lightingNode": 143110
+    },
+    {
+      "oldNode": 137998,
+      "newNode": 143117,
+      "lightingNode": 143121
+    },
+    {
+      "oldNode": 138005,
+      "newNode": 143128,
+      "lightingNode": 143132
+    },
+    {
+      "oldNode": 138015,
+      "newNode": 143139,
+      "lightingNode": 143143
+    },
+    {
+      "oldNode": 138065,
+      "newNode": 143150,
+      "lightingNode": 143154
+    },
+    {
+      "oldNode": 138086,
+      "newNode": 143161,
+      "lightingNode": 143165
+    },
+    {
+      "oldNode": 138102,
+      "newNode": 143172,
+      "lightingNode": 143176
+    },
+    {
+      "oldNode": 138227,
+      "newNode": 143183,
+      "lightingNode": 143187
+    },
+    {
+      "oldNode": 138153,
+      "newNode": 143194,
+      "lightingNode": 143198
+    },
+    {
+      "oldNode": 138160,
+      "newNode": 143205,
+      "lightingNode": 143209
+    },
+    {
+      "oldNode": 138271,
+      "newNode": 143216,
+      "lightingNode": 143220
+    },
+    {
+      "oldNode": 138283,
+      "newNode": 143227,
+      "lightingNode": 143231
+    },
+    {
+      "oldNode": 138292,
+      "newNode": 143238,
+      "lightingNode": 143242
+    }
+  ],
+  "originalBinaryPreserved": true,
+  "shaftStatus": "WITHDRAWN",
+  "professionalApproval": false,
+  "note": "待结构/消防/电梯专业确认",
+  "whole": "/assets/33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b.glb",
+  "assetUpdates": {
+    "a2f1": "/assets/a5a693893692d7c7c200fb69cbfad37e8033641b153744de883a17aa6e082e8c.glb",
+    "a2f2": "/assets/53e34706b751d5320f75586b117c6ba4c2368d1ec4e8e850bd60767ed78c55fb.glb",
+    "a2f3": "/assets/4fd72bc5449d9ba694c7c184d79d541809c77ccab42e3fa09858fe8897d2f7b3.glb",
+    "a2f4": "/assets/97201c2b57e05500924e91754854884e8dfd17bf60e7b46ecbca52fe031938fa.glb",
+    "a2f5": "/assets/cf810e67f52377f3344a4b2ad19f75b31f2c649d2227caa93c45159e6570be53.glb",
+    "a2f6": "/assets/2a7edcf97d6fc9717930cbe1210886dfe88e2ba5d373d70b6b5dad7756e9b513.glb",
+    "a2f7": "/assets/a903add125b2b695d8a6e3daca12798d9c2786287943e392c971b5eabfd2203b.glb",
+    "a2f8": "/assets/8cfed8669c8f054cf94eee2e2f6794f164da5b611f37eb15c45b3d389ac55a50.glb",
+    "a2f9": "/assets/4fcdc7109c53ecd993f534261e7e0fa1cc7b7d9b9c2dcfe16ee3689d67036faa.glb",
+    "a2f10": "/assets/81790f9fc95fe9ff24822da222d7573fda07ef44b2f1e43a3c49b13450bcf2dd.glb",
+    "a2f11": "/assets/4b4a034163e9e2bd8ef7eceac125b2e7e7a02aa5807a69dbbd84509171a6b6ad.glb",
+    "a2f12": "/assets/d93432a997a9725fd07beb7d75b5f202b41427a513c9900a4c10d6b8f02307a5.glb",
+    "a2f13": "/assets/a4a6322a32f59ef80011d0a8c6aa1104eab7b9b9f6b8c213d65b074dc921879b.glb",
+    "a2f14": "/assets/44f018f84aaa9be99aea85ad72ce8f024b2b6103b045ab310eb8c1ab2ab0486d.glb",
+    "a2f15": "/assets/3a826058385ac7cc307548ff04dd8aaf0eda1e6228ebbf1f40723e4d84b1334c.glb",
+    "a2f16": "/assets/dc59111caf6c119f8a2d0a49b86325d7abb3c352bd0f100e430f3ad56d85bf1d.glb",
+    "a2f17": "/assets/e3ee8814c0c725ca2f7f09543c7d0bbda2e358e99ab41cd894034d9720b9deb8.glb",
+    "a2f18": "/assets/302f255aeb8804b4cbfaebe66f96d4d453e4cef8faf60ac75e996a792e7b7a05.glb",
+    "a2f19": "/assets/491dfbe3da1d108c968620ae6dfca7f4d3e274943efc253f817863b78b4950fe.glb",
+    "a2f20": "/assets/64f23840014d03d8c44df96ccb952dbb369ef4c8e0f90be7d8aa328eb33053de.glb",
+    "a2f21": "/assets/69c2304681622c7fc9e76f5caa9efa9f3b8dd4ba5e8c8b430c3662be7c72744e.glb",
+    "a2f25": "/assets/1a2ef9b404e9fcab1cb8a232a8a9f76f4f17e1d67ec5daa0872f1ab16ec122c8.glb",
+    "a2f30": "/assets/abf609017e2b35e797f596abd26f3d96939fbe6c2eb34d69b8118d0a86594269.glb",
+    "a2f26": "/assets/4ed6b48698d16b1a77c8c73898f75b1e02fb02ba62b3de0eafb2d176b7df2bd3.glb",
+    "a2f27": "/assets/152fd7042e3e8827671704828a0929d6790d50cdba8ebaea1aa53b5ed9ac19ed.glb",
+    "a2f28": "/assets/40ec29bff9a2d7eb7f0d35633796b806c7363b76fcb2b9d18b1b9c4ed13944b4.glb",
+    "a2f29": "/assets/9c68a90b4bb56ed6debad4b63216c86799e84c7c68d50c83f57a230f186034e8.glb",
+    "a2b2": "/assets/592bc7666fc0c089f87a656f42329bbb6688d4f7a61d81660e31f9916dfc41ad.glb",
+    "a2b1": "/assets/8531e05cb01f1ef4ce9673306126f708418c9321aa9759a99f774f6b2c806cd1.glb",
+    "a2f22": "/assets/85d3ecdde391e1f5193439cdb53814c6fa8c1cae3ed2fcef7576472eb973e2c7.glb",
+    "a2f23": "/assets/3496d8f20b5e35eb17cba1518df5c255d388d494161f1aaf3f7c8b50a5b45cb5.glb",
+    "a2f24": "/assets/5b53efe127fa22dd16ed41751016e2900aecdd71833101d99fe7885cc3c7ae34.glb",
+    "link22": "/assets/38a0c38e4203f8b6fae9ba43941459e11f9a1b1d5e0189179c1161f2236062ee.glb",
+    "link25": "/assets/bf513bff33c063efe9e2bb59f56f1064f0ba8470813fefd3b5076a121f279c9b.glb",
+    "a1f5": "/assets/29d1407e3c7e6fd78241158f5646722deab67fea431d538bbacf088bfc54b5ee.glb",
+    "innovation5": "/assets/29d1407e3c7e6fd78241158f5646722deab67fea431d538bbacf088bfc54b5ee.glb",
+    "a1f6": "/assets/3f96eaa8ff3c5ad43c6ef6ecf57fd38ac9bcd967c814da8e0838cb58b5b3883d.glb",
+    "innovation6": "/assets/3f96eaa8ff3c5ad43c6ef6ecf57fd38ac9bcd967c814da8e0838cb58b5b3883d.glb",
+    "a1f7": "/assets/2a1690f1c8da770d4eb6799fc755b0790a70766b687047a5e1524e7953f73a70.glb",
+    "client7": "/assets/2a1690f1c8da770d4eb6799fc755b0790a70766b687047a5e1524e7953f73a70.glb",
+    "a1f8": "/assets/02a8c89f516d14b9eeebf87bfb290b0bf57c7f0e9e1bea8a1d83600199dbea3b.glb",
+    "research8": "/assets/02a8c89f516d14b9eeebf87bfb290b0bf57c7f0e9e1bea8a1d83600199dbea3b.glb",
+    "a1f9": "/assets/88b158bfcdd8355bced129945a06b9cfefda6f0a2205579e1793736f5f80423e.glb",
+    "rental9": "/assets/88b158bfcdd8355bced129945a06b9cfefda6f0a2205579e1793736f5f80423e.glb",
+    "a1f10": "/assets/bd0613b0ee7edb3e81f1a6aa36c1c5fed0df118465414a8a9384c599e203262e.glb",
+    "rental10": "/assets/bd0613b0ee7edb3e81f1a6aa36c1c5fed0df118465414a8a9384c599e203262e.glb",
+    "a1f11": "/assets/36e8ecbe86a61e4ba50a569cfd0b3773ff4adf10730fd3fbf11ae2040a6d865b.glb",
+    "rental11": "/assets/36e8ecbe86a61e4ba50a569cfd0b3773ff4adf10730fd3fbf11ae2040a6d865b.glb",
+    "a1f12": "/assets/f9f91d1dcaf44e4644fd8106291e178b08e1dd05893c841d5f31462d48b86fc0.glb",
+    "office": "/assets/f9f91d1dcaf44e4644fd8106291e178b08e1dd05893c841d5f31462d48b86fc0.glb",
+    "a1f13": "/assets/e29679ccb0f931f04e656256cac3d951ca8442446977b049a2d842b0feefd275.glb",
+    "rental13": "/assets/e29679ccb0f931f04e656256cac3d951ca8442446977b049a2d842b0feefd275.glb",
+    "a1f14": "/assets/f4e7ca164d46f3c53c07c5de57446c95d5c4e13005ad4f705476ca8af21e73cf.glb",
+    "rental14": "/assets/f4e7ca164d46f3c53c07c5de57446c95d5c4e13005ad4f705476ca8af21e73cf.glb",
+    "a1f15": "/assets/63637952e8f1326f77226ab662c9c319577cffe705656139473cab47194443ae.glb",
+    "rental15": "/assets/63637952e8f1326f77226ab662c9c319577cffe705656139473cab47194443ae.glb",
+    "a1f16": "/assets/2d5c8f19457010181f723ddfaf1d102af35a0907338294a4dfc65ea8900dddf3.glb",
+    "rental16": "/assets/2d5c8f19457010181f723ddfaf1d102af35a0907338294a4dfc65ea8900dddf3.glb",
+    "a1f17": "/assets/e2a055b5ccaaa78714195ebe1af501aad3194ad09078020c546c6d72cc3fdc73.glb",
+    "rental17": "/assets/e2a055b5ccaaa78714195ebe1af501aad3194ad09078020c546c6d72cc3fdc73.glb",
+    "a1f18": "/assets/822ff496ef0d45c67cb5ba13503b679307bee56aaa66ec2efe10476290115a0c.glb",
+    "rental18": "/assets/822ff496ef0d45c67cb5ba13503b679307bee56aaa66ec2efe10476290115a0c.glb",
+    "a1f19": "/assets/deb0be426b2278c402227e6f38d42d7cb42d459cca5ae3c95d20b5c70a67f4df.glb",
+    "rental19": "/assets/deb0be426b2278c402227e6f38d42d7cb42d459cca5ae3c95d20b5c70a67f4df.glb",
+    "a1f20": "/assets/13b6efe4e00cb37beb542f2982a02c65ba0dddab6a980d8d1d94a2c3f912de34.glb",
+    "rental20": "/assets/13b6efe4e00cb37beb542f2982a02c65ba0dddab6a980d8d1d94a2c3f912de34.glb",
+    "p0overview": "/assets/fed00728eb847187e5e5be903e3d1a58107a4c13a5d4ddcfc48fc75d9c1124f7.glb",
+    "p0special": "/assets/313fab1b139f3ad5ecfd38fb8695dababc61977ccfe2ac800a83e8a78c79d653.glb"
+  },
+  "wholeCompressedSource": "数据/R828/whole-source.glb.gz",
+  "overviewRootNames": [
+    "R826_bridge22 待结构/消防/电梯专业确认",
+    "R826_bridge25 待结构/消防/电梯专业确认"
+  ],
+  "updatedFloors": 32,
+  "furnitureAssemblies": 91,
+  "lightGroups": 91,
+  "lightFixtures": 273
+}

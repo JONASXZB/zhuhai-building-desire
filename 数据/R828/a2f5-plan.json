@@ -1,0 +1,5024 @@
+{
+  "tower": "A2",
+  "floor": 5,
+  "elevation": 16.5,
+  "polygon": [
+    [
+      46,
+      -19
+    ],
+    [
+      83.6,
+      -19
+    ],
+    [
+      86,
+      -16.6
+    ],
+    [
+      86,
+      16.6
+    ],
+    [
+      83.6,
+      19
+    ],
+    [
+      46,
+      19
+    ]
+  ],
+  "area": 1514.24,
+  "columns": [
+    {
+      "rect": [
+        46.875,
+        -12.225000381469727,
+        47.32500076293945,
+        -11.774999618530273
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        -8.225000381469727,
+        47.32500076293945,
+        -7.775000095367432
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        -0.22499999403953552,
+        47.32500076293945,
+        0.22499999403953552
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        7.775000095367432,
+        47.32500076293945,
+        8.225000381469727
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        13.774999618530273,
+        47.32500076293945,
+        14.225000381469727
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        52.775001525878906,
+        -17.325000762939453,
+        53.224998474121094,
+        -16.875
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        60.775001525878906,
+        -17.325000762939453,
+        61.224998474121094,
+        -16.875
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        72.7750015258789,
+        -17.325000762939453,
+        73.2249984741211,
+        -16.875
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        -8.225000381469727,
+        81.125,
+        -7.775000095367432
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        -0.22499999403953552,
+        81.125,
+        0.22499999403953552
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        7.775000095367432,
+        81.125,
+        8.225000381469727
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        11.774999618530273,
+        81.125,
+        12.225000381469727
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        72.7750015258789,
+        16.875,
+        73.2249984741211,
+        17.325000762939453
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        60.775001525878906,
+        16.875,
+        61.224998474121094,
+        17.325000762939453
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        52.775001525878906,
+        16.875,
+        53.224998474121094,
+        17.325000762939453
+      ],
+      "y": [
+        16.5,
+        20.22000002861023
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    }
+  ],
+  "children": [
+    {
+      "name": "structure_8",
+      "category": "structure"
+    },
+    {
+      "name": "slabs_4",
+      "category": "slabs"
+    },
+    {
+      "name": "core_8",
+      "category": "core"
+    },
+    {
+      "name": "glass_8",
+      "category": "glass"
+    },
+    {
+      "name": "routes_9",
+      "category": "routes"
+    },
+    {
+      "name": "A2_CORE_TEMPLATE_4"
+    }
+  ],
+  "position": [
+    0,
+    16.5,
+    0
+  ],
+  "coreBounds": [
+    54,
+    -8,
+    74,
+    8
+  ],
+  "id": "a2f5",
+  "version": "R8.2.8",
+  "name": [
+    "平台工程",
+    "Platform engineering"
+  ],
+  "core": [
+    56,
+    -8,
+    72,
+    8
+  ],
+  "zones": [
+    {
+      "id": "CORE",
+      "name": [
+        "原核心筒与本层卫生间",
+        "Retained core & toilets"
+      ],
+      "poly": [
+        [
+          56,
+          -8
+        ],
+        [
+          72,
+          -8
+        ],
+        [
+          72,
+          8
+        ],
+        [
+          56,
+          8
+        ]
+      ],
+      "area": 256,
+      "kind": "core"
+    },
+    {
+      "id": "RING",
+      "name": [
+        "公共环廊",
+        "Public circulation"
+      ],
+      "poly": [
+        [
+          54,
+          -10
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          74,
+          10
+        ],
+        [
+          54,
+          10
+        ]
+      ],
+      "holes": [
+        [
+          [
+            56,
+            -8
+          ],
+          [
+            72,
+            -8
+          ],
+          [
+            72,
+            8
+          ],
+          [
+            56,
+            8
+          ]
+        ]
+      ],
+      "area": 144,
+      "kind": "corridor"
+    },
+    {
+      "id": "W1",
+      "name": [
+        "开放项目团队",
+        "Open project teams"
+      ],
+      "poly": [
+        [
+          46,
+          -19
+        ],
+        [
+          54,
+          -19
+        ],
+        [
+          54,
+          -3
+        ],
+        [
+          46,
+          -3
+        ]
+      ],
+      "area": 128,
+      "kind": "open"
+    },
+    {
+      "id": "CREATIVE",
+      "name": [
+        "创意协作空间",
+        "Creative collaboration"
+      ],
+      "poly": [
+        [
+          54,
+          -3
+        ],
+        [
+          54,
+          3
+        ],
+        [
+          46,
+          3
+        ],
+        [
+          46,
+          -3
+        ]
+      ],
+      "area": 48,
+      "kind": "open"
+    },
+    {
+      "id": "W2",
+      "name": [
+        "开放项目团队",
+        "Robotics / project teams"
+      ],
+      "poly": [
+        [
+          54,
+          3
+        ],
+        [
+          54,
+          19
+        ],
+        [
+          46,
+          19
+        ],
+        [
+          46,
+          3
+        ]
+      ],
+      "area": 128,
+      "kind": "open"
+    },
+    {
+      "id": "E1",
+      "name": [
+        "开放研发团队",
+        "Open research teams"
+      ],
+      "poly": [
+        [
+          74,
+          -19
+        ],
+        [
+          83.6,
+          -19
+        ],
+        [
+          86,
+          -16.6
+        ],
+        [
+          86,
+          -3
+        ],
+        [
+          74,
+          -3
+        ]
+      ],
+      "area": 189.12,
+      "kind": "open"
+    },
+    {
+      "id": "E2",
+      "name": [
+        "跨团队协作",
+        "Cross-team work"
+      ],
+      "poly": [
+        [
+          86,
+          3
+        ],
+        [
+          86,
+          16.6
+        ],
+        [
+          83.6,
+          19
+        ],
+        [
+          74,
+          19
+        ],
+        [
+          74,
+          3
+        ]
+      ],
+      "area": 189.12,
+      "kind": "open"
+    },
+    {
+      "id": "ACCESS",
+      "name": [
+        "跨塔及后勤连接",
+        "Cross-tower / support passage"
+      ],
+      "poly": [
+        [
+          86,
+          -3
+        ],
+        [
+          86,
+          3
+        ],
+        [
+          74,
+          3
+        ],
+        [
+          74,
+          -3
+        ]
+      ],
+      "area": 72,
+      "kind": "corridor"
+    },
+    {
+      "id": "PROJECT",
+      "name": [
+        "内部项目室",
+        "Internal project room"
+      ],
+      "poly": [
+        [
+          54,
+          -19
+        ],
+        [
+          62,
+          -19
+        ],
+        [
+          62,
+          -10
+        ],
+        [
+          54,
+          -10
+        ]
+      ],
+      "area": 72,
+      "kind": "private",
+      "entry": [
+        [
+          57.4,
+          -10
+        ],
+        [
+          58.6,
+          -10
+        ]
+      ]
+    },
+    {
+      "id": "MEET",
+      "name": [
+        "内部会议",
+        "Internal meeting"
+      ],
+      "poly": [
+        [
+          62,
+          -19
+        ],
+        [
+          70,
+          -19
+        ],
+        [
+          70,
+          -10
+        ],
+        [
+          62,
+          -10
+        ]
+      ],
+      "area": 72,
+      "kind": "private",
+      "entry": [
+        [
+          65.4,
+          -10
+        ],
+        [
+          66.6,
+          -10
+        ]
+      ]
+    },
+    {
+      "id": "FOCUS",
+      "name": [
+        "安静专注与视频",
+        "Quiet focus & video"
+      ],
+      "poly": [
+        [
+          70,
+          -19
+        ],
+        [
+          74,
+          -19
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          70,
+          -10
+        ]
+      ],
+      "area": 36,
+      "kind": "private",
+      "entry": [
+        [
+          71.3,
+          -10
+        ],
+        [
+          72.5,
+          -10
+        ]
+      ]
+    },
+    {
+      "id": "PANTRY",
+      "name": [
+        "开放咖啡饮料吧",
+        "Open coffee & beverage pantry"
+      ],
+      "poly": [
+        [
+          62,
+          10
+        ],
+        [
+          62,
+          19
+        ],
+        [
+          54,
+          19
+        ],
+        [
+          54,
+          10
+        ]
+      ],
+      "area": 72,
+      "kind": "open"
+    },
+    {
+      "id": "LOUNGE",
+      "name": [
+        "员工休息客厅",
+        "Staff lounge"
+      ],
+      "poly": [
+        [
+          68,
+          10
+        ],
+        [
+          68,
+          19
+        ],
+        [
+          62,
+          19
+        ],
+        [
+          62,
+          10
+        ]
+      ],
+      "area": 54,
+      "kind": "open"
+    },
+    {
+      "id": "WELLNESS",
+      "name": [
+        "按摩与放松",
+        "Massage & relaxation"
+      ],
+      "poly": [
+        [
+          74,
+          10
+        ],
+        [
+          74,
+          19
+        ],
+        [
+          68,
+          19
+        ],
+        [
+          68,
+          10
+        ]
+      ],
+      "area": 54,
+      "kind": "private",
+      "entry": [
+        [
+          70.4,
+          10
+        ],
+        [
+          71.6,
+          10
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "COFFEE_BAR",
+      "zone": "PANTRY",
+      "rect": [
+        55.8,
+        16.97,
+        60.2,
+        17.805
+      ],
+      "y": [
+        0.01,
+        1.52
+      ],
+      "sourceNode": 87160,
+      "r828": false
+    },
+    {
+      "id": "PANTRY_SOCIAL",
+      "zone": "PANTRY",
+      "rect": [
+        56.365,
+        11.15,
+        59.635,
+        12.85
+      ],
+      "y": [
+        0.014,
+        1.054
+      ],
+      "sourceNode": 87192,
+      "r828": false
+    },
+    {
+      "id": "LOUNGE_SOFA",
+      "zone": "LOUNGE",
+      "rect": [
+        63.8395,
+        13.165,
+        66.1605,
+        15.825
+      ],
+      "y": [
+        0.014,
+        1.054
+      ],
+      "sourceNode": 87216,
+      "r828": false
+    },
+    {
+      "id": "MASSAGE_69.5",
+      "zone": "WELLNESS",
+      "rect": [
+        69.035,
+        15.73718,
+        69.965,
+        17.32
+      ],
+      "y": [
+        0.085,
+        1.26871
+      ],
+      "sourceNode": 87247,
+      "r828": false
+    },
+    {
+      "id": "MASSAGE_72.2",
+      "zone": "WELLNESS",
+      "rect": [
+        71.735,
+        15.73718,
+        72.665,
+        17.32
+      ],
+      "y": [
+        0.085,
+        1.26871
+      ],
+      "sourceNode": 87256,
+      "r828": false
+    },
+    {
+      "id": "CREATIVE_TABLE",
+      "zone": "CREATIVE",
+      "rect": [
+        48.335,
+        -1.665,
+        51.665,
+        2.1175
+      ],
+      "y": [
+        0,
+        2.12
+      ],
+      "sourceNode": 87265,
+      "r828": false
+    },
+    {
+      "id": "DESIGN_POD_1",
+      "zone": "W1",
+      "rect": [
+        47.757,
+        -16.543,
+        52.243,
+        -12.057
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 87316,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "DESIGN_POD_2",
+      "zone": "W1",
+      "rect": [
+        47.757,
+        -9.543,
+        52.243,
+        -5.057
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 87437,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "DESIGN_POD_3",
+      "zone": "W2",
+      "rect": [
+        47.757,
+        5.457,
+        52.243,
+        9.943
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 87558,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "DESIGN_POD_4",
+      "zone": "W2",
+      "rect": [
+        47.757,
+        12.457,
+        52.243,
+        16.943
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 87679,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "DESIGN_POD_5",
+      "zone": "E1",
+      "rect": [
+        74.757,
+        -16.243,
+        79.243,
+        -11.757
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 87800,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "DESIGN_POD_6",
+      "zone": "E1",
+      "rect": [
+        74.757,
+        -9.243,
+        79.243,
+        -4.757
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 87921,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "DESIGN_POD_7",
+      "zone": "E1",
+      "rect": [
+        80.907,
+        -16.243,
+        85.393,
+        -11.757
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 88042,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "DESIGN_POD_9",
+      "zone": "E2",
+      "rect": [
+        74.757,
+        4.757,
+        79.243,
+        9.243
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 88163,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "DESIGN_POD_10",
+      "zone": "E2",
+      "rect": [
+        77.757,
+        12.457,
+        82.243,
+        16.943
+      ],
+      "y": [
+        0.009,
+        1.45
+      ],
+      "sourceNode": 88284,
+      "r828": false,
+      "fixedWorkstations": 4
+    },
+    {
+      "id": "PROJECT_DISCUSSION",
+      "zone": "PROJECT",
+      "rect": [
+        56.335,
+        -16.665,
+        59.665,
+        -12.8825
+      ],
+      "y": [
+        0,
+        2.12
+      ],
+      "sourceNode": 88405,
+      "r828": false
+    },
+    {
+      "id": "INTERNAL_MEETING",
+      "zone": "MEET",
+      "rect": [
+        63.415,
+        -16.435,
+        68.585,
+        -13.565
+      ],
+      "y": [
+        0,
+        1.054
+      ],
+      "sourceNode": 88456,
+      "r828": false
+    },
+    {
+      "id": "FOCUS_WORK",
+      "zone": "FOCUS",
+      "rect": [
+        71.63,
+        -17.393,
+        73.17,
+        -15.92
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "sourceNode": 88594,
+      "r828": false
+    },
+    {
+      "id": "FOCUS_ADDITIONAL",
+      "zone": "FOCUS",
+      "rect": [
+        71.63,
+        -13.743,
+        73.17,
+        -12.27
+      ],
+      "y": [
+        0.009,
+        1.245
+      ],
+      "sourceNode": 123934,
+      "r828": false,
+      "seats": 1
+    },
+    {
+      "id": "FOCUS_PRIVACY_SCREEN",
+      "zone": "FOCUS",
+      "rect": [
+        71.75,
+        -14.78,
+        73.05,
+        -14.46
+      ],
+      "y": [
+        0.005,
+        1.75
+      ],
+      "sourceNode": 123964,
+      "r828": false
+    },
+    {
+      "id": "DEPARTMENT_STORAGE",
+      "zone": "PROJECT",
+      "rect": [
+        54.275,
+        -15.197,
+        54.925,
+        -14.65
+      ],
+      "y": [
+        0,
+        1.8
+      ],
+      "sourceNode": 123968,
+      "r828": false
+    },
+    {
+      "id": "LOW_LIBRARY",
+      "zone": "CREATIVE",
+      "rect": [
+        46.35,
+        -1.95,
+        46.69,
+        1.95
+      ],
+      "y": [
+        0.02,
+        1.58
+      ],
+      "sourceNode": 124804,
+      "r828": false
+    },
+    {
+      "id": "HYBRID_VIDEO",
+      "zone": "MEET",
+      "rect": [
+        64.895,
+        -18.6665,
+        67.105,
+        -18.5925
+      ],
+      "y": [
+        0.8475,
+        2.194
+      ],
+      "sourceNode": 124843,
+      "r828": false
+    },
+    {
+      "id": "TEAM_RETREAT",
+      "zone": "E2",
+      "rect": [
+        82.75,
+        4.11,
+        85.45,
+        5.89
+      ],
+      "y": [
+        0.007,
+        1.56
+      ],
+      "sourceNode": 124846,
+      "r828": false,
+      "operationRect": [
+        82.25,
+        3.2,
+        85.64999999999999,
+        6
+      ],
+      "seats": 2
+    },
+    {
+      "id": "AMENITY_2",
+      "zone": "E1",
+      "rect": [
+        83.725,
+        -11,
+        85.275,
+        -9.76
+      ],
+      "y": [
+        0,
+        1.067
+      ],
+      "sourceNode": 138322,
+      "r828": false,
+      "operationRect": [
+        83.3250000238418,
+        -11.450000011920917,
+        85.67499997615809,
+        -9.210000002384174
+      ],
+      "seats": 2
+    },
+    {
+      "id": "AMENITY_3",
+      "zone": "W2",
+      "rect": [
+        46.575,
+        17.6505,
+        47.725,
+        18.12
+      ],
+      "y": [
+        0,
+        1.25
+      ],
+      "sourceNode": 138327,
+      "r828": false,
+      "operationRect": [
+        46.17500001192093,
+        17.20049999356271,
+        48.12499998807907,
+        18.669999998807917
+      ]
+    },
+    {
+      "id": "AMENITY_4",
+      "zone": "W1",
+      "rect": [
+        46.8,
+        -18.16,
+        49.06,
+        -17.54
+      ],
+      "y": [
+        0,
+        0.55
+      ],
+      "sourceNode": 138332,
+      "r828": false,
+      "operationRect": [
+        46.400000023841855,
+        -18.610000002384183,
+        49.46000001430511,
+        -16.98999999761581
+      ],
+      "seats": 2
+    },
+    {
+      "id": "AMENITY_5",
+      "zone": "LOUNGE",
+      "rect": [
+        65.85,
+        17.5005,
+        67.05,
+        17.97
+      ],
+      "y": [
+        0,
+        1.655
+      ],
+      "sourceNode": 138336,
+      "r828": false,
+      "operationRect": [
+        65.44999997615813,
+        17.050499993562706,
+        67.45000002384185,
+        18.519999998807915
+      ]
+    },
+    {
+      "id": "AMENITY_6",
+      "zone": "PANTRY",
+      "rect": [
+        54.51702,
+        15.1918,
+        55.77155,
+        15.9116
+      ],
+      "y": [
+        0,
+        1.5495
+      ],
+      "sourceNode": 138341,
+      "r828": false,
+      "operationRect": [
+        54.1170169711113,
+        14.74179655909539,
+        56.171549189090726,
+        16.461597448587423
+      ]
+    },
+    {
+      "id": "AMENITY_8",
+      "zone": "E2",
+      "rect": [
+        83.625,
+        14.285,
+        85.375,
+        15.775
+      ],
+      "y": [
+        0.01,
+        1.02
+      ],
+      "sourceNode": 138345,
+      "r828": false,
+      "operationRect": [
+        83.22499999999994,
+        13.834999990463265,
+        85.77499999999995,
+        16.325000000000006
+      ],
+      "seats": 2
+    },
+    {
+      "id": "AMENITY_10",
+      "zone": "MEET",
+      "rect": [
+        68.075,
+        -18.0995,
+        69.225,
+        -17.63
+      ],
+      "y": [
+        0,
+        1.25
+      ],
+      "sourceNode": 138357,
+      "r828": false,
+      "operationRect": [
+        67.6750000119209,
+        -18.5495000064373,
+        69.62499998807905,
+        -17.08000000119209
+      ]
+    },
+    {
+      "id": "AMENITY_12",
+      "zone": "E1",
+      "rect": [
+        82.8,
+        -17.5495,
+        84,
+        -17.08
+      ],
+      "y": [
+        0,
+        1.655
+      ],
+      "sourceNode": 138362,
+      "r828": false,
+      "operationRect": [
+        82.39999997615809,
+        -17.999500006437298,
+        84.40000002384181,
+        -16.53000000119209
+      ]
+    },
+    {
+      "id": "AMENITY_13",
+      "zone": "W2",
+      "rect": [
+        46.51702,
+        10.9418,
+        47.77155,
+        11.6616
+      ],
+      "y": [
+        0,
+        1.5495
+      ],
+      "sourceNode": 138367,
+      "r828": false,
+      "operationRect": [
+        46.1170169711113,
+        10.491796559095386,
+        48.171549189090726,
+        12.21159744858742
+      ]
+    },
+    {
+      "id": "AMENITY_9",
+      "zone": "PROJECT",
+      "rect": [
+        59.4234,
+        -11.9782,
+        60.7766,
+        -10.993
+      ],
+      "y": [
+        0.0775,
+        1.06
+      ],
+      "sourceNode": 142232,
+      "r828": true,
+      "operationRect": [
+        58.92500002384183,
+        -12.550000011920918,
+        61.274999976158114,
+        -10.310000002384175
+      ],
+      "seats": 2
+    },
+    {
+      "id": "AMENITY_0",
+      "zone": "MEET",
+      "rect": [
+        68.06975,
+        -12.84313,
+        69.23025,
+        -11.53982
+      ],
+      "y": [
+        0.0775,
+        1.535
+      ],
+      "sourceNode": 142243,
+      "r828": true,
+      "operationRect": [
+        67.53949999809262,
+        -13.382499980926504,
+        69.76050000190733,
+        -10.765000033378591
+      ],
+      "seats": 2
+    },
+    {
+      "id": "AMENITY_1",
+      "zone": "WELLNESS",
+      "rect": [
+        71.67345,
+        13.1878,
+        73.22655,
+        14.352
+      ],
+      "y": [
+        0.0775,
+        1.06
+      ],
+      "sourceNode": 142255,
+      "r828": true,
+      "operationRect": [
+        71.17499999999997,
+        12.584999990463261,
+        73.72499999999998,
+        15.075000000000005
+      ],
+      "seats": 2
+    },
+    {
+      "id": "AC_5_0",
+      "rect": [
+        48.74,
+        -14.85,
+        49.46,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122767,
+      "r828": false
+    },
+    {
+      "id": "AC_5_1",
+      "rect": [
+        49.64,
+        -14.85,
+        50.36,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122768,
+      "r828": false
+    },
+    {
+      "id": "AC_5_2",
+      "rect": [
+        50.54,
+        -14.85,
+        51.26,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122769,
+      "r828": false
+    },
+    {
+      "id": "AC_5_3",
+      "rect": [
+        48.74,
+        -7.85,
+        49.46,
+        -6.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122770,
+      "r828": false
+    },
+    {
+      "id": "AC_5_4",
+      "rect": [
+        49.64,
+        -7.85,
+        50.36,
+        -6.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122771,
+      "r828": false
+    },
+    {
+      "id": "AC_5_5",
+      "rect": [
+        50.54,
+        -7.85,
+        51.26,
+        -6.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122772,
+      "r828": false
+    },
+    {
+      "id": "AC_5_6",
+      "rect": [
+        48.74,
+        6.15,
+        49.46,
+        7.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122773,
+      "r828": false
+    },
+    {
+      "id": "AC_5_7",
+      "rect": [
+        49.64,
+        6.15,
+        50.36,
+        7.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122774,
+      "r828": false
+    },
+    {
+      "id": "AC_5_8",
+      "rect": [
+        50.54,
+        6.15,
+        51.26,
+        7.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122775,
+      "r828": false
+    },
+    {
+      "id": "AC_5_9",
+      "rect": [
+        48.74,
+        13.15,
+        49.46,
+        14.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122776,
+      "r828": false
+    },
+    {
+      "id": "AC_5_10",
+      "rect": [
+        49.64,
+        13.15,
+        50.36,
+        14.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122777,
+      "r828": false
+    },
+    {
+      "id": "AC_5_11",
+      "rect": [
+        50.54,
+        13.15,
+        51.26,
+        14.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122778,
+      "r828": false
+    },
+    {
+      "id": "AC_5_12",
+      "rect": [
+        75.74,
+        -14.85,
+        76.46,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122779,
+      "r828": false
+    },
+    {
+      "id": "AC_5_13",
+      "rect": [
+        76.64,
+        -14.85,
+        77.36,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122780,
+      "r828": false
+    },
+    {
+      "id": "AC_5_14",
+      "rect": [
+        77.54,
+        -14.85,
+        78.26,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122781,
+      "r828": false
+    },
+    {
+      "id": "AC_5_15",
+      "rect": [
+        75.74,
+        -7.85,
+        76.46,
+        -6.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122782,
+      "r828": false
+    },
+    {
+      "id": "AC_5_16",
+      "rect": [
+        76.64,
+        -7.85,
+        77.36,
+        -6.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122783,
+      "r828": false
+    },
+    {
+      "id": "AC_5_17",
+      "rect": [
+        77.54,
+        -7.85,
+        78.26,
+        -6.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122784,
+      "r828": false
+    },
+    {
+      "id": "AC_5_18",
+      "rect": [
+        81.89,
+        -14.85,
+        82.61,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122785,
+      "r828": false
+    },
+    {
+      "id": "AC_5_19",
+      "rect": [
+        82.79,
+        -14.85,
+        83.51,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122786,
+      "r828": false
+    },
+    {
+      "id": "AC_5_20",
+      "rect": [
+        83.69,
+        -14.85,
+        84.41,
+        -13.15
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122787,
+      "r828": false
+    },
+    {
+      "id": "AC_5_21",
+      "rect": [
+        75.74,
+        6.15,
+        76.46,
+        7.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122788,
+      "r828": false
+    },
+    {
+      "id": "AC_5_22",
+      "rect": [
+        76.64,
+        6.15,
+        77.36,
+        7.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122789,
+      "r828": false
+    },
+    {
+      "id": "AC_5_23",
+      "rect": [
+        77.54,
+        6.15,
+        78.26,
+        7.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122790,
+      "r828": false
+    },
+    {
+      "id": "AC_5_24",
+      "rect": [
+        75.74,
+        13.15,
+        76.46,
+        14.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122791,
+      "r828": false
+    },
+    {
+      "id": "AC_5_25",
+      "rect": [
+        76.64,
+        13.15,
+        77.36,
+        14.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122792,
+      "r828": false
+    },
+    {
+      "id": "AC_5_26",
+      "rect": [
+        77.54,
+        13.15,
+        78.26,
+        14.85
+      ],
+      "y": [
+        3.135,
+        3.195
+      ],
+      "sourceNode": 122793,
+      "r828": false
+    }
+  ],
+  "labels": [
+    {
+      "cn": "开放项目团队",
+      "en": "Open project teams",
+      "at": [
+        50,
+        19.05,
+        -11
+      ],
+      "zone": "W1"
+    },
+    {
+      "cn": "创意协作空间",
+      "en": "Creative collaboration",
+      "at": [
+        50,
+        19.05,
+        0
+      ],
+      "zone": "CREATIVE"
+    },
+    {
+      "cn": "开放项目团队",
+      "en": "Robotics / project teams",
+      "at": [
+        50,
+        19.05,
+        11
+      ],
+      "zone": "W2"
+    },
+    {
+      "cn": "开放研发团队",
+      "en": "Open research teams",
+      "at": [
+        80,
+        19.05,
+        -11
+      ],
+      "zone": "E1"
+    },
+    {
+      "cn": "跨团队协作",
+      "en": "Cross-team work",
+      "at": [
+        80,
+        19.05,
+        11
+      ],
+      "zone": "E2"
+    },
+    {
+      "cn": "内部项目室",
+      "en": "Internal project room",
+      "at": [
+        58,
+        19.05,
+        -14.5
+      ],
+      "zone": "PROJECT"
+    },
+    {
+      "cn": "内部会议",
+      "en": "Internal meeting",
+      "at": [
+        66,
+        19.05,
+        -14.5
+      ],
+      "zone": "MEET"
+    },
+    {
+      "cn": "双席共享专注",
+      "en": "TWO SHARED FOCUS SEATS",
+      "at": [
+        72,
+        19.05,
+        -14.5
+      ],
+      "zone": "FOCUS"
+    },
+    {
+      "cn": "开放咖啡饮料吧",
+      "en": "Open coffee & beverage pantry",
+      "at": [
+        58,
+        19.05,
+        14.5
+      ],
+      "zone": "PANTRY"
+    },
+    {
+      "cn": "员工休息客厅",
+      "en": "Staff lounge",
+      "at": [
+        65,
+        19.05,
+        14.5
+      ],
+      "zone": "LOUNGE"
+    },
+    {
+      "cn": "按摩与放松",
+      "en": "Massage & relaxation",
+      "at": [
+        71,
+        19.05,
+        14.5
+      ],
+      "zone": "WELLNESS"
+    },
+    {
+      "cn": "团队工作舱 · 2共享席",
+      "en": "TEAM RETREAT / 2 SHARED SEATS",
+      "zone": "E2",
+      "at": [
+        84.1,
+        18.2,
+        4.9
+      ]
+    },
+    {
+      "cn": "平台工程｜专注研读",
+      "en": "DISTINCT WORKPLACE",
+      "at": [
+        68.64999999999998,
+        18.5,
+        -12.34999999999999
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "PUBLIC_RING",
+      "points": [
+        [
+          64,
+          3
+        ],
+        [
+          55,
+          3
+        ],
+        [
+          55,
+          -9
+        ],
+        [
+          73,
+          -9
+        ],
+        [
+          73,
+          9
+        ],
+        [
+          55,
+          9
+        ],
+        [
+          55,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "FOCUS_SIDE_CLEARANCE",
+      "width": 1.2,
+      "points": [
+        [
+          70.8,
+          -11.6
+        ],
+        [
+          70.8,
+          -16.8
+        ]
+      ]
+    },
+    {
+      "id": "TEAM_RETREAT_APPROACH",
+      "width": 1.2,
+      "points": [
+        [
+          74,
+          1.65
+        ],
+        [
+          81.8,
+          1.65
+        ],
+        [
+          81.8,
+          4.9
+        ],
+        [
+          82.1,
+          4.9
+        ]
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "PROJECT_ENTRY",
+      "width": 1.2000000000000028,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        57.4,
+        -10
+      ],
+      "shutEnd": [
+        58.6,
+        -10
+      ],
+      "zone": "PROJECT"
+    },
+    {
+      "id": "MEET_ENTRY",
+      "width": 1.1999999999999886,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        65.4,
+        -10
+      ],
+      "shutEnd": [
+        66.6,
+        -10
+      ],
+      "zone": "MEET"
+    },
+    {
+      "id": "FOCUS_ENTRY",
+      "width": 1.2000000000000028,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        71.3,
+        -10
+      ],
+      "shutEnd": [
+        72.5,
+        -10
+      ],
+      "zone": "FOCUS"
+    },
+    {
+      "id": "WELLNESS_ENTRY",
+      "width": 1.1999999999999886,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        70.4,
+        10
+      ],
+      "shutEnd": [
+        71.6,
+        10
+      ],
+      "zone": "WELLNESS"
+    }
+  ],
+  "lightPoints": [
+    [
+      50,
+      2.92,
+      -11,
+      3800
+    ],
+    [
+      50,
+      2.92,
+      0,
+      3800
+    ],
+    [
+      50,
+      2.92,
+      11,
+      3800
+    ],
+    [
+      80,
+      2.92,
+      -11,
+      3800
+    ],
+    [
+      80,
+      2.92,
+      11,
+      3800
+    ],
+    [
+      58,
+      2.92,
+      -14.5,
+      3800
+    ],
+    [
+      66,
+      2.92,
+      -14.5,
+      3800
+    ],
+    [
+      72,
+      2.92,
+      -14.5,
+      3800
+    ],
+    [
+      58,
+      2.92,
+      14.5,
+      3800
+    ],
+    [
+      65,
+      2.92,
+      14.5,
+      3800
+    ],
+    [
+      71,
+      2.92,
+      14.5,
+      3800
+    ]
+  ],
+  "workstations": [
+    {
+      "id": "DESIGN_POD_1",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        50,
+        -14.3
+      ],
+      "rotationDeg": 0
+    },
+    {
+      "id": "DESIGN_POD_2",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        50,
+        -7.3
+      ],
+      "rotationDeg": 0
+    },
+    {
+      "id": "DESIGN_POD_3",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        50,
+        7.7
+      ],
+      "rotationDeg": 0
+    },
+    {
+      "id": "DESIGN_POD_4",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        50,
+        14.7
+      ],
+      "rotationDeg": 0
+    },
+    {
+      "id": "DESIGN_POD_5",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        77,
+        -14
+      ]
+    },
+    {
+      "id": "DESIGN_POD_6",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        77,
+        -7
+      ]
+    },
+    {
+      "id": "DESIGN_POD_7",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        83.15,
+        -14
+      ]
+    },
+    {
+      "id": "DESIGN_POD_9",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        77,
+        7
+      ]
+    },
+    {
+      "id": "DESIGN_POD_10",
+      "seats": 4,
+      "type": "FIXED",
+      "style": "four-petal project island",
+      "center": [
+        80,
+        14.7
+      ],
+      "rotationDeg": 0
+    }
+  ],
+  "adjustments": [
+    {
+      "id": "DESIGN_POD_8",
+      "reason": "retained structural column",
+      "action": "not placed; capacity based on accepted furniture"
+    },
+    {
+      "id": "DESIGN_POD_11",
+      "reason": "retained structural column",
+      "action": "not placed; capacity based on accepted furniture"
+    },
+    {
+      "id": "DESIGN_POD_12",
+      "reason": "retained structural column",
+      "action": "not placed; capacity based on accepted furniture"
+    }
+  ],
+  "fixedWorkstations": 36,
+  "professionalApproval": false,
+  "starAccreditation": false,
+  "ring": [
+    54,
+    -10,
+    74,
+    10
+  ],
+  "amenities": {
+    "coffeeMachine": true,
+    "beverageMachine": true,
+    "bar": true,
+    "spaciousPantryArea": 72,
+    "lounge": true,
+    "massageRecliners": 2,
+    "creativeSpace": true
+  },
+  "acousticIntent": {
+    "id": "a2f5",
+    "panels": [
+      {
+        "id": "AC_5_0",
+        "rect": [
+          48.74,
+          -14.85,
+          49.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_1",
+        "rect": [
+          49.64,
+          -14.85,
+          50.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_2",
+        "rect": [
+          50.54,
+          -14.85,
+          51.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_3",
+        "rect": [
+          48.74,
+          -7.85,
+          49.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_4",
+        "rect": [
+          49.64,
+          -7.85,
+          50.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_5",
+        "rect": [
+          50.54,
+          -7.85,
+          51.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_6",
+        "rect": [
+          48.74,
+          6.15,
+          49.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_7",
+        "rect": [
+          49.64,
+          6.15,
+          50.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_8",
+        "rect": [
+          50.54,
+          6.15,
+          51.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_9",
+        "rect": [
+          48.74,
+          13.15,
+          49.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_10",
+        "rect": [
+          49.64,
+          13.15,
+          50.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_11",
+        "rect": [
+          50.54,
+          13.15,
+          51.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "W2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_12",
+        "rect": [
+          75.74,
+          -14.85,
+          76.46,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_13",
+        "rect": [
+          76.64,
+          -14.85,
+          77.36,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_14",
+        "rect": [
+          77.54,
+          -14.85,
+          78.26,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_15",
+        "rect": [
+          75.74,
+          -7.85,
+          76.46,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_16",
+        "rect": [
+          76.64,
+          -7.85,
+          77.36,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_17",
+        "rect": [
+          77.54,
+          -7.85,
+          78.26,
+          -6.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_18",
+        "rect": [
+          81.89,
+          -14.85,
+          82.61,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_19",
+        "rect": [
+          82.79,
+          -14.85,
+          83.51,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_20",
+        "rect": [
+          83.69000000000001,
+          -14.85,
+          84.41000000000001,
+          -13.15
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E1",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_21",
+        "rect": [
+          75.74,
+          6.15,
+          76.46,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_22",
+        "rect": [
+          76.64,
+          6.15,
+          77.36,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_23",
+        "rect": [
+          77.54,
+          6.15,
+          78.26,
+          7.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_24",
+        "rect": [
+          75.74,
+          13.15,
+          76.46,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_25",
+        "rect": [
+          76.64,
+          13.15,
+          77.36,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      },
+      {
+        "id": "AC_5_26",
+        "rect": [
+          77.54,
+          13.15,
+          78.26,
+          14.85
+        ],
+        "y": [
+          3.135,
+          3.195
+        ],
+        "zone": "E2",
+        "absorptionCoefficient": null,
+        "fireRating": null,
+        "installation": "concept; hanger, sprinkler spacing and material review pending"
+      }
+    ],
+    "skipped": [],
+    "quietZones": [
+      "FOCUS",
+      "MEET"
+    ],
+    "collaborationZones": [
+      "CREATIVE",
+      "PANTRY",
+      "LOUNGE"
+    ],
+    "reverberationCalculated": false
+  },
+  "focusSharedSeats": 2,
+  "additionalSeatsClassification": "Shared short-duration focus seats; not additional fixed headcount",
+  "focusViews": {
+    "FOCUS": {
+      "position": [
+        70.85,
+        21.9,
+        -11.1
+      ],
+      "target": [
+        72.25,
+        17.15,
+        -14.9
+      ]
+    },
+    "PROJECT": {
+      "position": [
+        55.45,
+        19.1,
+        -11.7
+      ],
+      "target": [
+        58,
+        17.4,
+        -15.2
+      ]
+    },
+    "RETREAT": {
+      "position": [
+        80.39999999999999,
+        19.3,
+        2.3000000000000003
+      ],
+      "target": [
+        84.1,
+        17.35,
+        4.9
+      ]
+    },
+    "W1": {
+      "position": [
+        51.8,
+        22,
+        -8.5
+      ],
+      "target": [
+        50,
+        17.2,
+        -13.1
+      ]
+    },
+    "CREATIVE": {
+      "position": [
+        51.8,
+        19.9,
+        -2.6
+      ],
+      "target": [
+        48.5,
+        17.4,
+        0
+      ]
+    },
+    "MEET": {
+      "position": [
+        66,
+        20.3,
+        -11.8
+      ],
+      "target": [
+        66,
+        17.6,
+        -17.9
+      ]
+    },
+    "NEW_AMENITY": {
+      "position": [
+        70.64999999999998,
+        19.3,
+        -15.149999999999991
+      ],
+      "target": [
+        68.64999999999998,
+        17.35,
+        -12.34999999999999
+      ]
+    },
+    "INTERIOR": {
+      "position": [
+        62.5,
+        18.8,
+        -14.280000000000001
+      ],
+      "target": [
+        60.1,
+        17.4,
+        -11.48
+      ]
+    }
+  },
+  "amenitySubzones": [
+    {
+      "id": "FOCUS",
+      "name": [
+        "双席专注与短时视频",
+        "Two shared focus positions"
+      ],
+      "poly": [
+        [
+          70,
+          -19
+        ],
+        [
+          74,
+          -19
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          70,
+          -10
+        ]
+      ]
+    },
+    {
+      "id": "PROJECT",
+      "name": [
+        "项目协作与部门储物",
+        "Project collaboration & storage"
+      ],
+      "poly": [
+        [
+          54,
+          -19
+        ],
+        [
+          62,
+          -19
+        ],
+        [
+          62,
+          -10
+        ],
+        [
+          54,
+          -10
+        ]
+      ]
+    },
+    {
+      "id": "RETREAT",
+      "name": [
+        "团队工作舱",
+        "Shared team retreat"
+      ],
+      "poly": [
+        [
+          82.25,
+          3.2
+        ],
+        [
+          85.64999999999999,
+          3.2
+        ],
+        [
+          85.64999999999999,
+          6
+        ],
+        [
+          82.25,
+          6
+        ]
+      ],
+      "kind": "VIEW_ONLY_NOT_EXTRA_FLOOR_AREA"
+    }
+  ],
+  "layoutChanges": [
+    {
+      "floor": "a2f5",
+      "id": "MEET smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "PROJECT smoke-blue partition",
+        "MEET smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f5",
+      "id": "FOCUS smoke-blue partition",
+      "action": "reuse shared partition",
+      "before": [
+        "MEET smoke-blue partition",
+        "FOCUS smoke-blue partition"
+      ],
+      "after": "one retained assembly",
+      "reason": "Avoid coincident glass, frames and sills; room boundaries unchanged"
+    },
+    {
+      "floor": "a2f5",
+      "id": "FOCUS",
+      "action": "furnish existing area",
+      "before": {
+        "sharedSeats": 1
+      },
+      "after": {
+        "sharedSeats": 2,
+        "sideAisle": 1.2,
+        "screen": true
+      },
+      "reason": "Use the existing 32–36m² room while retaining a clear side approach; shared seats do not increase fixed workstations"
+    },
+    {
+      "floor": "a2f5",
+      "id": "DEPARTMENT_STORAGE",
+      "action": "add",
+      "before": null,
+      "after": {
+        "zone": "PROJECT",
+        "width": 0.65,
+        "depth": 0.5
+      },
+      "reason": "Low-power network equipment reservation; no server-room claim"
+    }
+  ],
+  "projectEntryReview": {
+    "approachClearanceTarget": 1.2,
+    "method": "Door-leaf sweep plus obstacle-free approach probe; clear hardware width remains vendor-dependent"
+  },
+  "rootName": "A2_05F",
+  "viewId": "a2f5",
+  "coreSource": null,
+  "officeDesignScope": "Furniture, neighbourhood collaboration, library and hybrid meeting",
+  "sharedCollaborationSeatsAdded": 2,
+  "furnitureUpgrade": {
+    "chairAssemblies": 62,
+    "legacyChairDetails": 0,
+    "deskDetails": 38,
+    "materialNodes": 1409,
+    "conceptDimensions": true
+  },
+  "designTheme": "平台工程｜专注研读",
+  "designVariant": 3,
+  "newFeatures": [
+    {
+      "id": "AMENITY_0",
+      "type": "studio",
+      "zone": "MEET",
+      "position": [
+        68.64999999999998,
+        -12.34999999999999
+      ],
+      "rect": [
+        67.93949999809263,
+        -12.932499980926504,
+        69.36050000190733,
+        -11.315000033378592
+      ],
+      "operationRect": [
+        67.53949999809262,
+        -13.382499980926504,
+        69.76050000190733,
+        -10.765000033378591
+      ],
+      "sharedSeats": 2
+    },
+    {
+      "id": "AMENITY_1",
+      "type": "reading",
+      "zone": "WELLNESS",
+      "position": [
+        72.44999999999997,
+        13.900000000000004
+      ],
+      "rect": [
+        71.57499999999997,
+        13.03499999046326,
+        73.32499999999997,
+        14.525000000000004
+      ],
+      "operationRect": [
+        71.17499999999997,
+        12.584999990463261,
+        73.72499999999998,
+        15.075000000000005
+      ],
+      "sharedSeats": 2
+    },
+    {
+      "id": "AMENITY_2",
+      "type": "social",
+      "zone": "E1",
+      "position": [
+        84.49999999999994,
+        -10.699999999999989
+      ],
+      "rect": [
+        83.7250000238418,
+        -11.000000011920918,
+        85.27499997615809,
+        -9.760000002384174
+      ],
+      "operationRect": [
+        83.3250000238418,
+        -11.450000011920917,
+        85.67499997615809,
+        -9.210000002384174
+      ],
+      "sharedSeats": 2
+    },
+    {
+      "id": "AMENITY_3",
+      "type": "storage",
+      "zone": "W2",
+      "position": [
+        47.15,
+        17.90000000000001
+      ],
+      "rect": [
+        46.57500001192093,
+        17.650499993562708,
+        47.72499998807907,
+        18.119999998807916
+      ],
+      "operationRect": [
+        46.17500001192093,
+        17.20049999356271,
+        48.12499998807907,
+        18.669999998807917
+      ],
+      "sharedSeats": 0
+    },
+    {
+      "id": "AMENITY_4",
+      "type": "bench",
+      "zone": "W1",
+      "position": [
+        47.699999999999996,
+        -17.849999999999998
+      ],
+      "rect": [
+        46.800000023841854,
+        -18.160000002384184,
+        49.06000001430511,
+        -17.539999997615812
+      ],
+      "operationRect": [
+        46.400000023841855,
+        -18.610000002384183,
+        49.46000001430511,
+        -16.98999999761581
+      ],
+      "sharedSeats": 2
+    },
+    {
+      "id": "AMENITY_5",
+      "type": "display",
+      "zone": "LOUNGE",
+      "position": [
+        66.44999999999999,
+        17.750000000000007
+      ],
+      "rect": [
+        65.84999997615813,
+        17.500499993562705,
+        67.05000002384185,
+        17.969999998807914
+      ],
+      "operationRect": [
+        65.44999997615813,
+        17.050499993562706,
+        67.45000002384185,
+        18.519999998807915
+      ],
+      "sharedSeats": 0
+    },
+    {
+      "id": "AMENITY_6",
+      "type": "green",
+      "zone": "PANTRY",
+      "position": [
+        55.15,
+        15.550000000000006
+      ],
+      "rect": [
+        54.517016971111296,
+        15.191796559095389,
+        55.77154918909073,
+        15.911597448587424
+      ],
+      "operationRect": [
+        54.1170169711113,
+        14.74179655909539,
+        56.171549189090726,
+        16.461597448587423
+      ],
+      "sharedSeats": 0
+    },
+    {
+      "id": "AMENITY_8",
+      "type": "reading",
+      "zone": "E2",
+      "position": [
+        84.49999999999994,
+        15.150000000000007
+      ],
+      "rect": [
+        83.62499999999994,
+        14.284999990463264,
+        85.37499999999994,
+        15.775000000000007
+      ],
+      "operationRect": [
+        83.22499999999994,
+        13.834999990463265,
+        85.77499999999995,
+        16.325000000000006
+      ],
+      "sharedSeats": 2
+    },
+    {
+      "id": "AMENITY_9",
+      "type": "social",
+      "zone": "PROJECT",
+      "position": [
+        60.09999999999997,
+        -11.79999999999999
+      ],
+      "rect": [
+        59.32500002384183,
+        -12.100000011920919,
+        60.874999976158115,
+        -10.860000002384176
+      ],
+      "operationRect": [
+        58.92500002384183,
+        -12.550000011920918,
+        61.274999976158114,
+        -10.310000002384175
+      ],
+      "sharedSeats": 2
+    },
+    {
+      "id": "AMENITY_10",
+      "type": "storage",
+      "zone": "MEET",
+      "position": [
+        68.64999999999998,
+        -17.849999999999998
+      ],
+      "rect": [
+        68.0750000119209,
+        -18.0995000064373,
+        69.22499998807905,
+        -17.63000000119209
+      ],
+      "operationRect": [
+        67.6750000119209,
+        -18.5495000064373,
+        69.62499998807905,
+        -17.08000000119209
+      ],
+      "sharedSeats": 0
+    },
+    {
+      "id": "AMENITY_12",
+      "type": "display",
+      "zone": "E1",
+      "position": [
+        83.39999999999995,
+        -17.299999999999997
+      ],
+      "rect": [
+        82.79999997615809,
+        -17.5495000064373,
+        84.0000000238418,
+        -17.08000000119209
+      ],
+      "operationRect": [
+        82.39999997615809,
+        -17.999500006437298,
+        84.40000002384181,
+        -16.53000000119209
+      ],
+      "sharedSeats": 0
+    },
+    {
+      "id": "AMENITY_13",
+      "type": "green",
+      "zone": "W2",
+      "position": [
+        47.15,
+        11.300000000000002
+      ],
+      "rect": [
+        46.517016971111296,
+        10.941796559095385,
+        47.77154918909073,
+        11.66159744858742
+      ],
+      "operationRect": [
+        46.1170169711113,
+        10.491796559095386,
+        48.171549189090726,
+        12.21159744858742
+      ],
+      "sharedSeats": 0
+    }
+  ],
+  "teamLayoutChanges": [
+    {
+      "id": "DESIGN_POD_1",
+      "from": [
+        50,
+        -14
+      ],
+      "to": [
+        50,
+        -14.3
+      ],
+      "angleDeg": 0
+    },
+    {
+      "id": "DESIGN_POD_2",
+      "from": [
+        50,
+        -7
+      ],
+      "to": [
+        50,
+        -7.3
+      ],
+      "angleDeg": 0
+    },
+    {
+      "id": "DESIGN_POD_3",
+      "from": [
+        50,
+        7
+      ],
+      "to": [
+        50,
+        7.7
+      ],
+      "angleDeg": 0
+    },
+    {
+      "id": "DESIGN_POD_4",
+      "from": [
+        50,
+        14
+      ],
+      "to": [
+        50,
+        14.7
+      ],
+      "angleDeg": 0
+    },
+    {
+      "id": "DESIGN_POD_10",
+      "from": [
+        77,
+        14
+      ],
+      "to": [
+        80,
+        14.7
+      ],
+      "angleDeg": 0
+    }
+  ],
+  "floorFinishes": [
+    {
+      "zone": "W1",
+      "rect": [
+        46.22,
+        -18.78,
+        46.86,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.22,
+        -17.340000762939454,
+        46.86,
+        -16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.22,
+        -16.86,
+        46.86,
+        -12.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.22,
+        -12.240000381469727,
+        46.86,
+        -11.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.22,
+        -11.759999618530273,
+        46.86,
+        -8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.22,
+        -8.240000381469727,
+        46.86,
+        -7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.22,
+        -7.760000095367432,
+        46.86,
+        -3.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.86,
+        -18.78,
+        47.340000762939454,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.86,
+        -17.340000762939454,
+        47.340000762939454,
+        -16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.86,
+        -16.86,
+        47.340000762939454,
+        -12.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.86,
+        -11.759999618530273,
+        47.340000762939454,
+        -8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        46.86,
+        -7.760000095367432,
+        47.340000762939454,
+        -3.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        47.340000762939454,
+        -18.78,
+        52.760001525878906,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        47.340000762939454,
+        -17.340000762939454,
+        52.760001525878906,
+        -16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        47.340000762939454,
+        -16.86,
+        52.760001525878906,
+        -12.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        47.340000762939454,
+        -12.240000381469727,
+        52.760001525878906,
+        -11.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        47.340000762939454,
+        -11.759999618530273,
+        52.760001525878906,
+        -8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        47.340000762939454,
+        -8.240000381469727,
+        52.760001525878906,
+        -7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        47.340000762939454,
+        -7.760000095367432,
+        52.760001525878906,
+        -3.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        52.760001525878906,
+        -18.78,
+        53.239998474121094,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        52.760001525878906,
+        -16.86,
+        53.239998474121094,
+        -12.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        52.760001525878906,
+        -12.240000381469727,
+        53.239998474121094,
+        -11.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        52.760001525878906,
+        -11.759999618530273,
+        53.239998474121094,
+        -8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        52.760001525878906,
+        -8.240000381469727,
+        53.239998474121094,
+        -7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        52.760001525878906,
+        -7.760000095367432,
+        53.239998474121094,
+        -3.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        53.239998474121094,
+        -18.78,
+        53.78,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        53.239998474121094,
+        -17.340000762939454,
+        53.78,
+        -16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        53.239998474121094,
+        -16.86,
+        53.78,
+        -12.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        53.239998474121094,
+        -12.240000381469727,
+        53.78,
+        -11.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        53.239998474121094,
+        -11.759999618530273,
+        53.78,
+        -8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        53.239998474121094,
+        -8.240000381469727,
+        53.78,
+        -7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W1",
+      "rect": [
+        53.239998474121094,
+        -7.760000095367432,
+        53.78,
+        -3.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "CREATIVE",
+      "rect": [
+        46.22,
+        -2.78,
+        46.86,
+        -0.23999999403953554
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "CREATIVE",
+      "rect": [
+        46.22,
+        -0.23999999403953554,
+        46.86,
+        0.23999999403953554
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "CREATIVE",
+      "rect": [
+        46.22,
+        0.23999999403953554,
+        46.86,
+        2.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "CREATIVE",
+      "rect": [
+        46.86,
+        -2.78,
+        47.340000762939454,
+        -0.23999999403953554
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "CREATIVE",
+      "rect": [
+        46.86,
+        0.23999999403953554,
+        47.340000762939454,
+        2.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "CREATIVE",
+      "rect": [
+        47.340000762939454,
+        -2.78,
+        53.78,
+        -0.23999999403953554
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "CREATIVE",
+      "rect": [
+        47.340000762939454,
+        -0.23999999403953554,
+        53.78,
+        0.23999999403953554
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "CREATIVE",
+      "rect": [
+        47.340000762939454,
+        0.23999999403953554,
+        53.78,
+        2.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.22,
+        3.22,
+        46.86,
+        7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.22,
+        7.760000095367432,
+        46.86,
+        8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.22,
+        8.240000381469727,
+        46.86,
+        13.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.22,
+        13.759999618530273,
+        46.86,
+        14.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.22,
+        14.240000381469727,
+        46.86,
+        16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.22,
+        16.86,
+        46.86,
+        17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.22,
+        17.340000762939454,
+        46.86,
+        18.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.86,
+        3.22,
+        47.340000762939454,
+        7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.86,
+        8.240000381469727,
+        47.340000762939454,
+        13.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.86,
+        14.240000381469727,
+        47.340000762939454,
+        16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.86,
+        16.86,
+        47.340000762939454,
+        17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        46.86,
+        17.340000762939454,
+        47.340000762939454,
+        18.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        47.340000762939454,
+        3.22,
+        52.760001525878906,
+        7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        47.340000762939454,
+        7.760000095367432,
+        52.760001525878906,
+        8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        47.340000762939454,
+        8.240000381469727,
+        52.760001525878906,
+        13.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        47.340000762939454,
+        13.759999618530273,
+        52.760001525878906,
+        14.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        47.340000762939454,
+        14.240000381469727,
+        52.760001525878906,
+        16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        47.340000762939454,
+        16.86,
+        52.760001525878906,
+        17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        47.340000762939454,
+        17.340000762939454,
+        52.760001525878906,
+        18.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        52.760001525878906,
+        3.22,
+        53.239998474121094,
+        7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        52.760001525878906,
+        7.760000095367432,
+        53.239998474121094,
+        8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        52.760001525878906,
+        8.240000381469727,
+        53.239998474121094,
+        13.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        52.760001525878906,
+        13.759999618530273,
+        53.239998474121094,
+        14.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        52.760001525878906,
+        14.240000381469727,
+        53.239998474121094,
+        16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        52.760001525878906,
+        17.340000762939454,
+        53.239998474121094,
+        18.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        53.239998474121094,
+        3.22,
+        53.78,
+        7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        53.239998474121094,
+        7.760000095367432,
+        53.78,
+        8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        53.239998474121094,
+        8.240000381469727,
+        53.78,
+        13.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        53.239998474121094,
+        13.759999618530273,
+        53.78,
+        14.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        53.239998474121094,
+        14.240000381469727,
+        53.78,
+        16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        53.239998474121094,
+        16.86,
+        53.78,
+        17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "W2",
+      "rect": [
+        53.239998474121094,
+        17.340000762939454,
+        53.78,
+        18.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E1",
+      "rect": [
+        74.22,
+        -18.78,
+        80.66000305175781,
+        -8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E1",
+      "rect": [
+        74.22,
+        -8.240000381469727,
+        80.66000305175781,
+        -7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E1",
+      "rect": [
+        74.22,
+        -7.760000095367432,
+        80.66000305175781,
+        -3.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E1",
+      "rect": [
+        80.66000305175781,
+        -18.78,
+        81.14,
+        -8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E1",
+      "rect": [
+        80.66000305175781,
+        -7.760000095367432,
+        81.14,
+        -3.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E1",
+      "rect": [
+        81.14,
+        -8.240000381469727,
+        85.78,
+        -7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E1",
+      "rect": [
+        81.14,
+        -7.760000095367432,
+        85.78,
+        -3.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        74.22,
+        3.22,
+        80.66000305175781,
+        7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        74.22,
+        7.760000095367432,
+        80.66000305175781,
+        8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        74.22,
+        8.240000381469727,
+        80.66000305175781,
+        11.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        74.22,
+        11.759999618530273,
+        80.66000305175781,
+        12.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        74.22,
+        12.240000381469727,
+        80.66000305175781,
+        18.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        80.66000305175781,
+        3.22,
+        81.14,
+        7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        80.66000305175781,
+        8.240000381469727,
+        81.14,
+        11.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        80.66000305175781,
+        12.240000381469727,
+        81.14,
+        18.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        81.14,
+        3.22,
+        85.78,
+        7.760000095367432
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        81.14,
+        7.760000095367432,
+        85.78,
+        8.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        81.14,
+        8.240000381469727,
+        85.78,
+        11.759999618530273
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "E2",
+      "rect": [
+        81.14,
+        11.759999618530273,
+        85.78,
+        12.240000381469727
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "PROJECT",
+      "rect": [
+        54.22,
+        -18.78,
+        60.760001525878906,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "PROJECT",
+      "rect": [
+        54.22,
+        -17.340000762939454,
+        60.760001525878906,
+        -16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "PROJECT",
+      "rect": [
+        54.22,
+        -16.86,
+        60.760001525878906,
+        -10.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "PROJECT",
+      "rect": [
+        60.760001525878906,
+        -18.78,
+        61.239998474121094,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "PROJECT",
+      "rect": [
+        60.760001525878906,
+        -16.86,
+        61.239998474121094,
+        -10.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "PROJECT",
+      "rect": [
+        61.239998474121094,
+        -18.78,
+        61.78,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "PROJECT",
+      "rect": [
+        61.239998474121094,
+        -17.340000762939454,
+        61.78,
+        -16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "PROJECT",
+      "rect": [
+        61.239998474121094,
+        -16.86,
+        61.78,
+        -10.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "MEET",
+      "rect": [
+        62.22,
+        -18.78,
+        69.78,
+        -10.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "FOCUS",
+      "rect": [
+        70.22,
+        -18.78,
+        72.7600015258789,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "FOCUS",
+      "rect": [
+        70.22,
+        -17.340000762939454,
+        72.7600015258789,
+        -16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "FOCUS",
+      "rect": [
+        70.22,
+        -16.86,
+        72.7600015258789,
+        -10.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "FOCUS",
+      "rect": [
+        72.7600015258789,
+        -18.78,
+        73.2399984741211,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "FOCUS",
+      "rect": [
+        72.7600015258789,
+        -16.86,
+        73.2399984741211,
+        -10.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "FOCUS",
+      "rect": [
+        73.2399984741211,
+        -18.78,
+        73.78,
+        -17.340000762939454
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "FOCUS",
+      "rect": [
+        73.2399984741211,
+        -17.340000762939454,
+        73.78,
+        -16.86
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "FOCUS",
+      "rect": [
+        73.2399984741211,
+        -16.86,
+        73.78,
+        -10.22
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    },
+    {
+      "zone": "LOUNGE",
+      "rect": [
+        62.22,
+        10.22,
+        67.78,
+        18.78
+      ],
+      "thickness": 0.008,
+      "conceptAcoustics": true
+    }
+  ],
+  "legacyFurniture": [],
+  "layoutSignature": "05c36b37b4f2186cc251553e8bef9da47ce5620186fb3d5cba9d88557f0f216b",
+  "newFeatureCount": 12,
+  "p0": {
+    "shaftStatus": "WITHDRAWN",
+    "professionalApproval": false,
+    "note": "待结构/消防/电梯专业确认"
+  },
+  "floorRoot": 57289,
+  "interiorUpdates": [
+    {
+      "floorId": "a2f5",
+      "id": "R828_a2f5_AMENITY_9",
+      "sourceAssetId": "AMENITY_9",
+      "name": "平台工程｜专注研读 · 分体会客组合",
+      "type": "social",
+      "description": "原站立社交吧与高脚凳改为分体对话双席、共用矮桌及供电",
+      "summary": "原站立社交吧与高脚凳改为分体对话双席、共用矮桌及供电",
+      "oldNode": 138352,
+      "newNode": 142232,
+      "lightingNode": 142236,
+      "beforeRect": [
+        59.325,
+        -12.1,
+        60.875,
+        -10.86
+      ],
+      "afterRect": [
+        59.4234,
+        -11.9782,
+        60.7766,
+        -10.993
+      ],
+      "operationRect": [
+        58.925,
+        -12.55,
+        61.275,
+        -10.31
+      ],
+      "zone": "PROJECT",
+      "position": [
+        60.1,
+        -11.48
+      ],
+      "sharedSeatsBefore": 2,
+      "sharedSeats": 2,
+      "operation": "UNREFERENCE_OLD_ASSEMBLY_APPEND_NEW_ASSEMBLY",
+      "collisionProbes": [
+        [
+          59.4234,
+          16.99,
+          -11.503,
+          60.7766,
+          17.56,
+          -10.993
+        ],
+        [
+          59.4907,
+          16.5775,
+          -11.8207,
+          60.7093,
+          17.229,
+          -11.0622
+        ],
+        [
+          59.575,
+          17.1775,
+          -11.9782,
+          60.625,
+          17.2225,
+          -11.6082
+        ],
+        [
+          60.4407,
+          17.23,
+          -11.8382,
+          60.6007,
+          17.5585,
+          -11.7482
+        ],
+        [
+          60.4532,
+          17.527,
+          -11.8157,
+          60.5882,
+          17.533,
+          -11.7707
+        ],
+        [
+          59.5575,
+          19.037,
+          -11.69,
+          60.6425,
+          19.081,
+          -11.27
+        ],
+        [
+          59.5775,
+          19.03,
+          -11.6815,
+          60.6225,
+          19.04,
+          -11.2785
+        ]
+      ],
+      "operationProbe": [
+        58.925,
+        16.64,
+        -12.55,
+        61.275,
+        18.7,
+        -10.31
+      ],
+      "routeIds": [
+        "PUBLIC_RING",
+        "FOCUS_SIDE_CLEARANCE",
+        "TEAM_RETREAT_APPROACH"
+      ],
+      "professionalApproval": false
+    },
+    {
+      "floorId": "a2f5",
+      "id": "R828_a2f5_AMENITY_0",
+      "sourceAssetId": "AMENITY_0",
+      "name": "平台工程｜专注研读 · 双席协作站",
+      "type": "studio",
+      "description": "原工作坊组合重排为并列双席、共享任务桌、低位展示与充电配套",
+      "summary": "原工作坊组合重排为并列双席、共享任务桌、低位展示与充电配套",
+      "oldNode": 138308,
+      "newNode": 142243,
+      "lightingNode": 142248,
+      "beforeRect": [
+        67.9395,
+        -12.9325,
+        69.3605,
+        -11.315
+      ],
+      "afterRect": [
+        68.06975,
+        -12.84313,
+        69.23025,
+        -11.53982
+      ],
+      "operationRect": [
+        67.5395,
+        -13.3825,
+        69.7605,
+        -10.765
+      ],
+      "zone": "MEET",
+      "position": [
+        68.65,
+        -12.12375
+      ],
+      "sharedSeatsBefore": 2,
+      "sharedSeats": 2,
+      "operation": "UNREFERENCE_OLD_ASSEMBLY_APPEND_NEW_ASSEMBLY",
+      "collisionProbes": [
+        [
+          68.09,
+          17.2675,
+          -12.7635,
+          69.21,
+          17.3125,
+          -12.2835
+        ],
+        [
+          68.13065,
+          16.5775,
+          -12.551,
+          69.16935,
+          17.319,
+          -11.60082
+        ],
+        [
+          68.06975,
+          16.99,
+          -12.00013,
+          69.23025,
+          17.56,
+          -11.53982
+        ],
+        [
+          68.09,
+          17.385,
+          -12.84313,
+          69.21,
+          18.035,
+          -12.78813
+        ],
+        [
+          68.9046,
+          17.32,
+          -12.5685,
+          69.0646,
+          17.6485,
+          -12.4785
+        ],
+        [
+          68.9171,
+          17.617,
+          -12.546,
+          69.0521,
+          17.623,
+          -12.501
+        ],
+        [
+          68.15265,
+          19.037,
+          -12.33375,
+          69.14735,
+          19.081,
+          -11.91375
+        ],
+        [
+          68.17265,
+          19.03,
+          -12.32525,
+          69.12735,
+          19.04,
+          -11.92225
+        ]
+      ],
+      "operationProbe": [
+        67.5395,
+        16.64,
+        -13.3825,
+        69.7605,
+        18.7,
+        -10.765
+      ],
+      "routeIds": [
+        "PUBLIC_RING",
+        "FOCUS_SIDE_CLEARANCE",
+        "TEAM_RETREAT_APPROACH"
+      ],
+      "professionalApproval": false
+    },
+    {
+      "floorId": "a2f5",
+      "id": "R828_a2f5_AMENITY_1",
+      "sourceAssetId": "AMENITY_1",
+      "name": "平台工程｜专注研读 · 双席阅读角",
+      "type": "reading",
+      "description": "原双人阅读沙发改为两张独立低背椅、共享阅读桌及电源嵌件",
+      "summary": "原双人阅读沙发改为两张独立低背椅、共享阅读桌及电源嵌件",
+      "oldNode": 138315,
+      "newNode": 142255,
+      "lightingNode": 142259,
+      "beforeRect": [
+        71.575,
+        13.035,
+        73.325,
+        14.525
+      ],
+      "afterRect": [
+        71.67345,
+        13.1878,
+        73.22655,
+        14.352
+      ],
+      "operationRect": [
+        71.175,
+        12.585,
+        73.725,
+        15.075
+      ],
+      "zone": "WELLNESS",
+      "position": [
+        72.45,
+        13.78
+      ],
+      "sharedSeatsBefore": 2,
+      "sharedSeats": 2,
+      "operation": "UNREFERENCE_OLD_ASSEMBLY_APPEND_NEW_ASSEMBLY",
+      "collisionProbes": [
+        [
+          71.67345,
+          16.99,
+          13.772,
+          73.22655,
+          17.56,
+          14.352
+        ],
+        [
+          71.73878,
+          16.5775,
+          13.3718,
+          73.16122,
+          17.239,
+          14.2709
+        ],
+        [
+          72.14,
+          17.1875,
+          13.1878,
+          72.76,
+          17.2325,
+          13.6108
+        ],
+        [
+          72.6022,
+          17.24,
+          13.3543,
+          72.7622,
+          17.5685,
+          13.4443
+        ],
+        [
+          72.6147,
+          17.537,
+          13.3768,
+          72.7497,
+          17.543,
+          13.4218
+        ],
+        [
+          71.8375,
+          19.037,
+          13.57,
+          73.0625,
+          19.081,
+          13.99
+        ],
+        [
+          71.8575,
+          19.03,
+          13.5785,
+          73.0425,
+          19.04,
+          13.9815
+        ]
+      ],
+      "operationProbe": [
+        71.175,
+        16.64,
+        12.585,
+        73.725,
+        18.7,
+        15.075
+      ],
+      "routeIds": [
+        "PUBLIC_RING",
+        "FOCUS_SIDE_CLEARANCE",
+        "TEAM_RETREAT_APPROACH"
+      ],
+      "professionalApproval": false
+    }
+  ],
+  "interiorLighting": [
+    {
+      "id": "R828_a2f5_AMENITY_9_LIGHTING",
+      "updateId": "R828_a2f5_AMENITY_9",
+      "position": [
+        60.1,
+        19.035,
+        -11.48
+      ],
+      "fixtureCount": 3,
+      "taskFixtures": 1,
+      "overheadFixtures": 2,
+      "fixtures": [
+        {
+          "id": "R828_a2f5_AMENITY_9_TASK",
+          "type": "SHIELDED_READING_TASK",
+          "position": [
+            60.5207,
+            17.53,
+            -11.7932
+          ],
+          "conceptOnly": true
+        },
+        {
+          "id": "R828_a2f5_AMENITY_9_LINE_A",
+          "type": "DOWNWARD_LINEAR",
+          "position": [
+            60.1,
+            19.035,
+            -11.66
+          ],
+          "conceptOnly": true
+        },
+        {
+          "id": "R828_a2f5_AMENITY_9_LINE_B",
+          "type": "DOWNWARD_LINEAR",
+          "position": [
+            60.1,
+            19.035,
+            -11.3
+          ],
+          "conceptOnly": true
+        }
+      ],
+      "category": "lighting",
+      "bottomHeight": 2.53,
+      "photometryVerified": false,
+      "note": "造型与净高概念表达，未计算照度、眩光或配电；待专业确认"
+    },
+    {
+      "id": "R828_a2f5_AMENITY_0_LIGHTING",
+      "updateId": "R828_a2f5_AMENITY_0",
+      "position": [
+        68.65,
+        19.035,
+        -12.12375
+      ],
+      "fixtureCount": 3,
+      "taskFixtures": 1,
+      "overheadFixtures": 2,
+      "fixtures": [
+        {
+          "id": "R828_a2f5_AMENITY_0_TASK",
+          "type": "SHIELDED_READING_TASK",
+          "position": [
+            68.9846,
+            17.62,
+            -12.5235
+          ],
+          "conceptOnly": true
+        },
+        {
+          "id": "R828_a2f5_AMENITY_0_LINE_A",
+          "type": "DOWNWARD_LINEAR",
+          "position": [
+            68.65,
+            19.035,
+            -12.30375
+          ],
+          "conceptOnly": true
+        },
+        {
+          "id": "R828_a2f5_AMENITY_0_LINE_B",
+          "type": "DOWNWARD_LINEAR",
+          "position": [
+            68.65,
+            19.035,
+            -11.94375
+          ],
+          "conceptOnly": true
+        }
+      ],
+      "category": "lighting",
+      "bottomHeight": 2.53,
+      "photometryVerified": false,
+      "note": "造型与净高概念表达，未计算照度、眩光或配电；待专业确认"
+    },
+    {
+      "id": "R828_a2f5_AMENITY_1_LIGHTING",
+      "updateId": "R828_a2f5_AMENITY_1",
+      "position": [
+        72.45,
+        19.035,
+        13.78
+      ],
+      "fixtureCount": 3,
+      "taskFixtures": 1,
+      "overheadFixtures": 2,
+      "fixtures": [
+        {
+          "id": "R828_a2f5_AMENITY_1_TASK",
+          "type": "SHIELDED_READING_TASK",
+          "position": [
+            72.6822,
+            17.54,
+            13.3993
+          ],
+          "conceptOnly": true
+        },
+        {
+          "id": "R828_a2f5_AMENITY_1_LINE_A",
+          "type": "DOWNWARD_LINEAR",
+          "position": [
+            72.45,
+            19.035,
+            13.6
+          ],
+          "conceptOnly": true
+        },
+        {
+          "id": "R828_a2f5_AMENITY_1_LINE_B",
+          "type": "DOWNWARD_LINEAR",
+          "position": [
+            72.45,
+            19.035,
+            13.96
+          ],
+          "conceptOnly": true
+        }
+      ],
+      "category": "lighting",
+      "bottomHeight": 2.53,
+      "photometryVerified": false,
+      "note": "造型与净高概念表达，未计算照度、眩光或配电；待专业确认"
+    }
+  ],
+  "interiorUpdateTheme": "平台工程｜专注研读",
+  "interiorScope": {
+    "boundary": "Current declared polygon",
+    "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+    "fullBfsVerified": false,
+    "lightingPhotometryVerified": false,
+    "professionalApproval": false
+  }
+}

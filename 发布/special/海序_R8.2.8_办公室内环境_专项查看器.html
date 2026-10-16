@@ -1,0 +1,104 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>海序 R8.2.8 · 办公室内环境与楼层查看器</title><style>/* Current viewer chrome. Existing model materials and geometry are untouched. */
+body[data-r827-shell] { --ink:#244941; --muted:#667a71; --line:#d7e1d9; --paper:#fbfcf7; }
+body[data-r827-shell] header { height:64px; gap:12px; padding:0 22px; }
+body[data-r827-shell] header>b { font-size:19px; letter-spacing:1px; }
+body[data-r827-shell] header>span,body[data-r827-shell] header>em { display:none; }
+body[data-r827-shell] header .web-version { font-size:10px; }
+body[data-r827-shell] header .header-actions { display:none; }
+body[data-r827-shell] .r827-header-actions { display:flex; gap:7px; margin-left:auto; }
+body[data-r827-shell] button,body[data-r827-shell] a { -webkit-tap-highlight-color:transparent; }
+body[data-r827-shell] .r827-button { display:inline-flex; align-items:center; justify-content:center; min-height:38px; border:1px solid var(--line); border-radius:9px; padding:8px 13px; background:var(--paper); color:var(--ink); font-size:12px; cursor:pointer; text-decoration:none; gap:6px; white-space:nowrap; }
+body[data-r827-shell] .r827-button:hover { background:#e9f0e7; }
+body[data-r827-shell] .r827-button:disabled { opacity:.45; cursor:not-allowed; }
+body[data-r827-shell] .r827-button:disabled { opacity:.45; cursor:default; }
+body[data-r827-shell] .r827-button[aria-expanded=true],body[data-r827-shell] .r827-button[aria-pressed=true] { color:white; background:#315b4d; border-color:#315b4d; }
+body[data-r827-shell] .r827-commandbar { height:106px; padding:13px 22px; border-bottom:1px solid var(--line); background:#f5f8f1; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+body[data-r827-shell] .r827-context { min-width:0; }
+body[data-r827-shell] .r827-context small { display:block; font-size:10px; color:var(--muted); margin-bottom:5px; }
+body[data-r827-shell] .r827-context strong { display:block; font-size:18px; font-weight:600; line-height:1.4; }
+body[data-r827-shell] .r827-context p { font-size:11px; line-height:1.4; margin:5px 0 0; color:var(--muted); }
+body[data-r827-shell] .r827-selectors { display:flex; gap:10px; flex:0 1 420px; }
+body[data-r827-shell] .r827-selectors label { display:block; min-width:0; }
+body[data-r827-shell] .r827-selectors label:first-child { flex:0 0 135px; }
+body[data-r827-shell] .r827-selectors label:last-child { flex:1; }
+body[data-r827-shell] .r827-selectors span { display:block; color:var(--muted); font-size:10px; margin-bottom:6px; }
+body[data-r827-shell] .r827-selectors select { min-height:42px; width:100%; background:#fff; border:1px solid #cbd8ce; border-radius:9px; padding:8px 30px 8px 11px; color:var(--ink); font-size:12px; }
+body[data-r827-shell] .layout,body[data-r827-shell].panel-hidden .layout,body[data-r827-shell].focus .layout { display:grid; height:calc(100dvh - 170px); grid-template-columns:minmax(0,1fr); }
+body[data-r827-shell] .side.left,body[data-r827-shell] .side.right { display:none; position:static; width:auto; z-index:auto; box-shadow:none; padding:18px; background:var(--paper); }
+body[data-r827-shell].r827-navigation-open .layout { grid-template-columns:280px minmax(0,1fr); }
+body[data-r827-shell].r827-navigation-open .side.left { display:block; }
+body[data-r827-shell].r827-panel-open .layout { grid-template-columns:minmax(0,1fr) 330px; }
+body[data-r827-shell].r827-panel-open .side.right { display:block; }
+body[data-r827-shell] .stage { min-width:0; min-height:0; }
+body[data-r827-shell] .badge,body[data-r827-shell] .tools,body[data-r827-shell] .nav-help,body[data-r827-shell] #mobileFloors { display:none!important; }
+body[data-r827-shell].drawer-open::after { display:none; }
+body[data-r827-shell] .r827-view-tools { position:absolute; bottom:23px; left:50%; transform:translateX(-50%); display:flex; gap:4px; padding:5px; border:1px solid #d5dfd5; border-radius:13px; background:#fbfcf5ed; box-shadow:0 6px 24px #23433218; max-width:calc(100% - 24px); }
+body[data-r827-shell] .r827-view-tools .r827-button { min-height:40px; border:0; padding:9px 15px; background:transparent; }
+body[data-r827-shell] .r827-view-tools .r827-button[aria-pressed=true] { background:#315b4d; }
+body[data-r827-shell] .r827-view-tools .r827-button:hover { background:#e5ede2; }
+body[data-r827-shell] .r827-view-tools .r827-button[aria-pressed=true]:hover { background:#315b4d; }
+body[data-r827-shell] .r827-view-tools .r827-divider { width:1px; background:#d7e1d9; margin:8px 3px; }
+body[data-r827-shell] .orientation { right:22px; bottom:91px; }
+body[data-r827-shell] .r827-hint { position:absolute; left:20px; bottom:92px; color:#607768; font-size:10px; pointer-events:none; }
+body[data-r827-shell] .room-label small { display:none; }
+body[data-r827-shell] .r827-panel-heading { display:flex; align-items:center; justify-content:space-between; margin-bottom:15px; }
+body[data-r827-shell] .r827-panel-heading h2 { margin:0; font-size:15px; }
+body[data-r827-shell] .r827-panel-heading button { min-width:38px; padding:6px; font-size:18px; }
+body[data-r827-shell] .r827-summary { padding:14px; background:#edf3e8; border:1px solid #dbe5d6; border-radius:10px; margin-bottom:15px; }
+body[data-r827-shell] .r827-summary strong { font-size:14px; display:block; line-height:1.5; }
+body[data-r827-shell] .r827-summary p { font-size:12px; line-height:1.75; margin:8px 0 0; color:var(--muted); }
+body[data-r827-shell] .r827-detail-fold { border-top:1px solid var(--line); margin-top:15px; padding-top:14px; }
+body[data-r827-shell] .r827-detail-fold summary { font-size:12px; cursor:pointer; color:#315b4d; line-height:1.5; }
+body[data-r827-shell] .r827-detail-fold p { font-size:11px; color:var(--muted); line-height:1.75; }
+body[data-r827-shell] .r827-panel-actions { display:grid; gap:8px; margin:14px 0; }
+body[data-r827-shell] .r827-panel-actions .r827-button { width:100%; }
+body[data-r827-shell] .panel-tabs { margin-bottom:14px; }
+body[data-r827-shell] #r7-controls { border:0; padding:0; background:transparent; }
+body[data-r827-shell] #r7-controls h3 { display:none; }
+body[data-r827-shell] #r7-controls>label { margin:6px 0; padding:10px; min-height:43px; border-radius:8px; background:#eef3e9; font-size:12px; }
+body[data-r827-shell] #r7-controls>label input { width:17px; height:17px; }
+body[data-r827-shell] #r7-controls>p { font-size:10px; color:var(--muted); line-height:1.6; }
+body[data-r827-shell] #r827PlanDialog { width:min(1150px,96vw); max-height:94dvh; border:1px solid #cbd8ce; border-radius:13px; background:var(--paper); color:var(--ink); padding:18px; }
+body[data-r827-shell] #r827PlanDialog::backdrop { background:#233a3294; }
+body[data-r827-shell] .r827-plan-heading { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:15px; }
+body[data-r827-shell] .r827-plan-heading strong { font-size:14px; }
+body[data-r827-shell] #r827PlanImage { display:block; width:100%; height:auto; }
+body[data-r827-shell] .r827-load-note { color:#627264; font-size:11px; line-height:1.6; }
+body[data-r827-shell] .loading.r827-error { padding:20px; gap:12px; }
+body[data-r827-shell] .loading.r827-error button { margin:auto; }
+@media(max-width:1100px) {
+ body[data-r827-shell] .r827-commandbar { gap:15px; }
+ body[data-r827-shell] .r827-context strong { font-size:16px; }
+ body[data-r827-shell] .r827-selectors { flex-basis:360px; }
+ body[data-r827-shell] .r827-selectors label:first-child { flex-basis:120px; }
+}
+@media(max-width:700px) {
+ body[data-r827-shell] header { height:58px; padding:0 12px; gap:8px; }
+ body[data-r827-shell] header>b { font-size:16px; }
+ body[data-r827-shell] header .web-version { display:inline; padding:4px 6px; font-size:9px; }
+ body[data-r827-shell] .r827-header-actions { gap:4px; }
+ body[data-r827-shell] .r827-header-actions .r827-button { padding:6px 9px; min-height:36px; font-size:11px; }
+ body[data-r827-shell] .r827-commandbar { height:151px; padding:10px 12px 12px; flex-direction:column; align-items:stretch; gap:8px; }
+ body[data-r827-shell] .r827-context strong { font-size:15px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+ body[data-r827-shell] .r827-context small { font-size:9px; margin-bottom:3px; }
+ body[data-r827-shell] .r827-context p { display:none; }
+ body[data-r827-shell] .r827-selectors { flex:0 0 auto; gap:8px; }
+ body[data-r827-shell] .r827-selectors label:first-child { flex-basis:106px; }
+ body[data-r827-shell] .r827-selectors select { font-size:11px; min-height:40px; }
+ body[data-r827-shell] .r827-selectors span { margin-bottom:4px; font-size:9px; }
+ body[data-r827-shell] .layout,body[data-r827-shell].panel-hidden .layout,body[data-r827-shell].focus .layout { height:calc(100dvh - 209px); grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(0,1fr); }
+ body[data-r827-shell].r827-navigation-open .layout,body[data-r827-shell].r827-panel-open .layout { grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(150px,1fr) auto; }
+ body[data-r827-shell] .stage { grid-row:1; grid-column:1; }
+ body[data-r827-shell] .side.left,body[data-r827-shell] .side.right { grid-row:2; grid-column:1; max-height:42dvh; width:100%; padding:14px; border:0; border-top:1px solid #c9d7ca; box-shadow:0 -3px 14px #23433212; }
+ body[data-r827-shell] .r827-view-tools { bottom:12px; padding:4px; gap:1px; max-width:calc(100% - 12px); }
+ body[data-r827-shell] .r827-view-tools .r827-button { padding:8px 10px; font-size:11px; min-height:37px; }
+ body[data-r827-shell] .r827-view-tools .r827-divider { margin:7px 2px; }
+ body[data-r827-shell] .r827-hint { left:12px; bottom:66px; font-size:9px; }
+ body[data-r827-shell] .orientation { right:12px; bottom:65px; font-size:9px; }
+ body[data-r827-shell] .orientation b { font-size:16px; }
+ body[data-r827-shell] .r827-panel-heading { margin-bottom:10px; }
+}
+
+ *{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;background:#e6ebe7;color:#244941;font:13px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}[hidden]{display:none!important}button,input,select,a{font:inherit}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #bc9a65;outline-offset:3px}header{display:flex;align-items:center;gap:12px;background:#fbfcf7;border-bottom:1px solid #d7e1d9}header>b{font-size:19px}header .special-version{border:1px solid #cfdbcF;border-radius:20px;padding:5px 8px;font-size:10px;color:#5e7668}.special-return{color:#315b4d;text-decoration:none;margin-left:5px;font-size:12px}.r827-special-layout{display:grid;height:calc(100dvh - 170px);grid-template-columns:minmax(0,1fr)}#canvas{position:relative;min-width:0;min-height:0;overflow:hidden}#canvas canvas{display:block;width:100%;height:100%}.r827-special-side{display:none;background:#fbfcf7;padding:18px;overflow:auto;border-left:1px solid #d7e1d9}body.r827-special-panel-open .r827-special-layout{grid-template-columns:minmax(0,1fr) 310px}body.r827-special-panel-open .r827-special-side{display:block}.special-layer{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:45px;background:#eef3e9;border-radius:9px;padding:10px;margin:6px 0;font-size:12px}.special-layer input{height:17px;width:17px;accent-color:#315b4d}.special-status p{color:#667a71;font-size:12px;line-height:1.7}.r827-selectors label.special-floor{flex:1!important}.loading{position:absolute;inset:0;display:grid;place-content:center;gap:16px;text-align:center;background:#e6ebe7e8;z-index:5}.loading strong{font-size:18px;letter-spacing:2px}.loading span{font-size:12px;color:#667a71}.loading button{max-width:150px;justify-self:center}.special-orientation{position:absolute;right:18px;bottom:83px;font-size:10px;color:#667a71;pointer-events:none}.r827-hint{bottom:83px!important}#r827PlanDialog{overflow:auto}body[data-r827-shell] .r827-view-tools .r827-button{padding:8px 12px}.r827-selectors{flex-basis:460px!important}#r827PlanTitle{font-size:14px}
+ @media(max-width:700px){header .special-version{display:none}.special-return{font-size:11px;margin-left:0}body[data-r827-shell] header>b{font-size:16px}.r827-special-layout{height:calc(100dvh - 209px);grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}body.r827-special-panel-open .r827-special-layout{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(150px,1fr) auto}#canvas{grid-column:1;grid-row:1}.r827-special-side{grid-column:1;grid-row:2;max-height:42dvh;border-left:0;border-top:1px solid #c9d7ca;box-shadow:0 -3px 14px #23433212;padding:14px}.r827-selectors{flex-basis:auto!important}.special-orientation{right:10px;bottom:65px;font-size:9px}.r827-hint{bottom:65px!important}body[data-r827-shell] .r827-view-tools .r827-button{padding:8px;font-size:10px}#focus{display:none}}
+ .r828-interior-updates{padding:12px;border:1px solid #cbd8cb;border-radius:10px;background:#eff4e9;margin:14px 0}.r828-interior-updates h3{font-size:13px;margin:0 0 7px}.r828-interior-updates p,.r828-interior-updates li{font-size:12px;line-height:1.7;color:#526c5e}.r828-interior-updates ul{padding-left:17px;margin:8px 0}</style></head><body data-r827-shell="true" data-r828-shell="true"><header><b>海序 HAI XU</b><i class="special-version">R8.2.8</i><a href="/index.html" class="special-return">主体查看器 ↗</a><div class="r827-header-actions"><button id="r827Layers" class="r827-button" aria-expanded="false">图层</button><button id="r827Info" class="r827-button" aria-expanded="false">详情</button></div></header><section class="r827-commandbar" aria-label="当前楼层"><div class="r827-context" aria-live="polite"><small id="specialBreadcrumb">A1 ⇄ A2 / 桥廊概念</small><strong id="info">桥廊结构总览</strong><p id="specialSubtitle">22F与25F · 方案A</p></div><div class="r827-selectors"><label class="special-floor"><span>选择楼层或桥廊</span><select id="floor" aria-label="选择楼层或桥廊"><option value="p0overview">桥廊结构总览 · 22F / 25F</option><option value="a2f1">A2 1F · 首层礼宾与公共客厅</option><option value="a2f2">A2 2F · 澜席品鉴餐厅 / 洁污分流</option><option value="a2f3">A2 3F · 集团学习与内部会议</option><option value="a2f4">A2 4F · futureAI内部餐厅与员工客厅</option><option value="a2f5">A2 5F · 平台工程</option><option value="a2f6">A2 6F · 云基础设施与研发运维</option><option value="a2f7">A2 7F · 算法研究</option><option value="a2f8">A2 8F · 应用研发</option><option value="a2f9">A2 9F · 产品设计</option><option value="a2f10">A2 10F · 产品工程</option><option value="a2f11">A2 11F · AI研发总部</option><option value="a2f12">A2 12F · 算法与产品总部</option><option value="a2f13">A2 13F · 全球管理与跨塔协作</option><option value="a2f14">A2 14F · 工程研发</option><option value="a2f15">A2 15F · 产品验证</option><option value="a2f16">A2 16F · 跨团队协作</option><option value="a2f17">A2 17F · 人力与组织</option><option value="a2f18">A2 18F · 财务法务与集团支持</option><option value="a2f19">A2 19F · 国际业务</option><option value="a2f20">A2 20F · futureAI 董事会与高级管理层</option><option value="a2f21">A2 21F · 静澜空中礼宾与住客服务</option><option value="a2f25">A2 25F · 静澜预约餐饮与安静会客</option><option value="a2f30">A2 30F · 冠部维护与设备研究预留</option><option value="a2f26">A2 26F · 静澜高端客房</option><option value="a2f27">A2 27F · 静澜自然艺术客房</option><option value="a2f28">A2 28F · 静澜长住客房</option><option value="a2f29">A2 29F · 静澜典藏客房</option><option value="a2b2">A2 B2 · 地下楼层 B2</option><option value="a2b1">A2 B1 · 地下楼层 B1</option><option value="a2f22">A2 22F · 完整平面未覆盖 22F</option><option value="a2f23">A2 23F · 完整平面未覆盖 23F</option><option value="a2f24">A2 24F · 完整平面未覆盖 24F</option><option value="link22">双塔 22F · 桥廊方案A</option><option value="link25">双塔 25F · 桥廊方案A</option><option value="a1f5">A1 5F · 科技企业独立套房</option><option value="a1f6">A1 6F · 科技企业独立套房</option><option value="a1f7">A1 7F · 科技公司华南分部｜客户业务</option><option value="a1f8">A1 8F · 科技公司华南分部｜研发管理</option><option value="a1f9">A1 9F · 成长型企业总部·商务运营</option><option value="a1f10">A1 10F · 成长型企业总部·产品研发</option><option value="a1f11">A1 11F · 专业服务·两家独立企业</option><option value="a1f12">A1 12F · 办公样板层</option><option value="a1f13">A1 13F · futureAI国内硬件与机器人 13F</option><option value="a1f14">A1 14F · futureAI国内硬件与机器人 14F</option><option value="a1f15">A1 15F · futureAI国内硬件与机器人 15F</option><option value="a1f16">A1 16F · futureAI 国内业务分部</option><option value="a1f17">A1 17F · 科技企业成长套房</option><option value="a1f18">A1 18F · 跨境商务与专业服务套房</option><option value="a1f19">A1 19F · 高管与战略办公</option><option value="a1f20">A1 20F · 安静行政与楼宇运营办公</option></select></label></div></section><main class="r827-special-layout"><div id="canvas"><div class="r827-hint">拖动旋转 · 滚轮或双指缩放</div><div class="special-orientation">北 N · 单位 m</div><div class="r827-view-tools"><button id="persp" class="r827-button" aria-pressed="true">立体</button><button id="top" class="r827-button" aria-pressed="false">俯视</button><button id="front" class="r827-button" aria-pressed="false">正面</button><i class="r827-divider"></i><button id="reset" class="r827-button">复位</button><button id="focus" class="r827-button">空间近看</button><a id="drawing" class="r827-button" href="#">平面图</a></div><div id="loading" class="loading"><strong>HAI XU</strong><span id="loadText">正在读取三维模型…</span><button id="retry" class="r827-button" hidden>重新加载</button></div></div><aside class="r827-special-side"><div class="r827-panel-heading"><h2 id="specialPanelTitle">空间详情</h2><button id="specialPanelClose" class="r827-button" aria-label="关闭面板">×</button></div><div id="specialLayers" hidden><label class="special-layer">隔墙与门<input type="checkbox" data-layer="walls" checked></label><label class="special-layer">家具与设备<input type="checkbox" data-layer="furniture" checked></label><label class="special-layer">外围玻璃<input type="checkbox" data-layer="glass" checked></label><label class="special-layer">天花<input type="checkbox" data-layer="ceiling" ></label><label class="special-layer">灯具与工作照明<input type="checkbox" data-layer="lighting" checked></label><label class="special-layer">核心筒<input type="checkbox" data-layer="core" checked></label><label class="special-layer">机电预留<input type="checkbox" data-layer="mep" ></label><label class="special-layer">参考流线<input type="checkbox" data-layer="routes" ></label><p class="r827-load-note">图层开关只改变显示。</p></div><div id="specialDetails"><section class="r827-summary"><strong id="specialInfoTitle">桥廊结构总览</strong><p id="specialPurpose"></p></section><section id="r828InteriorUpdates" class="r828-interior-updates"><h3>本版室内更新</h3><p id="r828InteriorSummary" data-interior-summary></p><ul id="r828InteriorList" data-interior-list></ul><button id="r828InteriorFocus" class="r827-button">近看本版更新</button></section><details class="r827-detail-fold" open><summary>方案状态与专业复核</summary><div class="special-status"><p id="withdrawal">SV1货梯方案保持撤回。本版深化办公家具、照明与配套；贯通服务梯及后勤闭环待另提方案。</p><p id="professional">待结构/消防/电梯专业确认</p><p id="egress">桥廊不计为必要疏散出口。</p><p id="uncovered">22、23、24F缺完整平面数据：不作为已完成的货梯净空检查。</p></div></details></div></aside></main><dialog id="r827PlanDialog"><div class="r827-plan-heading"><strong id="r827PlanTitle">当前平面图</strong><button id="r827PlanClose" class="r827-button">关闭</button></div><img id="r827PlanImage" alt="当前楼层或桥廊平面图"><p class="r827-load-note">概念平面 · 待结构/消防/电梯专业确认</p></dialog><script src="r828-special-data.js"></script><script src="r828-special.js"></script></body></html>

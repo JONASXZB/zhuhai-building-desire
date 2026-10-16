@@ -67,6 +67,10 @@ output/playwright/
 
 # R827 current model is restored from its committed compressed source.
 模型/R827/
+模型/R828/
+海序_R8.2.8_办公室内环境_离线3D查看器.html
+验证/R828/browser-failure.json
+验证/R828/post-publish-*.json
 海序_R8.2.7*离线3D查看器.html
 验证/R827/browser-failure.json
 验证/R827/post-publish*.json
@@ -94,3 +98,5 @@ output/playwright/
 发布/assets/f08a47b5e910ac9ee393c17900cb1d2fd65c156a201c94c4c985b33baba48bbc.glb
 
 发布/assets/fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f.glb
+
+发布/assets/33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b.glb

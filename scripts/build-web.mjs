@@ -52,14 +52,14 @@ export async function validateWebAssets(base, {checkReferences = true} = {}) {
 }
 // The newest committed model wins; archived releases remain available to the viewer builders.
 export async function selectViewerVersion(base) {
-  for (const [key, version] of [['R827','R8.2.7'],['R826','R8.2.6'],['R824','R8.2.4'],['R823','R8.2.3'],['R822','R8.2.2'],['R821','R8.2.1'],['R82','R8.2']]) {
+  for (const [key, version] of [['R828','R8.2.8'],['R827','R8.2.7'],['R826','R8.2.6'],['R824','R8.2.4'],['R823','R8.2.3'],['R822','R8.2.2'],['R821','R8.2.1'],['R82','R8.2']]) {
     if (await fs.stat(path.join(base,'数据',key,'build.json')).then(()=>true,e=>{if(e.code==='ENOENT')return false;throw e;}))
       return {key,version,builder:'build-viewer-'+key.toLowerCase()+'.mjs'};
   }
   return {key:'R81',version:'R8.1',builder:'build-viewer-r81.mjs'};
 }
 export async function restoreCommittedWholeModels(base) {
-  for (const key of ['R827','R826','R824','R823'])
+  for (const key of ['R828','R827','R826','R824','R823'])
     await restoreR823Whole(base,'数据/'+key+'/build.json');
 }
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
