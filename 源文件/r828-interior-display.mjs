@@ -18,6 +18,7 @@ export function fillInteriorUpdates(section,plan){
 // New luminaires are independent sibling groups, so hiding ceilings cannot
 // hide their ancestors. Re-apply after legacy layer passes and API selection.
 export function applyR828Lighting({api}){
+ if(typeof window!=='undefined'&&window.R829_DATA&&window.HAIXU_R829_UI?.applyLighting){window.HAIXU_R829_UI.applyLighting();return;}
  for(const model of Object.values(api.models))model.traverse(o=>{if(o.userData.r828&&o.userData.role==='interiorLighting')o.visible=!!api.state.lighting;});
  for(const selector of ['#r828Lighting','#lighting','[data-r7="lighting"]']){const node=$(selector);if(node)node.checked=!!api.state.lighting;}
 }

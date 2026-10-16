@@ -1,0 +1,87 @@
+{
+  "version": "R8.2.9",
+  "recordedAt": "2026-10-16T07:37:48.971743+00:00",
+  "branch": "codex/r829-viewer-performance",
+  "parent": "5d856af7baee11c53750fc45bd155ba7946a23ea",
+  "commands": [
+    {
+      "command": "pnpm lint",
+      "exitCode": 0,
+      "log": "pnpm-lint-log.txt",
+      "logSHA256": "c57198229f637c68e8457fe1c26009fc72e013ba979d8f86f25290e88a327921",
+      "syntaxFiles": 141
+    },
+    {
+      "command": "pnpm test",
+      "exitCode": 0,
+      "log": "pnpm-test-log.txt",
+      "logSHA256": "b7ebe8abff61ba0b7839898ed5ba56a160011fdc1161718f9d9f79451f91b550",
+      "unitTests": 50,
+      "geometryChecks": 304
+    },
+    {
+      "command": "npm run test:web",
+      "exitCode": 0,
+      "log": "web-test-log.txt",
+      "logSHA256": "43f7c3ae12416895c449380b433990cbbca2db8bea4a36cf7263f07bfe7ef202",
+      "tests": 25
+    },
+    {
+      "command": "python3 scripts/test-workflow.py",
+      "exitCode": 0,
+      "log": "workflow-test-log.txt",
+      "logSHA256": "6fef9335d7cbc216f6958f5ee0be19aea9574019e7cf46201fa780424bcbe822",
+      "tests": 26
+    },
+    {
+      "command": "npm run workflow:check",
+      "exitCode": 0,
+      "log": "workflow-contract-log.txt",
+      "logSHA256": "10ee781e623feda62bb22ae9b46c1224e4cc4f9047c352fe65a98db888461c6f",
+      "contractPassed": true
+    },
+    {
+      "command": "npm run build:web",
+      "exitCode": 0,
+      "log": "web-final-log.txt",
+      "logSHA256": "4a987929fa2ebff56e783736a6c0a173275afc0ddde234c3881be333308e3dea",
+      "passed": true
+    },
+    {
+      "command": "npm run build:offline",
+      "exitCode": 0,
+      "log": "offline-build-log.txt",
+      "logSHA256": "8071a9bf854e2563b74f389a9a5f7537e0fa7b79756442255882ee916f8fb1dd",
+      "passed": true
+    },
+    {
+      "command": "npm run test:browser",
+      "exitCode": 0,
+      "log": "local-browser-log.txt",
+      "logSHA256": "9e6bf480fb645b5a237d450c35940c8931b99aa6734224211a013e8b1f6e863d",
+      "checks": 204
+    },
+    {
+      "command": "npm run test:offline",
+      "exitCode": 0,
+      "log": "offline-browser-log.txt",
+      "logSHA256": "c407aa2fc380cd2f28b7af8ee916f0b5a21722c9094bd7ef8bd358e9ea9526a9",
+      "checks": 206
+    }
+  ],
+  "measurementCommands": "node 源文件/measure-r829-performance.mjs --label before|after --target main|offline-special|offline-main (see raw JSON url/method fields; Chrome SwiftShader)",
+  "browserEnvironment": {
+    "node": "bundled Node24",
+    "runtime": "project existing Playwright, Google Chrome SwiftShader",
+    "localUrl": "http://127.0.0.1:8789",
+    "offline": "file://, HTTP(S) blocked in browser regression"
+  },
+  "geometryRebuilt": false,
+  "skippedCommands": {
+    "build:local/integrate/draw": "纯查看器版本；沿用已验证的R828模型、图纸及SHA。重复修改几何会超出本轮性能优化范围。"
+  },
+  "visualReview": "visual-comparison.json",
+  "sourceModelHashUnchanged": true,
+  "professionalApproval": false,
+  "browserCommandsActual": "项目test-r829-browser.mjs，通过工作区既有Playwright/Chrome路径与8789本地URL环境变量运行；与package脚本同一检查器。"
+}

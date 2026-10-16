@@ -1,0 +1,108 @@
+{
+  "version": "R8.2.9",
+  "label": "after",
+  "target": "main",
+  "method": "Same local Chrome SwiftShader, 960x640, deviceScaleFactor 1; actual model switching and existing auto rotation. Software-rendering evidence, not a hardware FPS guarantee.",
+  "url": "http://127.0.0.1:8789/",
+  "startup": {
+    "readyMs": 14276.5,
+    "longTasks": [
+      {
+        "start": 590.8999999761581,
+        "duration": 767
+      },
+      {
+        "start": 3001.899999976158,
+        "duration": 1004
+      },
+      {
+        "start": 4269.199999988079,
+        "duration": 84
+      },
+      {
+        "start": 4378.599999964237,
+        "duration": 983
+      },
+      {
+        "start": 5526.5,
+        "duration": 3219
+      },
+      {
+        "start": 8746.199999988079,
+        "duration": 5527
+      }
+    ],
+    "hardware": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "offline": null
+  },
+  "switches": [
+    {
+      "id": "a2f7",
+      "selectMs": 449.2000000476837,
+      "firstFrameMs": 453.10000002384186,
+      "renderMs": 3.699999988079071,
+      "drawCalls": 1242,
+      "triangles": 100994,
+      "modelNodes": 1627,
+      "visibleMeshes": 1191,
+      "sceneNodes": 1631,
+      "longTasks": []
+    },
+    {
+      "id": "a2f20",
+      "selectMs": 442.60000002384186,
+      "firstFrameMs": 3658.399999976158,
+      "renderMs": 5.199999988079071,
+      "drawCalls": 562,
+      "triangles": 61574,
+      "modelNodes": 742,
+      "visibleMeshes": 524,
+      "sceneNodes": 746,
+      "longTasks": []
+    },
+    {
+      "id": "client7",
+      "selectMs": 623.8000000119209,
+      "firstFrameMs": 628.1999999880791,
+      "renderMs": 4.100000023841858,
+      "drawCalls": 1668,
+      "triangles": 104002,
+      "modelNodes": 2143,
+      "visibleMeshes": 1667,
+      "sceneNodes": 2147,
+      "longTasks": []
+    },
+    {
+      "id": "a2f7",
+      "selectMs": 438.5,
+      "firstFrameMs": 442.5,
+      "renderMs": 3.800000011920929,
+      "drawCalls": 1242,
+      "triangles": 100994,
+      "modelNodes": 1627,
+      "visibleMeshes": 1191,
+      "sceneNodes": 1631,
+      "longTasks": [
+        {
+          "start": 23710.30000001192,
+          "duration": 438
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "elapsedMs": 3001.699999988079,
+    "frames": 59,
+    "fps": 19.65552853390889,
+    "p50FrameIntervalMs": 51.39999997615814,
+    "p95FrameIntervalMs": 55.40000003576279,
+    "p95RenderMs": 2.800000011920929,
+    "pixelRatios": [
+      1
+    ],
+    "longTasks": []
+  },
+  "offlineStats": null,
+  "errors": [],
+  "measuredAt": "2026-10-16T03:23:13.975Z"
+}

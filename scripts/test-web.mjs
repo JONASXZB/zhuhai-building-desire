@@ -178,3 +178,74 @@ test('R828 invalid gzip fails closed without replacing an archived model',async 
  await assert.rejects(fs.access(path.join(root,'发布/assets',digest+'.glb')),e=>e.code==='ENOENT');
  assert.deepEqual(await fs.readFile(path.join(root,'发布/assets',name)),bytes);
 });
+
+const r829SHA='33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b';
+async function viewer829Fixture(root) {
+  const spec={version:'R8.2.9',modelVersion:'R8.2.8',modelBuild:'数据/R828/build.json',wholeSHA:r829SHA,geometryRebuilt:false};
+  await fs.mkdir(path.join(root,'数据/R829'),{recursive:true});
+  await fs.mkdir(path.join(root,'数据/R828'),{recursive:true});
+  await fs.writeFile(path.join(root,'数据/R829/viewer.json'),JSON.stringify(spec));
+  await fs.writeFile(path.join(root,'数据/R828/build.json'),JSON.stringify({version:'R8.2.8',whole:'/assets/'+r829SHA+'.glb'}));
+  return spec;
+}
+
+test('R829 viewer release takes priority while retaining the R828 model identity',async t=>{
+  const {root}=await fixture(t);await viewer829Fixture(root);
+  assert.deepEqual(await selectViewerVersion(root),{key:'R829',version:'R8.2.9',builder:'build-viewer-r829.mjs'});
+  await fs.rm(path.join(root,'数据/R829/viewer.json'));
+  assert.deepEqual(await selectViewerVersion(root),{key:'R828',version:'R8.2.8',builder:'build-viewer-r828.mjs'});
+});
+
+test('R829 rejects altered model pins, geometry flags, and traversal metadata',async t=>{
+  const {root}=await fixture(t),spec=await viewer829Fixture(root);
+  for(const changed of [{version:'R8.2.8'},{modelVersion:'R8.2.7'},{modelBuild:'../outside.json'},
+      {wholeSHA:'0'.repeat(64)},{geometryRebuilt:true},{geometryRebuilt:0}]) {
+    await fs.writeFile(path.join(root,'数据/R829/viewer.json'),JSON.stringify({...spec,...changed}));
+    await assert.rejects(selectViewerVersion(root),/Invalid R829 viewer-only metadata/);
+  }
+});
+
+test('R829 missing, malformed, or changed R828 gate fails closed instead of silently falling back',async t=>{
+  const {root}=await fixture(t);await viewer829Fixture(root);
+  const gate=path.join(root,'数据/R828/build.json');
+  await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/requires the committed R828 model gate/);
+  for(const model of [{version:'R8.2.7',whole:'/assets/'+r829SHA+'.glb'},
+      {version:'R8.2.8',whole:'/assets/'+('0'.repeat(64))+'.glb'}]) {
+    await fs.writeFile(gate,JSON.stringify(model));
+    await assert.rejects(selectViewerVersion(root),/pinned R828 model gate differs/);
+  }
+  await fs.writeFile(gate,'{malformed');
+  await assert.rejects(selectViewerVersion(root),SyntaxError);
+});
+
+test('R829 restores only committed model generations and never invents R829 geometry',async t=>{
+  const {root,bytes,name}=await fixture(t),digest=name.slice(0,64);
+  await fs.mkdir(path.join(root,'数据/R828'),{recursive:true});
+  await fs.writeFile(path.join(root,'数据/R828/whole-source.glb.gz'),gzipSync(bytes));
+  await fs.writeFile(path.join(root,'数据/R828/build.json'),JSON.stringify({
+    version:'R8.2.8',whole:'/assets/'+name,wholeCompressedSource:'数据/R828/whole-source.glb.gz'
+  }));
+  await fs.mkdir(path.join(root,'数据/R829'),{recursive:true});
+  await fs.writeFile(path.join(root,'数据/R829/build.json'),JSON.stringify({
+    whole:'/assets/'+('0'.repeat(64))+'.glb',wholeCompressedSource:'do-not-read.glb.gz'
+  }));
+  await fs.rm(path.join(root,'发布/assets',name));
+  await restoreCommittedWholeModels(root);
+  assert.deepEqual(await fs.readFile(path.join(root,'发布/assets',name)),bytes);
+  assert.equal(crypto.createHash('sha256').update(await fs.readFile(path.join(root,'发布/assets',name))).digest('hex'),digest);
+  await assert.rejects(fs.access(path.join(root,'发布/assets',('0'.repeat(64))+'.glb')),e=>e.code==='ENOENT');
+  await assert.rejects(fs.access(path.join(root,'模型/R829')),e=>e.code==='ENOENT');
+});
+
+test('R829 package scripts run the new viewer checks and retain R828 history and geometry validation',async()=>{
+  const root=path.resolve(import.meta.dirname,'..'),pkg=JSON.parse(await fs.readFile(path.join(root,'package.json'),'utf8'));
+  assert.equal(pkg.version,'8.2.9');
+  assert.equal(pkg.scripts['build:viewer'],'node 源文件/build-viewer-r829.mjs');
+  assert.equal(pkg.scripts['build:offline'],'python3 源文件/build-offline-r829.py');
+  assert.equal(pkg.scripts['test:browser'],'node 源文件/test-r829-browser.mjs');
+  assert.equal(pkg.scripts['test:offline'],'node 源文件/test-r829-browser.mjs --offline');
+  assert.match(pkg.scripts.test,/scripts\/test-r829-\*\.mjs/);
+  assert.match(pkg.scripts.test,/源文件\/validate-r828\.mjs$/);
+  assert.equal(pkg.scripts['build:viewer:r828'],'node 源文件/build-viewer-r828.mjs');
+  assert.equal(pkg.scripts['test:browser:r828'],'node 源文件/test-r828-browser.mjs');
+});

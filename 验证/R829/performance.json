@@ -1,0 +1,122 @@
+{
+  "version": "R8.2.9",
+  "modelVersion": "R8.2.8",
+  "wholeSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "baselineCommit": "5d856af7baee11c53750fc45bd155ba7946a23ea",
+  "method": "Same local Chrome SwiftShader, 960x640, deviceScaleFactor 1; real model first frame and matching model-switch frame, existing auto rotation, and 20 pointer steps scheduled over 1000ms (slow input acknowledgement may exceed that duration). Software-rendering evidence, not a hardware FPS guarantee.",
+  "sampleCountPerScenario": 1,
+  "metrics": {
+    "mainSwitchFirstFrameMs": {
+      "before": [
+        4886.899999976158,
+        5194.700000047684,
+        5241.600000023842,
+        5202.699999988079
+      ],
+      "after": [
+        305.4000000357628,
+        308.60000002384186,
+        312.10000002384186,
+        304.30000001192093
+      ]
+    },
+    "mainRotationfps": {
+      "before": 13.487729456096831,
+      "after": 19.988673085331072
+    },
+    "mainRotationp95FrameIntervalMs": {
+      "before": 74.60000002384186,
+      "after": 53.10000002384186
+    },
+    "mainRotationp95RenderMs": {
+      "before": 74.40000003576279,
+      "after": 3.100000023841858
+    },
+    "mainA2F7DrawCalls": {
+      "before": 1242,
+      "after": 492
+    },
+    "mainA2F7SceneNodes": {
+      "before": 574410,
+      "after": 1694
+    },
+    "mainRotationLongTasks": {
+      "before": 41,
+      "after": 0
+    },
+    "mainDragElapsedMs": {
+      "before": 4489,
+      "after": 1078.0999999642372
+    },
+    "offlineWholeFirstFrameMs": {
+      "before": 28993.5,
+      "after": 17225.69999998808
+    },
+    "offlineStartupResources": {
+      "before": 223,
+      "after": 23,
+      "manifest": 223
+    },
+    "offlineWholeRotationFps": {
+      "before": 0.4009301579683985,
+      "after": 0.40279810416487916
+    },
+    "specialistFirstFrameMs": {
+      "before": 3382.5,
+      "after": 2983.699999988079
+    },
+    "specialistRotationFps": {
+      "before": 20.988106739597626,
+      "after": 21.325513978038572
+    },
+    "specialistSwitchFirstFrameMs": {
+      "before": [
+        126.29999995231628,
+        387.80000001192093,
+        63.39999997615814,
+        40.89999997615814
+      ],
+      "after": [
+        117.10000002384186,
+        36.30000001192093,
+        379.60000002384186,
+        50.80000001192093
+      ]
+    }
+  },
+  "geometryCountsMatch": true,
+  "professionalApproval": false,
+  "limitations": [
+    "同机Chrome SwiftShader、960×640、DPR1的单次对照，不代表真实GPU或全部设备的性能；不作固定FPS承诺。",
+    "离线整栋首屏仍需约17秒；旋转约0.4fps，重型整栋的GPU瓶颈尚未消除。",
+    "专项冷加载首帧受着色器与调度波动影响：A1 7F本轮63.4→379.6ms，未声称所有单项均改善。专项未启用家具实例化。",
+    "高DPR交互像素比策略由单元测试覆盖；本次DPR1实测未降低分辨率。",
+    "此前试验报告保留在同目录；本汇总仅引用canonical六份最终报告。"
+  ],
+  "sources": [
+    {
+      "path": "performance-after-main.json",
+      "sha256": "e3345503502510bb30a7b37be0f7467caf78f388a0a2888fd1ce23c54f6084b9"
+    },
+    {
+      "path": "performance-after-offline-main.json",
+      "sha256": "d3bd56d57b73722a48fbda9ab4c345bbf2b9769786aa57012f72629de1ac051a"
+    },
+    {
+      "path": "performance-after-offline-special.json",
+      "sha256": "8f3b8597280365d39ab26b7e5e2a63cf52f93d49f2a22bb1232f6103f1547c53"
+    },
+    {
+      "path": "performance-before-main.json",
+      "sha256": "330265c27a8eb6891b3da8d8a5ea4be24c02c95eb3d861565c4c0170f68917ce"
+    },
+    {
+      "path": "performance-before-offline-main.json",
+      "sha256": "2a0d3bd5964f40811a28b6187fde1183ab1f6719277ac0319d60b3e74c5b2c2c"
+    },
+    {
+      "path": "performance-before-offline-special.json",
+      "sha256": "c8492bb10240ead9e04fc02b54c46222455b1fc3c51d42075b935b484a6cfdfb"
+    }
+  ]
+}

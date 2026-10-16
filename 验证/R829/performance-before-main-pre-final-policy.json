@@ -1,0 +1,563 @@
+{
+  "version": "R8.2.9",
+  "label": "before",
+  "target": "main",
+  "method": "Same local Chrome SwiftShader, 960x640, deviceScaleFactor 1; real first rendered frame, model switches, existing auto rotation and 20-step pointer drag. Software-rendering evidence, not a hardware FPS guarantee.",
+  "url": "http://127.0.0.1:8790/",
+  "startup": {
+    "readyMs": 23960.5,
+    "longTasks": [
+      {
+        "start": 189.30000001192093,
+        "duration": 72
+      },
+      {
+        "start": 547.6000000238419,
+        "duration": 731
+      },
+      {
+        "start": 2929.900000035763,
+        "duration": 972
+      },
+      {
+        "start": 4148.900000035763,
+        "duration": 86
+      },
+      {
+        "start": 4259.5,
+        "duration": 2463
+      },
+      {
+        "start": 6885.800000011921,
+        "duration": 7929
+      },
+      {
+        "start": 14815.5,
+        "duration": 5160
+      },
+      {
+        "start": 19978.19999998808,
+        "duration": 3979
+      }
+    ],
+    "hardware": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "offline": null,
+    "apiReadyMs": 19977.900000035763
+  },
+  "switches": [
+    {
+      "id": "a2f7",
+      "selectMs": 4874.5,
+      "firstFrameMs": 4963.899999976158,
+      "renderMs": 89.10000002384186,
+      "drawCalls": 1242,
+      "triangles": 100994,
+      "modelNodes": 1627,
+      "visibleMeshes": 1191,
+      "sceneNodes": 574410,
+      "longTasks": [
+        {
+          "start": 32459,
+          "duration": 114
+        },
+        {
+          "start": 32574.69999998808,
+          "duration": 85
+        }
+      ]
+    },
+    {
+      "id": "a2f20",
+      "selectMs": 5097.700000047684,
+      "firstFrameMs": 5167.5,
+      "renderMs": 69.69999998807907,
+      "drawCalls": 562,
+      "triangles": 61574,
+      "modelNodes": 742,
+      "visibleMeshes": 524,
+      "sceneNodes": 574432,
+      "longTasks": [
+        {
+          "start": 37802.5,
+          "duration": 70
+        },
+        {
+          "start": 37874.19999998808,
+          "duration": 72
+        }
+      ]
+    },
+    {
+      "id": "client7",
+      "selectMs": 5218.300000011921,
+      "firstFrameMs": 5296,
+      "renderMs": 77.40000003576279,
+      "drawCalls": 1668,
+      "triangles": 104002,
+      "modelNodes": 2143,
+      "visibleMeshes": 1667,
+      "sceneNodes": 574432,
+      "longTasks": [
+        {
+          "start": 43207.60000002384,
+          "duration": 78
+        },
+        {
+          "start": 43287.40000003576,
+          "duration": 75
+        }
+      ]
+    },
+    {
+      "id": "a2f7",
+      "selectMs": 5105.100000023842,
+      "firstFrameMs": 5175.900000035763,
+      "renderMs": 70.60000002384186,
+      "drawCalls": 1242,
+      "triangles": 100994,
+      "modelNodes": 1627,
+      "visibleMeshes": 1191,
+      "sceneNodes": 574432,
+      "longTasks": [
+        {
+          "start": 48512.40000003576,
+          "duration": 71
+        },
+        {
+          "start": 48584.90000003576,
+          "duration": 75
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "elapsedMs": 3032.800000011921,
+    "frames": 41,
+    "fps": 13.51886045892866,
+    "p50FrameIntervalMs": 73.60000002384186,
+    "p95FrameIntervalMs": 74,
+    "p95RenderMs": 73.80000001192093,
+    "pixelRatios": [
+      1
+    ],
+    "longTasks": [
+      {
+        "start": 48719.60000002384,
+        "duration": 70
+      },
+      {
+        "start": 48790,
+        "duration": 73
+      },
+      {
+        "start": 48863.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 48937.60000002384,
+        "duration": 73
+      },
+      {
+        "start": 49011.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 49085.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 49158.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 49232.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 49306,
+        "duration": 73
+      },
+      {
+        "start": 49379.60000002384,
+        "duration": 73
+      },
+      {
+        "start": 49453,
+        "duration": 73
+      },
+      {
+        "start": 49526.5,
+        "duration": 74
+      },
+      {
+        "start": 49600.5,
+        "duration": 73
+      },
+      {
+        "start": 49674.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 49747.5,
+        "duration": 73
+      },
+      {
+        "start": 49821.19999998808,
+        "duration": 74
+      },
+      {
+        "start": 49895.19999998808,
+        "duration": 73
+      },
+      {
+        "start": 49969,
+        "duration": 73
+      },
+      {
+        "start": 50042.5,
+        "duration": 73
+      },
+      {
+        "start": 50115.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 50189.30000001192,
+        "duration": 74
+      },
+      {
+        "start": 50263.5,
+        "duration": 76
+      },
+      {
+        "start": 50340.5,
+        "duration": 73
+      },
+      {
+        "start": 50414.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 50487.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 50561.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 50635.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 50709.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 50783,
+        "duration": 73
+      },
+      {
+        "start": 50856.19999998808,
+        "duration": 73
+      },
+      {
+        "start": 50929.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 51003.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 51076.69999998808,
+        "duration": 73
+      },
+      {
+        "start": 51149.90000003576,
+        "duration": 73
+      },
+      {
+        "start": 51223.19999998808,
+        "duration": 73
+      },
+      {
+        "start": 51297.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 51370.69999998808,
+        "duration": 73
+      },
+      {
+        "start": 51443.90000003576,
+        "duration": 73
+      },
+      {
+        "start": 51517.19999998808,
+        "duration": 73
+      },
+      {
+        "start": 51590.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 51663.5,
+        "duration": 73
+      }
+    ]
+  },
+  "drag": {
+    "elapsedMs": 4441.399999976158,
+    "frames": 60,
+    "p95FrameIntervalMs": 74.39999997615814,
+    "pixelRatios": [
+      1
+    ],
+    "longTasks": [
+      {
+        "start": 51853.69999998808,
+        "duration": 70
+      },
+      {
+        "start": 51924.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 51997.80000001192,
+        "duration": 76
+      },
+      {
+        "start": 52074.5,
+        "duration": 73
+      },
+      {
+        "start": 52148.60000002384,
+        "duration": 73
+      },
+      {
+        "start": 52222.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 52296.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 52370,
+        "duration": 73
+      },
+      {
+        "start": 52443.5,
+        "duration": 73
+      },
+      {
+        "start": 52517,
+        "duration": 73
+      },
+      {
+        "start": 52591,
+        "duration": 73
+      },
+      {
+        "start": 52664.90000003576,
+        "duration": 73
+      },
+      {
+        "start": 52738.60000002384,
+        "duration": 73
+      },
+      {
+        "start": 52812.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 52886.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 52960.19999998808,
+        "duration": 74
+      },
+      {
+        "start": 53034.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 53108.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 53181.5,
+        "duration": 73
+      },
+      {
+        "start": 53255.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 53329.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 53403,
+        "duration": 74
+      },
+      {
+        "start": 53478,
+        "duration": 73
+      },
+      {
+        "start": 53551.90000003576,
+        "duration": 73
+      },
+      {
+        "start": 53625.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 53699.19999998808,
+        "duration": 73
+      },
+      {
+        "start": 53772.69999998808,
+        "duration": 73
+      },
+      {
+        "start": 53846.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 53919.90000003576,
+        "duration": 73
+      },
+      {
+        "start": 53993.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 54066.90000003576,
+        "duration": 73
+      },
+      {
+        "start": 54140.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 54213.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 54287.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 54360.69999998808,
+        "duration": 73
+      },
+      {
+        "start": 54434.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 54507.60000002384,
+        "duration": 73
+      },
+      {
+        "start": 54580.90000003576,
+        "duration": 73
+      },
+      {
+        "start": 54655.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 54728.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 54802.30000001192,
+        "duration": 73
+      },
+      {
+        "start": 54876.10000002384,
+        "duration": 73
+      },
+      {
+        "start": 54949.5,
+        "duration": 73
+      },
+      {
+        "start": 55023,
+        "duration": 73
+      },
+      {
+        "start": 55096.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 55170.19999998808,
+        "duration": 73
+      },
+      {
+        "start": 55243.40000003576,
+        "duration": 73
+      },
+      {
+        "start": 55317.69999998808,
+        "duration": 73
+      },
+      {
+        "start": 55391,
+        "duration": 73
+      },
+      {
+        "start": 55464.5,
+        "duration": 73
+      },
+      {
+        "start": 55538,
+        "duration": 73
+      },
+      {
+        "start": 55611.60000002384,
+        "duration": 73
+      },
+      {
+        "start": 55684.80000001192,
+        "duration": 74
+      },
+      {
+        "start": 55759,
+        "duration": 73
+      },
+      {
+        "start": 55832.69999998808,
+        "duration": 73
+      },
+      {
+        "start": 55906.19999998808,
+        "duration": 73
+      },
+      {
+        "start": 55979.5,
+        "duration": 73
+      },
+      {
+        "start": 56052.69999998808,
+        "duration": 72
+      },
+      {
+        "start": 56125.80000001192,
+        "duration": 73
+      },
+      {
+        "start": 56199.40000003576,
+        "duration": 73
+      }
+    ]
+  },
+  "offlineStats": null,
+  "errors": [],
+  "measuredAt": "2026-10-16T03:36:28.307Z"
+}

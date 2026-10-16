@@ -12,7 +12,8 @@ export function createRenderCadence({updateControls,isAnimating=()=>false,isBloc
   if(Number.isFinite(timestamp)&&timestamp-lastRendered<minFrameInterval){stats.skipped++;return false;}
   dirty=false;lastRendered=timestamp;stats.rendered++;return true;
  }
- return{invalidate,shouldRender,stats,get dirty(){return dirty;}};
+ function setMinFrameInterval(value){if(!Number.isFinite(value)||value<0)throw Error('Invalid render interval');minFrameInterval=value;invalidate('frame-policy');}
+ return{invalidate,shouldRender,stats,setMinFrameInterval,get dirty(){return dirty;}};
 }
 
 export function mountRenderCadence({api,root,dialog}){

@@ -50,8 +50,25 @@ export async function validateWebAssets(base, {checkReferences = true} = {}) {
   }
   return assets.size;
 }
-// The newest committed model wins; archived releases remain available to the viewer builders.
+// A viewer-only release pins the existing model instead of introducing another geometry version.
+export async function validateR829Viewer(base) {
+  let spec;
+  try { spec = JSON.parse(await fs.readFile(path.join(base,'数据/R829/viewer.json'),'utf8')); }
+  catch (e) { if (e.code === 'ENOENT') return false; throw e; }
+  const expected = '33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b';
+  if (spec.version !== 'R8.2.9' || spec.modelVersion !== 'R8.2.8' ||
+      spec.modelBuild !== '数据/R828/build.json' || spec.wholeSHA !== expected || spec.geometryRebuilt !== false)
+    throw new Error('Invalid R829 viewer-only metadata');
+  let model;
+  try { model = JSON.parse(await fs.readFile(path.join(base,spec.modelBuild),'utf8')); }
+  catch (e) { if (e.code === 'ENOENT') throw new Error('R829 requires the committed R828 model gate'); throw e; }
+  if (model.version !== spec.modelVersion || model.whole !== '/assets/'+expected+'.glb')
+    throw new Error('R829 pinned R828 model gate differs');
+  return true;
+}
+// The newest valid viewer wins; archived releases remain available to the viewer builders.
 export async function selectViewerVersion(base) {
+  if (await validateR829Viewer(base)) return {key:'R829',version:'R8.2.9',builder:'build-viewer-r829.mjs'};
   for (const [key, version] of [['R828','R8.2.8'],['R827','R8.2.7'],['R826','R8.2.6'],['R824','R8.2.4'],['R823','R8.2.3'],['R822','R8.2.2'],['R821','R8.2.1'],['R82','R8.2']]) {
     if (await fs.stat(path.join(base,'数据',key,'build.json')).then(()=>true,e=>{if(e.code==='ENOENT')return false;throw e;}))
       return {key,version,builder:'build-viewer-'+key.toLowerCase()+'.mjs'};

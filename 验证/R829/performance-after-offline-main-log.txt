@@ -1,0 +1,2 @@
+{"phase":"ready","label":"after","target":"offline-main","readyMs":17225.69999998808,"apiReadyMs":17167.30000001192}
+{"phase":"complete","label":"after","target":"offline-main","motion":{"elapsedMs":7447.899999976158,"frames":3,"fps":0.40279810416487916,"p50FrameIntervalMs":202.10000002384186,"p95FrameIntervalMs":3628.199999988079,"p95RenderMs":3627.699999988079,"pixelRatios":[1],"longTasks":2},"errors":[]}

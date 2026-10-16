@@ -33,7 +33,8 @@ class WorkflowTests(unittest.TestCase):
         sources=['r81-ui','r82-special-viewer','r824-special-viewer','r826-ui',
                  'r826-special-viewer','build-viewer-r826','r826-render-readiness','r826-plan-annotations',
                  'r827-ui','r827-special-viewer','build-viewer-r827',
-                 'r828-ui','r828-special-viewer','build-viewer-r828']
+                 'r828-ui','r828-special-viewer','build-viewer-r828',
+                 'r829-ui','r829-performance','r829-special-viewer','build-viewer-r829']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=ui')
@@ -324,5 +325,67 @@ class R828Workflow(unittest.TestCase):
             self.assertNotIn(('npm','run','build:local'),calls)
             self.assertNotIn(('npm','run','integrate'),calls)
             self.assertNotIn(('npm','run','build:offline'),calls)
+
+
+class R829Workflow(unittest.TestCase):
+    def workflow(self):
+        spec=importlib.util.spec_from_file_location('performance_workflow',Path(__file__).with_name('run-workflow.py'))
+        w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+        return w
+
+    def fixture(self,root):
+        expected='33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b'
+        for version in ['R828','R829']:
+            (root/('数据/'+version)).mkdir(parents=True)
+        (root/'数据/R828/build.json').write_text(json.dumps({'version':'R8.2.8','whole':'/assets/'+expected+'.glb'}))
+        profile={'version':'R8.2.9','modelVersion':'R8.2.8','modelBuild':'数据/R828/build.json',
+                 'wholeSHA':expected,'geometryRebuilt':False}
+        (root/'数据/R829/viewer.json').write_text(json.dumps(profile))
+        return profile
+
+    def test_viewer_full_validation_prefers_r829_and_does_not_rebuild_geometry(self):
+        w=self.workflow()
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);self.fixture(root)
+            with patch.object(w,'ROOT',root),patch.object(w,'run') as run, \
+                 patch('subprocess.Popen') as server,patch('urllib.request.urlopen'):
+                server.return_value.poll.return_value=None
+                w.pipeline('full',True)
+                calls=[c.args for c in run.call_args_list]
+            for command in ['build:web','build:offline','test:web','test:browser']:
+                self.assertIn(('npm','run',command),calls)
+            self.assertIn(('npm','test'),calls)
+            self.assertIn(('node','源文件/test-r829-browser.mjs','--offline'),calls)
+            self.assertNotIn(('node','源文件/test-r828-browser.mjs','--offline'),calls)
+            for command in ['build:local','validate:local','integrate','draw']:
+                self.assertNotIn(('npm','run',command),calls)
+
+    def test_viewer_ui_scope_checks_retained_model_without_building_offline(self):
+        w=self.workflow()
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);self.fixture(root)
+            with patch.object(w,'ROOT',root),patch.object(w,'run') as run:
+                w.pipeline('ui',False)
+                calls=[c.args for c in run.call_args_list]
+            self.assertIn(('npm','run','build:web'),calls)
+            self.assertIn(('npm','test'),calls)
+            for command in ['build:local','integrate','draw','build:offline']:
+                self.assertNotIn(('npm','run',command),calls)
+
+    def test_viewer_requires_unchanged_r828_gate_and_explicit_geometry_false(self):
+        w=self.workflow()
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);profile=self.fixture(root)
+            self.assertTrue(w.r829_viewer_enabled(root))
+            (root/'数据/R829/viewer.json').write_text(json.dumps({**profile,'geometryRebuilt':True}))
+            with self.assertRaisesRegex(RuntimeError,'Invalid R829 viewer-only metadata'):
+                w.r829_viewer_enabled(root)
+            (root/'数据/R829/viewer.json').write_text(json.dumps(profile))
+            (root/'数据/R828/build.json').unlink()
+            with self.assertRaisesRegex(RuntimeError,'requires the committed R828 model gate'):
+                w.r829_viewer_enabled(root)
+            (root/'数据/R828/build.json').write_text(json.dumps({'version':'R8.2.8','whole':'/assets/'+('0'*64)+'.glb'}))
+            with self.assertRaisesRegex(RuntimeError,'pinned R828 model gate differs'):
+                w.r829_viewer_enabled(root)
 
 unittest.main()

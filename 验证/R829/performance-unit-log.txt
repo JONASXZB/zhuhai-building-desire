@@ -1,0 +1,13 @@
+✔ Inactive models leave the render scene and return with their original resources and transforms (1.324584ms)
+✔ Lighting indexes only the selected model once and never changes furniture or ceiling (0.158166ms)
+✔ Moving quality lowers pixel cost, restores exact resting detail, and respects detail mode (0.341333ms)
+✔ R829 can remove the legacy 25fps ceiling without changing historical default cadence (0.117375ms)
+✔ The real legacy app optimization is reversible, idempotent, and rejects changed anchors (24.709333ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 85.549792

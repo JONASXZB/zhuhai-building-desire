@@ -87,7 +87,7 @@ export function mountR827({api,select,apply}){
  $('#r827Plan').onclick=openPlan;$('#r827InfoPlan').onclick=openPlan;
  let lastView=null;
  function sync(){const id=api.state.view,p=planFor(id),v=api.VIEWS.find(v=>v.id===id),mode=classify(id);currentMode=mode;$('#r827Tower').value=mode;setFloorOptions(mode);$('#r827Floor').value=id;
-  if(lastView!==id){lastView=id;$('#labels').checked=['whole','a1whole','a2whole','campus'].includes(id);$('#labels').dispatchEvent(new Event('change',{bubbles:true}));fit('persp');}
+  if(lastView!==id){lastView=id;const showLabels=['whole','a1whole','a2whole','campus'].includes(id);if(!window.R829_DATA||$('#labels').checked!==showLabels){$('#labels').checked=showLabels;$('#labels').dispatchEvent(new Event('change',{bubbles:true}));}fit('persp');}
   const tower=p?.tower||(/^a2/.test(id)?'A2':mode==='a1'?'A1':mode==='bridges'?'A1 ⇄ A2':'双塔');$('#r827Breadcrumb').textContent=tower+' / '+(p?floorText(p.floor):mode==='bridges'?'桥廊':'建筑总览')+(mode==='bridges'?' · '+R827_NOTE:'');$('#r827CurrentTitle').textContent=v?.cn||id;$('#r827CurrentPurpose').textContent=p?.designTheme||v?.sub||'查看楼层布局';$('#r827InfoTitle').textContent=v?.cn||id;$('#r827InfoPurpose').textContent=p?.name[0]||v?.desc||'';
   $('#r827Special').href=R827_SPECIAL+'#'+(p?.id||(['link22','link25','p0overview'].includes(id)?id:'p0overview'));
   const detail=$('#detail');detail.href=$('#r827Special').href;detail.textContent='打开桥廊与楼层专项查看器';detail.hidden=false;

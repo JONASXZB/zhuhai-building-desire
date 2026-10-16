@@ -1,4 +1,18 @@
-# zhuhai building desire / HAIXU R8.2.8
+# zhuhai building desire / HAIXU R8.2.9
+
+2026-10-16。用户反馈加载、切层和旋转均卡顿，本版只优化查看器并记录问题；分支 `codex/r829-viewer-performance`，来源R828/`5d856af`。先读 `docs/R829_CONTEXT.md`、`R8.2.9_修改记录.md` 和 `docs/R829_查看器卡顿问题与改进.md`。
+
+当前入口 `发布/index.html`；查看器版本元数据 `数据/R829/viewer.json`，模型仍为 `数据/R828/build.json`，whole SHA `33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b`。R829不创建独立几何。办公家具布局、273灯具位置及桥廊保留，SV1保持WITHDRAWN。A2 22/23/24F完整平面未覆盖；桥廊不计必要疏散出口，待结构/消防/电梯专业确认。
+
+实现入口：`r829-app-performance.mjs` 当前模型图层范围、`r829-ui.mjs` 活动场景/灯具索引、`r829-performance.mjs` 交互画质与场景缓存、`r829-furniture-batches.mjs` 可恢复家具实例化、`r829-special-viewer.mjs` / `r829-special-model-cache.mjs` / `r829-special-index.mjs` 专项加载和索引、`r829-offline-runtime.mjs` 按需压缩资源。R828模型、图纸、原对象及材料保留。
+
+纯UI构建只 `npm run build:web` → `npm run build:offline`，不运行模型重建或integrate。lint/test、网页/工作流、本地与断网真实浏览器及性能测量见 `验证/R829/`；未读取最终报告前不得写成全项通过或所有设备流畅。线上状态以post-publish精确提交读回为准。
+
+以下为历史上下文，现行入口、范围和构建命令以R829为准。
+
+---
+
+# 历史上下文 / HAIXU R8.2.8
 
 当前入口发布/index.html，当前数据数据/R828/build.json；先读docs/R828_CONTEXT.md与R8.2.8_修改记录.md。用户选办公家具/照明/配套：A1/A2 5—20F32层，91家具组、91灯组273灯位。旧配套解除引用不删资源，固定工位/结构/声明通道保留，SV1不恢复。照度/眩光/完整BFS未认证，22—24F完整平面仍未覆盖。当前分支codex/r828-interior-environment，R827/d8037ce及冻结R824保留。
 

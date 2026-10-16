@@ -100,3 +100,8 @@ output/playwright/
 发布/assets/fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f.glb
 
 发布/assets/33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b.glb
+
+# R829 changes the viewer only; keep generated offline files and publication receipts local.
+海序_R8.2.9*离线3D查看器.html
+验证/R829/browser-failure.json
+验证/R829/post-publish-*.json
