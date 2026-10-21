@@ -1,0 +1,43 @@
+
+> zhuhai-building-desire@8.2.11 test:web /private/tmp/haixu-r8211-qa-20261021
+> node --test scripts/test-web.mjs scripts/test-browser-profile.mjs
+
+✔ CI never generates preview screenshots, even in local-server mode (2.570458ms)
+✔ Local visual review keeps existing preview dimensions (0.108ms)
+✔ Offline and online checks never generate local preview batches (0.084291ms)
+✔ A false CI flag does not change local rendering (0.062ms)
+✔ fresh clone restores only two existing viewer input models (31.246833ms)
+✔ preflight checks binary integrity while final validation rejects stale viewer references (13.433334ms)
+✔ changed local input is preserved (29.369625ms)
+✔ new floor metadata takes precedence over frozen release history (10.080583ms)
+✔ missing browser model reference rejects deployment (13.59425ms)
+✔ corrupt hash rejects deployment (12.075583ms)
+✔ R8 viewer inputs restore both sample floors without changing R79 (14.859584ms)
+✔ R81 restores frozen R80 only and protects edited inputs (16.654833ms)
+✔ R82 viewer never restores its patched whole model under the frozen R81 filename (23.342625ms)
+✔ R827 viewer takes precedence while R826 remains available without current metadata (21.619666ms)
+✔ R827 fresh clone restores current and archived whole models while preserving edited resources (20.437875ms)
+✔ R827 corrupted compressed source cannot create a published model (46.286417ms)
+✔ R828 current metadata takes precedence and its absence falls back to archived R827 (15.908667ms)
+✔ R828 fresh clone restores both versions and refuses to overwrite an edited current model (53.756041ms)
+✔ R828 checksum mismatch fails closed without publishing a partial current model (8.939375ms)
+✔ R828 invalid gzip fails closed without replacing an archived model (9.918334ms)
+✔ R829 viewer release takes priority while retaining the R828 model identity (12.08425ms)
+✔ R829 rejects altered model pins, geometry flags, and traversal metadata (14.287708ms)
+✔ R829 missing, malformed, or changed R828 gate fails closed instead of silently falling back (5.287458ms)
+✔ R829 restores only committed model generations and never invents R829 geometry (4.470333ms)
+✔ R829 package aliases retain the previous viewer checks and R828 geometry validation (0.510208ms)
+✔ R8210 takes priority while preserving R829 fallback and the exact R828 model identity (3.336916ms)
+✔ R8210 fails closed on altered model pins, flags, missing gates and malformed manifests (6.056959ms)
+✔ R8210 archived package aliases remain callable after the R8211 model update (0.270416ms)
+✔ R8211 selects its accepted new geometry while R8210 remains a valid archived fallback (3.582583ms)
+✔ R8211 rejects missing or mismatched acceptance gates and edited source identity (5.061917ms)
+✔ R8211 current commands select new geometry validation and preserve accepted R828 checks (0.277917ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 513.932708

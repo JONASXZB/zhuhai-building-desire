@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.11 lint /private/tmp/haixu-r8211-qa-20261021
+> node 源文件/check-delivery.mjs --syntax-only
+
+{"syntaxPassed":true,"files":155}

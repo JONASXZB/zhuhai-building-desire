@@ -276,13 +276,31 @@ test('R8210 fails closed on altered model pins, flags, missing gates and malform
   await fs.writeFile(gate,JSON.stringify({version:'R8.2.8',whole:'/assets/'+('0'.repeat(64))+'.glb'}));
   await assert.rejects(selectViewerVersion(root),/R8210 pinned R828 model gate differs/);
 });
-test('R8210 current package scripts retain historical versions and never select a geometry builder',async()=>{
+test('R8210 archived package aliases remain callable after the R8211 model update',async()=>{
   const root=path.resolve(import.meta.dirname,'..'),pkg=JSON.parse(await fs.readFile(path.join(root,'package.json'),'utf8'));
-  assert.equal(pkg.version,'8.2.10');
-  assert.equal(pkg.scripts['build:viewer'],'node 源文件/build-viewer-r8210.mjs');
-  assert.equal(pkg.scripts['build:offline'],'python3 源文件/build-offline-r8210.py');
-  assert.equal(pkg.scripts['test:browser'],'node 源文件/test-r8210-browser.mjs');
-  assert.equal(pkg.scripts['test:offline'],'node 源文件/test-r8210-browser.mjs --offline');
+  assert.equal(pkg.scripts['build:viewer:r8210'],'node 源文件/build-viewer-r8210.mjs');
+  assert.equal(pkg.scripts['build:offline:r8210'],'python3 源文件/build-offline-r8210.py');
+  assert.equal(pkg.scripts['test:browser:r8210'],'node 源文件/test-r8210-browser.mjs');
+  assert.equal(pkg.scripts['test:offline:r8210'],'node 源文件/test-r8210-browser.mjs --offline');
   assert.match(pkg.scripts.test,/scripts\/test-r8210-\*\.mjs/);
   assert.match(pkg.scripts.test,/源文件\/validate-r828\.mjs$/);
+});
+
+async function model8211Fixture(root){
+ await viewer8210Fixture(root);await fs.mkdir(path.join(root,'数据/R8211'),{recursive:true});await fs.mkdir(path.join(root,'验证/R8211'),{recursive:true});
+ const whole='/assets/'+('1'.repeat(64))+'.glb',spec={version:'R8.2.11',whole,sourceWholeR828:'/assets/'+r829SHA+'.glb',wholeCompressedSource:'数据/R8211/whole-source.glb.gz'};
+ await fs.writeFile(path.join(root,'数据/R8211/build.json'),JSON.stringify(spec));await fs.writeFile(path.join(root,'验证/R8211/validation-report.json'),JSON.stringify({passed:true,validatedWholeSHA:'1'.repeat(64)}));return spec;
+}
+test('R8211 selects its accepted new geometry while R8210 remains a valid archived fallback',async t=>{
+ const {root}=await fixture(t);await model8211Fixture(root);assert.deepEqual(await selectViewerVersion(root),{key:'R8211',version:'R8.2.11',builder:'build-viewer-r8211.mjs'});
+ await fs.rm(path.join(root,'数据/R8211/build.json'));assert.equal((await selectViewerVersion(root)).key,'R8210');
+});
+test('R8211 rejects missing or mismatched acceptance gates and edited source identity',async t=>{
+ const {root}=await fixture(t),spec=await model8211Fixture(root),file=path.join(root,'数据/R8211/build.json'),gate=path.join(root,'验证/R8211/validation-report.json');
+ for(const changed of [{version:'R8.2.10'},{whole:spec.sourceWholeR828},{whole:'../outside.glb'},{sourceWholeR828:'/assets/'+('0'.repeat(64))+'.glb'},{wholeCompressedSource:'../source.gz'}]){await fs.writeFile(file,JSON.stringify({...spec,...changed}));await assert.rejects(selectViewerVersion(root),/Invalid R8211/);}
+ await fs.writeFile(file,JSON.stringify(spec));await fs.writeFile(gate,JSON.stringify({passed:true,validatedWholeSHA:'2'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8211 geometry gate differs/);
+ await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/R8211 requires the committed geometry validation gate/);
+});
+test('R8211 current commands select new geometry validation and preserve accepted R828 checks',async()=>{
+ const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.2.11');assert.equal(pkg.scripts['build:viewer'],'node 源文件/build-viewer-r8211.mjs');assert.equal(pkg.scripts['build:offline'],'python3 源文件/build-offline-r8211.py');assert.equal(pkg.scripts['test:browser'],'node 源文件/test-r8211-browser.mjs');assert.match(pkg.scripts.test,/validate-r8211\.mjs/);assert.match(pkg.scripts.test,/validate-r828\.mjs$/);
 });

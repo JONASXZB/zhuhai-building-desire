@@ -1,0 +1,13 @@
+✔ R8211 fixtures, openings and circle share the recorded world x/z projection (1.658667ms)
+✔ R8211 local drawings state the incomplete floor scope and never imply professional certification (0.646291ms)
+✔ R8211 missing or malformed geometry fails instead of inventing a drawing position (0.164458ms)
+✔ R8211 XML escapes dynamic fixture, room, door and coverage metadata (0.2205ms)
+✔ Published R8211 drawings are generated from all 29 current floor records and actual component inventory (14.612333ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 59.245125

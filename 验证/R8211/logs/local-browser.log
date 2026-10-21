@@ -1,0 +1,32 @@
+
+> zhuhai-building-desire@8.2.11 test:browser
+> node 源文件/test-r8211-browser.mjs
+
+{"check":"Main model initializes without a loading error","pass":true}
+{"check":"Main selects the exact new accepted geometry and retains overview performance","pass":true}
+{"check":"Public WC floor picker matches actual covered floors and excludes missing plans","pass":true}
+{"check":"Main male WC near view shows actual new fixture meshes","pass":true}
+{"check":"Desktop WC overview reveals every new toilet and basin","pass":true}
+{"check":"Upper-floor accessible button is disabled and scope is explicit","pass":true}
+{"check":"Data-backed WC floor a2b2","pass":true}
+{"check":"Data-backed WC floor a2f2","pass":true}
+{"check":"Data-backed WC floor a2f21","pass":true}
+{"check":"Data-backed WC floor a2f25","pass":true}
+{"check":"Data-backed WC floor a2f26","pass":true}
+{"check":"Data-backed WC floor a2f30","pass":true}
+{"check":"1F independent accessible toilet focus is real and available","pass":true}
+{"check":"Main WC close-up survives mobile resize and returns to desktop","pass":true}
+{"check":"New main sliding and cubicle doors have working open/close controls","pass":true}
+{"check":"WC concept plan opens with a readable image","pass":true}
+{"check":"Specialist identifies current R8211 geometry","pass":true}
+{"check":"Specialist 1F accessible near view displays new meshes","pass":true}
+{"check":"Frozen specialist geometry still updates new door world matrices","pass":true}
+{"check":"Specialist hotel public core is separate from room bathrooms","pass":true}
+{"check":"Mobile WC entry stays within viewport","pass":true}
+{"check":"Narrow mobile ALL close-up keeps actual fixtures visible","pass":true}
+{"check":"Narrow mobile F close-up keeps actual fixtures visible","pass":true}
+{"check":"Narrow mobile A close-up keeps actual fixtures visible","pass":true}
+{"check":"Specialist WC close-up survives resize back to desktop","pass":true}
+{"check":"Normal whole-floor reset still releases the WC camera","pass":true}
+{"check":"No runtime errors during the complete WC flow","pass":true}
+{"mode":"LOCAL","passed":true,"checks":27}

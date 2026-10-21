@@ -110,3 +110,11 @@ output/playwright/
 海序_R8.2.10*离线3D查看器.html
 验证/R8210/browser-failure.json
 验证/R8210/post-publish-*.json
+
+发布/assets/d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077.glb
+
+# R8211 model output is reproducible from the committed compressed source.
+模型/R8211/
+海序_R8.2.11*离线3D查看器.html
+验证/R8211/browser-failure.json
+验证/R8211/post-publish-*.json

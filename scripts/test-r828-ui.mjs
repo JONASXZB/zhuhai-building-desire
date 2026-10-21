@@ -53,15 +53,18 @@ test('Specialist offers canonical floor choices and a separate default lighting 
  assert.match(html,/待结构\/消防\/电梯专业确认/);assert.match(html,/不计为必要疏散出口/);
 });
 
-test('Published current data routes to R828 while preserving the withdrawn shaft and uncovered floors',()=>{
+test('Published current data preserves R828 interiors, withdrawn shaft and uncovered floors across model updates',()=>{
  const root=new URL('../',import.meta.url),c={window:{}};
  vm.runInNewContext(fs.readFileSync(new URL('发布/data.js',root),'utf8'),c,{timeout:10000});
- const w=c.window,b=JSON.parse(fs.readFileSync(new URL('数据/R828/build.json',root),'utf8'));
- assert.equal(w.R828_DATA.version,'R8.2.8');assert.equal(w.R827_DATA,null);assert.equal(w.R826_DATA,null);
+ const w=c.window,key=w.R8211_DATA?'R8211':'R828',b=JSON.parse(fs.readFileSync(new URL('数据/'+key+'/build.json',root),'utf8'));
+ assert.equal(w.R828_DATA.version,w.R8211_DATA?'R8.2.11':'R8.2.8');if(w.R8211_DATA)assert.equal(w.R828_DATA,w.R8211_DATA);assert.equal(w.R827_DATA,null);assert.equal(w.R826_DATA,null);
  assert.equal(w.ASSETS['whole.glb'],b.whole);assert.equal(w.R82_DATA.shafts.candidates.length,0);assert.equal(w.R82_DATA.shafts.floors.length,0);
  assert.equal(w.R828_DATA.plans.filter(p=>p.interiorUpdates?.length).length,32);
  assert.ok(w.R828_DATA.plans.every(p=>p.p0.shaftStatus==='WITHDRAWN'&&!p.p0.landing&&!p.focusViews?.SV1));
+ assert.deepEqual(Array.from(w.R828_DATA.uncoveredFloors),[22,23,24]);
  assert.ok(w.R828_DATA.plans.every(p=>w.R828_DATA.assets[p.id]));
  assert.ok(w.CAMPUS_SPECIAL.some(p=>p.url.includes('R8.2.8')));
  assert.ok(!w.CAMPUS_SPECIAL.some(p=>/R8\.2\.[67]/.test(p.url)));
+ const archived={window:{}};vm.runInNewContext(fs.readFileSync(new URL('发布/special/r828-special-data.js',root),'utf8'),archived);
+ const old=JSON.parse(fs.readFileSync(new URL('数据/R828/build.json',root),'utf8'));assert.equal(archived.window.R828_DATA.version,'R8.2.8');assert.equal(archived.window.R828_DATA.assets.a2f7,old.assetUpdates.a2f7);
 });

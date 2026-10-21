@@ -1,0 +1,76 @@
+{
+  "version": "R8.2.11",
+  "tool": "Chrome via existing Playwright runtime",
+  "records": [
+    {
+      "source": "预览图/R8211/a2-public-wc-plan.svg",
+      "image": "验证/R8211/drawing-standard.png",
+      "sha256": "113f592df56e37404272ee50403816c1d1194ed7b6eac976f952da2d0bd97221",
+      "viewport": {
+        "width": 1500,
+        "height": 1210
+      },
+      "svg": {
+        "width": 1500,
+        "height": 1210
+      },
+      "drawingBounds": {
+        "x": 60,
+        "y": 29,
+        "width": 1303,
+        "height": 1134
+      },
+      "fixtures": 48,
+      "probes": 13,
+      "circles": 1,
+      "retained": 0
+    },
+    {
+      "source": "图纸/R8211/a2f1.svg",
+      "image": "验证/R8211/drawing-a2f1.png",
+      "sha256": "ee4f9a9babdb6fb4b09e5edd021c8462947d2e3ce66e15f90236560ac25dc04f",
+      "viewport": {
+        "width": 1500,
+        "height": 1210
+      },
+      "svg": {
+        "width": 1500,
+        "height": 1210
+      },
+      "drawingBounds": {
+        "x": 60,
+        "y": 29,
+        "width": 1303,
+        "height": 1134
+      },
+      "fixtures": 48,
+      "probes": 13,
+      "circles": 1,
+      "retained": 0
+    },
+    {
+      "source": "图纸/R8211/a2f7.svg",
+      "image": "验证/R8211/drawing-a2f7.png",
+      "sha256": "7d664a5fc23d65f4b4680ec02f7369600765c44288ea4ba3335695fc168f73b3",
+      "viewport": {
+        "width": 1500,
+        "height": 1210
+      },
+      "svg": {
+        "width": 1500,
+        "height": 1210
+      },
+      "drawingBounds": {
+        "x": 60,
+        "y": 29,
+        "width": 1303,
+        "height": 1134
+      },
+      "fixtures": 33,
+      "probes": 8,
+      "circles": 0,
+      "retained": 1
+    }
+  ],
+  "professionalApproval": false
+}

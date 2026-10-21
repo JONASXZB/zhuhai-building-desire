@@ -1,0 +1,8598 @@
+{
+  "version": "R8.2.11",
+  "passed": true,
+  "validatedWholeSHA": "d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077",
+  "checks": [
+    {
+      "id": "Declared mutable nodes are original unique node IDs",
+      "pass": true
+    },
+    {
+      "id": "Original nodes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 143249,
+        "current": 149104,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original meshes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 11507,
+        "current": 11524,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original accessors resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 21271,
+        "current": 21286,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original bufferViews resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 21307,
+        "current": 21322,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original materials resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 2353,
+        "current": 2365,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original textures resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original images resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original samplers resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 31,
+        "current": 31,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original binary prefix retained",
+      "pass": true
+    },
+    {
+      "id": "Patch source hash identifies exact original binary",
+      "pass": true
+    },
+    {
+      "id": "Raw glTF transforms contain finite numeric components",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Detachments exactly match source-derived eligible public WC references",
+      "pass": true
+    },
+    {
+      "id": "Only WC source references and selected floor parents are mutable",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_56827",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_56837",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_56847",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_67987",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_56962",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_56972",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_80523",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57094",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57104",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57226",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57236",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57358",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57368",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57490",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57500",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57622",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57632",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57754",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57764",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57886",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57896",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58018",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58028",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58150",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58160",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58282",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58292",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58416",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58426",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58548",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58558",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58680",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58690",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58812",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58822",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58944",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58954",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59076",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59086",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59208",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59218",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59340",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59350",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59472",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59482",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60008",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60018",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60668",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60678",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60140",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60150",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60272",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60282",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60404",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60414",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60536",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60546",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_64063",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_64073",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_63497",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_63507",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_56757",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_56893",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57025",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57157",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57289",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57421",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57553",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57685",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57817",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_57949",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58081",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58213",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58345",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58479",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58611",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58743",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_58875",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59007",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59139",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59271",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59403",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59937",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60599",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60071",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60203",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60335",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_60467",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_62805",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_62617",
+      "pass": true
+    },
+    {
+      "id": "Original scene roots and retained world transforms unchanged",
+      "pass": true
+    },
+    {
+      "id": "Only recorded legacy WC infill, entrance doors and reserve signs become inactive",
+      "pass": true
+    },
+    {
+      "id": "All original office workstation, routes and hotel room records preserved",
+      "pass": true
+    },
+    {
+      "id": "29 data-backed floors receive geometry; 22–24F unchanged",
+      "pass": true
+    },
+    {
+      "id": "Independent accessible room is built on 1F only by user scope",
+      "pass": true
+    },
+    {
+      "id": "All non-1F accessible reserves retain original active resources",
+      "pass": true
+    },
+    {
+      "id": "48 hotel private bathroom assemblies and every descendant remain unchanged",
+      "pass": true,
+      "detail": [
+        {
+          "floor": 26,
+          "privateBathrooms": 12
+        },
+        {
+          "floor": 27,
+          "privateBathrooms": 12
+        },
+        {
+          "floor": 28,
+          "privateBathrooms": 12
+        },
+        {
+          "floor": 29,
+          "privateBathrooms": 12
+        }
+      ]
+    },
+    {
+      "id": "No withdrawn SV1 lift is reactivated",
+      "pass": true
+    },
+    {
+      "id": "Exact accepted R828 geometry is the only source",
+      "pass": true
+    },
+    {
+      "id": "a2f1_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f1_ACCESSIBLE_RECORDED_DIMENSIONS",
+      "pass": true
+    },
+    {
+      "id": "a2f1_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f1_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f1_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f1_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_A_TURN",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_A_TURN",
+          "room": "A",
+          "label": "直径1.50m轮椅回转空间",
+          "type": "circle",
+          "center": [
+            66.6,
+            0.5
+          ],
+          "radius": 0.75,
+          "yRange": [
+            0.04,
+            2.1
+          ],
+          "state": "doors-open",
+          "nominalDiameter": 1.5
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_A_TRANSFER",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_A_TRANSFER",
+          "room": "A",
+          "label": "坐便器侧0.80×1.20m操作包络（概念）",
+          "type": "box",
+          "bounds": [
+            65.18,
+            0.04,
+            -0.09,
+            66.38,
+            2.1,
+            0.71
+          ],
+          "nominalWidth": 0.8,
+          "nominalLength": 1.2,
+          "state": "doors-open-grab-up",
+          "notComplianceProof": true
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_A_ENTRY_TO_TURN",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_A_ENTRY_TO_TURN",
+          "room": "A",
+          "label": "入口至回转圆0.90m连续通行带",
+          "type": "box",
+          "bounds": [
+            65.775,
+            0.04,
+            -0.87,
+            66.675,
+            2.1,
+            0.4
+          ],
+          "nominalWidth": 0.9,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_A_BASIN_KNEE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_A_BASIN_KNEE",
+          "room": "A",
+          "label": "洗手盆膝下750×650mm净空",
+          "type": "box",
+          "bounds": [
+            65.14,
+            0.04,
+            -0.86,
+            65.64,
+            0.65,
+            -0.11
+          ],
+          "nominalWidth": 0.75,
+          "nominalHeight": 0.65
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_A_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_A_ENTRY_CLEAR",
+          "room": "A",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            65.73299999999999,
+            0.04,
+            -1.085,
+            66.717,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_A_ENTRY_LEFT",
+            "R8211_A_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f1_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            0.023000000000000017,
+            -1.068,
+            58.3695,
+            2.3569999999999998,
+            -1.044
+          ],
+          [
+            58.3805,
+            0.023000000000000017,
+            -1.068,
+            59.3695,
+            2.3569999999999998,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f1_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            0.023000000000000017,
+            -1.068,
+            62.719500000000004,
+            2.3569999999999998,
+            -1.044
+          ],
+          [
+            62.7305,
+            0.023000000000000017,
+            -1.068,
+            63.719500000000004,
+            2.3569999999999998,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f1_R8211_A_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            65.23049999999999,
+            0.023000000000000017,
+            -1.068,
+            66.2195,
+            2.3569999999999998,
+            -1.044
+          ],
+          [
+            66.23049999999999,
+            0.023000000000000017,
+            -1.068,
+            67.2195,
+            2.3569999999999998,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f1_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f2_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f2_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f2_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f2_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f2_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f2_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f2_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f2_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f2_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f2_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f2_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f2_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f2_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            4.823,
+            -1.068,
+            58.3695,
+            7.157,
+            -1.044
+          ],
+          [
+            58.3805,
+            4.823,
+            -1.068,
+            59.3695,
+            7.157,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f2_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            4.823,
+            -1.068,
+            62.719500000000004,
+            7.157,
+            -1.044
+          ],
+          [
+            62.7305,
+            4.823,
+            -1.068,
+            63.719500000000004,
+            7.157,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f2_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f3_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f3_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f3_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f3_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f3_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f3_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f3_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f3_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f3_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f3_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f3_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f3_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            8.722999999999999,
+            -1.068,
+            58.3695,
+            11.056999999999999,
+            -1.044
+          ],
+          [
+            58.3805,
+            8.722999999999999,
+            -1.068,
+            59.3695,
+            11.056999999999999,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f3_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            8.722999999999999,
+            -1.068,
+            62.719500000000004,
+            11.056999999999999,
+            -1.044
+          ],
+          [
+            62.7305,
+            8.722999999999999,
+            -1.068,
+            63.719500000000004,
+            11.056999999999999,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f3_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f4_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f4_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f4_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f4_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f4_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f4_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f4_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f4_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f4_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f4_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f4_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f4_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            12.623,
+            -1.068,
+            58.3695,
+            14.956999999999999,
+            -1.044
+          ],
+          [
+            58.3805,
+            12.623,
+            -1.068,
+            59.3695,
+            14.956999999999999,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f4_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            12.623,
+            -1.068,
+            62.719500000000004,
+            14.956999999999999,
+            -1.044
+          ],
+          [
+            62.7305,
+            12.623,
+            -1.068,
+            63.719500000000004,
+            14.956999999999999,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f4_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f5_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f5_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f5_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f5_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f5_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f5_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f5_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f5_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f5_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f5_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f5_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f5_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            16.523000000000003,
+            -1.068,
+            58.3695,
+            18.857,
+            -1.044
+          ],
+          [
+            58.3805,
+            16.523000000000003,
+            -1.068,
+            59.3695,
+            18.857,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f5_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            16.523000000000003,
+            -1.068,
+            62.719500000000004,
+            18.857,
+            -1.044
+          ],
+          [
+            62.7305,
+            16.523000000000003,
+            -1.068,
+            63.719500000000004,
+            18.857,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f5_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f6_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f6_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f6_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f6_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f6_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f6_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f6_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f6_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f6_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f6_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f6_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f6_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            20.423000000000002,
+            -1.068,
+            58.3695,
+            22.756999999999998,
+            -1.044
+          ],
+          [
+            58.3805,
+            20.423000000000002,
+            -1.068,
+            59.3695,
+            22.756999999999998,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f6_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            20.423000000000002,
+            -1.068,
+            62.719500000000004,
+            22.756999999999998,
+            -1.044
+          ],
+          [
+            62.7305,
+            20.423000000000002,
+            -1.068,
+            63.719500000000004,
+            22.756999999999998,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f6_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f7_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f7_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f7_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f7_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f7_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f7_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f7_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f7_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f7_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f7_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f7_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f7_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            24.323,
+            -1.068,
+            58.3695,
+            26.657000000000004,
+            -1.044
+          ],
+          [
+            58.3805,
+            24.323,
+            -1.068,
+            59.3695,
+            26.657000000000004,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f7_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            24.323,
+            -1.068,
+            62.719500000000004,
+            26.657000000000004,
+            -1.044
+          ],
+          [
+            62.7305,
+            24.323,
+            -1.068,
+            63.719500000000004,
+            26.657000000000004,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f7_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f8_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f8_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f8_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f8_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f8_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f8_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f8_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f8_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f8_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f8_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f8_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f8_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            28.223,
+            -1.068,
+            58.3695,
+            30.557000000000002,
+            -1.044
+          ],
+          [
+            58.3805,
+            28.223,
+            -1.068,
+            59.3695,
+            30.557000000000002,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f8_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            28.223,
+            -1.068,
+            62.719500000000004,
+            30.557000000000002,
+            -1.044
+          ],
+          [
+            62.7305,
+            28.223,
+            -1.068,
+            63.719500000000004,
+            30.557000000000002,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f8_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f9_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f9_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f9_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f9_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f9_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f9_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f9_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f9_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f9_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f9_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f9_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f9_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            32.123,
+            -1.068,
+            58.3695,
+            34.457,
+            -1.044
+          ],
+          [
+            58.3805,
+            32.123,
+            -1.068,
+            59.3695,
+            34.457,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f9_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            32.123,
+            -1.068,
+            62.719500000000004,
+            34.457,
+            -1.044
+          ],
+          [
+            62.7305,
+            32.123,
+            -1.068,
+            63.719500000000004,
+            34.457,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f9_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f10_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f10_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f10_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f10_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f10_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f10_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f10_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f10_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f10_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f10_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f10_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f10_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            36.022999999999996,
+            -1.068,
+            58.3695,
+            38.357,
+            -1.044
+          ],
+          [
+            58.3805,
+            36.022999999999996,
+            -1.068,
+            59.3695,
+            38.357,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f10_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            36.022999999999996,
+            -1.068,
+            62.719500000000004,
+            38.357,
+            -1.044
+          ],
+          [
+            62.7305,
+            36.022999999999996,
+            -1.068,
+            63.719500000000004,
+            38.357,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f10_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f11_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f11_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f11_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f11_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f11_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f11_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f11_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f11_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f11_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f11_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f11_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f11_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            39.922999999999995,
+            -1.068,
+            58.3695,
+            42.257,
+            -1.044
+          ],
+          [
+            58.3805,
+            39.922999999999995,
+            -1.068,
+            59.3695,
+            42.257,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f11_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            39.922999999999995,
+            -1.068,
+            62.719500000000004,
+            42.257,
+            -1.044
+          ],
+          [
+            62.7305,
+            39.922999999999995,
+            -1.068,
+            63.719500000000004,
+            42.257,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f11_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f12_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f12_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f12_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f12_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f12_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f12_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f12_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f12_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f12_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f12_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f12_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f12_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            43.82299999999999,
+            -1.068,
+            58.3695,
+            46.157,
+            -1.044
+          ],
+          [
+            58.3805,
+            43.82299999999999,
+            -1.068,
+            59.3695,
+            46.157,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f12_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            43.82299999999999,
+            -1.068,
+            62.719500000000004,
+            46.157,
+            -1.044
+          ],
+          [
+            62.7305,
+            43.82299999999999,
+            -1.068,
+            63.719500000000004,
+            46.157,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f12_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f13_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f13_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f13_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f13_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f13_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f13_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f13_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f13_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f13_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f13_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f13_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f13_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            47.723,
+            -1.068,
+            58.3695,
+            50.057,
+            -1.044
+          ],
+          [
+            58.3805,
+            47.723,
+            -1.068,
+            59.3695,
+            50.057,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f13_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            47.723,
+            -1.068,
+            62.719500000000004,
+            50.057,
+            -1.044
+          ],
+          [
+            62.7305,
+            47.723,
+            -1.068,
+            63.719500000000004,
+            50.057,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f13_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f14_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f14_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f14_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f14_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f14_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f14_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f14_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f14_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f14_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f14_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f14_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f14_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            51.623,
+            -1.068,
+            58.3695,
+            53.957,
+            -1.044
+          ],
+          [
+            58.3805,
+            51.623,
+            -1.068,
+            59.3695,
+            53.957,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f14_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            51.623,
+            -1.068,
+            62.719500000000004,
+            53.957,
+            -1.044
+          ],
+          [
+            62.7305,
+            51.623,
+            -1.068,
+            63.719500000000004,
+            53.957,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f14_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f15_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f15_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f15_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f15_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f15_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f15_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f15_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f15_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f15_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f15_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f15_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f15_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            55.522999999999996,
+            -1.068,
+            58.3695,
+            57.857,
+            -1.044
+          ],
+          [
+            58.3805,
+            55.522999999999996,
+            -1.068,
+            59.3695,
+            57.857,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f15_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            55.522999999999996,
+            -1.068,
+            62.719500000000004,
+            57.857,
+            -1.044
+          ],
+          [
+            62.7305,
+            55.522999999999996,
+            -1.068,
+            63.719500000000004,
+            57.857,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f15_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f16_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f16_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f16_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f16_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f16_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f16_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f16_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f16_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f16_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f16_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f16_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f16_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            59.422999999999995,
+            -1.068,
+            58.3695,
+            61.757,
+            -1.044
+          ],
+          [
+            58.3805,
+            59.422999999999995,
+            -1.068,
+            59.3695,
+            61.757,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f16_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            59.422999999999995,
+            -1.068,
+            62.719500000000004,
+            61.757,
+            -1.044
+          ],
+          [
+            62.7305,
+            59.422999999999995,
+            -1.068,
+            63.719500000000004,
+            61.757,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f16_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f17_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f17_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f17_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f17_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f17_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f17_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f17_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f17_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f17_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f17_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f17_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f17_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            63.32299999999999,
+            -1.068,
+            58.3695,
+            65.657,
+            -1.044
+          ],
+          [
+            58.3805,
+            63.32299999999999,
+            -1.068,
+            59.3695,
+            65.657,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f17_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            63.32299999999999,
+            -1.068,
+            62.719500000000004,
+            65.657,
+            -1.044
+          ],
+          [
+            62.7305,
+            63.32299999999999,
+            -1.068,
+            63.719500000000004,
+            65.657,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f17_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f18_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f18_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f18_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f18_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f18_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f18_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f18_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f18_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f18_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f18_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f18_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f18_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            67.223,
+            -1.068,
+            58.3695,
+            69.557,
+            -1.044
+          ],
+          [
+            58.3805,
+            67.223,
+            -1.068,
+            59.3695,
+            69.557,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f18_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            67.223,
+            -1.068,
+            62.719500000000004,
+            69.557,
+            -1.044
+          ],
+          [
+            62.7305,
+            67.223,
+            -1.068,
+            63.719500000000004,
+            69.557,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f18_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f19_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f19_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f19_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f19_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f19_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f19_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f19_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f19_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f19_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f19_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f19_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f19_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            71.12299999999999,
+            -1.068,
+            58.3695,
+            73.457,
+            -1.044
+          ],
+          [
+            58.3805,
+            71.12299999999999,
+            -1.068,
+            59.3695,
+            73.457,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f19_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            71.12299999999999,
+            -1.068,
+            62.719500000000004,
+            73.457,
+            -1.044
+          ],
+          [
+            62.7305,
+            71.12299999999999,
+            -1.068,
+            63.719500000000004,
+            73.457,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f19_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f20_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f20_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f20_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f20_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f20_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f20_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f20_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f20_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f20_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f20_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f20_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f20_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            75.023,
+            -1.068,
+            58.3695,
+            77.357,
+            -1.044
+          ],
+          [
+            58.3805,
+            75.023,
+            -1.068,
+            59.3695,
+            77.357,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f20_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            75.023,
+            -1.068,
+            62.719500000000004,
+            77.357,
+            -1.044
+          ],
+          [
+            62.7305,
+            75.023,
+            -1.068,
+            63.719500000000004,
+            77.357,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f20_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f21_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f21_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f21_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f21_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f21_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f21_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f21_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f21_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f21_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f21_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f21_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f21_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f21_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            78.923,
+            -1.068,
+            58.3695,
+            81.257,
+            -1.044
+          ],
+          [
+            58.3805,
+            78.923,
+            -1.068,
+            59.3695,
+            81.257,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f21_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            78.923,
+            -1.068,
+            62.719500000000004,
+            81.257,
+            -1.044
+          ],
+          [
+            62.7305,
+            78.923,
+            -1.068,
+            63.719500000000004,
+            81.257,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f21_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f25_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f25_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f25_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f25_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f25_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f25_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f25_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f25_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f25_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f25_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f25_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f25_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f25_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            94.523,
+            -1.068,
+            58.3695,
+            96.857,
+            -1.044
+          ],
+          [
+            58.3805,
+            94.523,
+            -1.068,
+            59.3695,
+            96.857,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f25_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            94.523,
+            -1.068,
+            62.719500000000004,
+            96.857,
+            -1.044
+          ],
+          [
+            62.7305,
+            94.523,
+            -1.068,
+            63.719500000000004,
+            96.857,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f25_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f30_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f30_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f30_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f30_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f30_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f30_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f30_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f30_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f30_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f30_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f30_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f30_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f30_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            114.023,
+            -1.068,
+            58.3695,
+            116.357,
+            -1.044
+          ],
+          [
+            58.3805,
+            114.023,
+            -1.068,
+            59.3695,
+            116.357,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f30_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            114.023,
+            -1.068,
+            62.719500000000004,
+            116.357,
+            -1.044
+          ],
+          [
+            62.7305,
+            114.023,
+            -1.068,
+            63.719500000000004,
+            116.357,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f30_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f26_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f26_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f26_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f26_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f26_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f26_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f26_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f26_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f26_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f26_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f26_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f26_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            98.423,
+            -1.068,
+            58.3695,
+            100.757,
+            -1.044
+          ],
+          [
+            58.3805,
+            98.423,
+            -1.068,
+            59.3695,
+            100.757,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f26_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            98.423,
+            -1.068,
+            62.719500000000004,
+            100.757,
+            -1.044
+          ],
+          [
+            62.7305,
+            98.423,
+            -1.068,
+            63.719500000000004,
+            100.757,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f26_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f27_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f27_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f27_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f27_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f27_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f27_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f27_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f27_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f27_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f27_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f27_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f27_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            102.323,
+            -1.068,
+            58.3695,
+            104.657,
+            -1.044
+          ],
+          [
+            58.3805,
+            102.323,
+            -1.068,
+            59.3695,
+            104.657,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f27_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            102.323,
+            -1.068,
+            62.719500000000004,
+            104.657,
+            -1.044
+          ],
+          [
+            62.7305,
+            102.323,
+            -1.068,
+            63.719500000000004,
+            104.657,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f27_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f28_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f28_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f28_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f28_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f28_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f28_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f28_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f28_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f28_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f28_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f28_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f28_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            106.223,
+            -1.068,
+            58.3695,
+            108.557,
+            -1.044
+          ],
+          [
+            58.3805,
+            106.223,
+            -1.068,
+            59.3695,
+            108.557,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f28_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            106.223,
+            -1.068,
+            62.719500000000004,
+            108.557,
+            -1.044
+          ],
+          [
+            62.7305,
+            106.223,
+            -1.068,
+            63.719500000000004,
+            108.557,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f28_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2f29_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2f29_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2f29_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2f29_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f29_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f29_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f29_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f29_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f29_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f29_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f29_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2f29_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            110.12299999999999,
+            -1.068,
+            58.3695,
+            112.457,
+            -1.044
+          ],
+          [
+            58.3805,
+            110.12299999999999,
+            -1.068,
+            59.3695,
+            112.457,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f29_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            110.12299999999999,
+            -1.068,
+            62.719500000000004,
+            112.457,
+            -1.044
+          ],
+          [
+            62.7305,
+            110.12299999999999,
+            -1.068,
+            63.719500000000004,
+            112.457,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2f29_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2b2_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2b2_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2b2_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2b2_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2b2_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b2_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b2_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b2_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b2_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b2_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b2_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b2_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b2_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            -7.776999999999999,
+            -1.068,
+            58.3695,
+            -5.443,
+            -1.044
+          ],
+          [
+            58.3805,
+            -7.776999999999999,
+            -1.068,
+            59.3695,
+            -5.443,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2b2_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            -7.776999999999999,
+            -1.068,
+            62.719500000000004,
+            -5.443,
+            -1.044
+          ],
+          [
+            62.7305,
+            -7.776999999999999,
+            -1.068,
+            63.719500000000004,
+            -5.443,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2b2_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "a2b1_COMPLETE_PROBES_AND_ROOM_SCOPE",
+      "pass": true
+    },
+    {
+      "id": "a2b1_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2b1_WORLD_PLACEMENT",
+      "pass": true
+    },
+    {
+      "id": "a2b1_RETAINED_CORE_PASSAGE_1_55M_AND_LOBBY",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "a2b1_R8211_M_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_C1_FRONT",
+          "room": "M",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            57.12,
+            0.04,
+            0.255,
+            57.765,
+            1.9,
+            1.145
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b1_R8211_M_URINAL_USE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_URINAL_USE",
+          "room": "M",
+          "label": "小便器前操作空间",
+          "type": "box",
+          "bounds": [
+            56.75,
+            0.04,
+            -0.79,
+            57.6,
+            1.95,
+            0.075
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b1_R8211_F_C1_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C1_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            -0.7250000000000001,
+            62.115,
+            1.9,
+            0.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C1_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b1_R8211_F_C2_FRONT",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_C2_FRONT",
+          "room": "F",
+          "label": "坐便器前操作净空（概念）",
+          "type": "box",
+          "bounds": [
+            61.47,
+            0.04,
+            0.27499999999999997,
+            62.115,
+            1.9,
+            1.125
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_C2_DOOR"
+          ],
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b1_R8211_M_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_AISLE",
+          "room": "M",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            58.599999999999994,
+            0.04,
+            -0.8,
+            59.849999999999994,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b1_R8211_F_AISLE",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_AISLE",
+          "room": "F",
+          "label": "隔间门全开后内部通行带",
+          "type": "box",
+          "bounds": [
+            62.949999999999996,
+            0.04,
+            -0.8,
+            64.2,
+            2.1,
+            1.2
+          ],
+          "nominalWidth": 1.25,
+          "state": "doors-open"
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b1_R8211_M_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_M_ENTRY_CLEAR",
+          "room": "M",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            57.883,
+            0.04,
+            -1.085,
+            58.867,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_M_ENTRY_LEFT",
+            "R8211_M_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b1_R8211_F_ENTRY_CLEAR",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "R8211_F_ENTRY_CLEAR",
+          "room": "F",
+          "label": "入口开启后1m开口净空",
+          "type": "box",
+          "bounds": [
+            62.233000000000004,
+            0.04,
+            -1.085,
+            63.217,
+            2.1,
+            -0.8
+          ],
+          "excludeFixtureIds": [
+            "R8211_F_ENTRY_LEFT",
+            "R8211_F_ENTRY_RIGHT"
+          ],
+          "state": "doors-open",
+          "nominalWidth": 1
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "a2b1_R8211_M_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            57.3805,
+            -4.177,
+            -1.068,
+            58.3695,
+            -1.8430000000000002,
+            -1.044
+          ],
+          [
+            58.3805,
+            -4.177,
+            -1.068,
+            59.3695,
+            -1.8430000000000002,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2b1_R8211_F_ENTRY_SLIDING_SWEEP",
+      "pass": true,
+      "detail": {
+        "width": 1,
+        "sweeps": [
+          [
+            61.7305,
+            -4.177,
+            -1.068,
+            62.719500000000004,
+            -1.8430000000000002,
+            -1.044
+          ],
+          [
+            62.7305,
+            -4.177,
+            -1.068,
+            63.719500000000004,
+            -1.8430000000000002,
+            -1.044
+          ]
+        ],
+        "sourceTriangleHits": [],
+        "corridor": false
+      }
+    },
+    {
+      "id": "a2b1_COVERAGE_AND_NO_PROFESSIONAL_CLAIM",
+      "pass": true
+    },
+    {
+      "id": "59 rooms retain dimensional and circulation concept probes",
+      "pass": true
+    },
+    {
+      "id": "No sanitary capacity, MEP connectivity, full BFS or professional approval is claimed",
+      "pass": true
+    },
+    {
+      "id": "All retained bridge checks pass unchanged",
+      "pass": true
+    }
+  ],
+  "updatedFloors": 29,
+  "publicRooms": 59,
+  "accessibleFloors": [
+    1
+  ],
+  "uncovered": [
+    {
+      "tower": "A2",
+      "floor": 22,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；原预留和历史几何保留，本次不增加公厕布置、不计入验收"
+    },
+    {
+      "tower": "A2",
+      "floor": 23,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；原预留和历史几何保留，本次不增加公厕布置、不计入验收"
+    },
+    {
+      "tower": "A2",
+      "floor": 24,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；原预留和历史几何保留，本次不增加公厕布置、不计入验收"
+    }
+  ],
+  "professionalApproval": false,
+  "note": "概念布置；待建筑/给排水/暖通/无障碍专业确认；待结构/消防/电梯专业确认"
+}

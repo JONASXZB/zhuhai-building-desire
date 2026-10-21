@@ -1,0 +1,1817 @@
+{
+  "version": "R8.2.11",
+  "date": "2026-10-17",
+  "sourceVersion": "R8.2.8",
+  "sourceWhole": "/assets/33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b.glb",
+  "sourceSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "updatedFloors": [
+    {
+      "id": "a2f1",
+      "tower": "A2",
+      "floor": 1,
+      "elevation": 0,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 143250,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f2",
+      "tower": "A2",
+      "floor": 2,
+      "elevation": 4.8,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 143532,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f3",
+      "tower": "A2",
+      "floor": 3,
+      "elevation": 8.7,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 143731,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f4",
+      "tower": "A2",
+      "floor": 4,
+      "elevation": 12.6,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 143930,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f5",
+      "tower": "A2",
+      "floor": 5,
+      "elevation": 16.5,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 144129,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f6",
+      "tower": "A2",
+      "floor": 6,
+      "elevation": 20.4,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 144328,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f7",
+      "tower": "A2",
+      "floor": 7,
+      "elevation": 24.3,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 144527,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f8",
+      "tower": "A2",
+      "floor": 8,
+      "elevation": 28.2,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 144726,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f9",
+      "tower": "A2",
+      "floor": 9,
+      "elevation": 32.1,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 144925,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f10",
+      "tower": "A2",
+      "floor": 10,
+      "elevation": 36,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 145124,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f11",
+      "tower": "A2",
+      "floor": 11,
+      "elevation": 39.9,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 145323,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f12",
+      "tower": "A2",
+      "floor": 12,
+      "elevation": 43.8,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 145522,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f13",
+      "tower": "A2",
+      "floor": 13,
+      "elevation": 47.7,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 145721,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f14",
+      "tower": "A2",
+      "floor": 14,
+      "elevation": 51.6,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 145920,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f15",
+      "tower": "A2",
+      "floor": 15,
+      "elevation": 55.5,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 146119,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f16",
+      "tower": "A2",
+      "floor": 16,
+      "elevation": 59.4,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 146318,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f17",
+      "tower": "A2",
+      "floor": 17,
+      "elevation": 63.3,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 146517,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f18",
+      "tower": "A2",
+      "floor": 18,
+      "elevation": 67.2,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 146716,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f19",
+      "tower": "A2",
+      "floor": 19,
+      "elevation": 71.1,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 146915,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f20",
+      "tower": "A2",
+      "floor": 20,
+      "elevation": 75,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 147114,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f21",
+      "tower": "A2",
+      "floor": 21,
+      "elevation": 78.9,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 147313,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f25",
+      "tower": "A2",
+      "floor": 25,
+      "elevation": 94.5,
+      "coverage": "PUBLIC_WC_LOCAL_GEOMETRY",
+      "rootNode": 147512,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f30",
+      "tower": "A2",
+      "floor": 30,
+      "elevation": 114,
+      "coverage": "CORE_ONLY_PARTIAL_FLOOR_DATA",
+      "rootNode": 147711,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f26",
+      "tower": "A2",
+      "floor": 26,
+      "elevation": 98.4,
+      "coverage": "PUBLIC_CORE_ONLY_PRIVATE_BATHS_RETAINED",
+      "rootNode": 147910,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f27",
+      "tower": "A2",
+      "floor": 27,
+      "elevation": 102.3,
+      "coverage": "PUBLIC_CORE_ONLY_PRIVATE_BATHS_RETAINED",
+      "rootNode": 148109,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f28",
+      "tower": "A2",
+      "floor": 28,
+      "elevation": 106.2,
+      "coverage": "PUBLIC_CORE_ONLY_PRIVATE_BATHS_RETAINED",
+      "rootNode": 148308,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2f29",
+      "tower": "A2",
+      "floor": 29,
+      "elevation": 110.1,
+      "coverage": "PUBLIC_CORE_ONLY_PRIVATE_BATHS_RETAINED",
+      "rootNode": 148507,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2b2",
+      "tower": "A2",
+      "floor": -2,
+      "elevation": -7.8,
+      "coverage": "CORE_ONLY_PARTIAL_FLOOR_DATA",
+      "rootNode": 148706,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    },
+    {
+      "id": "a2b1",
+      "tower": "A2",
+      "floor": -1,
+      "elevation": -4.2,
+      "coverage": "CORE_ONLY_PARTIAL_FLOOR_DATA",
+      "rootNode": 148905,
+      "drawingUrl": "/previews/R8211/a2-public-wc-plan.svg"
+    }
+  ],
+  "template": {
+    "rooms": [
+      {
+        "id": "M",
+        "label": "男卫生间",
+        "rect": [
+          56.3,
+          -0.95,
+          60.45,
+          1.35
+        ],
+        "counts": {
+          "toilets": 1,
+          "urinals": 1,
+          "basins": 1
+        },
+        "netRect": [
+          56.375,
+          -0.875,
+          60.375,
+          1.2750000000000001
+        ],
+        "engineeringApproval": false
+      },
+      {
+        "id": "F",
+        "label": "女卫生间",
+        "rect": [
+          60.65,
+          -0.95,
+          64.8,
+          1.35
+        ],
+        "counts": {
+          "toilets": 2,
+          "urinals": 0,
+          "basins": 2
+        },
+        "netRect": [
+          60.725,
+          -0.875,
+          64.725,
+          1.2750000000000001
+        ],
+        "engineeringApproval": false
+      },
+      {
+        "id": "A",
+        "label": "独立无障碍卫生间",
+        "rect": [
+          65,
+          -0.95,
+          67.45,
+          1.35
+        ],
+        "counts": {
+          "toilets": 1,
+          "urinals": 0,
+          "basins": 1
+        },
+        "netRect": [
+          65.075,
+          -0.875,
+          67.375,
+          1.2750000000000001
+        ],
+        "engineeringApproval": false
+      }
+    ],
+    "fixtures": [
+      {
+        "id": "R8211_M_FLOOR",
+        "nodeName": "R8211_M_FLOOR",
+        "room": "M",
+        "role": "floor-finish",
+        "label": "防滑地面及排水位置概念",
+        "bounds": [
+          56.381,
+          0.01,
+          -0.869,
+          60.369,
+          0.026,
+          1.269
+        ],
+        "footprint": [
+          56.381,
+          -0.869,
+          60.369,
+          1.269
+        ],
+        "solid": false,
+        "category": "slabs",
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_M_LIGHTS",
+        "nodeName": "R8211_M_LIGHTS",
+        "room": "M",
+        "role": "lighting",
+        "label": "独立卫浴照明（照度及配电待确认）",
+        "bounds": [
+          57.475,
+          2.616,
+          -0.35,
+          59.275,
+          2.6725,
+          0.82
+        ],
+        "footprint": [
+          57.475,
+          -0.35,
+          59.275,
+          0.82
+        ],
+        "solid": false,
+        "category": "lighting",
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_M_VENT",
+        "nodeName": "R8211_M_VENT",
+        "room": "M",
+        "role": "ventilation-reservation",
+        "label": "排风格栅与管线接口预留概念",
+        "bounds": [
+          60.326,
+          2.23,
+          0.4,
+          60.3625,
+          2.47,
+          0.76
+        ],
+        "footprint": [
+          60.326,
+          0.4,
+          60.3625,
+          0.76
+        ],
+        "solid": true,
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_F_FLOOR",
+        "nodeName": "R8211_F_FLOOR",
+        "room": "F",
+        "role": "floor-finish",
+        "label": "防滑地面及排水位置概念",
+        "bounds": [
+          60.731,
+          0.01,
+          -0.869,
+          64.719,
+          0.026,
+          1.269
+        ],
+        "footprint": [
+          60.731,
+          -0.869,
+          64.719,
+          1.269
+        ],
+        "solid": false,
+        "category": "slabs",
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_F_LIGHTS",
+        "nodeName": "R8211_F_LIGHTS",
+        "room": "F",
+        "role": "lighting",
+        "label": "独立卫浴照明（照度及配电待确认）",
+        "bounds": [
+          61.825,
+          2.616,
+          -0.35,
+          63.625,
+          2.6725,
+          0.82
+        ],
+        "footprint": [
+          61.825,
+          -0.35,
+          63.625,
+          0.82
+        ],
+        "solid": false,
+        "category": "lighting",
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_F_VENT",
+        "nodeName": "R8211_F_VENT",
+        "room": "F",
+        "role": "ventilation-reservation",
+        "label": "排风格栅与管线接口预留概念",
+        "bounds": [
+          64.676,
+          2.23,
+          0.4,
+          64.7125,
+          2.47,
+          0.76
+        ],
+        "footprint": [
+          64.676,
+          0.4,
+          64.7125,
+          0.76
+        ],
+        "solid": true,
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_A_FLOOR",
+        "nodeName": "R8211_A_FLOOR",
+        "room": "A",
+        "role": "floor-finish",
+        "label": "防滑地面及排水位置概念",
+        "bounds": [
+          65.081,
+          0.01,
+          -0.869,
+          67.369,
+          0.026,
+          1.269
+        ],
+        "footprint": [
+          65.081,
+          -0.869,
+          67.369,
+          1.269
+        ],
+        "solid": false,
+        "category": "slabs",
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_A_LIGHTS",
+        "nodeName": "R8211_A_LIGHTS",
+        "room": "A",
+        "role": "lighting",
+        "label": "独立卫浴照明（照度及配电待确认）",
+        "bounds": [
+          65.325,
+          2.616,
+          -0.35,
+          67.125,
+          2.6725,
+          0.82
+        ],
+        "footprint": [
+          65.325,
+          -0.35,
+          67.125,
+          0.82
+        ],
+        "solid": false,
+        "category": "lighting",
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_A_VENT",
+        "nodeName": "R8211_A_VENT",
+        "room": "A",
+        "role": "ventilation-reservation",
+        "label": "排风格栅与管线接口预留概念",
+        "bounds": [
+          67.326,
+          2.23,
+          0.4,
+          67.3625,
+          2.47,
+          0.76
+        ],
+        "footprint": [
+          67.326,
+          0.4,
+          67.3625,
+          0.76
+        ],
+        "solid": true,
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_M_C1_DIVIDERS",
+        "nodeName": "R8211_M_C1_DIVIDERS",
+        "room": "M",
+        "role": "partition",
+        "label": "架空紧凑隔间及五金",
+        "bounds": [
+          56.42,
+          0,
+          0.1625,
+          57.825,
+          2.072,
+          1.2375
+        ],
+        "footprint": [
+          56.42,
+          0.1625,
+          57.825,
+          1.2375
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_M_C1_DOOR",
+        "nodeName": "R8211_M_C1_DOOR",
+        "room": "M",
+        "role": "cubicle-door",
+        "label": "向外开启的隔间门",
+        "bounds": [
+          57.781,
+          0.12,
+          0.249,
+          57.837,
+          2.04,
+          1.004
+        ],
+        "footprint": [
+          57.781,
+          0.249,
+          57.837,
+          1.004
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "clearOpening": 0.75,
+        "outwardSwing": true
+      },
+      {
+        "id": "R8211_M_C1_WC",
+        "nodeName": "R8211_M_C1_WC",
+        "room": "M",
+        "role": "toilet",
+        "label": "坐便器",
+        "bounds": [
+          56.434,
+          0.02,
+          0.51,
+          57.055,
+          0.795,
+          0.89
+        ],
+        "footprint": [
+          56.434,
+          0.51,
+          57.055,
+          0.89
+        ],
+        "solid": true,
+        "accessible": false,
+        "seatHeight": 0.463
+      },
+      {
+        "id": "R8211_M_C1_PAPER",
+        "nodeName": "R8211_M_C1_PAPER",
+        "room": "M",
+        "role": "paper-dispenser",
+        "label": "厕纸与挂钩",
+        "bounds": [
+          56.89,
+          0.65,
+          1.1275,
+          57.7275,
+          1.6725,
+          1.2025
+        ],
+        "footprint": [
+          56.89,
+          1.1275,
+          57.7275,
+          1.2025
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_M_URINAL",
+        "nodeName": "R8211_M_URINAL",
+        "room": "M",
+        "role": "urinal",
+        "label": "壁挂小便器及感应冲洗概念",
+        "bounds": [
+          56.385,
+          0.45,
+          -0.62,
+          56.705,
+          1.27,
+          -0.24
+        ],
+        "footprint": [
+          56.385,
+          -0.62,
+          56.705,
+          -0.24
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_M_B1",
+        "nodeName": "R8211_M_B1",
+        "room": "M",
+        "role": "basin",
+        "label": "洗手盆及矿物台面",
+        "bounds": [
+          59.86,
+          0.12,
+          0.23,
+          60.34,
+          0.997,
+          0.93
+        ],
+        "footprint": [
+          59.86,
+          0.23,
+          60.34,
+          0.93
+        ],
+        "solid": true,
+        "accessible": false,
+        "countertopHeight": 0.8
+      },
+      {
+        "id": "R8211_M_B1_MIRROR",
+        "nodeName": "R8211_M_B1_MIRROR",
+        "room": "M",
+        "role": "mirror",
+        "label": "镜面、皂液与擦手配套",
+        "bounds": [
+          60.2225,
+          0.92,
+          0.245,
+          60.3585,
+          1.89,
+          0.915
+        ],
+        "footprint": [
+          60.2225,
+          0.245,
+          60.3585,
+          0.915
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_F_C1_DIVIDERS",
+        "nodeName": "R8211_F_C1_DIVIDERS",
+        "room": "F",
+        "role": "partition",
+        "label": "架空紧凑隔间及五金",
+        "bounds": [
+          60.77,
+          0,
+          -0.8175,
+          62.175,
+          2.072,
+          0.2175
+        ],
+        "footprint": [
+          60.77,
+          -0.8175,
+          62.175,
+          0.2175
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_F_C1_DOOR",
+        "nodeName": "R8211_F_C1_DOOR",
+        "room": "F",
+        "role": "cubicle-door",
+        "label": "向外开启的隔间门",
+        "bounds": [
+          62.131,
+          0.12,
+          -0.731,
+          62.187,
+          2.04,
+          0.024
+        ],
+        "footprint": [
+          62.131,
+          -0.731,
+          62.187,
+          0.024
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "clearOpening": 0.75,
+        "outwardSwing": true
+      },
+      {
+        "id": "R8211_F_C1_WC",
+        "nodeName": "R8211_F_C1_WC",
+        "room": "F",
+        "role": "toilet",
+        "label": "坐便器",
+        "bounds": [
+          60.784,
+          0.02,
+          -0.49,
+          61.405,
+          0.795,
+          -0.11
+        ],
+        "footprint": [
+          60.784,
+          -0.49,
+          61.405,
+          -0.11
+        ],
+        "solid": true,
+        "accessible": false,
+        "seatHeight": 0.463
+      },
+      {
+        "id": "R8211_F_C1_PAPER",
+        "nodeName": "R8211_F_C1_PAPER",
+        "room": "F",
+        "role": "paper-dispenser",
+        "label": "厕纸与挂钩",
+        "bounds": [
+          61.24,
+          0.65,
+          0.1075,
+          62.0775,
+          1.6725,
+          0.1825
+        ],
+        "footprint": [
+          61.24,
+          0.1075,
+          62.0775,
+          0.1825
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_F_C2_DIVIDERS",
+        "nodeName": "R8211_F_C2_DIVIDERS",
+        "room": "F",
+        "role": "partition",
+        "label": "架空紧凑隔间及五金",
+        "bounds": [
+          60.77,
+          0,
+          0.188,
+          62.175,
+          2.072,
+          1.2175
+        ],
+        "footprint": [
+          60.77,
+          0.188,
+          62.175,
+          1.2175
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_F_C2_DOOR",
+        "nodeName": "R8211_F_C2_DOOR",
+        "room": "F",
+        "role": "cubicle-door",
+        "label": "向外开启的隔间门",
+        "bounds": [
+          62.131,
+          0.12,
+          0.269,
+          62.187,
+          2.04,
+          1.024
+        ],
+        "footprint": [
+          62.131,
+          0.269,
+          62.187,
+          1.024
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "clearOpening": 0.75,
+        "outwardSwing": true
+      },
+      {
+        "id": "R8211_F_C2_WC",
+        "nodeName": "R8211_F_C2_WC",
+        "room": "F",
+        "role": "toilet",
+        "label": "坐便器",
+        "bounds": [
+          60.784,
+          0.02,
+          0.51,
+          61.405,
+          0.795,
+          0.89
+        ],
+        "footprint": [
+          60.784,
+          0.51,
+          61.405,
+          0.89
+        ],
+        "solid": true,
+        "accessible": false,
+        "seatHeight": 0.463
+      },
+      {
+        "id": "R8211_F_C2_PAPER",
+        "nodeName": "R8211_F_C2_PAPER",
+        "room": "F",
+        "role": "paper-dispenser",
+        "label": "厕纸与挂钩",
+        "bounds": [
+          61.24,
+          0.65,
+          1.1075,
+          62.0775,
+          1.6725,
+          1.1825
+        ],
+        "footprint": [
+          61.24,
+          1.1075,
+          62.0775,
+          1.1825
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_F_B1",
+        "nodeName": "R8211_F_B1",
+        "room": "F",
+        "role": "basin",
+        "label": "洗手盆及矿物台面",
+        "bounds": [
+          64.21,
+          0.12,
+          -0.77,
+          64.69,
+          0.997,
+          -0.07
+        ],
+        "footprint": [
+          64.21,
+          -0.77,
+          64.69,
+          -0.07
+        ],
+        "solid": true,
+        "accessible": false,
+        "countertopHeight": 0.8
+      },
+      {
+        "id": "R8211_F_B1_MIRROR",
+        "nodeName": "R8211_F_B1_MIRROR",
+        "room": "F",
+        "role": "mirror",
+        "label": "镜面、皂液与擦手配套",
+        "bounds": [
+          64.5725,
+          0.92,
+          -0.755,
+          64.7085,
+          1.89,
+          -0.085
+        ],
+        "footprint": [
+          64.5725,
+          -0.755,
+          64.7085,
+          -0.085
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_F_B2",
+        "nodeName": "R8211_F_B2",
+        "room": "F",
+        "role": "basin",
+        "label": "洗手盆及矿物台面",
+        "bounds": [
+          64.21,
+          0.12,
+          0.13,
+          64.69,
+          0.997,
+          0.83
+        ],
+        "footprint": [
+          64.21,
+          0.13,
+          64.69,
+          0.83
+        ],
+        "solid": true,
+        "accessible": false,
+        "countertopHeight": 0.8
+      },
+      {
+        "id": "R8211_F_B2_MIRROR",
+        "nodeName": "R8211_F_B2_MIRROR",
+        "room": "F",
+        "role": "mirror",
+        "label": "镜面、皂液与擦手配套",
+        "bounds": [
+          64.5725,
+          0.92,
+          0.145,
+          64.7085,
+          1.89,
+          0.815
+        ],
+        "footprint": [
+          64.5725,
+          0.145,
+          64.7085,
+          0.815
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_M_HYGIENE",
+        "nodeName": "R8211_M_HYGIENE",
+        "room": "M",
+        "role": "hygiene-accessories",
+        "label": "擦手纸盒与废物收集（概念）",
+        "bounds": [
+          60.176,
+          0.04,
+          -0.635,
+          60.36,
+          1.23,
+          -0.425
+        ],
+        "footprint": [
+          60.176,
+          -0.635,
+          60.36,
+          -0.425
+        ],
+        "solid": true,
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_F_HYGIENE",
+        "nodeName": "R8211_F_HYGIENE",
+        "room": "F",
+        "role": "hygiene-accessories",
+        "label": "擦手纸盒与废物收集（概念）",
+        "bounds": [
+          64.526,
+          0.04,
+          0.97,
+          64.71,
+          1.23,
+          1.18
+        ],
+        "footprint": [
+          64.526,
+          0.97,
+          64.71,
+          1.18
+        ],
+        "solid": true,
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_A_HYGIENE",
+        "nodeName": "R8211_A_HYGIENE",
+        "room": "A",
+        "role": "hygiene-accessories",
+        "label": "擦手纸盒与废物收集（概念）",
+        "bounds": [
+          67.186,
+          0.04,
+          -0.805,
+          67.37,
+          1.23,
+          -0.595
+        ],
+        "footprint": [
+          67.186,
+          -0.805,
+          67.37,
+          -0.595
+        ],
+        "solid": true,
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_A_WC",
+        "nodeName": "R8211_A_WC",
+        "room": "A",
+        "role": "toilet",
+        "label": "无障碍坐便器概念",
+        "bounds": [
+          65.124,
+          0.02,
+          0.72,
+          65.745,
+          0.795,
+          1.1
+        ],
+        "footprint": [
+          65.124,
+          0.72,
+          65.745,
+          1.1
+        ],
+        "solid": true,
+        "accessible": true,
+        "seatHeight": 0.463
+      },
+      {
+        "id": "R8211_A_B1",
+        "nodeName": "R8211_A_B1",
+        "room": "A",
+        "role": "basin",
+        "label": "无障碍悬挂洗手盆（膝下留空）",
+        "bounds": [
+          65.14,
+          0.665,
+          -0.86,
+          65.64,
+          0.997,
+          -0.09
+        ],
+        "footprint": [
+          65.14,
+          -0.86,
+          65.64,
+          -0.09
+        ],
+        "solid": true,
+        "accessible": true,
+        "countertopHeight": 0.8,
+        "kneeClear": {
+          "width": 0.75,
+          "height": 0.65,
+          "lowestDepth": 0.45,
+          "openUnderCounter": true
+        }
+      },
+      {
+        "id": "R8211_A_B1_MIRROR",
+        "nodeName": "R8211_A_B1_MIRROR",
+        "room": "A",
+        "role": "mirror",
+        "label": "镜面、皂液与擦手配套",
+        "bounds": [
+          65.0925,
+          0.92,
+          -0.86,
+          65.2285,
+          1.89,
+          -0.11
+        ],
+        "footprint": [
+          65.0925,
+          -0.86,
+          65.2285,
+          -0.11
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_A_GRAB_L",
+        "nodeName": "R8211_A_GRAB_L",
+        "room": "A",
+        "role": "grab-bar",
+        "label": "坐便器L形安全扶手概念",
+        "bounds": [
+          65.14,
+          0.727,
+          1.187,
+          65.928,
+          1.5,
+          1.26
+        ],
+        "footprint": [
+          65.14,
+          1.187,
+          65.928,
+          1.26
+        ],
+        "solid": true,
+        "diameter": 0.036,
+        "wallClear": 0.052
+      },
+      {
+        "id": "R8211_A_GRAB_FOLD",
+        "nodeName": "R8211_A_GRAB_FOLD",
+        "room": "A",
+        "role": "folding-grab-bar",
+        "label": "侧向移位可上翻扶手（初始收起）",
+        "bounds": [
+          65.105,
+          0.71,
+          0.625,
+          65.175,
+          1.445,
+          0.695
+        ],
+        "footprint": [
+          65.105,
+          0.625,
+          65.175,
+          0.695
+        ],
+        "solid": true,
+        "barLength": 0.7,
+        "diameter": 0.036,
+        "initialPosition": "up",
+        "downPositionRetainsTurningCircle": true
+      },
+      {
+        "id": "R8211_A_CALL",
+        "nodeName": "R8211_A_CALL",
+        "room": "A",
+        "role": "emergency-call",
+        "label": "高低位呼叫按钮与下垂拉绳概念",
+        "bounds": [
+          65.085,
+          0.086,
+          0.235,
+          65.115,
+          1.65,
+          0.434
+        ],
+        "footprint": [
+          65.085,
+          0.235,
+          65.115,
+          0.434
+        ],
+        "solid": true,
+        "conceptOnly": true
+      },
+      {
+        "id": "R8211_A_TABLE",
+        "nodeName": "R8211_A_TABLE",
+        "room": "A",
+        "role": "multifunction-table",
+        "label": "墙挂多功能台面概念（规格与承重待确认）",
+        "bounds": [
+          66.75,
+          0.498021,
+          -0.8565,
+          67.35,
+          0.8,
+          -0.34
+        ],
+        "footprint": [
+          66.75,
+          -0.8565,
+          67.35,
+          -0.34
+        ],
+        "solid": true,
+        "conceptOnly": true,
+        "tabletopHeight": 0.8,
+        "notCertifiedCareTable": true
+      },
+      {
+        "id": "R8211_A_PAPER",
+        "nodeName": "R8211_A_PAPER",
+        "room": "A",
+        "role": "paper-dispenser",
+        "label": "坐便器厕纸、低位挂钩和收纳",
+        "bounds": [
+          65.092,
+          0.65,
+          0.0775,
+          65.495,
+          1.12,
+          1.2525
+        ],
+        "footprint": [
+          65.092,
+          0.0775,
+          65.495,
+          1.2525
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_M_ENTRY_LEFT",
+        "nodeName": "R8211_M_ENTRY_LEFT",
+        "room": "M",
+        "role": "entrance-slider",
+        "label": "中心对开滑门（概念）",
+        "bounds": [
+          57.8775,
+          0.02,
+          -1.071,
+          58.3725,
+          2.36,
+          -1.041
+        ],
+        "footprint": [
+          57.8775,
+          -1.071,
+          58.3725,
+          -1.041
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "sliding": true
+      },
+      {
+        "id": "R8211_M_ENTRY_RIGHT",
+        "nodeName": "R8211_M_ENTRY_RIGHT",
+        "room": "M",
+        "role": "entrance-slider",
+        "label": "中心对开滑门（概念）",
+        "bounds": [
+          58.3775,
+          0.02,
+          -1.071,
+          58.8725,
+          2.36,
+          -1.041
+        ],
+        "footprint": [
+          58.3775,
+          -1.071,
+          58.8725,
+          -1.041
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "sliding": true
+      },
+      {
+        "id": "R8211_M_ENTRY_TRACK",
+        "nodeName": "R8211_M_ENTRY_TRACK",
+        "room": "M",
+        "role": "door-track",
+        "label": "表面滑轨及厅门标识",
+        "bounds": [
+          57.36,
+          2.365,
+          -1.066,
+          59.39,
+          2.595,
+          -1.038
+        ],
+        "footprint": [
+          57.36,
+          -1.066,
+          59.39,
+          -1.038
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_F_ENTRY_LEFT",
+        "nodeName": "R8211_F_ENTRY_LEFT",
+        "room": "F",
+        "role": "entrance-slider",
+        "label": "中心对开滑门（概念）",
+        "bounds": [
+          62.2275,
+          0.02,
+          -1.071,
+          62.7225,
+          2.36,
+          -1.041
+        ],
+        "footprint": [
+          62.2275,
+          -1.071,
+          62.7225,
+          -1.041
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "sliding": true
+      },
+      {
+        "id": "R8211_F_ENTRY_RIGHT",
+        "nodeName": "R8211_F_ENTRY_RIGHT",
+        "room": "F",
+        "role": "entrance-slider",
+        "label": "中心对开滑门（概念）",
+        "bounds": [
+          62.7275,
+          0.02,
+          -1.071,
+          63.2225,
+          2.36,
+          -1.041
+        ],
+        "footprint": [
+          62.7275,
+          -1.071,
+          63.2225,
+          -1.041
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "sliding": true
+      },
+      {
+        "id": "R8211_F_ENTRY_TRACK",
+        "nodeName": "R8211_F_ENTRY_TRACK",
+        "room": "F",
+        "role": "door-track",
+        "label": "表面滑轨及厅门标识",
+        "bounds": [
+          61.71,
+          2.365,
+          -1.066,
+          63.74,
+          2.595,
+          -1.038
+        ],
+        "footprint": [
+          61.71,
+          -1.066,
+          63.74,
+          -1.038
+        ],
+        "solid": true
+      },
+      {
+        "id": "R8211_A_ENTRY_LEFT",
+        "nodeName": "R8211_A_ENTRY_LEFT",
+        "room": "A",
+        "role": "entrance-slider",
+        "label": "中心对开滑门（概念）",
+        "bounds": [
+          65.7275,
+          0.02,
+          -1.071,
+          66.2225,
+          2.36,
+          -1.041
+        ],
+        "footprint": [
+          65.7275,
+          -1.071,
+          66.2225,
+          -1.041
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "sliding": true
+      },
+      {
+        "id": "R8211_A_ENTRY_RIGHT",
+        "nodeName": "R8211_A_ENTRY_RIGHT",
+        "room": "A",
+        "role": "entrance-slider",
+        "label": "中心对开滑门（概念）",
+        "bounds": [
+          66.2275,
+          0.02,
+          -1.071,
+          66.7225,
+          2.36,
+          -1.041
+        ],
+        "footprint": [
+          66.2275,
+          -1.071,
+          66.7225,
+          -1.041
+        ],
+        "solid": true,
+        "wcDoor": true,
+        "sliding": true
+      },
+      {
+        "id": "R8211_A_ENTRY_TRACK",
+        "nodeName": "R8211_A_ENTRY_TRACK",
+        "room": "A",
+        "role": "door-track",
+        "label": "表面滑轨及厅门标识",
+        "bounds": [
+          65.21,
+          2.365,
+          -1.0665,
+          67.24,
+          2.595,
+          -1.038
+        ],
+        "footprint": [
+          65.21,
+          -1.0665,
+          67.24,
+          -1.038
+        ],
+        "solid": true
+      }
+    ],
+    "probes": [
+      {
+        "id": "R8211_M_C1_FRONT",
+        "room": "M",
+        "label": "坐便器前操作净空（概念）",
+        "type": "box",
+        "bounds": [
+          57.12,
+          0.04,
+          0.255,
+          57.765,
+          1.9,
+          1.145
+        ],
+        "excludeFixtureIds": [
+          "R8211_M_C1_DOOR"
+        ],
+        "state": "doors-open"
+      },
+      {
+        "id": "R8211_M_URINAL_USE",
+        "room": "M",
+        "label": "小便器前操作空间",
+        "type": "box",
+        "bounds": [
+          56.75,
+          0.04,
+          -0.79,
+          57.6,
+          1.95,
+          0.075
+        ]
+      },
+      {
+        "id": "R8211_F_C1_FRONT",
+        "room": "F",
+        "label": "坐便器前操作净空（概念）",
+        "type": "box",
+        "bounds": [
+          61.47,
+          0.04,
+          -0.7250000000000001,
+          62.115,
+          1.9,
+          0.125
+        ],
+        "excludeFixtureIds": [
+          "R8211_F_C1_DOOR"
+        ],
+        "state": "doors-open"
+      },
+      {
+        "id": "R8211_F_C2_FRONT",
+        "room": "F",
+        "label": "坐便器前操作净空（概念）",
+        "type": "box",
+        "bounds": [
+          61.47,
+          0.04,
+          0.27499999999999997,
+          62.115,
+          1.9,
+          1.125
+        ],
+        "excludeFixtureIds": [
+          "R8211_F_C2_DOOR"
+        ],
+        "state": "doors-open"
+      },
+      {
+        "id": "R8211_M_AISLE",
+        "room": "M",
+        "label": "隔间门全开后内部通行带",
+        "type": "box",
+        "bounds": [
+          58.599999999999994,
+          0.04,
+          -0.8,
+          59.849999999999994,
+          2.1,
+          1.2
+        ],
+        "nominalWidth": 1.25,
+        "state": "doors-open"
+      },
+      {
+        "id": "R8211_F_AISLE",
+        "room": "F",
+        "label": "隔间门全开后内部通行带",
+        "type": "box",
+        "bounds": [
+          62.949999999999996,
+          0.04,
+          -0.8,
+          64.2,
+          2.1,
+          1.2
+        ],
+        "nominalWidth": 1.25,
+        "state": "doors-open"
+      },
+      {
+        "id": "R8211_A_TURN",
+        "room": "A",
+        "label": "直径1.50m轮椅回转空间",
+        "type": "circle",
+        "center": [
+          66.6,
+          0.5
+        ],
+        "radius": 0.75,
+        "yRange": [
+          0.04,
+          2.1
+        ],
+        "state": "doors-open",
+        "nominalDiameter": 1.5
+      },
+      {
+        "id": "R8211_A_TRANSFER",
+        "room": "A",
+        "label": "坐便器侧0.80×1.20m操作包络（概念）",
+        "type": "box",
+        "bounds": [
+          65.18,
+          0.04,
+          -0.09,
+          66.38,
+          2.1,
+          0.71
+        ],
+        "nominalWidth": 0.8,
+        "nominalLength": 1.2,
+        "state": "doors-open-grab-up",
+        "notComplianceProof": true
+      },
+      {
+        "id": "R8211_A_ENTRY_TO_TURN",
+        "room": "A",
+        "label": "入口至回转圆0.90m连续通行带",
+        "type": "box",
+        "bounds": [
+          65.775,
+          0.04,
+          -0.87,
+          66.675,
+          2.1,
+          0.4
+        ],
+        "nominalWidth": 0.9,
+        "state": "doors-open"
+      },
+      {
+        "id": "R8211_A_BASIN_KNEE",
+        "room": "A",
+        "label": "洗手盆膝下750×650mm净空",
+        "type": "box",
+        "bounds": [
+          65.14,
+          0.04,
+          -0.86,
+          65.64,
+          0.65,
+          -0.11
+        ],
+        "nominalWidth": 0.75,
+        "nominalHeight": 0.65
+      },
+      {
+        "id": "R8211_M_ENTRY_CLEAR",
+        "room": "M",
+        "label": "入口开启后1m开口净空",
+        "type": "box",
+        "bounds": [
+          57.883,
+          0.04,
+          -1.085,
+          58.867,
+          2.1,
+          -0.8
+        ],
+        "excludeFixtureIds": [
+          "R8211_M_ENTRY_LEFT",
+          "R8211_M_ENTRY_RIGHT"
+        ],
+        "state": "doors-open",
+        "nominalWidth": 1
+      },
+      {
+        "id": "R8211_F_ENTRY_CLEAR",
+        "room": "F",
+        "label": "入口开启后1m开口净空",
+        "type": "box",
+        "bounds": [
+          62.233000000000004,
+          0.04,
+          -1.085,
+          63.217,
+          2.1,
+          -0.8
+        ],
+        "excludeFixtureIds": [
+          "R8211_F_ENTRY_LEFT",
+          "R8211_F_ENTRY_RIGHT"
+        ],
+        "state": "doors-open",
+        "nominalWidth": 1
+      },
+      {
+        "id": "R8211_A_ENTRY_CLEAR",
+        "room": "A",
+        "label": "入口开启后1m开口净空",
+        "type": "box",
+        "bounds": [
+          65.73299999999999,
+          0.04,
+          -1.085,
+          66.717,
+          2.1,
+          -0.8
+        ],
+        "excludeFixtureIds": [
+          "R8211_A_ENTRY_LEFT",
+          "R8211_A_ENTRY_RIGHT"
+        ],
+        "state": "doors-open",
+        "nominalWidth": 1
+      }
+    ],
+    "entryDoors": [
+      {
+        "id": "R8211_M_ENTRY",
+        "room": "M",
+        "width": 1,
+        "height": 2.34,
+        "opening": [
+          57.875,
+          -1.085,
+          58.875,
+          -0.875
+        ],
+        "openingEdgeX": [
+          57.875,
+          58.875
+        ],
+        "closedZ": -1.052,
+        "leafIds": [
+          "R8211_M_ENTRY_LEFT",
+          "R8211_M_ENTRY_RIGHT"
+        ],
+        "travel": 0.5,
+        "system": "TWO_LEAF_CENTER_OPENING_SURFACE_SLIDER_CONCEPT",
+        "signHeight": 2.51,
+        "professionalConfirmation": true
+      },
+      {
+        "id": "R8211_F_ENTRY",
+        "room": "F",
+        "width": 1,
+        "height": 2.34,
+        "opening": [
+          62.225,
+          -1.085,
+          63.225,
+          -0.875
+        ],
+        "openingEdgeX": [
+          62.225,
+          63.225
+        ],
+        "closedZ": -1.052,
+        "leafIds": [
+          "R8211_F_ENTRY_LEFT",
+          "R8211_F_ENTRY_RIGHT"
+        ],
+        "travel": 0.5,
+        "system": "TWO_LEAF_CENTER_OPENING_SURFACE_SLIDER_CONCEPT",
+        "signHeight": 2.51,
+        "professionalConfirmation": true
+      },
+      {
+        "id": "R8211_A_ENTRY",
+        "room": "A",
+        "width": 1,
+        "height": 2.34,
+        "opening": [
+          65.725,
+          -1.085,
+          66.725,
+          -0.875
+        ],
+        "openingEdgeX": [
+          65.725,
+          66.725
+        ],
+        "closedZ": -1.052,
+        "leafIds": [
+          "R8211_A_ENTRY_LEFT",
+          "R8211_A_ENTRY_RIGHT"
+        ],
+        "travel": 0.5,
+        "system": "TWO_LEAF_CENTER_OPENING_SURFACE_SLIDER_CONCEPT",
+        "signHeight": 2.51,
+        "professionalConfirmation": true
+      }
+    ],
+    "notes": [
+      "概念几何与使用空间表达，待建筑、给排水、电气、消防及无障碍专业确认；不构成工程或规范合规结论",
+      "仅在原公共厕所预留内补建；不改变原核心筒边界、1m厅门开口、电梯、楼梯和服务通道。",
+      "男厕1坐便器+1小便器+1洗手盆；女厕2坐便器+2洗手盆；独立无障碍厕1坐便器+1悬挂洗手盆。洁具数量尚未按实际人数复核。",
+      "入口为1m中心对开滑门概念；门扇位于服务通道边界外，门轨、锁具、可靠性及防夹措施待专业确认。",
+      "1.5m回转圆、侧移、洗手盆膝下与通行带只是局部几何检查，不等同全套无障碍审查；多功能台面不是已确认合规的护理台。",
+      "排水、存水弯、通气、排风、电气和照度均为接口及造型概念，未连接或计算机电系统。"
+    ]
+  },
+  "actualUpdatedFloors": 29,
+  "publicRooms": 59,
+  "accessibleFloors": [
+    1
+  ],
+  "accessibilityCoverage": "1F_ONLY_USER_SCOPE_NOT_EACH_FLOOR_COMPLIANCE",
+  "privateHotelBathroomsRetained": 48,
+  "uncovered": [
+    {
+      "tower": "A2",
+      "floor": 22,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；原预留和历史几何保留，本次不增加公厕布置、不计入验收"
+    },
+    {
+      "tower": "A2",
+      "floor": 23,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；原预留和历史几何保留，本次不增加公厕布置、不计入验收"
+    },
+    {
+      "tower": "A2",
+      "floor": 24,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据；原预留和历史几何保留，本次不增加公厕布置、不计入验收"
+    }
+  ],
+  "fixtureCapacityVerified": false,
+  "fullFloorBfsVerified": false,
+  "plumbingConnected": false,
+  "ventilationCalculated": false,
+  "photometryVerified": false,
+  "professionalApproval": false,
+  "note": "概念布置；待建筑/给排水/暖通/无障碍专业确认；待结构/消防/电梯专业确认"
+}

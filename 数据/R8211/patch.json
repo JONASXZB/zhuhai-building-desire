@@ -1,0 +1,872 @@
+{
+  "version": "R8.2.11",
+  "sourceVersion": "R8.2.8",
+  "sourceWhole": "/assets/33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b.glb",
+  "sourceSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "mutableNodes": [
+    56827,
+    56837,
+    56847,
+    67987,
+    56962,
+    56972,
+    80523,
+    57094,
+    57104,
+    57226,
+    57236,
+    57358,
+    57368,
+    57490,
+    57500,
+    57622,
+    57632,
+    57754,
+    57764,
+    57886,
+    57896,
+    58018,
+    58028,
+    58150,
+    58160,
+    58282,
+    58292,
+    58416,
+    58426,
+    58548,
+    58558,
+    58680,
+    58690,
+    58812,
+    58822,
+    58944,
+    58954,
+    59076,
+    59086,
+    59208,
+    59218,
+    59340,
+    59350,
+    59472,
+    59482,
+    60008,
+    60018,
+    60668,
+    60678,
+    60140,
+    60150,
+    60272,
+    60282,
+    60404,
+    60414,
+    60536,
+    60546,
+    64063,
+    64073,
+    63497,
+    63507,
+    56757,
+    56893,
+    57025,
+    57157,
+    57289,
+    57421,
+    57553,
+    57685,
+    57817,
+    57949,
+    58081,
+    58213,
+    58345,
+    58479,
+    58611,
+    58743,
+    58875,
+    59007,
+    59139,
+    59271,
+    59403,
+    59937,
+    60599,
+    60071,
+    60203,
+    60335,
+    60467,
+    62805,
+    62617
+  ],
+  "removedReferences": [
+    {
+      "floorId": "a2f1",
+      "oldNode": 56832,
+      "parent": 56827,
+      "name": "MALE_WC_service_door"
+    },
+    {
+      "floorId": "a2f1",
+      "oldNode": 56836,
+      "parent": 56827,
+      "name": "MALE_WC_direction_sign"
+    },
+    {
+      "floorId": "a2f1",
+      "oldNode": 56842,
+      "parent": 56837,
+      "name": "FEMALE_WC_service_door"
+    },
+    {
+      "floorId": "a2f1",
+      "oldNode": 56846,
+      "parent": 56837,
+      "name": "FEMALE_WC_direction_sign"
+    },
+    {
+      "floorId": "a2f1",
+      "oldNode": 56852,
+      "parent": 56847,
+      "name": "ACCESSIBLE_WC_service_door"
+    },
+    {
+      "floorId": "a2f1",
+      "oldNode": 56856,
+      "parent": 56847,
+      "name": "ACCESSIBLE_WC_direction_sign"
+    },
+    {
+      "floorId": "a2f1",
+      "oldNode": 67988,
+      "parent": 67987,
+      "name": "Existing M WC infill"
+    },
+    {
+      "floorId": "a2f1",
+      "oldNode": 67996,
+      "parent": 67987,
+      "name": "Existing F WC infill"
+    },
+    {
+      "floorId": "a2f1",
+      "oldNode": 68004,
+      "parent": 67987,
+      "name": "Existing A WC infill"
+    },
+    {
+      "floorId": "a2f2",
+      "oldNode": 56967,
+      "parent": 56962,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f2",
+      "oldNode": 56971,
+      "parent": 56962,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f2",
+      "oldNode": 56977,
+      "parent": 56972,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f2",
+      "oldNode": 56981,
+      "parent": 56972,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f2",
+      "oldNode": 80524,
+      "parent": 80523,
+      "name": "Existing M WC infill"
+    },
+    {
+      "floorId": "a2f2",
+      "oldNode": 80529,
+      "parent": 80523,
+      "name": "Existing F WC infill"
+    },
+    {
+      "floorId": "a2f3",
+      "oldNode": 57099,
+      "parent": 57094,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f3",
+      "oldNode": 57103,
+      "parent": 57094,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f3",
+      "oldNode": 57109,
+      "parent": 57104,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f3",
+      "oldNode": 57113,
+      "parent": 57104,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f4",
+      "oldNode": 57231,
+      "parent": 57226,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f4",
+      "oldNode": 57235,
+      "parent": 57226,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f4",
+      "oldNode": 57241,
+      "parent": 57236,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f4",
+      "oldNode": 57245,
+      "parent": 57236,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f5",
+      "oldNode": 57363,
+      "parent": 57358,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f5",
+      "oldNode": 57367,
+      "parent": 57358,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f5",
+      "oldNode": 57373,
+      "parent": 57368,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f5",
+      "oldNode": 57377,
+      "parent": 57368,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f6",
+      "oldNode": 57495,
+      "parent": 57490,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f6",
+      "oldNode": 57499,
+      "parent": 57490,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f6",
+      "oldNode": 57505,
+      "parent": 57500,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f6",
+      "oldNode": 57509,
+      "parent": 57500,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f7",
+      "oldNode": 57627,
+      "parent": 57622,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f7",
+      "oldNode": 57631,
+      "parent": 57622,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f7",
+      "oldNode": 57637,
+      "parent": 57632,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f7",
+      "oldNode": 57641,
+      "parent": 57632,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f8",
+      "oldNode": 57759,
+      "parent": 57754,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f8",
+      "oldNode": 57763,
+      "parent": 57754,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f8",
+      "oldNode": 57769,
+      "parent": 57764,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f8",
+      "oldNode": 57773,
+      "parent": 57764,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f9",
+      "oldNode": 57891,
+      "parent": 57886,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f9",
+      "oldNode": 57895,
+      "parent": 57886,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f9",
+      "oldNode": 57901,
+      "parent": 57896,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f9",
+      "oldNode": 57905,
+      "parent": 57896,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f10",
+      "oldNode": 58023,
+      "parent": 58018,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f10",
+      "oldNode": 58027,
+      "parent": 58018,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f10",
+      "oldNode": 58033,
+      "parent": 58028,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f10",
+      "oldNode": 58037,
+      "parent": 58028,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f11",
+      "oldNode": 58155,
+      "parent": 58150,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f11",
+      "oldNode": 58159,
+      "parent": 58150,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f11",
+      "oldNode": 58165,
+      "parent": 58160,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f11",
+      "oldNode": 58169,
+      "parent": 58160,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f12",
+      "oldNode": 58287,
+      "parent": 58282,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f12",
+      "oldNode": 58291,
+      "parent": 58282,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f12",
+      "oldNode": 58297,
+      "parent": 58292,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f12",
+      "oldNode": 58301,
+      "parent": 58292,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f13",
+      "oldNode": 58421,
+      "parent": 58416,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f13",
+      "oldNode": 58425,
+      "parent": 58416,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f13",
+      "oldNode": 58431,
+      "parent": 58426,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f13",
+      "oldNode": 58435,
+      "parent": 58426,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f14",
+      "oldNode": 58553,
+      "parent": 58548,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f14",
+      "oldNode": 58557,
+      "parent": 58548,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f14",
+      "oldNode": 58563,
+      "parent": 58558,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f14",
+      "oldNode": 58567,
+      "parent": 58558,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f15",
+      "oldNode": 58685,
+      "parent": 58680,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f15",
+      "oldNode": 58689,
+      "parent": 58680,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f15",
+      "oldNode": 58695,
+      "parent": 58690,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f15",
+      "oldNode": 58699,
+      "parent": 58690,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f16",
+      "oldNode": 58817,
+      "parent": 58812,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f16",
+      "oldNode": 58821,
+      "parent": 58812,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f16",
+      "oldNode": 58827,
+      "parent": 58822,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f16",
+      "oldNode": 58831,
+      "parent": 58822,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f17",
+      "oldNode": 58949,
+      "parent": 58944,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f17",
+      "oldNode": 58953,
+      "parent": 58944,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f17",
+      "oldNode": 58959,
+      "parent": 58954,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f17",
+      "oldNode": 58963,
+      "parent": 58954,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f18",
+      "oldNode": 59081,
+      "parent": 59076,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f18",
+      "oldNode": 59085,
+      "parent": 59076,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f18",
+      "oldNode": 59091,
+      "parent": 59086,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f18",
+      "oldNode": 59095,
+      "parent": 59086,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f19",
+      "oldNode": 59213,
+      "parent": 59208,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f19",
+      "oldNode": 59217,
+      "parent": 59208,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f19",
+      "oldNode": 59223,
+      "parent": 59218,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f19",
+      "oldNode": 59227,
+      "parent": 59218,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f20",
+      "oldNode": 59345,
+      "parent": 59340,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f20",
+      "oldNode": 59349,
+      "parent": 59340,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f20",
+      "oldNode": 59355,
+      "parent": 59350,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f20",
+      "oldNode": 59359,
+      "parent": 59350,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f21",
+      "oldNode": 59477,
+      "parent": 59472,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f21",
+      "oldNode": 59481,
+      "parent": 59472,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f21",
+      "oldNode": 59487,
+      "parent": 59482,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f21",
+      "oldNode": 59491,
+      "parent": 59482,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f25",
+      "oldNode": 60013,
+      "parent": 60008,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f25",
+      "oldNode": 60017,
+      "parent": 60008,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f25",
+      "oldNode": 60023,
+      "parent": 60018,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f25",
+      "oldNode": 60027,
+      "parent": 60018,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f30",
+      "oldNode": 60673,
+      "parent": 60668,
+      "name": "MALE_WC_service_door_29"
+    },
+    {
+      "floorId": "a2f30",
+      "oldNode": 60677,
+      "parent": 60668,
+      "name": "MALE_WC_direction_sign_29"
+    },
+    {
+      "floorId": "a2f30",
+      "oldNode": 60683,
+      "parent": 60678,
+      "name": "FEMALE_WC_service_door_29"
+    },
+    {
+      "floorId": "a2f30",
+      "oldNode": 60687,
+      "parent": 60678,
+      "name": "FEMALE_WC_direction_sign_29"
+    },
+    {
+      "floorId": "a2f26",
+      "oldNode": 60145,
+      "parent": 60140,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f26",
+      "oldNode": 60149,
+      "parent": 60140,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f26",
+      "oldNode": 60155,
+      "parent": 60150,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f26",
+      "oldNode": 60159,
+      "parent": 60150,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f27",
+      "oldNode": 60277,
+      "parent": 60272,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f27",
+      "oldNode": 60281,
+      "parent": 60272,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f27",
+      "oldNode": 60287,
+      "parent": 60282,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f27",
+      "oldNode": 60291,
+      "parent": 60282,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f28",
+      "oldNode": 60409,
+      "parent": 60404,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f28",
+      "oldNode": 60413,
+      "parent": 60404,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f28",
+      "oldNode": 60419,
+      "parent": 60414,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f28",
+      "oldNode": 60423,
+      "parent": 60414,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f29",
+      "oldNode": 60541,
+      "parent": 60536,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f29",
+      "oldNode": 60545,
+      "parent": 60536,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2f29",
+      "oldNode": 60551,
+      "parent": 60546,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2f29",
+      "oldNode": 60555,
+      "parent": 60546,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2b2",
+      "oldNode": 64068,
+      "parent": 64063,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2b2",
+      "oldNode": 64072,
+      "parent": 64063,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2b2",
+      "oldNode": 64078,
+      "parent": 64073,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2b2",
+      "oldNode": 64082,
+      "parent": 64073,
+      "name": "FEMALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2b1",
+      "oldNode": 63502,
+      "parent": 63497,
+      "name": "MALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2b1",
+      "oldNode": 63506,
+      "parent": 63497,
+      "name": "MALE_WC_direction_sign_1"
+    },
+    {
+      "floorId": "a2b1",
+      "oldNode": 63512,
+      "parent": 63507,
+      "name": "FEMALE_WC_service_door_1"
+    },
+    {
+      "floorId": "a2b1",
+      "oldNode": 63516,
+      "parent": 63507,
+      "name": "FEMALE_WC_direction_sign_1"
+    }
+  ],
+  "changedFloors": [
+    "a2f1",
+    "a2f2",
+    "a2f3",
+    "a2f4",
+    "a2f5",
+    "a2f6",
+    "a2f7",
+    "a2f8",
+    "a2f9",
+    "a2f10",
+    "a2f11",
+    "a2f12",
+    "a2f13",
+    "a2f14",
+    "a2f15",
+    "a2f16",
+    "a2f17",
+    "a2f18",
+    "a2f19",
+    "a2f20",
+    "a2f21",
+    "a2f25",
+    "a2f30",
+    "a2f26",
+    "a2f27",
+    "a2f28",
+    "a2f29",
+    "a2b2",
+    "a2b1"
+  ],
+  "originalBinaryPreserved": true,
+  "professionalApproval": false,
+  "note": "概念布置；待建筑/给排水/暖通/无障碍专业确认；待结构/消防/电梯专业确认"
+}
