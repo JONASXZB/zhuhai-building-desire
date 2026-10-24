@@ -110,7 +110,22 @@ export async function validateR8212Model(base) {
   if(!gate.passed||gate.validatedWholeSHA!==path.basename(model.whole,'.glb'))throw Error('R8212 geometry gate differs');
   return true;
 }
+export async function validateR8213Model(base) {
+  let model;
+  try { model=JSON.parse(await fs.readFile(path.join(base,'数据/R8213/build.json'),'utf8')); }
+  catch(e) { if(e.code==='ENOENT')return false;throw e; }
+  const source='/assets/0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52.glb';
+  if(model.version!=='R8.2.13'||!/^\/assets\/[a-f0-9]{64}\.glb$/.test(model.whole||'')||
+      model.whole===source||model.sourceWholeR8212!==source||model.wholeCompressedSource!=='数据/R8213/whole-source.glb.gz')
+    throw Error('Invalid R8213 current model metadata');
+  let gate;
+  try { gate=JSON.parse(await fs.readFile(path.join(base,'验证/R8213/validation-report.json'),'utf8')); }
+  catch(e) { if(e.code==='ENOENT')throw Error('R8213 requires the committed geometry validation gate');throw e; }
+  if(!gate.passed||gate.validatedWholeSHA!==path.basename(model.whole,'.glb'))throw Error('R8213 geometry gate differs');
+  return true;
+}
 export async function selectViewerVersion(base) {
+  if (await validateR8213Model(base)) return {key:'R8213',version:'R8.2.13',builder:'build-viewer-r8213.mjs'};
   if (await validateR8212Model(base)) return {key:'R8212',version:'R8.2.12',builder:'build-viewer-r8212.mjs'};
   if (await validateR8211Model(base)) return {key:'R8211',version:'R8.2.11',builder:'build-viewer-r8211.mjs'};
   if (await validateR8210Viewer(base)) return {key:'R8210',version:'R8.2.10',builder:'build-viewer-r8210.mjs'};
@@ -122,7 +137,7 @@ export async function selectViewerVersion(base) {
   return {key:'R81',version:'R8.1',builder:'build-viewer-r81.mjs'};
 }
 export async function restoreCommittedWholeModels(base) {
-  for (const key of ['R8212','R8211','R828','R827','R826','R824','R823'])
+  for (const key of ['R8213','R8212','R8211','R828','R827','R826','R824','R823'])
     await restoreR823Whole(base,'数据/'+key+'/build.json');
 }
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {

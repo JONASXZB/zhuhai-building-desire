@@ -1,0 +1,16 @@
+{
+  "version": "R8.2.13",
+  "sourceVersion": "R8.2.12",
+  "sourceWhole": "/assets/0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52.glb",
+  "sourceSHA": "0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52",
+  "mutableNodes": [
+    59271
+  ],
+  "removedReferences": [],
+  "changedFloors": [
+    "a2f20"
+  ],
+  "originalBinaryPreserved": true,
+  "professionalApproval": false,
+  "note": "概念艺术品与安装位置表达；待结构/消防/电梯专业确认；艺术品安装/照明待专业确认；未计算锚固、承重、照度或眩光，不构成工程或规范合规结论"
+}

@@ -1,0 +1,965 @@
+{
+  "version": "R8.2.13",
+  "sourceVersion": "R8.2.12",
+  "sourceWhole": "/assets/0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52.glb",
+  "sourceSHA": "0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52",
+  "mutableNodes": [
+    59271
+  ],
+  "removedReferences": [],
+  "changedFloors": [
+    "a2f20"
+  ],
+  "originalBinaryPreserved": true,
+  "professionalApproval": false,
+  "note": "概念艺术品与安装位置表达；待结构/消防/电梯专业确认；艺术品安装/照明待专业确认；未计算锚固、承重、照度或眩光，不构成工程或规范合规结论",
+  "date": "2026-10-24",
+  "floorId": "a2f20",
+  "elevation": 75,
+  "artworkCount": 11,
+  "wallReliefs": 8,
+  "sculptures": 3,
+  "addedComponents": [
+    {
+      "id": "CEO_RELIEF",
+      "zone": "PROJECT",
+      "kind": "relief",
+      "variant": 0,
+      "position": [
+        54.095,
+        77.05,
+        -14.4
+      ],
+      "rotationY": 1.5707963267948966,
+      "viewNormal": [
+        1,
+        0,
+        0
+      ],
+      "mount": {
+        "type": "wall-standoff",
+        "sourceNodes": [
+          139434
+        ],
+        "surfacePoint": [
+          54.06,
+          77.05,
+          -14.4
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "gap": 0.011
+      },
+      "rootName": "R8213_CEO_RELIEF",
+      "rootNode": 149376,
+      "role": "parametric-relief",
+      "titleCN": "流形·初生",
+      "bounds": [
+        54.071,
+        76.6,
+        -15.2,
+        54.122499,
+        77.5,
+        -13.6
+      ],
+      "rect": [
+        54.071,
+        -15.2,
+        54.122499,
+        -13.6
+      ],
+      "y": [
+        76.6,
+        77.5
+      ],
+      "worldMatrix": [
+        2.220446049250313e-16,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2.220446049250313e-16,
+        0,
+        54.095,
+        77.05,
+        -14.4,
+        1
+      ],
+      "focusTarget": [
+        54.096749,
+        77.05,
+        -14.4
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "CTO_RELIEF",
+      "zone": "FOCUS",
+      "kind": "relief",
+      "variant": 1,
+      "position": [
+        70.095,
+        77.05,
+        -15.1
+      ],
+      "rotationY": 1.5707963267948966,
+      "viewNormal": [
+        1,
+        0,
+        0
+      ],
+      "mount": {
+        "type": "wall-standoff",
+        "sourceNodes": [
+          139391
+        ],
+        "surfacePoint": [
+          70.06,
+          77.05,
+          -15.1
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "gap": 0.011
+      },
+      "rootName": "R8213_CTO_RELIEF",
+      "rootNode": 149385,
+      "role": "parametric-relief",
+      "titleCN": "流形·潮汐",
+      "bounds": [
+        70.071,
+        76.6,
+        -15.9,
+        70.1225,
+        77.5,
+        -14.3
+      ],
+      "rect": [
+        70.071,
+        -15.9,
+        70.1225,
+        -14.3
+      ],
+      "y": [
+        76.6,
+        77.5
+      ],
+      "worldMatrix": [
+        2.220446049250313e-16,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2.220446049250313e-16,
+        0,
+        70.095,
+        77.05,
+        -15.1,
+        1
+      ],
+      "focusTarget": [
+        70.09675,
+        77.05,
+        -15.1
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_0_RELIEF",
+      "zone": "DIRECTOR_0",
+      "kind": "relief",
+      "variant": 2,
+      "position": [
+        49.3,
+        77.05,
+        -13.085
+      ],
+      "rotationY": 3.141592653589793,
+      "viewNormal": [
+        0,
+        0,
+        -1
+      ],
+      "mount": {
+        "type": "wall-standoff",
+        "sourceNodes": [
+          139250
+        ],
+        "surfacePoint": [
+          49.3,
+          77.05,
+          -13.05
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "gap": 0.011
+      },
+      "rootName": "R8213_DIRECTOR_0_RELIEF",
+      "rootNode": 149394,
+      "role": "parametric-relief",
+      "titleCN": "流形·折返",
+      "bounds": [
+        48.5,
+        76.6,
+        -13.1125,
+        50.1,
+        77.5,
+        -13.061
+      ],
+      "rect": [
+        48.5,
+        -13.1125,
+        50.1,
+        -13.061
+      ],
+      "y": [
+        76.6,
+        77.5
+      ],
+      "worldMatrix": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        49.3,
+        77.05,
+        -13.085,
+        1
+      ],
+      "focusTarget": [
+        49.3,
+        77.05,
+        -13.08675
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_1_RELIEF",
+      "zone": "DIRECTOR_1",
+      "kind": "relief",
+      "variant": 3,
+      "position": [
+        49.3,
+        77.05,
+        -8.085
+      ],
+      "rotationY": 3.141592653589793,
+      "viewNormal": [
+        0,
+        0,
+        -1
+      ],
+      "mount": {
+        "type": "wall-standoff",
+        "sourceNodes": [
+          139271
+        ],
+        "surfacePoint": [
+          49.3,
+          77.05,
+          -8.05
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "gap": 0.011
+      },
+      "rootName": "R8213_DIRECTOR_1_RELIEF",
+      "rootNode": 149403,
+      "role": "parametric-relief",
+      "titleCN": "流形·回声",
+      "bounds": [
+        48.5,
+        76.6,
+        -8.1125,
+        50.1,
+        77.5,
+        -8.061
+      ],
+      "rect": [
+        48.5,
+        -8.1125,
+        50.1,
+        -8.061
+      ],
+      "y": [
+        76.6,
+        77.5
+      ],
+      "worldMatrix": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        49.3,
+        77.05,
+        -8.085,
+        1
+      ],
+      "focusTarget": [
+        49.3,
+        77.05,
+        -8.08675
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_2_RELIEF",
+      "zone": "DIRECTOR_2",
+      "kind": "relief",
+      "variant": 4,
+      "position": [
+        49.3,
+        77.05,
+        -3.085
+      ],
+      "rotationY": 3.141592653589793,
+      "viewNormal": [
+        0,
+        0,
+        -1
+      ],
+      "mount": {
+        "type": "wall-standoff",
+        "sourceNodes": [
+          139273
+        ],
+        "surfacePoint": [
+          49.3,
+          77.05,
+          -3.05
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "gap": 0.011
+      },
+      "rootName": "R8213_DIRECTOR_2_RELIEF",
+      "rootNode": 149412,
+      "role": "parametric-relief",
+      "titleCN": "流形·等高",
+      "bounds": [
+        48.5,
+        76.6,
+        -3.112499,
+        50.1,
+        77.5,
+        -3.061
+      ],
+      "rect": [
+        48.5,
+        -3.112499,
+        50.1,
+        -3.061
+      ],
+      "y": [
+        76.6,
+        77.5
+      ],
+      "worldMatrix": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        49.3,
+        77.05,
+        -3.085,
+        1
+      ],
+      "focusTarget": [
+        49.3,
+        77.05,
+        -3.086749
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_3_RELIEF",
+      "zone": "DIRECTOR_3",
+      "kind": "relief",
+      "variant": 5,
+      "position": [
+        49.3,
+        77.05,
+        7.915
+      ],
+      "rotationY": 3.141592653589793,
+      "viewNormal": [
+        0,
+        0,
+        -1
+      ],
+      "mount": {
+        "type": "wall-standoff",
+        "sourceNodes": [
+          139313
+        ],
+        "surfacePoint": [
+          49.3,
+          77.05,
+          7.95
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "gap": 0.011
+      },
+      "rootName": "R8213_DIRECTOR_3_RELIEF",
+      "rootNode": 149421,
+      "role": "parametric-relief",
+      "titleCN": "流形·涟漪",
+      "bounds": [
+        48.5,
+        76.6,
+        7.8875,
+        50.1,
+        77.5,
+        7.939
+      ],
+      "rect": [
+        48.5,
+        7.8875,
+        50.1,
+        7.939
+      ],
+      "y": [
+        76.6,
+        77.5
+      ],
+      "worldMatrix": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        49.3,
+        77.05,
+        7.915,
+        1
+      ],
+      "focusTarget": [
+        49.3,
+        77.05,
+        7.91325
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_4_RELIEF",
+      "zone": "DIRECTOR_4",
+      "kind": "relief",
+      "variant": 6,
+      "position": [
+        49.3,
+        77.05,
+        12.915
+      ],
+      "rotationY": 3.141592653589793,
+      "viewNormal": [
+        0,
+        0,
+        -1
+      ],
+      "mount": {
+        "type": "wall-standoff",
+        "sourceNodes": [
+          139332
+        ],
+        "surfacePoint": [
+          49.3,
+          77.05,
+          12.95
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "gap": 0.011
+      },
+      "rootName": "R8213_DIRECTOR_4_RELIEF",
+      "rootNode": 149430,
+      "role": "parametric-relief",
+      "titleCN": "流形·交汇",
+      "bounds": [
+        48.5,
+        76.6,
+        12.8875,
+        50.1,
+        77.5,
+        12.939
+      ],
+      "rect": [
+        48.5,
+        12.8875,
+        50.1,
+        12.939
+      ],
+      "y": [
+        76.6,
+        77.5
+      ],
+      "worldMatrix": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        49.3,
+        77.05,
+        12.915,
+        1
+      ],
+      "focusTarget": [
+        49.3,
+        77.05,
+        12.91325
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_5_RELIEF",
+      "zone": "DIRECTOR_5",
+      "kind": "relief",
+      "variant": 7,
+      "position": [
+        49.3,
+        77.05,
+        13.085
+      ],
+      "rotationY": 0,
+      "viewNormal": [
+        0,
+        0,
+        1
+      ],
+      "mount": {
+        "type": "wall-standoff",
+        "sourceNodes": [
+          139332
+        ],
+        "surfacePoint": [
+          49.3,
+          77.05,
+          13.05
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "gap": 0.011
+      },
+      "rootName": "R8213_DIRECTOR_5_RELIEF",
+      "rootNode": 149439,
+      "role": "parametric-relief",
+      "titleCN": "流形·远山",
+      "bounds": [
+        48.5,
+        76.6,
+        13.061,
+        50.1,
+        77.5,
+        13.1125
+      ],
+      "rect": [
+        48.5,
+        13.061,
+        50.1,
+        13.1125
+      ],
+      "y": [
+        76.6,
+        77.5
+      ],
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        49.3,
+        77.05,
+        13.085,
+        1
+      ],
+      "focusTarget": [
+        49.3,
+        77.05,
+        13.08675
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "CEO_SCULPTURE",
+      "zone": "PROJECT",
+      "kind": "sculpture",
+      "variant": 0,
+      "position": [
+        56.6,
+        75.78,
+        -16.8
+      ],
+      "rotationY": 0,
+      "scale": 1,
+      "viewNormal": [
+        1,
+        0,
+        0
+      ],
+      "mount": {
+        "type": "cabinet-top",
+        "sourceNodes": [
+          139442
+        ],
+        "surfacePoint": [
+          56.6,
+          75.78,
+          -16.8
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "planeY": 75.78
+      },
+      "rootName": "R8213_CEO_SCULPTURE",
+      "rootNode": 149448,
+      "role": "orbit-sculpture",
+      "titleCN": "双轨·1",
+      "bounds": [
+        56.435943,
+        75.78,
+        -16.904048,
+        56.764057,
+        76.240189,
+        -16.695952
+      ],
+      "rect": [
+        56.435943,
+        -16.904048,
+        56.764057,
+        -16.695952
+      ],
+      "y": [
+        75.78,
+        76.240189
+      ],
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        56.6,
+        75.78,
+        -16.8,
+        1
+      ],
+      "focusTarget": [
+        56.6,
+        76.010095,
+        -16.8
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "CTO_SCULPTURE",
+      "zone": "FOCUS",
+      "kind": "sculpture",
+      "variant": 3,
+      "position": [
+        73.15,
+        75.78,
+        -12.7
+      ],
+      "rotationY": 0,
+      "scale": 1,
+      "viewNormal": [
+        1,
+        0,
+        0
+      ],
+      "mount": {
+        "type": "cabinet-top",
+        "sourceNodes": [
+          139451
+        ],
+        "surfacePoint": [
+          73.15,
+          75.78,
+          -12.7
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "planeY": 75.78
+      },
+      "rootName": "R8213_CTO_SCULPTURE",
+      "rootNode": 149456,
+      "role": "orbit-sculpture",
+      "titleCN": "双轨·4",
+      "bounds": [
+        72.982741,
+        75.78,
+        -12.8,
+        73.303027,
+        76.2406,
+        -12.6
+      ],
+      "rect": [
+        72.982741,
+        -12.8,
+        73.303027,
+        -12.6
+      ],
+      "y": [
+        75.78,
+        76.2406
+      ],
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        73.15,
+        75.78,
+        -12.7,
+        1
+      ],
+      "focusTarget": [
+        73.142884,
+        76.0103,
+        -12.7
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    },
+    {
+      "id": "BOARD_SCULPTURE",
+      "zone": "E2",
+      "kind": "sculpture",
+      "variant": 6,
+      "position": [
+        83.525,
+        76.1,
+        10.3
+      ],
+      "rotationY": 1.5707963267948966,
+      "scale": 0.8,
+      "viewNormal": [
+        -1,
+        0,
+        0
+      ],
+      "mount": {
+        "type": "cabinet-top",
+        "sourceNodes": [
+          149360
+        ],
+        "surfacePoint": [
+          83.525,
+          76.1,
+          10.3
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "planeY": 76.1
+      },
+      "rootName": "R8213_BOARD_SCULPTURE",
+      "rootNode": 149464,
+      "role": "orbit-sculpture",
+      "titleCN": "双轨·7",
+      "bounds": [
+        83.445,
+        76.1,
+        10.188,
+        83.605,
+        76.468523,
+        10.412
+      ],
+      "rect": [
+        83.445,
+        10.188,
+        83.605,
+        10.412
+      ],
+      "y": [
+        76.1,
+        76.468523
+      ],
+      "worldMatrix": [
+        2.220446049250313e-16,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2.220446049250313e-16,
+        0,
+        83.525,
+        76.1,
+        10.3,
+        1
+      ],
+      "focusTarget": [
+        83.525,
+        76.284262,
+        10.3
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "professionalApproval": false
+    }
+  ],
+  "retainedExecutiveStudy": "数据/R8212/executive-study.json",
+  "privateOffices": 8,
+  "fixedWorkstations": 10,
+  "meetingSeats": {
+    "board": 16,
+    "strategy": 12,
+    "ceo": 4
+  },
+  "artSeries": "流形与双轨 / Parametric contours and orbits",
+  "animation": false,
+  "textureAssets": 0,
+  "lightingObjects": 0,
+  "anchorageVerified": false,
+  "structuralFixingsVerified": false,
+  "fullFloorEgressVerified": false,
+  "photometryVerified": false,
+  "uncovered": [
+    {
+      "tower": "A2",
+      "floor": 22,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本轮仅20F艺术陈设，不扩展覆盖"
+    },
+    {
+      "tower": "A2",
+      "floor": 23,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本轮仅20F艺术陈设，不扩展覆盖"
+    },
+    {
+      "tower": "A2",
+      "floor": 24,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本轮仅20F艺术陈设，不扩展覆盖"
+    }
+  ]
+}

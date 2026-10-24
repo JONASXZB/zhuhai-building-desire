@@ -1,0 +1,86 @@
+{
+  "version": "R8.2.13",
+  "recordedAt": "2026-10-24T10:06:21.702342+00:00",
+  "sourceCommit": "7c4b84fa208d71e87578a35ee7f463b1c9361d19",
+  "branch": "codex/r8213-executive-art",
+  "wholeSHA": "0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4",
+  "floorSHA": "70a87680432c34ac24fe907b14ddb9485468b173524fc8aa546dd707dc559216",
+  "buildIntegrateDrawWebOffline": "PASS",
+  "lint": {
+    "passed": true,
+    "sourceFiles": 174
+  },
+  "unit": {
+    "passed": 155,
+    "failed": 0
+  },
+  "reports": {
+    "local-browser": {
+      "passed": true,
+      "checks": 101,
+      "failed": 0
+    },
+    "offline-browser": {
+      "passed": true,
+      "checks": 102,
+      "failed": 0
+    },
+    "validation-report": {
+      "passed": true,
+      "checks": 266,
+      "failed": 0
+    },
+    "local-geometry": {
+      "passed": true,
+      "checks": 260,
+      "failed": 0
+    }
+  },
+  "actualSupportSamples": {
+    "passed": 275,
+    "failed": 0
+  },
+  "retainedGeometry": {
+    "R8212": 196,
+    "R8211": 559,
+    "R828": 304,
+    "allPassed": true
+  },
+  "webTests": {
+    "passed": 37,
+    "failed": 0
+  },
+  "workflowTests": {
+    "passed": 31,
+    "failed": 0
+  },
+  "workflowContract": {
+    "passed": true,
+    "releaseAssetPaths": 90
+  },
+  "drawingTests": {
+    "passed": 3,
+    "failed": 0
+  },
+  "drawingAndRenderedReview": "PASS",
+  "offlineArchive": {
+    "version": "R8.2.13",
+    "passed": true,
+    "archive": "/Users/jonas/Documents/设计/海序_R8.2.13_20F科技艺术陈设_离线包.zip",
+    "bytes": 165851158,
+    "sha256": "ea9739b6587740695ccc1b1bc2a540af4253e9db9c7a60218edd8b0a76a0f35a",
+    "entries": 353,
+    "crcReadback": "PASS",
+    "requiresFolderTogether": true,
+    "retainedHistoricalEntries": true,
+    "professionalApproval": false
+  },
+  "historicalSpecialFilesPreserved": 13,
+  "professionalApproval": false,
+  "uncoveredCompletePlans": [
+    "a2f22",
+    "a2f23",
+    "a2f24"
+  ],
+  "cloudEvidence": "post-publish-*.json; separate exact-commit readback required"
+}

@@ -319,8 +319,28 @@ test('R8212 rejects missing or mismatched gates and edited immutable R8211 sourc
  await fs.writeFile(file,JSON.stringify(spec));await fs.writeFile(gate,JSON.stringify({passed:false,validatedWholeSHA:'3'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8212 geometry gate differs/);
  await fs.writeFile(gate,JSON.stringify({passed:true,validatedWholeSHA:'2'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8212 geometry gate differs/);await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/R8212 requires the committed geometry validation gate/);
 });
-test('R8212 current commands preserve the full archived R8211 pipeline',async()=>{
- const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.2.12');
- for(const key of ['build:local','validate:local','integrate','draw','build:viewer','build:offline','test:browser','test:offline']){assert.match(pkg.scripts[key],/r8212/);assert.match(pkg.scripts[key+':r8211'],/r8211/);}
+test('R8212 archived commands preserve the full archived R8211 pipeline',async()=>{
+ const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.2.13');
+ for(const key of ['build:local','validate:local','integrate','draw','build:viewer','build:offline','test:browser','test:offline']){assert.match(pkg.scripts[key+':r8212'],/r8212/);assert.match(pkg.scripts[key+':r8211'],/r8211/);}
  assert.match(pkg.scripts.test,/validate-r8212\.mjs/);assert.match(pkg.scripts.test,/validate-r8211\.mjs/);assert.match(pkg.scripts.test,/validate-r828\.mjs$/);
+});
+
+async function model8213Fixture(root){
+ await model8212Fixture(root);await fs.mkdir(path.join(root,'数据/R8213'),{recursive:true});await fs.mkdir(path.join(root,'验证/R8213'),{recursive:true});
+ const whole='/assets/'+('4'.repeat(64))+'.glb',spec={version:'R8.2.13',whole,sourceWholeR8212:'/assets/0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52.glb',wholeCompressedSource:'数据/R8213/whole-source.glb.gz'};
+ await fs.writeFile(path.join(root,'数据/R8213/build.json'),JSON.stringify(spec));await fs.writeFile(path.join(root,'验证/R8213/validation-report.json'),JSON.stringify({passed:true,validatedWholeSHA:'4'.repeat(64)}));return spec;
+}
+test('R8213 selects exact accepted art geometry while R8212 remains an archived fallback',async t=>{
+ const {root}=await fixture(t);await model8213Fixture(root);assert.deepEqual(await selectViewerVersion(root),{key:'R8213',version:'R8.2.13',builder:'build-viewer-r8213.mjs'});await fs.rm(path.join(root,'数据/R8213/build.json'));assert.equal((await selectViewerVersion(root)).key,'R8212');
+});
+test('R8213 rejects missing or mismatched gates and edited immutable R8212 source',async t=>{
+ const {root}=await fixture(t),spec=await model8213Fixture(root),file=path.join(root,'数据/R8213/build.json'),gate=path.join(root,'验证/R8213/validation-report.json');
+ for(const changed of [{version:'R8.2.12'},{whole:spec.sourceWholeR8212},{whole:'../outside.glb'},{sourceWholeR8212:'/assets/'+('0'.repeat(64))+'.glb'},{wholeCompressedSource:'../source.gz'}]){await fs.writeFile(file,JSON.stringify({...spec,...changed}));await assert.rejects(selectViewerVersion(root),/Invalid R8213/);}
+ await fs.writeFile(file,JSON.stringify(spec));await fs.writeFile(gate,JSON.stringify({passed:false,validatedWholeSHA:'4'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8213 geometry gate differs/);
+ await fs.writeFile(gate,JSON.stringify({passed:true,validatedWholeSHA:'3'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8213 geometry gate differs/);await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/R8213 requires the committed geometry validation gate/);
+});
+test('R8213 commands keep every existing versioned geometry and browser pipeline',async()=>{
+ const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.2.13');
+ for(const key of ['build:local','validate:local','integrate','draw','build:viewer','build:offline','test:browser','test:offline']){assert.match(pkg.scripts[key],/r8213/);assert.match(pkg.scripts[key+':r8212'],/r8212/);}
+ for(const version of ['8213','8212','8211','828'])assert.match(pkg.scripts.test,new RegExp('validate-r'+version+'\\.mjs'));
 });

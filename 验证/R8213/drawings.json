@@ -1,0 +1,21 @@
+{
+  "version": "R8.2.13",
+  "floorId": "a2f20",
+  "artworks": 11,
+  "reliefs": 8,
+  "sculptures": 3,
+  "fixedWorkstations": 10,
+  "offices": 8,
+  "layoutMoved": false,
+  "professionalApproval": false,
+  "drawings": 1,
+  "source": "数据/R8213/art-study.json",
+  "copies": [
+    "图纸/R8213/a2f20.svg",
+    "发布/drawings/R8213/a2f20.svg",
+    "预览图/R8213/a2f20-plan.svg",
+    "发布/previews/R8213/a2f20-plan.svg"
+  ],
+  "otherFloorDrawings": "RETAINED_UNCHANGED",
+  "url": "/drawings/R8213/a2f20.svg"
+}

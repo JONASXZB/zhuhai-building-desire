@@ -1,0 +1,690 @@
+{
+  "version": "R8.2.13",
+  "passed": true,
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "sameCameraBeforeAfter": true,
+  "professionalApproval": false,
+  "captures": [
+    {
+      "file": "预览图/R8213/review-ceo-after.png",
+      "version": "R8.2.13",
+      "wholeSHA": "0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4",
+      "view": "a2f20",
+      "area": "CEO",
+      "camera": [
+        63.46678027312348,
+        86.48854350527844,
+        -14
+      ],
+      "target": [
+        58.00000000000001,
+        76.37500000000001,
+        -14
+      ],
+      "artwork": [
+        {
+          "id": "CEO_RELIEF",
+          "zone": "PROJECT",
+          "role": "parametric-relief",
+          "titleCN": "流形·初生",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "CTO_RELIEF",
+          "zone": "FOCUS",
+          "role": "parametric-relief",
+          "titleCN": "流形·潮汐",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_0_RELIEF",
+          "zone": "DIRECTOR_0",
+          "role": "parametric-relief",
+          "titleCN": "流形·折返",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_1_RELIEF",
+          "zone": "DIRECTOR_1",
+          "role": "parametric-relief",
+          "titleCN": "流形·回声",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_2_RELIEF",
+          "zone": "DIRECTOR_2",
+          "role": "parametric-relief",
+          "titleCN": "流形·等高",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_3_RELIEF",
+          "zone": "DIRECTOR_3",
+          "role": "parametric-relief",
+          "titleCN": "流形·涟漪",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_4_RELIEF",
+          "zone": "DIRECTOR_4",
+          "role": "parametric-relief",
+          "titleCN": "流形·交汇",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_5_RELIEF",
+          "zone": "DIRECTOR_5",
+          "role": "parametric-relief",
+          "titleCN": "流形·远山",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CEO_SCULPTURE",
+          "zone": "PROJECT",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·1",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "CTO_SCULPTURE",
+          "zone": "FOCUS",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·4",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "BOARD_SCULPTURE",
+          "zone": "E2",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·7",
+          "visible": false,
+          "found": true
+        }
+      ],
+      "retainedFurniture": [
+        {
+          "role": "executive-monitor",
+          "name": "R8212_CEO_DESK_MONITOR",
+          "visible": true
+        },
+        {
+          "role": "meeting-table",
+          "name": "R8212_round_meeting_table",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_S",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_E",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_N",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_W",
+          "visible": true
+        }
+      ],
+      "hiddenForegroundPartitions": []
+    },
+    {
+      "file": "预览图/R8213/review-cto-room.png",
+      "version": "R8.2.13",
+      "wholeSHA": "0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4",
+      "view": "a2f20",
+      "area": "CTO",
+      "camera": [
+        77.17508877606846,
+        82.84386097008557,
+        -14.000000000000002
+      ],
+      "target": [
+        72,
+        76.375,
+        -14.000000000000002
+      ],
+      "artwork": [
+        {
+          "id": "CEO_RELIEF",
+          "zone": "PROJECT",
+          "role": "parametric-relief",
+          "titleCN": "流形·初生",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CTO_RELIEF",
+          "zone": "FOCUS",
+          "role": "parametric-relief",
+          "titleCN": "流形·潮汐",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_0_RELIEF",
+          "zone": "DIRECTOR_0",
+          "role": "parametric-relief",
+          "titleCN": "流形·折返",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_1_RELIEF",
+          "zone": "DIRECTOR_1",
+          "role": "parametric-relief",
+          "titleCN": "流形·回声",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_2_RELIEF",
+          "zone": "DIRECTOR_2",
+          "role": "parametric-relief",
+          "titleCN": "流形·等高",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_3_RELIEF",
+          "zone": "DIRECTOR_3",
+          "role": "parametric-relief",
+          "titleCN": "流形·涟漪",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_4_RELIEF",
+          "zone": "DIRECTOR_4",
+          "role": "parametric-relief",
+          "titleCN": "流形·交汇",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_5_RELIEF",
+          "zone": "DIRECTOR_5",
+          "role": "parametric-relief",
+          "titleCN": "流形·远山",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CEO_SCULPTURE",
+          "zone": "PROJECT",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·1",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CTO_SCULPTURE",
+          "zone": "FOCUS",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·4",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "BOARD_SCULPTURE",
+          "zone": "E2",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·7",
+          "visible": false,
+          "found": true
+        }
+      ],
+      "retainedFurniture": [
+        {
+          "role": "executive-monitor",
+          "name": "R8212_CTO_DESK_MONITOR",
+          "visible": true
+        }
+      ],
+      "hiddenForegroundPartitions": [
+        "E1_privacy_glass_1"
+      ]
+    },
+    {
+      "file": "预览图/R8213/review-director-room.png",
+      "version": "R8.2.13",
+      "wholeSHA": "0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4",
+      "view": "a2f20",
+      "area": "DIRECTOR_0",
+      "camera": [
+        48.800000000000004,
+        82.47037189134225,
+        -20.3762975130738
+      ],
+      "target": [
+        48.800000000000004,
+        76.375,
+        -15.500000000000002
+      ],
+      "artwork": [
+        {
+          "id": "CEO_RELIEF",
+          "zone": "PROJECT",
+          "role": "parametric-relief",
+          "titleCN": "流形·初生",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CTO_RELIEF",
+          "zone": "FOCUS",
+          "role": "parametric-relief",
+          "titleCN": "流形·潮汐",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_0_RELIEF",
+          "zone": "DIRECTOR_0",
+          "role": "parametric-relief",
+          "titleCN": "流形·折返",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_1_RELIEF",
+          "zone": "DIRECTOR_1",
+          "role": "parametric-relief",
+          "titleCN": "流形·回声",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_2_RELIEF",
+          "zone": "DIRECTOR_2",
+          "role": "parametric-relief",
+          "titleCN": "流形·等高",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_3_RELIEF",
+          "zone": "DIRECTOR_3",
+          "role": "parametric-relief",
+          "titleCN": "流形·涟漪",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_4_RELIEF",
+          "zone": "DIRECTOR_4",
+          "role": "parametric-relief",
+          "titleCN": "流形·交汇",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_5_RELIEF",
+          "zone": "DIRECTOR_5",
+          "role": "parametric-relief",
+          "titleCN": "流形·远山",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CEO_SCULPTURE",
+          "zone": "PROJECT",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·1",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CTO_SCULPTURE",
+          "zone": "FOCUS",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·4",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "BOARD_SCULPTURE",
+          "zone": "E2",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·7",
+          "visible": false,
+          "found": true
+        }
+      ],
+      "retainedFurniture": [
+        {
+          "role": "executive-monitor",
+          "name": "R8212_DIRECTOR_0_DESK_MONITOR",
+          "visible": true
+        },
+        {
+          "role": "filing-cabinet",
+          "name": "R8212_DIRECTOR_0_FILING",
+          "visible": true
+        }
+      ],
+      "hiddenForegroundPartitions": []
+    },
+    {
+      "file": "预览图/R8213/review-ceo-relief.png",
+      "version": "R8.2.13",
+      "artwork": "CEO_RELIEF",
+      "sightlines": [
+        {
+          "id": "CEO_RELIEF",
+          "zone": "PROJECT",
+          "role": "parametric-relief",
+          "titleCN": "流形·初生",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "CTO_RELIEF",
+          "zone": "FOCUS",
+          "role": "parametric-relief",
+          "titleCN": "流形·潮汐",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_0_RELIEF",
+          "zone": "DIRECTOR_0",
+          "role": "parametric-relief",
+          "titleCN": "流形·折返",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_1_RELIEF",
+          "zone": "DIRECTOR_1",
+          "role": "parametric-relief",
+          "titleCN": "流形·回声",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_2_RELIEF",
+          "zone": "DIRECTOR_2",
+          "role": "parametric-relief",
+          "titleCN": "流形·等高",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_3_RELIEF",
+          "zone": "DIRECTOR_3",
+          "role": "parametric-relief",
+          "titleCN": "流形·涟漪",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_4_RELIEF",
+          "zone": "DIRECTOR_4",
+          "role": "parametric-relief",
+          "titleCN": "流形·交汇",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_5_RELIEF",
+          "zone": "DIRECTOR_5",
+          "role": "parametric-relief",
+          "titleCN": "流形·远山",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CEO_SCULPTURE",
+          "zone": "PROJECT",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·1",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CTO_SCULPTURE",
+          "zone": "FOCUS",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·4",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "BOARD_SCULPTURE",
+          "zone": "E2",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·7",
+          "visible": false,
+          "found": true
+        }
+      ]
+    },
+    {
+      "file": "预览图/R8213/review-ceo-sculpture.png",
+      "version": "R8.2.13",
+      "artwork": "CEO_SCULPTURE",
+      "sightlines": [
+        {
+          "id": "CEO_RELIEF",
+          "zone": "PROJECT",
+          "role": "parametric-relief",
+          "titleCN": "流形·初生",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "CTO_RELIEF",
+          "zone": "FOCUS",
+          "role": "parametric-relief",
+          "titleCN": "流形·潮汐",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_0_RELIEF",
+          "zone": "DIRECTOR_0",
+          "role": "parametric-relief",
+          "titleCN": "流形·折返",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_1_RELIEF",
+          "zone": "DIRECTOR_1",
+          "role": "parametric-relief",
+          "titleCN": "流形·回声",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_2_RELIEF",
+          "zone": "DIRECTOR_2",
+          "role": "parametric-relief",
+          "titleCN": "流形·等高",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_3_RELIEF",
+          "zone": "DIRECTOR_3",
+          "role": "parametric-relief",
+          "titleCN": "流形·涟漪",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_4_RELIEF",
+          "zone": "DIRECTOR_4",
+          "role": "parametric-relief",
+          "titleCN": "流形·交汇",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_5_RELIEF",
+          "zone": "DIRECTOR_5",
+          "role": "parametric-relief",
+          "titleCN": "流形·远山",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CEO_SCULPTURE",
+          "zone": "PROJECT",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·1",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "CTO_SCULPTURE",
+          "zone": "FOCUS",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·4",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "BOARD_SCULPTURE",
+          "zone": "E2",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·7",
+          "visible": false,
+          "found": true
+        }
+      ]
+    },
+    {
+      "file": "预览图/R8213/review-director-relief.png",
+      "version": "R8.2.13",
+      "artwork": "DIRECTOR_0_RELIEF",
+      "sightlines": [
+        {
+          "id": "CEO_RELIEF",
+          "zone": "PROJECT",
+          "role": "parametric-relief",
+          "titleCN": "流形·初生",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CTO_RELIEF",
+          "zone": "FOCUS",
+          "role": "parametric-relief",
+          "titleCN": "流形·潮汐",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_0_RELIEF",
+          "zone": "DIRECTOR_0",
+          "role": "parametric-relief",
+          "titleCN": "流形·折返",
+          "visible": true,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_1_RELIEF",
+          "zone": "DIRECTOR_1",
+          "role": "parametric-relief",
+          "titleCN": "流形·回声",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_2_RELIEF",
+          "zone": "DIRECTOR_2",
+          "role": "parametric-relief",
+          "titleCN": "流形·等高",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_3_RELIEF",
+          "zone": "DIRECTOR_3",
+          "role": "parametric-relief",
+          "titleCN": "流形·涟漪",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_4_RELIEF",
+          "zone": "DIRECTOR_4",
+          "role": "parametric-relief",
+          "titleCN": "流形·交汇",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "DIRECTOR_5_RELIEF",
+          "zone": "DIRECTOR_5",
+          "role": "parametric-relief",
+          "titleCN": "流形·远山",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CEO_SCULPTURE",
+          "zone": "PROJECT",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·1",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "CTO_SCULPTURE",
+          "zone": "FOCUS",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·4",
+          "visible": false,
+          "found": true
+        },
+        {
+          "id": "BOARD_SCULPTURE",
+          "zone": "E2",
+          "role": "orbit-sculpture",
+          "titleCN": "双轨·7",
+          "visible": false,
+          "found": true
+        }
+      ]
+    },
+    {
+      "file": "预览图/R8213/review-ceo-before.png",
+      "version": "R8.2.12",
+      "sameCameraAs": "review-ceo-after.png",
+      "camera": [
+        63.46678027312348,
+        86.48854350527844,
+        -14
+      ],
+      "target": [
+        58.00000000000001,
+        76.37500000000001,
+        -14
+      ]
+    }
+  ],
+  "errors": []
+}

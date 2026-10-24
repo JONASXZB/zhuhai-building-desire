@@ -24,7 +24,7 @@ class WorkflowTests(unittest.TestCase):
                  'r822-audit','build-r824','integrate-r824','r824-components','build-r826','integrate-r826',
                  'validate-r826','r826-shaft','r826-bridge','build-r827','r827-shaft',
                  'integrate-r827','validate-r827','r827-withdrawal',
-                 'build-r828','integrate-r828','validate-r828','r828-interior','r828-components','build-r8211','integrate-r8211','validate-r8211','r8211-wc-components','build-r8212','integrate-r8212','validate-r8212','r8212-components']
+                 'build-r828','integrate-r828','validate-r828','r828-interior','r828-components','build-r8211','integrate-r8211','validate-r8211','r8211-wc-components','build-r8212','integrate-r8212','validate-r8212','r8212-components','build-r8213','integrate-r8213','validate-r8213','r8213-components']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=floor')
@@ -35,7 +35,7 @@ class WorkflowTests(unittest.TestCase):
                  'r827-ui','r827-special-viewer','build-viewer-r827',
                  'r828-ui','r828-special-viewer','build-viewer-r828',
                  'r829-ui','r829-performance','r829-special-viewer','build-viewer-r829',
-                 'r8210-ui','r8210-whole','build-viewer-r8210','r8211-ui','build-viewer-r8211','r8212-ui','build-viewer-r8212']
+                 'r8210-ui','r8210-whole','build-viewer-r8210','r8211-ui','build-viewer-r8211','r8212-ui','build-viewer-r8212','r8213-ui','build-viewer-r8213']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=ui')

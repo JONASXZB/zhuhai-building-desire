@@ -125,4 +125,12 @@ output/playwright/
 验证/R8212/browser-failure.json
 验证/R8212/post-publish-*.json
 
+# R8213 current art geometry is restored from its committed compressed source.
+模型/R8213/
+海序_R8.2.13*离线3D查看器.html
+验证/R8213/browser-failure.json
+验证/R8213/post-publish-*.json
+
 发布/assets/0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52.glb
+
+发布/assets/0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4.glb
