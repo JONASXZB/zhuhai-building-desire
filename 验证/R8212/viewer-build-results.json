@@ -1,0 +1,38 @@
+{
+  "version": "R8.2.12",
+  "date": "2026-10-24",
+  "modelSHA": "0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52",
+  "commands": [
+    {
+      "command": "npm run build:web",
+      "passed": true,
+      "note": "Runs build-viewer-r8212; no geometry rebuild",
+      "staticModels": 329
+    },
+    {
+      "command": "npm run build:offline",
+      "passed": true,
+      "mainManifestAssets": 255,
+      "specialManifestAssets": 56
+    },
+    {
+      "command": "CI=true HAIXU_TEST_URL=http://127.0.0.1:8794 HAIXU_BROWSER_PROGRESS=true node 源文件/test-r8212-browser.mjs",
+      "passed": true,
+      "checks": 53
+    },
+    {
+      "command": "CI=true HAIXU_BROWSER_PROGRESS=true node 源文件/test-r8212-browser.mjs --offline",
+      "passed": true,
+      "checks": 54
+    }
+  ],
+  "runtime": {
+    "node": "existing project Node 24",
+    "python": "3.13",
+    "browser": "existing Google Chrome",
+    "softwareRendering": true
+  },
+  "historicalSpecialsPreserved": true,
+  "httpRequestsBlockedForOffline": true,
+  "professionalApproval": false
+}

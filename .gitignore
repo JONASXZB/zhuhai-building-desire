@@ -118,3 +118,11 @@ output/playwright/
 海序_R8.2.11*离线3D查看器.html
 验证/R8211/browser-failure.json
 验证/R8211/post-publish-*.json
+
+# R8212 raw models and offline entry are reproducible outputs.
+模型/R8212/
+海序_R8.2.12*离线3D查看器.html
+验证/R8212/browser-failure.json
+验证/R8212/post-publish-*.json
+
+发布/assets/0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52.glb

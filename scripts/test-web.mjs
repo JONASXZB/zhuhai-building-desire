@@ -301,6 +301,26 @@ test('R8211 rejects missing or mismatched acceptance gates and edited source ide
  await fs.writeFile(file,JSON.stringify(spec));await fs.writeFile(gate,JSON.stringify({passed:true,validatedWholeSHA:'2'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8211 geometry gate differs/);
  await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/R8211 requires the committed geometry validation gate/);
 });
-test('R8211 current commands select new geometry validation and preserve accepted R828 checks',async()=>{
- const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.2.11');assert.equal(pkg.scripts['build:viewer'],'node 源文件/build-viewer-r8211.mjs');assert.equal(pkg.scripts['build:offline'],'python3 源文件/build-offline-r8211.py');assert.equal(pkg.scripts['test:browser'],'node 源文件/test-r8211-browser.mjs');assert.match(pkg.scripts.test,/validate-r8211\.mjs/);assert.match(pkg.scripts.test,/validate-r828\.mjs$/);
+test('R8211 archived commands preserve geometry validation and accepted R828 checks',async()=>{
+ const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.scripts['build:viewer:r8211'],'node 源文件/build-viewer-r8211.mjs');assert.equal(pkg.scripts['build:offline:r8211'],'python3 源文件/build-offline-r8211.py');assert.equal(pkg.scripts['test:browser:r8211'],'node 源文件/test-r8211-browser.mjs');assert.match(pkg.scripts.test,/validate-r8211\.mjs/);assert.match(pkg.scripts.test,/validate-r828\.mjs$/);
+});
+
+async function model8212Fixture(root){
+ await model8211Fixture(root);await fs.mkdir(path.join(root,'数据/R8212'),{recursive:true});await fs.mkdir(path.join(root,'验证/R8212'),{recursive:true});
+ const whole='/assets/'+('3'.repeat(64))+'.glb',spec={version:'R8.2.12',whole,sourceWholeR8211:'/assets/d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077.glb',wholeCompressedSource:'数据/R8212/whole-source.glb.gz'};
+ await fs.writeFile(path.join(root,'数据/R8212/build.json'),JSON.stringify(spec));await fs.writeFile(path.join(root,'验证/R8212/validation-report.json'),JSON.stringify({passed:true,validatedWholeSHA:'3'.repeat(64)}));return spec;
+}
+test('R8212 selects exact accepted new geometry while R8211 remains an archived fallback',async t=>{
+ const {root}=await fixture(t);await model8212Fixture(root);assert.deepEqual(await selectViewerVersion(root),{key:'R8212',version:'R8.2.12',builder:'build-viewer-r8212.mjs'});await fs.rm(path.join(root,'数据/R8212/build.json'));assert.equal((await selectViewerVersion(root)).key,'R8211');
+});
+test('R8212 rejects missing or mismatched gates and edited immutable R8211 source',async t=>{
+ const {root}=await fixture(t),spec=await model8212Fixture(root),file=path.join(root,'数据/R8212/build.json'),gate=path.join(root,'验证/R8212/validation-report.json');
+ for(const changed of [{version:'R8.2.11'},{whole:spec.sourceWholeR8211},{whole:'../outside.glb'},{sourceWholeR8211:'/assets/'+('0'.repeat(64))+'.glb'},{wholeCompressedSource:'../source.gz'}]){await fs.writeFile(file,JSON.stringify({...spec,...changed}));await assert.rejects(selectViewerVersion(root),/Invalid R8212/);}
+ await fs.writeFile(file,JSON.stringify(spec));await fs.writeFile(gate,JSON.stringify({passed:false,validatedWholeSHA:'3'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8212 geometry gate differs/);
+ await fs.writeFile(gate,JSON.stringify({passed:true,validatedWholeSHA:'2'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8212 geometry gate differs/);await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/R8212 requires the committed geometry validation gate/);
+});
+test('R8212 current commands preserve the full archived R8211 pipeline',async()=>{
+ const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.2.12');
+ for(const key of ['build:local','validate:local','integrate','draw','build:viewer','build:offline','test:browser','test:offline']){assert.match(pkg.scripts[key],/r8212/);assert.match(pkg.scripts[key+':r8211'],/r8211/);}
+ assert.match(pkg.scripts.test,/validate-r8212\.mjs/);assert.match(pkg.scripts.test,/validate-r8211\.mjs/);assert.match(pkg.scripts.test,/validate-r828\.mjs$/);
 });

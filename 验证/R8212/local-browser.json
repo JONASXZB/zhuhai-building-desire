@@ -1,0 +1,2583 @@
+{
+  "version": "R8.2.12",
+  "mode": "LOCAL",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Main model initializes without a loading error",
+      "pass": true,
+      "detail": {
+        "consoleErrors": [],
+        "networkFailures": [],
+        "loadingError": ""
+      }
+    },
+    {
+      "id": "Main selects the exact new accepted geometry and retains overview performance",
+      "pass": true,
+      "detail": {
+        "version": "R8.2.12",
+        "sha": "0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52",
+        "floors": [
+          -2,
+          -1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "shaft": "WITHDRAWN",
+        "perf": true
+      }
+    },
+    {
+      "id": "Public WC floor picker matches actual covered floors and excludes missing plans",
+      "pass": true
+    },
+    {
+      "id": "Main male WC near view shows actual new fixture meshes",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            1.299754991945185e-15,
+            -0.02252823009211255,
+            0.9865427844442506
+          ],
+          [
+            -0.3331380686235174,
+            -0.3633861755846143,
+            0.9863827536024121
+          ],
+          [
+            -0.3407746676669537,
+            -0.3634691267619456,
+            0.9863733174117838
+          ],
+          [
+            -0.33595937344992005,
+            -0.3634691267619456,
+            0.9863733174117838
+          ],
+          [
+            -0.3311440792328877,
+            -0.3634691267619456,
+            0.9863733174117838
+          ],
+          [
+            -0.326328785015854,
+            -0.3634691267619456,
+            0.9863733174117838
+          ]
+        ],
+        "camera": [
+          58.375,
+          31.644262325196138,
+          0.786258440458488
+        ],
+        "target": [
+          58.375,
+          24.999999999999996,
+          0.2
+        ],
+        "view": "a2f7",
+        "sightlines": [
+          {
+            "id": "R8211_M_C1_WC",
+            "room": "M",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_M_B1",
+            "room": "M",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Desktop WC overview reveals every new toilet and basin",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            -0.41845613257840164,
+            -0.009961258473360986,
+            0.9911899331307682
+          ],
+          [
+            -0.6386072980223704,
+            -0.23332284735753667,
+            0.9911420555931473
+          ],
+          [
+            -0.6437390005335554,
+            -0.2333546835875123,
+            0.9911380103993885
+          ],
+          [
+            -0.6405899480380004,
+            -0.2333546835875123,
+            0.9911380103993885
+          ],
+          [
+            -0.6374408955424463,
+            -0.2333546835875123,
+            0.9911380103993885
+          ],
+          [
+            -0.6342918430468913,
+            -0.2333546835875123,
+            0.9911380103993885
+          ]
+        ],
+        "camera": [
+          61.85,
+          35.46722820775707,
+          0.819029625189948
+        ],
+        "target": [
+          61.85,
+          25,
+          0.2
+        ],
+        "view": "a2f7",
+        "sightlines": [
+          {
+            "id": "R8211_M_C1_WC",
+            "room": "M",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_M_B1",
+            "room": "M",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Upper-floor accessible button is disabled and scope is explicit",
+      "pass": true
+    },
+    {
+      "id": "Data-backed WC floor a2b2",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            -0.7957205007399395,
+            -0.022528230092112744,
+            0.9865323707412008
+          ],
+          [
+            -1.1382217344636874,
+            -0.36338617558461433,
+            0.9863723407382641
+          ],
+          [
+            -1.1464104309013283,
+            -0.36346912676194565,
+            0.9863629045971012
+          ],
+          [
+            -1.1415951366842947,
+            -0.36346912676194565,
+            0.9863629045971012
+          ],
+          [
+            -1.1367798424672624,
+            -0.36346912676194565,
+            0.9863629045971012
+          ],
+          [
+            -1.1319645482502285,
+            -0.36346912676194565,
+            0.9863629045971012
+          ]
+        ],
+        "camera": [
+          62.724999999999994,
+          -0.4557376748038573,
+          0.786258440458488
+        ],
+        "target": [
+          62.724999999999994,
+          -7.099999999999999,
+          0.19999999999999998
+        ],
+        "view": "a2b2",
+        "sightlines": [
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Data-backed WC floor a2f2",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            -0.7957205007399398,
+            -0.02252823009211274,
+            0.9865427844442506
+          ],
+          [
+            -1.1382217344636876,
+            -0.36338617558461433,
+            0.9863827536024121
+          ],
+          [
+            -1.1464104309013285,
+            -0.3634691267619457,
+            0.9863733174117837
+          ],
+          [
+            -1.141595136684295,
+            -0.3634691267619457,
+            0.9863733174117837
+          ],
+          [
+            -1.1367798424672626,
+            -0.3634691267619457,
+            0.9863733174117837
+          ],
+          [
+            -1.1319645482502287,
+            -0.3634691267619457,
+            0.9863733174117837
+          ]
+        ],
+        "camera": [
+          62.724999999999994,
+          12.144262325196141,
+          0.786258440458488
+        ],
+        "target": [
+          62.724999999999994,
+          5.5,
+          0.19999999999999998
+        ],
+        "view": "a2f2",
+        "sightlines": [
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Data-backed WC floor a2f21",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            -0.7957205007399395,
+            -0.02252823009211421,
+            0.9865427844442506
+          ],
+          [
+            -1.1382217344636867,
+            -0.3633861755846149,
+            0.9863827536024122
+          ],
+          [
+            -1.14641043090133,
+            -0.3634691267619466,
+            0.9863733174117838
+          ],
+          [
+            -1.1415951366842965,
+            -0.3634691267619466,
+            0.9863733174117838
+          ],
+          [
+            -1.1367798424672642,
+            -0.3634691267619466,
+            0.9863733174117838
+          ],
+          [
+            -1.1319645482502303,
+            -0.3634691267619466,
+            0.9863733174117838
+          ]
+        ],
+        "camera": [
+          62.725,
+          86.24426232519616,
+          0.7862584404584794
+        ],
+        "target": [
+          62.725,
+          79.60000000000002,
+          0.2
+        ],
+        "view": "a2f21",
+        "sightlines": [
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Data-backed WC floor a2f25",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            -0.7957205007399426,
+            -0.022528230092113962,
+            0.9865427844442506
+          ],
+          [
+            -1.138221734463691,
+            -0.3633861755846163,
+            0.9863827536024121
+          ],
+          [
+            -1.146410430901332,
+            -0.3634691267619469,
+            0.9863733174117837
+          ],
+          [
+            -1.1415951366842985,
+            -0.3634691267619469,
+            0.9863733174117837
+          ],
+          [
+            -1.1367798424672662,
+            -0.3634691267619469,
+            0.9863733174117837
+          ],
+          [
+            -1.1319645482502325,
+            -0.3634691267619469,
+            0.9863733174117837
+          ]
+        ],
+        "camera": [
+          62.725,
+          101.84426232519614,
+          0.7862584404584794
+        ],
+        "target": [
+          62.725,
+          95.2,
+          0.2
+        ],
+        "view": "a2f25",
+        "sightlines": [
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Data-backed WC floor a2f26",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            -0.7957205007399439,
+            -0.0225282300921133,
+            0.9865427844442506
+          ],
+          [
+            -1.1382217344636922,
+            -0.3633861755846156,
+            0.9863827536024121
+          ],
+          [
+            -1.1464104309013334,
+            -0.3634691267619469,
+            0.9863733174117837
+          ],
+          [
+            -1.1415951366842996,
+            -0.3634691267619469,
+            0.9863733174117837
+          ],
+          [
+            -1.1367798424672675,
+            -0.3634691267619469,
+            0.9863733174117837
+          ],
+          [
+            -1.1319645482502336,
+            -0.3634691267619469,
+            0.9863733174117837
+          ]
+        ],
+        "camera": [
+          62.72500000000001,
+          105.74426232519615,
+          0.7862584404584794
+        ],
+        "target": [
+          62.72500000000001,
+          99.10000000000001,
+          0.2
+        ],
+        "view": "a2f26",
+        "sightlines": [
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Data-backed WC floor a2f30",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            -0.7957205007399413,
+            -0.0225282300921133,
+            0.9865427844442506
+          ],
+          [
+            -1.1382217344636896,
+            -0.3633861755846153,
+            0.9863827536024121
+          ],
+          [
+            -1.146410430901333,
+            -0.3634691267619473,
+            0.9863733174117837
+          ],
+          [
+            -1.1415951366842996,
+            -0.3634691267619473,
+            0.9863733174117837
+          ],
+          [
+            -1.136779842467267,
+            -0.3634691267619473,
+            0.9863733174117837
+          ],
+          [
+            -1.1319645482502332,
+            -0.3634691267619473,
+            0.9863733174117837
+          ]
+        ],
+        "camera": [
+          62.724999999999994,
+          121.34426232519613,
+          0.7862584404584794
+        ],
+        "target": [
+          62.724999999999994,
+          114.69999999999999,
+          0.19999999999999998
+        ],
+        "view": "a2f30",
+        "sightlines": [
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "1F independent accessible toilet focus is real and available",
+      "pass": true,
+      "detail": {
+        "total": 233,
+        "visible": 233,
+        "doors": 9,
+        "samples": [
+          [
+            -1.4398697543558205,
+            -0.021343568981034126,
+            0.9865057110579071
+          ],
+          [
+            -1.7898332857317443,
+            -0.36306171090572276,
+            0.9863531446606514
+          ],
+          [
+            -1.7984879446681268,
+            -0.3631539119960313,
+            0.9863436638433173
+          ],
+          [
+            -1.7936622804203068,
+            -0.3631539119960313,
+            0.9863436638433173
+          ],
+          [
+            -1.7888366161724878,
+            -0.3631539119960313,
+            0.9863436638433173
+          ],
+          [
+            -1.7840109519246676,
+            -0.3631539119960313,
+            0.9863436638433173
+          ]
+        ],
+        "camera": [
+          66.225,
+          7.326830494469468,
+          0.7522358745391182
+        ],
+        "target": [
+          66.225,
+          0.7,
+          0.2
+        ],
+        "view": "a2f1",
+        "sightlines": [
+          {
+            "id": "R8211_A_WC",
+            "room": "A",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_A_B1",
+            "room": "A",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Main WC close-up survives mobile resize and returns to desktop",
+      "pass": true,
+      "detail": {
+        "mobile": {
+          "total": 233,
+          "visible": 233,
+          "doors": 9,
+          "samples": [
+            [
+              -3.7876017126480455,
+              -0.016882067944957755,
+              0.9893563208584505
+            ],
+            [
+              -4.697201992244788,
+              -0.2864999908951343,
+              0.9892610935180319
+            ],
+            [
+              -4.719230887568361,
+              -0.28653120623141354,
+              0.9892551905403268
+            ],
+            [
+              -4.706568348551149,
+              -0.28653120623141354,
+              0.9892551905403268
+            ],
+            [
+              -4.6939058095339385,
+              -0.28653120623141354,
+              0.9892551905403268
+            ],
+            [
+              -4.681243270516726,
+              -0.28653120623141354,
+              0.9892551905403268
+            ]
+          ],
+          "camera": [
+            66.225,
+            9.2581752455268,
+            0.9131812704605731
+          ],
+          "target": [
+            66.225,
+            0.7,
+            0.2
+          ],
+          "view": "a2f1",
+          "sightlines": [
+            {
+              "id": "R8211_A_WC",
+              "room": "A",
+              "role": "toilet",
+              "visible": true
+            },
+            {
+              "id": "R8211_A_B1",
+              "room": "A",
+              "role": "basin",
+              "visible": true
+            }
+          ]
+        },
+        "desktop": {
+          "total": 233,
+          "visible": 233,
+          "doors": 9,
+          "samples": [
+            [
+              -1.1388900819035215,
+              -0.016882067944957755,
+              0.9893563208584505
+            ],
+            [
+              -1.4123968588885658,
+              -0.2864999908951343,
+              0.9892610935180319
+            ],
+            [
+              -1.4190207048741479,
+              -0.28653120623141354,
+              0.9892551905403268
+            ],
+            [
+              -1.4152132189787165,
+              -0.28653120623141354,
+              0.9892551905403268
+            ],
+            [
+              -1.4114057330832857,
+              -0.28653120623141354,
+              0.9892551905403268
+            ],
+            [
+              -1.407598247187854,
+              -0.28653120623141354,
+              0.9892551905403268
+            ]
+          ],
+          "camera": [
+            66.225,
+            9.2581752455268,
+            0.9131812704605731
+          ],
+          "target": [
+            66.225,
+            0.7,
+            0.2
+          ],
+          "view": "a2f1",
+          "sightlines": [
+            {
+              "id": "R8211_A_WC",
+              "room": "A",
+              "role": "toilet",
+              "visible": true
+            },
+            {
+              "id": "R8211_A_B1",
+              "room": "A",
+              "role": "basin",
+              "visible": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "New main sliding and cubicle doors have working open/close controls",
+      "pass": true,
+      "detail": {
+        "closed": [
+          [
+            57.8,
+            0
+          ],
+          [
+            62.15,
+            0
+          ],
+          [
+            62.15,
+            0
+          ],
+          [
+            58.125,
+            0
+          ],
+          [
+            58.625,
+            0
+          ],
+          [
+            62.475,
+            0
+          ],
+          [
+            62.975,
+            0
+          ],
+          [
+            65.975,
+            0
+          ],
+          [
+            66.475,
+            0
+          ]
+        ],
+        "open": [
+          [
+            57.8,
+            1.5707963267948966
+          ],
+          [
+            62.15,
+            1.5707963267948966
+          ],
+          [
+            62.15,
+            1.5707963267948966
+          ],
+          [
+            57.625,
+            0
+          ],
+          [
+            59.125,
+            0
+          ],
+          [
+            61.975,
+            0
+          ],
+          [
+            63.475,
+            0
+          ],
+          [
+            65.475,
+            0
+          ],
+          [
+            66.975,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "WC concept plan opens with a readable image",
+      "pass": true
+    },
+    {
+      "id": "Main executive ALL near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "ALL",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_CEO_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_CTO_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_0_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_1_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_2_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_3_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_4_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_5_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_0_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_1_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_2_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_3_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_4_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_5_FILING",
+            "visible": true
+          },
+          {
+            "role": "meeting-table",
+            "name": "R8212_round_meeting_table",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_S",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_E",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_N",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_W",
+            "visible": true
+          },
+          {
+            "role": "strategy-av",
+            "name": "R8212_STRATEGY_AV",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_practical_filing_cabinet",
+            "visible": true
+          }
+        ],
+        "target": [
+          65,
+          76.375,
+          0
+        ],
+        "camera": [
+          65,
+          134.16651918260501,
+          9.246643069216791
+        ],
+        "required": {
+          "executive-monitor": 8,
+          "filing-cabinet": 7,
+          "strategy-av": 1,
+          "meeting-chair": 4,
+          "meeting-table": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive CEO near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "CEO",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_CEO_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "meeting-table",
+            "name": "R8212_round_meeting_table",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_S",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_E",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_N",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_W",
+            "visible": true
+          }
+        ],
+        "target": [
+          58.00000000000001,
+          76.37500000000001,
+          -14
+        ],
+        "camera": [
+          58.00000000000001,
+          90.04942766082145,
+          -11.812091574268564
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "meeting-chair": 4,
+          "meeting-table": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive CTO near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "CTO",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_CTO_DESK_MONITOR",
+            "visible": true
+          }
+        ],
+        "target": [
+          72,
+          76.375,
+          -14.000000000000002
+        ],
+        "camera": [
+          72,
+          90.04942766082144,
+          -11.812091574268564
+        ],
+        "required": {
+          "executive-monitor": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive DIRECTOR_0 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_0",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_0_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_0_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.800000000000004,
+          76.375,
+          -15.500000000000002
+        ],
+        "camera": [
+          48.800000000000004,
+          85.78288898620778,
+          -13.994737762206759
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive DIRECTOR_1 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_1",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_1_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_1_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.8,
+          76.375,
+          -10.5
+        ],
+        "camera": [
+          48.8,
+          85.78288898620778,
+          -8.994737762206757
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive DIRECTOR_2 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_2",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_2_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_2_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.800000000000004,
+          76.375,
+          -5.5
+        ],
+        "camera": [
+          48.800000000000004,
+          85.78288898620778,
+          -3.994737762206757
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive DIRECTOR_3 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_3",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_3_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_3_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.800000000000004,
+          76.375,
+          5.5
+        ],
+        "camera": [
+          48.800000000000004,
+          85.78288898620778,
+          7.005262237793243
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive DIRECTOR_4 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_4",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_4_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_4_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.8,
+          76.375,
+          10.5
+        ],
+        "camera": [
+          48.8,
+          85.78288898620778,
+          12.005262237793243
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive DIRECTOR_5 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_5",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_5_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_5_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.800000000000004,
+          76.375,
+          15.500000000000002
+        ],
+        "camera": [
+          48.800000000000004,
+          85.78288898620778,
+          17.005262237793247
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive STRATEGY near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "STRATEGY",
+        "features": [
+          {
+            "role": "strategy-av",
+            "name": "R8212_STRATEGY_AV",
+            "visible": true
+          }
+        ],
+        "target": [
+          66,
+          76.375,
+          -14
+        ],
+        "camera": [
+          66,
+          90.04942766082144,
+          -11.812091574268564
+        ],
+        "required": {
+          "strategy-av": 1
+        }
+      }
+    },
+    {
+      "id": "Main executive BOARD near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "BOARD",
+        "features": [
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_practical_filing_cabinet",
+            "visible": true
+          }
+        ],
+        "target": [
+          79.00000000000001,
+          76.375,
+          10.5
+        ],
+        "camera": [
+          79.00000000000001,
+          101.02461741506761,
+          14.443938786410794
+        ],
+        "required": {
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Main mobile executive focus keeps real new features visible",
+      "pass": true,
+      "detail": [
+        {
+          "role": "executive-monitor",
+          "name": "R8212_CEO_DESK_MONITOR",
+          "visible": true
+        },
+        {
+          "role": "meeting-table",
+          "name": "R8212_round_meeting_table",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_S",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_E",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_N",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_W",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "Main executive concept drawing opens",
+      "pass": true
+    },
+    {
+      "id": "Specialist identifies current R8212 geometry",
+      "pass": true
+    },
+    {
+      "id": "Specialist 1F accessible near view displays new meshes",
+      "pass": true,
+      "detail": {
+        "total": 233,
+        "visible": 233,
+        "doors": 9,
+        "samples": [
+          [
+            -1.32817534908577,
+            -0.01968789336421946,
+            0.9847551821329364
+          ],
+          [
+            -1.6533656838395707,
+            -0.3353797131346751,
+            0.984560654198827
+          ],
+          [
+            -1.6615089487699526,
+            -0.3354948674251826,
+            0.9845485473307486
+          ],
+          [
+            -1.6570508236236137,
+            -0.3354948674251826,
+            0.9845485473307486
+          ],
+          [
+            -1.652592698477276,
+            -0.3354948674251826,
+            0.9845485473307486
+          ],
+          [
+            -1.6481345733309372,
+            -0.3354948674251826,
+            0.9845485473307486
+          ]
+        ],
+        "camera": [
+          66.225,
+          6.495448820569592,
+          0.6829540683807958
+        ],
+        "target": [
+          66.225,
+          0.7,
+          0.2
+        ],
+        "view": "a2f1",
+        "sightlines": [
+          {
+            "id": "R8211_A_WC",
+            "room": "A",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_A_B1",
+            "room": "A",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Frozen specialist geometry still updates new door world matrices",
+      "pass": true,
+      "detail": {
+        "closed": [
+          [
+            57.8,
+            0,
+            57.8
+          ],
+          [
+            62.15,
+            0,
+            62.15
+          ],
+          [
+            62.15,
+            0,
+            62.15
+          ],
+          [
+            58.125,
+            0,
+            58.125
+          ],
+          [
+            58.625,
+            0,
+            58.625
+          ],
+          [
+            62.475,
+            0,
+            62.475
+          ],
+          [
+            62.975,
+            0,
+            62.975
+          ],
+          [
+            65.975,
+            0,
+            65.975
+          ],
+          [
+            66.475,
+            0,
+            66.475
+          ]
+        ],
+        "open": [
+          [
+            57.8,
+            1.5707963267948966,
+            57.8
+          ],
+          [
+            62.15,
+            1.5707963267948966,
+            62.15
+          ],
+          [
+            62.15,
+            1.5707963267948966,
+            62.15
+          ],
+          [
+            57.625,
+            0,
+            57.625
+          ],
+          [
+            59.125,
+            0,
+            59.125
+          ],
+          [
+            61.975,
+            0,
+            61.975
+          ],
+          [
+            63.475,
+            0,
+            63.475
+          ],
+          [
+            65.475,
+            0,
+            65.475
+          ],
+          [
+            66.975,
+            0,
+            66.975
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Specialist hotel public core is separate from room bathrooms",
+      "pass": true,
+      "detail": {
+        "total": 165,
+        "visible": 165,
+        "doors": 7,
+        "samples": [
+          [
+            -0.7343097629348583,
+            -0.020789585391979958,
+            0.984790421292371
+          ],
+          [
+            -1.0519729881068065,
+            -0.33585058990862826,
+            0.984586184163073
+          ],
+          [
+            -1.0596360614629656,
+            -0.33595733566607855,
+            0.9845741219898994
+          ],
+          [
+            -1.055185247634526,
+            -0.33595733566607855,
+            0.9845741219898994
+          ],
+          [
+            -1.0507344338060876,
+            -0.33595733566607855,
+            0.9845741219898994
+          ],
+          [
+            -1.0462836199776482,
+            -0.33595733566607855,
+            0.9845741219898994
+          ]
+        ],
+        "camera": [
+          62.72500000000001,
+          104.90817439670352,
+          0.7124859761797182
+        ],
+        "target": [
+          62.72500000000001,
+          99.10000000000001,
+          0.2
+        ],
+        "view": "a2f26",
+        "sightlines": [
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Mobile WC entry stays within viewport",
+      "pass": true
+    },
+    {
+      "id": "Narrow mobile ALL close-up keeps actual fixtures visible",
+      "pass": true,
+      "detail": {
+        "total": 233,
+        "visible": 233,
+        "doors": 9,
+        "samples": [
+          [
+            -0.5027443411408521,
+            -0.0035985618364821224,
+            0.996186492581546
+          ],
+          [
+            -0.7649567977510792,
+            -0.08403840580111484,
+            0.9961771707415812
+          ],
+          [
+            -0.7709100002620383,
+            -0.08402874679446896,
+            0.9961763856763044
+          ],
+          [
+            -0.767138850684086,
+            -0.08402874679446896,
+            0.9961763856763044
+          ],
+          [
+            -0.7633677011061349,
+            -0.08402874679446896,
+            0.9961763856763044
+          ],
+          [
+            -0.7595965515281828,
+            -0.08402874679446896,
+            0.9961763856763044
+          ]
+        ],
+        "camera": [
+          61.85,
+          25.249772118759125,
+          1.651868243582469
+        ],
+        "target": [
+          61.85,
+          0.7000000000000002,
+          0.2
+        ],
+        "view": "a2f1",
+        "sightlines": [
+          {
+            "id": "R8211_M_C1_WC",
+            "room": "M",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_M_B1",
+            "room": "M",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_A_WC",
+            "room": "A",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_A_B1",
+            "room": "A",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Narrow mobile F close-up keeps actual fixtures visible",
+      "pass": true,
+      "detail": {
+        "total": 233,
+        "visible": 233,
+        "doors": 9,
+        "samples": [
+          [
+            -1.3847675865545104,
+            -0.01178856444258353,
+            0.9914373883175777
+          ],
+          [
+            -1.9724587398455653,
+            -0.18935072006980572,
+            0.991372094714211
+          ],
+          [
+            -1.986155312715525,
+            -0.18934686178911475,
+            0.9913682618768785
+          ],
+          [
+            -1.9778128186718074,
+            -0.18934686178911475,
+            0.9913682618768785
+          ],
+          [
+            -1.9694703246280925,
+            -0.18934686178911475,
+            0.9913682618768785
+          ],
+          [
+            -1.9611278305843751,
+            -0.18934686178911475,
+            0.9913682618768785
+          ]
+        ],
+        "camera": [
+          62.724999999999994,
+          11.46267912289856,
+          1.1496481579028088
+        ],
+        "target": [
+          62.724999999999994,
+          0.7,
+          0.19999999999999998
+        ],
+        "view": "a2f1",
+        "sightlines": [
+          {
+            "id": "R8211_F_C1_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_C2_WC",
+            "room": "F",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B1",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          },
+          {
+            "id": "R8211_F_B2",
+            "room": "F",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Narrow mobile A close-up keeps actual fixtures visible",
+      "pass": true,
+      "detail": {
+        "total": 233,
+        "visible": 233,
+        "doors": 9,
+        "samples": [
+          [
+            -3.5331560388543775,
+            -0.015747954730534714,
+            0.9878345636766562
+          ],
+          [
+            -4.387114802625058,
+            -0.2675866085987314,
+            0.9877104171795011
+          ],
+          [
+            -4.408030205120908,
+            -0.2676364521822737,
+            0.9877027113609178
+          ],
+          [
+            -4.396202673094782,
+            -0.2676364521822737,
+            0.9877027113609178
+          ],
+          [
+            -4.38437514106866,
+            -0.2676364521822737,
+            0.9877027113609178
+          ],
+          [
+            -4.372547609042534,
+            -0.2676364521822737,
+            0.9877027113609178
+          ]
+        ],
+        "camera": [
+          66.225,
+          8.115841504033376,
+          0.817986792002787
+        ],
+        "target": [
+          66.225,
+          0.7,
+          0.2
+        ],
+        "view": "a2f1",
+        "sightlines": [
+          {
+            "id": "R8211_A_WC",
+            "room": "A",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_A_B1",
+            "room": "A",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Specialist WC close-up survives resize back to desktop",
+      "pass": true,
+      "detail": {
+        "total": 233,
+        "visible": 233,
+        "doors": 9,
+        "samples": [
+          [
+            -3.5331560388543775,
+            -0.015747954730534714,
+            0.9878345636766562
+          ],
+          [
+            -4.387114802625058,
+            -0.2675866085987314,
+            0.9877104171795011
+          ],
+          [
+            -4.408030205120908,
+            -0.2676364521822737,
+            0.9877027113609178
+          ],
+          [
+            -4.396202673094782,
+            -0.2676364521822737,
+            0.9877027113609178
+          ],
+          [
+            -4.38437514106866,
+            -0.2676364521822737,
+            0.9877027113609178
+          ],
+          [
+            -4.372547609042534,
+            -0.2676364521822737,
+            0.9877027113609178
+          ]
+        ],
+        "camera": [
+          66.225,
+          8.115841504033376,
+          0.817986792002787
+        ],
+        "target": [
+          66.225,
+          0.7,
+          0.2
+        ],
+        "view": "a2f1",
+        "sightlines": [
+          {
+            "id": "R8211_A_WC",
+            "room": "A",
+            "role": "toilet",
+            "visible": true
+          },
+          {
+            "id": "R8211_A_B1",
+            "room": "A",
+            "role": "basin",
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Normal whole-floor reset still releases the WC camera",
+      "pass": true
+    },
+    {
+      "id": "Specialist executive ALL near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "ALL",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_CEO_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_CTO_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_0_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_1_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_2_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_3_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_4_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_5_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_0_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_1_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_2_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_3_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_4_FILING",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_5_FILING",
+            "visible": true
+          },
+          {
+            "role": "meeting-table",
+            "name": "R8212_round_meeting_table",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_S",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_E",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_N",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_W",
+            "visible": true
+          },
+          {
+            "role": "strategy-av",
+            "name": "R8212_STRATEGY_AV",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_practical_filing_cabinet",
+            "visible": true
+          }
+        ],
+        "target": [
+          65,
+          76.375,
+          0
+        ],
+        "camera": [
+          65,
+          157.663781631,
+          13.006205060959985
+        ],
+        "required": {
+          "executive-monitor": 8,
+          "filing-cabinet": 7,
+          "strategy-av": 1,
+          "meeting-chair": 4,
+          "meeting-table": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive CEO near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "CEO",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_CEO_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "meeting-table",
+            "name": "R8212_round_meeting_table",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_S",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_E",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_N",
+            "visible": true
+          },
+          {
+            "role": "meeting-chair",
+            "name": "R8212_MEETING_CHAIR_W",
+            "visible": true
+          }
+        ],
+        "target": [
+          58.00000000000001,
+          76.37500000000001,
+          -14
+        ],
+        "camera": [
+          58.00000000000001,
+          94.81356914398948,
+          -11.049828936961688
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "meeting-chair": 4,
+          "meeting-table": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive CTO near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "CTO",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_CTO_DESK_MONITOR",
+            "visible": true
+          }
+        ],
+        "target": [
+          72,
+          76.375,
+          -14.000000000000002
+        ],
+        "camera": [
+          72,
+          87.90740739043392,
+          -12.154814817530577
+        ],
+        "required": {
+          "executive-monitor": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive DIRECTOR_0 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_0",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_0_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_0_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.800000000000004,
+          76.375,
+          -15.500000000000002
+        ],
+        "camera": [
+          48.800000000000004,
+          89.72626977373379,
+          -13.363796836202589
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive DIRECTOR_1 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_1",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_1_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_1_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.8,
+          76.375,
+          -10.5
+        ],
+        "camera": [
+          48.8,
+          89.72626977373379,
+          -8.363796836202587
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive DIRECTOR_2 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_2",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_2_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_2_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.800000000000004,
+          76.375,
+          -5.5
+        ],
+        "camera": [
+          48.800000000000004,
+          89.72626977373379,
+          -3.3637968362025865
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive DIRECTOR_3 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_3",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_3_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_3_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.800000000000004,
+          76.375,
+          5.5
+        ],
+        "camera": [
+          48.800000000000004,
+          89.72626977373379,
+          7.636203163797413
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive DIRECTOR_4 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_4",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_4_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_4_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.8,
+          76.375,
+          10.5
+        ],
+        "camera": [
+          48.8,
+          89.72626977373379,
+          12.636203163797413
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive DIRECTOR_5 near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "DIRECTOR_5",
+        "features": [
+          {
+            "role": "executive-monitor",
+            "name": "R8212_DIRECTOR_5_DESK_MONITOR",
+            "visible": true
+          },
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_DIRECTOR_5_FILING",
+            "visible": true
+          }
+        ],
+        "target": [
+          48.800000000000004,
+          76.375,
+          15.500000000000002
+        ],
+        "camera": [
+          48.800000000000004,
+          89.72626977373379,
+          17.636203163797415
+        ],
+        "required": {
+          "executive-monitor": 1,
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive STRATEGY near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "STRATEGY",
+        "features": [
+          {
+            "role": "strategy-av",
+            "name": "R8212_STRATEGY_AV",
+            "visible": true
+          }
+        ],
+        "target": [
+          66,
+          76.375,
+          -14
+        ],
+        "camera": [
+          66,
+          94.81356914398947,
+          -11.049828936961688
+        ],
+        "required": {
+          "strategy-av": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist executive BOARD near view shows every new component",
+      "pass": true,
+      "detail": {
+        "view": "a2f20",
+        "focus": "BOARD",
+        "features": [
+          {
+            "role": "filing-cabinet",
+            "name": "R8212_practical_filing_cabinet",
+            "visible": true
+          }
+        ],
+        "target": [
+          79.00000000000001,
+          76.375,
+          10.5
+        ],
+        "camera": [
+          79.00000000000001,
+          99.40399932643084,
+          14.184639892228946
+        ],
+        "required": {
+          "filing-cabinet": 1
+        }
+      }
+    },
+    {
+      "id": "Specialist mobile executive focus keeps real new features visible",
+      "pass": true,
+      "detail": [
+        {
+          "role": "executive-monitor",
+          "name": "R8212_CEO_DESK_MONITOR",
+          "visible": true
+        },
+        {
+          "role": "meeting-table",
+          "name": "R8212_round_meeting_table",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_S",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_E",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_N",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_W",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "Specialist executive concept drawing opens",
+      "pass": true
+    },
+    {
+      "id": "No runtime, console or network errors during WC and executive flow",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "consoleErrors": [],
+        "networkFailures": []
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkFailures": [],
+  "modelSHA": "0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52",
+  "professionalApproval": false
+}

@@ -1,0 +1,178 @@
+{
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "geometryModified": false,
+  "sameCameraPerComparison": true,
+  "records": [
+    {
+      "version": "R8211",
+      "area": "CEO",
+      "file": "预览图/R8212/r8211-ceo-readable-1280.png",
+      "target": [
+        58,
+        76.375,
+        -14
+      ],
+      "position": [
+        58.00000000000001,
+        86.23046356321717,
+        -9.269377489655767
+      ],
+      "aspect": 1.7534246575342465,
+      "region": {
+        "min": [
+          54,
+          75,
+          -18
+        ],
+        "max": [
+          62,
+          77.75,
+          -10
+        ]
+      },
+      "features": []
+    },
+    {
+      "version": "R8212",
+      "area": "CEO",
+      "file": "预览图/R8212/r8212-ceo-readable-1280.png",
+      "target": [
+        58,
+        76.375,
+        -14
+      ],
+      "position": [
+        58.00000000000001,
+        86.23046356321717,
+        -9.269377489655767
+      ],
+      "aspect": 1.7534246575342465,
+      "region": {
+        "min": [
+          54,
+          75,
+          -18
+        ],
+        "max": [
+          62,
+          77.75,
+          -10
+        ]
+      },
+      "features": [
+        {
+          "role": "executive-monitor",
+          "name": "R8212_CEO_DESK_MONITOR",
+          "visible": true
+        },
+        {
+          "role": "meeting-table",
+          "name": "R8212_round_meeting_table",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_S",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_E",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_N",
+          "visible": true
+        },
+        {
+          "role": "meeting-chair",
+          "name": "R8212_MEETING_CHAIR_W",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "version": "R8211",
+      "area": "DIRECTOR_0",
+      "file": "预览图/R8212/r8211-director_0-readable-1280.png",
+      "target": [
+        48.8,
+        76.375,
+        -15.5
+      ],
+      "position": [
+        48.800000000000004,
+        82.97251527507929,
+        -12.333192667961946
+      ],
+      "aspect": 1.7534246575342465,
+      "region": {
+        "min": [
+          46,
+          75,
+          -18
+        ],
+        "max": [
+          51.6,
+          77.75,
+          -13
+        ]
+      },
+      "features": []
+    },
+    {
+      "version": "R8212",
+      "area": "DIRECTOR_0",
+      "file": "预览图/R8212/r8212-director_0-readable-1280.png",
+      "target": [
+        48.8,
+        76.375,
+        -15.5
+      ],
+      "position": [
+        48.800000000000004,
+        82.97251527507929,
+        -12.333192667961946
+      ],
+      "aspect": 1.7534246575342465,
+      "region": {
+        "min": [
+          46,
+          75,
+          -18
+        ],
+        "max": [
+          51.6,
+          77.75,
+          -13
+        ]
+      },
+      "features": [
+        {
+          "role": "executive-monitor",
+          "name": "R8212_DIRECTOR_0_DESK_MONITOR",
+          "visible": true
+        },
+        {
+          "role": "filing-cabinet",
+          "name": "R8212_DIRECTOR_0_FILING",
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "sameCameraChecks": [
+    {
+      "area": "CEO",
+      "pass": true
+    },
+    {
+      "area": "DIRECTOR_0",
+      "pass": true
+    }
+  ]
+}

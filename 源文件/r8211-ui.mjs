@@ -61,7 +61,7 @@ function install({api,specialist=false,select,apply,cadence,container,toolbar}){
  function sync(){const id=currentId(),p=floors.find(p=>(p.viewId||p.id)===id||p.id===id);if(p)picker.value=p.id;
   $('#r8211ToiletStatus').textContent=p?(p.floor<0?'B'+Math.abs(p.floor):p.floor+'F')+' · '+(/core/i.test(p.coverage||'')?'仅核心筒范围；未核验完整楼层功能':'公共卫生间概念几何'):'选择本轮覆盖的 A2 楼层查看。';
   if(p)setToiletDoors(activeModel(),state.doors);
-  if(!specialist){const href=R8211_SPECIAL+'#'+(p?.id||'a2f7');for(const name of ['r827Special','detail']){const link=$('#'+name);link.href=href;link.textContent='打开 A2 公共卫生间专项 ↗';}}
+  if(!specialist){const href=(window.R8212_DATA?'/special/海序_R8.2.12_20F高管办公室优化_专项查看器.html':R8211_SPECIAL)+'#'+(p?.id||'a2f7');for(const name of ['r827Special','detail']){const link=$('#'+name);link.href=href;link.textContent='打开 A2 公共卫生间专项 ↗';}}
   const selected=plans.find(p=>p.id===picker.value),available=availableToiletRooms(selected);section.querySelectorAll('[data-wc-room]').forEach(e=>{e.disabled=!available.includes(e.dataset.wcRoom);e.title=e.disabled?'独立无障碍本轮仅1F建造':'';e.setAttribute('aria-pressed',String(state.focusedFloor===id&&e.dataset.wcRoom===state.room));});
  }
  async function focus(room='ALL'){

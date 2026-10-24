@@ -24,7 +24,7 @@ class WorkflowTests(unittest.TestCase):
                  'r822-audit','build-r824','integrate-r824','r824-components','build-r826','integrate-r826',
                  'validate-r826','r826-shaft','r826-bridge','build-r827','r827-shaft',
                  'integrate-r827','validate-r827','r827-withdrawal',
-                 'build-r828','integrate-r828','validate-r828','r828-interior','r828-components','build-r8211','integrate-r8211','validate-r8211','r8211-wc-components']
+                 'build-r828','integrate-r828','validate-r828','r828-interior','r828-components','build-r8211','integrate-r8211','validate-r8211','r8211-wc-components','build-r8212','integrate-r8212','validate-r8212','r8212-components']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=floor')
@@ -35,7 +35,7 @@ class WorkflowTests(unittest.TestCase):
                  'r827-ui','r827-special-viewer','build-viewer-r827',
                  'r828-ui','r828-special-viewer','build-viewer-r828',
                  'r829-ui','r829-performance','r829-special-viewer','build-viewer-r829',
-                 'r8210-ui','r8210-whole','build-viewer-r8210','r8211-ui','build-viewer-r8211']
+                 'r8210-ui','r8210-whole','build-viewer-r8210','r8211-ui','build-viewer-r8211','r8212-ui','build-viewer-r8212']
         for name in sources:
             with self.subTest(source=name):
                 self.assertEqual(self.detect_scope(['源文件/'+name+'.mjs']),'scope=ui')
@@ -446,6 +446,28 @@ class R8211Workflow(unittest.TestCase):
                 self.assertIn(('npm','run',command),calls)
             self.assertIn(('npm','test'),calls)
             self.assertIn(('node','源文件/test-r8211-browser.mjs','--offline'),calls)
+            for command in ['build:local','validate:local','integrate','draw']:
+                self.assertNotIn(('npm','run',command),calls)
+
+
+class R8212Workflow(unittest.TestCase):
+    def test_new_executive_release_prefers_its_current_browser_and_preserves_archived_flow(self):
+        spec=importlib.util.spec_from_file_location('executive_workflow',Path(__file__).with_name('run-workflow.py'))
+        w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            for tag in ['R8211','R8212']:
+                (root/('数据/'+tag)).mkdir(parents=True)
+                (root/('数据/'+tag+'/build.json')).write_text('{}')
+            with patch.object(w,'ROOT',root),patch.object(w,'run') as run, \
+                 patch('subprocess.Popen') as server,patch('urllib.request.urlopen'):
+                server.return_value.poll.return_value=None
+                w.pipeline('full',True)
+                calls=[c.args for c in run.call_args_list]
+            for command in ['build:web','build:offline','test:web','test:browser']:
+                self.assertIn(('npm','run',command),calls)
+            self.assertIn(('node','源文件/test-r8212-browser.mjs','--offline'),calls)
+            self.assertNotIn(('node','源文件/test-r8211-browser.mjs','--offline'),calls)
             for command in ['build:local','validate:local','integrate','draw']:
                 self.assertNotIn(('npm','run',command),calls)
 

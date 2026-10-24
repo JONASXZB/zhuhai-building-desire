@@ -1,0 +1,77 @@
+{
+  "version": "R8.2.12",
+  "passed": true,
+  "archivedSpecials": 10,
+  "checks": [
+    {
+      "name": "r828-special.js",
+      "bytes": 597214,
+      "sha256": "4fb843931701d272fb0d87778dc15138c7ff168ddfc09663aba29452c9d26a57",
+      "currentSHA": "4fb843931701d272fb0d87778dc15138c7ff168ddfc09663aba29452c9d26a57",
+      "pass": true
+    },
+    {
+      "name": "r828-special-data.js",
+      "bytes": 1610054,
+      "sha256": "3fc6fb785f7614dd449cf8e91c112f7b65357b0409f44f7d5011c34ff4b568d3",
+      "currentSHA": "3fc6fb785f7614dd449cf8e91c112f7b65357b0409f44f7d5011c34ff4b568d3",
+      "pass": true
+    },
+    {
+      "name": "海序_R8.2.8_办公室内环境_专项查看器.html",
+      "bytes": 20607,
+      "sha256": "b079a10bba3dd9d89c6a78cddb6ee4ded13d3098946ce2a593fee974eb400b22",
+      "currentSHA": "b079a10bba3dd9d89c6a78cddb6ee4ded13d3098946ce2a593fee974eb400b22",
+      "pass": true
+    },
+    {
+      "name": "r829-special.js",
+      "bytes": 602560,
+      "sha256": "65e346e87e96dbebda00114035cf968bd94c1dd4330cbfd5d64a458625ef7f81",
+      "currentSHA": "65e346e87e96dbebda00114035cf968bd94c1dd4330cbfd5d64a458625ef7f81",
+      "pass": true
+    },
+    {
+      "name": "r829-special-data.js",
+      "bytes": 1610256,
+      "sha256": "ee43cf5f88cd96144f1ebf74b8fe54e7990c67ce93be6b4bb0a66859a5ff7d90",
+      "currentSHA": "ee43cf5f88cd96144f1ebf74b8fe54e7990c67ce93be6b4bb0a66859a5ff7d90",
+      "pass": true
+    },
+    {
+      "name": "海序_R8.2.9_流畅查看_专项查看器.html",
+      "bytes": 20589,
+      "sha256": "2db2596bbfb1efaf0a45f4b99fbf625975589cb252e89b7b50df310d1cb3cff4",
+      "currentSHA": "2db2596bbfb1efaf0a45f4b99fbf625975589cb252e89b7b50df310d1cb3cff4",
+      "pass": true
+    },
+    {
+      "name": "海序_R8.2.10_整栋流畅查看_专项查看器.html",
+      "bytes": 20818,
+      "sha256": "f379ea76237aeb094d5a90489049adf027070808b20ae32da856c54208fc5807",
+      "currentSHA": "f379ea76237aeb094d5a90489049adf027070808b20ae32da856c54208fc5807",
+      "pass": true
+    },
+    {
+      "name": "r8211-special.js",
+      "bytes": 613500,
+      "sha256": "fb7cefa22dacd93314de0f5a3ca02e2a9262516ffa3342b712d1b3972d2bd241",
+      "currentSHA": "fb7cefa22dacd93314de0f5a3ca02e2a9262516ffa3342b712d1b3972d2bd241",
+      "pass": true
+    },
+    {
+      "name": "r8211-special-data.js",
+      "bytes": 1967129,
+      "sha256": "951c6e94c1f0b8547974de8fe35c05d9287c54d7a8a52e4ee08b5200002f3ec5",
+      "currentSHA": "951c6e94c1f0b8547974de8fe35c05d9287c54d7a8a52e4ee08b5200002f3ec5",
+      "pass": true
+    },
+    {
+      "name": "海序_R8.2.11_A2公共卫生间_专项查看器.html",
+      "bytes": 20622,
+      "sha256": "301ce2a167b5c7b7898ab2ec01ce3fdfd5edb8474fcddd53c07affae5c6f1a80",
+      "currentSHA": "301ce2a167b5c7b7898ab2ec01ce3fdfd5edb8474fcddd53c07affae5c6f1a80",
+      "pass": true
+    }
+  ]
+}

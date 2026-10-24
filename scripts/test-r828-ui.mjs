@@ -56,8 +56,8 @@ test('Specialist offers canonical floor choices and a separate default lighting 
 test('Published current data preserves R828 interiors, withdrawn shaft and uncovered floors across model updates',()=>{
  const root=new URL('../',import.meta.url),c={window:{}};
  vm.runInNewContext(fs.readFileSync(new URL('发布/data.js',root),'utf8'),c,{timeout:10000});
- const w=c.window,key=w.R8211_DATA?'R8211':'R828',b=JSON.parse(fs.readFileSync(new URL('数据/'+key+'/build.json',root),'utf8'));
- assert.equal(w.R828_DATA.version,w.R8211_DATA?'R8.2.11':'R8.2.8');if(w.R8211_DATA)assert.equal(w.R828_DATA,w.R8211_DATA);assert.equal(w.R827_DATA,null);assert.equal(w.R826_DATA,null);
+ const w=c.window,key=w.R8212_DATA?'R8212':w.R8211_DATA?'R8211':'R828',b=JSON.parse(fs.readFileSync(new URL('数据/'+key+'/build.json',root),'utf8'));
+ assert.equal(w.R828_DATA.version,{R8212:'R8.2.12',R8211:'R8.2.11',R828:'R8.2.8'}[key]);if(w.R8212_DATA)assert.equal(w.R828_DATA,w.R8212_DATA);if(w.R8211_DATA)assert.equal(w.R828_DATA,w.R8211_DATA);assert.equal(w.R827_DATA,null);assert.equal(w.R826_DATA,null);
  assert.equal(w.ASSETS['whole.glb'],b.whole);assert.equal(w.R82_DATA.shafts.candidates.length,0);assert.equal(w.R82_DATA.shafts.floors.length,0);
  assert.equal(w.R828_DATA.plans.filter(p=>p.interiorUpdates?.length).length,32);
  assert.ok(w.R828_DATA.plans.every(p=>p.p0.shaftStatus==='WITHDRAWN'&&!p.p0.landing&&!p.focusViews?.SV1));
@@ -67,4 +67,10 @@ test('Published current data preserves R828 interiors, withdrawn shaft and uncov
  assert.ok(!w.CAMPUS_SPECIAL.some(p=>/R8\.2\.[67]/.test(p.url)));
  const archived={window:{}};vm.runInNewContext(fs.readFileSync(new URL('发布/special/r828-special-data.js',root),'utf8'),archived);
  const old=JSON.parse(fs.readFileSync(new URL('数据/R828/build.json',root),'utf8'));assert.equal(archived.window.R828_DATA.version,'R8.2.8');assert.equal(archived.window.R828_DATA.assets.a2f7,old.assetUpdates.a2f7);
+ if(w.R8212_DATA){
+  const prior={window:{}};vm.runInNewContext(fs.readFileSync(new URL('发布/special/r8211-special-data.js',root),'utf8'),prior);
+  const source=JSON.parse(fs.readFileSync(new URL('数据/R8211/build.json',root),'utf8'));
+  assert.equal(prior.window.R8211_DATA.version,'R8.2.11');assert.equal(prior.window.R8211_DATA.whole,source.whole);assert.equal(prior.window.R8211_DATA.assets.a2f20,source.assetUpdates.a2f20);
+  assert.equal(w.R8212_DATA.plans.find(p=>p.id==='a2f20').executiveUpgrade.fixedWorkstations,10);assert.equal(w.R8212_DATA.whole,b.whole);assert.notEqual(b.whole,source.whole);
+ }
 });
