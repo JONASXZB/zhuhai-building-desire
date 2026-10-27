@@ -17,6 +17,10 @@ def needs_web(paths):
 
 
 def main():
+    # A production release may deploy a previously built preview commit.
+    # Comparing against the last preview would incorrectly skip that release.
+    if os.environ.get('VERCEL_ENV') == 'production':
+        return 1
     previous = os.environ.get('VERCEL_GIT_PREVIOUS_SHA', '')
     if not previous:
         return 1
