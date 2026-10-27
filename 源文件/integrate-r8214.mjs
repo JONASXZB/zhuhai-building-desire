@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import {gzipSync} from 'node:zlib';
+const root=import.meta.dirname+'/..',get=async p=>JSON.parse(await fs.readFile(root+'/'+p,'utf8')),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const patch=await get('数据/R8214/patch.json'),gate=await get('验证/R8214/local-geometry.json'),bytes=await fs.readFile(root+'/模型/R8214/patch-preview.glb'),previous=await get('数据/R8213/build.json');
+if(!gate.passed||gate.validatedWholeSHA!==sha(bytes))throw Error('Exact accepted local model required');
+const asset=async b=>{const url='/assets/'+sha(b)+'.glb';await fs.writeFile(root+'/发布'+url,b);return url;};
+const whole=await asset(bytes),floor=await asset(await fs.readFile(root+'/模型/R8214/a2f4.glb')),wholeCompressedSource='数据/R8214/whole-source.glb.gz';await fs.writeFile(root+'/'+wholeCompressedSource,gzipSync(bytes));
+const build={...patch,whole,wholeSHA:sha(bytes),modelVersion:'R8.2.14',wholeCompressedSource,assetUpdates:{...previous.assetUpdates,a2f4:floor},updatedFloors:1,overviewRootNames:previous.overviewRootNames,shaftStatus:'WITHDRAWN'};
+await fs.writeFile(root+'/数据/R8214/build.json',JSON.stringify(build,null,2)+'\n');const line='发布'+whole;if(!(await fs.readFile(root+'/.gitignore','utf8')).includes(line))await fs.appendFile(root+'/.gitignore','\n'+line+'\n');console.log(JSON.stringify({version:build.version,whole,floor}));

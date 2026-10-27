@@ -1,0 +1,112 @@
+[
+  {
+    "id": "STR-01",
+    "discipline": "结构",
+    "scope": "22F/25F桥廊",
+    "requiredInputs": "恒载/活载、支座反力、锚固、水平约束、防落梁",
+    "acceptance": "结构计算书及支座选型",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "STR-02",
+    "discipline": "结构",
+    "scope": "两塔/全部桥廊",
+    "requiredInputs": "风/温度/地震下相对位移、缝宽、沉降、舒适度",
+    "acceptance": "位移包络及节点图；10mm示意值不得直接施工",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "FIR-01",
+    "discipline": "消防",
+    "scope": "全楼",
+    "requiredInputs": "逐层用途/峰值人数、出口能力、距离、防火分区、避难和排烟",
+    "acceptance": "完整逐层消防设计；桥廊不计必要出口",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "ARC-01",
+    "discipline": "建筑",
+    "scope": "A2 22F/23F/24F",
+    "requiredInputs": "完整墙/门/柱/家具/机电平面与世界坐标",
+    "acceptance": "三层逐层提供可核对的活动平面",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "ARC-02",
+    "discipline": "建筑/无障碍",
+    "scope": "全楼公厕",
+    "requiredInputs": "人数/性别比例/用途及逐层无障碍设施与到达路线",
+    "acceptance": "洁具与无障碍配置核算，不默认仅1F充分",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "LFT-01",
+    "discipline": "电梯/运营",
+    "scope": "A2五梯及后勤",
+    "requiredInputs": "厂商参数、办公/酒店/货运峰值和停梯工况",
+    "acceptance": "交通仿真、等候指标、服务梯替代方案与前室",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "KIT-01",
+    "discipline": "餐饮/机电",
+    "scope": "2F/4F",
+    "requiredInputs": "食品流程、约5餐/分钟配餐、洗消复位、排烟补风隔油",
+    "acceptance": "实际运营试验及洁污完整路线",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "MEP-01",
+    "discipline": "机电",
+    "scope": "办公/酒店/厨房/厕所",
+    "requiredInputs": "新风/冷负荷/竖向管线、排水坡度、防水、电力",
+    "acceptance": "机电系统图与综合吊顶协调",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "INT-01",
+    "discipline": "室内/声学",
+    "scope": "办公和20F",
+    "requiredInputs": "照度眩光、声学、隔墙顶部封堵、喷淋配合",
+    "acceptance": "性能计算及实际产品参数",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  },
+  {
+    "id": "ART-01",
+    "discipline": "结构/室内",
+    "scope": "20F艺术品",
+    "requiredInputs": "实物重量、锚固、柜体防倾倒、材料",
+    "acceptance": "安装节点与承载复核",
+    "status": "AWAITING_SPECIALIST",
+    "value": null,
+    "approvedBy": null,
+    "approvalReference": null
+  }
+]

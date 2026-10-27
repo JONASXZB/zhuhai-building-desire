@@ -56,8 +56,8 @@ test('Specialist offers canonical floor choices and a separate default lighting 
 test('Published current data preserves R828 interiors, withdrawn shaft and uncovered floors across model updates',()=>{
  const root=new URL('../',import.meta.url),c={window:{}};
  vm.runInNewContext(fs.readFileSync(new URL('发布/data.js',root),'utf8'),c,{timeout:10000});
- const w=c.window,key=w.R8213_DATA?'R8213':w.R8212_DATA?'R8212':w.R8211_DATA?'R8211':'R828',b=JSON.parse(fs.readFileSync(new URL('数据/'+key+'/build.json',root),'utf8'));
- assert.equal(w.R828_DATA.version,{R8213:'R8.2.13',R8212:'R8.2.12',R8211:'R8.2.11',R828:'R8.2.8'}[key]);if(w.R8213_DATA)assert.equal(w.R828_DATA,w.R8213_DATA);if(w.R8212_DATA)assert.equal(w.R828_DATA,w.R8212_DATA);if(w.R8211_DATA)assert.equal(w.R828_DATA,w.R8211_DATA);assert.equal(w.R827_DATA,null);assert.equal(w.R826_DATA,null);
+ const w=c.window,key=w.R8214_DATA?'R8214':w.R8213_DATA?'R8213':w.R8212_DATA?'R8212':w.R8211_DATA?'R8211':'R828',b=JSON.parse(fs.readFileSync(new URL('数据/'+key+'/build.json',root),'utf8'));
+ assert.equal(w.R828_DATA.version,{R8214:'R8.2.14',R8213:'R8.2.13',R8212:'R8.2.12',R8211:'R8.2.11',R828:'R8.2.8'}[key]);if(w.R8213_DATA)assert.equal(w.R828_DATA,w.R8213_DATA);if(w.R8212_DATA)assert.equal(w.R828_DATA,w.R8212_DATA);if(w.R8211_DATA)assert.equal(w.R828_DATA,w.R8211_DATA);assert.equal(w.R827_DATA,null);assert.equal(w.R826_DATA,null);
  assert.equal(w.ASSETS['whole.glb'],b.whole);assert.equal(w.R82_DATA.shafts.candidates.length,0);assert.equal(w.R82_DATA.shafts.floors.length,0);
  assert.equal(w.R828_DATA.plans.filter(p=>p.interiorUpdates?.length).length,32);
  assert.ok(w.R828_DATA.plans.every(p=>p.p0.shaftStatus==='WITHDRAWN'&&!p.p0.landing&&!p.focusViews?.SV1));

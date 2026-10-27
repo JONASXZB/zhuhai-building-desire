@@ -1,0 +1,64 @@
+{
+  "version": "R8.2.14",
+  "status": "SEATING_CAPACITY_IMPROVED_OPERATIONS_PENDING",
+  "populationSource": "数据/R8214/plans.json#fixedWorkstations",
+  "a2OfficeFixedPosts": 498,
+  "a1HardwareFixedPosts": 48,
+  "visitorsAndContractors": null,
+  "window": "11:30–13:30",
+  "eatingMinutesAssumed": 20,
+  "resetMinutesAssumed": 4,
+  "physicalSeats": 120,
+  "before": {
+    "population": 498,
+    "seats": 48,
+    "slots": 5,
+    "slotMinutes": 24,
+    "capacity": 240,
+    "unserved": 258,
+    "allocations": null,
+    "fitsSeatsOnly": false,
+    "kitchenVerified": false,
+    "liftVerified": false
+  },
+  "after": {
+    "population": 498,
+    "seats": 120,
+    "slots": 5,
+    "slotMinutes": 24,
+    "capacity": 600,
+    "unserved": 0,
+    "allocations": [
+      100,
+      100,
+      100,
+      99,
+      99
+    ],
+    "fitsSeatsOnly": true,
+    "kitchenVerified": false,
+    "liftVerified": false
+  },
+  "withHardware": {
+    "population": 546,
+    "seats": 120,
+    "slots": 5,
+    "slotMinutes": 24,
+    "capacity": 600,
+    "unserved": 0,
+    "allocations": [
+      110,
+      109,
+      109,
+      109,
+      109
+    ],
+    "fitsSeatsOnly": true,
+    "kitchenVerified": false,
+    "liftVerified": false
+  },
+  "mealsPerMinuteRequiredForHQ": 4.98,
+  "serviceBasis": "Five assumed 20-minute eating periods; production/distribution must support about 5 meals/minute while serving, plus wash/reset. This is a requirement, not measured throughput.",
+  "bookingRule": "120人/批为座位上限；默认按五批均衡分配；访客和A1员工按实际预约扣减，不重复计席。厨房/后勤/电梯通过运营试验前不得宣布全员午餐投用。",
+  "professionalApproval": false
+}

@@ -1,0 +1,25 @@
+{
+  "version": "R8.2.14",
+  "sourceVersion": "R8.2.13",
+  "sourceWhole": "/assets/0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4.glb",
+  "sourceSHA": "0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4",
+  "mutableNodes": [
+    86155,
+    57157
+  ],
+  "removedReferences": [
+    86352,
+    86420,
+    86488,
+    86556,
+    86624,
+    86692,
+    86760,
+    86828
+  ],
+  "changedFloors": [
+    "a2f4"
+  ],
+  "originalBinaryPreserved": true,
+  "professionalApproval": false
+}

@@ -1,0 +1,97 @@
+{
+  "version": "R8.2.14",
+  "population": 498,
+  "demand5minAssumed": 75,
+  "demandRatioAssumed": 0.15,
+  "grouping": {
+    "HQ": [
+      1,
+      2,
+      3
+    ],
+    "hotel": [
+      4,
+      5
+    ],
+    "service": "UNRESOLVED"
+  },
+  "manufacturer": {
+    "ratedLoadKg": null,
+    "speedMps": null,
+    "accelerationMps2": null,
+    "doorCycleSeconds": null
+  },
+  "hotelPeakDemand": null,
+  "servicePeakDemand": null,
+  "actualWaitingTime": null,
+  "approved": false,
+  "cases": [
+    {
+      "cars": 3,
+      "effectivePersonsAssumed": 12,
+      "rttSecondsAssumed": 90,
+      "nominalHandling5min": 120.0,
+      "officeDemand5min": 75,
+      "shortfall": 0,
+      "arithmeticCovered": true,
+      "hotelAndServiceIncluded": false,
+      "waitingTimeVerified": false
+    },
+    {
+      "cars": 3,
+      "effectivePersonsAssumed": 12,
+      "rttSecondsAssumed": 120,
+      "nominalHandling5min": 90.0,
+      "officeDemand5min": 75,
+      "shortfall": 0,
+      "arithmeticCovered": true,
+      "hotelAndServiceIncluded": false,
+      "waitingTimeVerified": false
+    },
+    {
+      "cars": 3,
+      "effectivePersonsAssumed": 12,
+      "rttSecondsAssumed": 150,
+      "nominalHandling5min": 72.0,
+      "officeDemand5min": 75,
+      "shortfall": 3.0,
+      "arithmeticCovered": false,
+      "hotelAndServiceIncluded": false,
+      "waitingTimeVerified": false
+    },
+    {
+      "cars": 2,
+      "effectivePersonsAssumed": 12,
+      "rttSecondsAssumed": 90,
+      "nominalHandling5min": 80.0,
+      "officeDemand5min": 75,
+      "shortfall": 0,
+      "arithmeticCovered": true,
+      "hotelAndServiceIncluded": false,
+      "waitingTimeVerified": false
+    },
+    {
+      "cars": 2,
+      "effectivePersonsAssumed": 12,
+      "rttSecondsAssumed": 120,
+      "nominalHandling5min": 60.0,
+      "officeDemand5min": 75,
+      "shortfall": 15.0,
+      "arithmeticCovered": false,
+      "hotelAndServiceIncluded": false,
+      "waitingTimeVerified": false
+    },
+    {
+      "cars": 2,
+      "effectivePersonsAssumed": 12,
+      "rttSecondsAssumed": 150,
+      "nominalHandling5min": 48.0,
+      "officeDemand5min": 75,
+      "shortfall": 27.0,
+      "arithmeticCovered": false,
+      "hotelAndServiceIncluded": false,
+      "waitingTimeVerified": false
+    }
+  ],
+  "controlProposal": "三总部/两酒店权限暂不变，不借调酒店梯作已批准货梯；预约分散出发，停一梯时重新限流。48人/5分钟仅是最慢假设下两梯名义能力，不是安全投用或实际排队承诺。"
+}

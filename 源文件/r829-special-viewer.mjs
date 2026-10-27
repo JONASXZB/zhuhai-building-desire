@@ -1,3 +1,4 @@
+import {mountR8214} from './r8214-ui.mjs';
 import {mountR8213Special} from './r8213-ui.mjs';
 import {mountR8212Special} from './r8212-ui.mjs';
 import {mountR8211Special} from './r8211-ui.mjs';
@@ -45,7 +46,7 @@ import {attachAdaptiveQuality} from './r829-performance.mjs';
  const quality=attachAdaptiveQuality({renderer,controls,root,cadence,isAnimating:()=>controls.autoRotate});
  const qualityRow=document.createElement('label');qualityRow.innerHTML='<span>查看效果</span><select id="r829Quality" aria-label="查看效果"><option value="auto">流畅优先</option><option value="detail">细节优先</option></select>';$('#specialLayers').append(qualityRow);$('#r829Quality').onchange=e=>quality.setMode(e.target.value);
  let resizeFrame=0;new ResizeObserver(()=>{const b=root.getBoundingClientRect();renderer.setSize(b.width,b.height);camera.aspect=b.width/b.height;camera.updateProjectionMatrix();cancelAnimationFrame(resizeFrame);resizeFrame=requestAnimationFrame(()=>{if(cache.active&&!window.HAIXU_R8213_SPECIAL?.resizeFocus()&&!window.HAIXU_R8212_SPECIAL?.resizeFocus()&&!window.HAIXU_R8211_SPECIAL?.resizeFocus())fit(document.body.dataset.r827Camera||'persp');});}).observe(root);
- const api={models,state,select,apply,fit,camera,controls,renderer,scene,quality,closePanel,renderCadence:cadence,modelCache:cache,modelIndex:model=>indexes.get(model),drawStats:{frames:0,calls:0,triangles:0,lines:0,points:0}};window.HAIXU_R828_SPECIAL=api;window.HAIXU_R829_SPECIAL=api;mountR8211Special({api});mountR8212Special({api});mountR8213Special({api});
+ const api={models,state,select,apply,fit,camera,controls,renderer,scene,quality,closePanel,renderCadence:cadence,modelCache:cache,modelIndex:model=>indexes.get(model),drawStats:{frames:0,calls:0,triangles:0,lines:0,points:0}};window.HAIXU_R828_SPECIAL=api;window.HAIXU_R829_SPECIAL=api;mountR8211Special({api});mountR8212Special({api});mountR8213Special({api});mountR8214({api,select,specialist:true});
  document.querySelector('#r828InteriorUpdates h3').textContent='保留的 R8.2.8 室内更新';
  // Keep the specialist's first floor on its existing shader path. Temporary
  // furniture instancing helps the large main scene, but cold specialist views

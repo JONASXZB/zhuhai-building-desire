@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "result": {
+    "version": "R8.2.14",
+    "chairs": 120,
+    "view": "a2f4",
+    "sha": "1f9e15e64153e6f2b9d4ad8d06d1ddacc0f6d4c7ed5495b2ee8ee8c874472823"
+  },
+  "errors": []
+}

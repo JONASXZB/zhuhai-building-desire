@@ -1,0 +1,10 @@
+id,title,priority,status,action,acceptanceReference
+P0-01,后勤运输,P0,OPEN_PROFESSIONAL_DEPENDENCY,六类后勤任务已建立，SV1保持撤回，尚无获批运输替代,LFT-01/KIT-01
+P0-02,桥廊支承与位移,P0,OPEN_PROFESSIONAL_DEPENDENCY,沿用原几何，新增反力/水平约束/位移/防火提资，不伪造支座计算,STR-01/STR-02
+P0-03,全楼消防疏散,P0,OPEN_PROFESSIONAL_DEPENDENCY,逐层覆盖与待核要求可追溯；仅新增4F局部通道验证,FIR-01
+P0-04,22—24F缺完整平面,P0,OPEN_MISSING_SOURCE,逐层UNASSESSED并列出缺失字段，未捏造房间与疏散路径,ARC-01
+P1-01,卫生间容量与无障碍,P1,OPEN_PROFESSIONAL_DEPENDENCY,已建立各层人数/现有/应配对账表，应配值待专业核定,ARC-02
+P1-02,员工餐厅座位,P1,MODEL_FIX_VALIDATED_OPERATIONS_PENDING,48→120实际座位；498人五批座位可排入，厨房电梯投用条件未通过,KIT-01/LFT-01
+P1-03,电梯高峰,P1,OPEN_PROFESSIONAL_DEPENDENCY,改用498人基数重算6工况；三梯150秒不足3人/5分钟，停一梯最慢不足27人,LFT-01
+P1-04,餐饮洁污与室内性能,P1,OPEN_PROFESSIONAL_DEPENDENCY,厨房/机电/照明/声学及艺术锚固逐项提资，现有构件保留,KIT-01/MEP-01/INT-01/ART-01
+P2-01,版本与资料一致性,P2,IMPLEMENTED,R8214当前入口、逐层索引、源SHA、修改与验证记录，独立分支和独立Drive归档,RELEASE
