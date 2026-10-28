@@ -3,6 +3,7 @@ import base64
 import gzip
 import json
 import re
+import shutil
 
 root = Path(__file__).resolve().parent.parent
 web = root / '发布'
@@ -87,11 +88,29 @@ def main():
     html, count = pack((web / 'index.html').read_text(), web)
     (root / name).write_text(html)
     counts[name] = count
+    review_pages = (
+        'r83-priorities.html',
+        'direction-b-r83.html',
+        'a2-22-24-review-r83.html',
+        'service-transport-r83.html',
+        'bridge-fire-r83.html',
+    )
+    for page in review_pages:
+        html = (web / page).read_text()
+        html = html.replace('href="/', 'href="./').replace('src="/', 'src="./')
+        html = html.replace('href="./index.html"', 'href="./' + name + '"')
+        html = html.replace('href="./"', 'href="./' + name + '"')
+        html = html.replace('href="./special/', 'href="./专项查看器/')
+        (root / page).write_text(html)
+    preview = Path('previews/R83/方向B外形对比.svg')
+    (root / preview).parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(web / preview, root / preview)
     report = {'offline': str(root / name), 'sharedAssets': len(emitted), 'manifestCounts': counts,
               'MiB': round(sum(path.stat().st_size for path in store.glob('*.js')) / 2**20, 1),
               'requiresFolderTogether': True, 'externalNetworkRequired': False,
               'assetLoading': 'requested resource scripts only', 'decompression': 'on-demand gzip to Blob',
               'bootstrapEagerAssetScripts': 0, 'bootstrapEagerDecompressions': 0,
+              'reviewPages': list(review_pages), 'reviewPreview': str(preview),
               'runtimeReport': 'window.HAIXU_OFFLINE_RUNTIME.report()'}
     out = root / '验证/R83'
     out.mkdir(parents=True, exist_ok=True)

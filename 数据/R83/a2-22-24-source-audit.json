@@ -1,0 +1,130 @@
+{
+  "version": "R8.3",
+  "basisModelSHA256": "1f9e15e64153e6f2b9d4ad8d06d1ddacc0f6d4c7ed5495b2ee8ee8c874472823",
+  "sourcePlan": "数据/R8214/plans.json",
+  "sourcePlanSHA256": "fa3698339d68f7d186cab73c5962bc7940c93e481a6190685e84bc7f7aa80759",
+  "sourceCoverage": "数据/R8214/floor-coverage.json",
+  "sourceCoverageSHA256": "4eb6a2f96f1357823a2f19f384838c2adf3c3fa35267ef8170d9e5c232c5cedf",
+  "status": "SOURCE_INVENTORIED_APPROVED_PLANS_REQUIRED",
+  "floors": [
+    {
+      "id": "a2f22",
+      "floor": 22,
+      "elevation_m": 82.8,
+      "modelAsset": "/assets/85d3ecdde391e1f5193439cdb53814c6fa8c1cae3ed2fcef7576472eb973e2c7.glb",
+      "modelAssetSHA256": "85d3ecdde391e1f5193439cdb53814c6fa8c1cae3ed2fcef7576472eb973e2c7",
+      "modelTaggedNodes": {
+        "structure": 2,
+        "slabs": 1,
+        "core": 9,
+        "glass": 5,
+        "walls": 112,
+        "routes": 4,
+        "stairs": 6,
+        "lifts": 10,
+        "mep": 6,
+        "lighting": 11,
+        "ceiling": 3,
+        "furniture": 53,
+        "risk": 1
+      },
+      "activePlanRecords": {
+        "furnitureEnvelopes": 60,
+        "zones": 0,
+        "columns": 0,
+        "doors": 0,
+        "routes": 0
+      },
+      "activePlanArea_m2": null,
+      "activePlanUse": "完整平面未覆盖 22F",
+      "designPeakPopulation": null,
+      "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireEgressVerified": false,
+      "accessibilityVerified": false,
+      "reviewGap": "3D类别节点只证明现有模型含相应示意；不能还原经核对的墙门柱尺寸、房间边界、机电与疏散路线。"
+    },
+    {
+      "id": "a2f23",
+      "floor": 23,
+      "elevation_m": 86.7,
+      "modelAsset": "/assets/3496d8f20b5e35eb17cba1518df5c255d388d494161f1aaf3f7c8b50a5b45cb5.glb",
+      "modelAssetSHA256": "3496d8f20b5e35eb17cba1518df5c255d388d494161f1aaf3f7c8b50a5b45cb5",
+      "modelTaggedNodes": {
+        "structure": 1,
+        "slabs": 1,
+        "core": 9,
+        "glass": 2,
+        "walls": 107,
+        "routes": 4,
+        "stairs": 6,
+        "lifts": 10,
+        "mep": 6,
+        "lighting": 10,
+        "ceiling": 3,
+        "furniture": 38,
+        "toilets": 1
+      },
+      "activePlanRecords": {
+        "furnitureEnvelopes": 98,
+        "zones": 0,
+        "columns": 0,
+        "doors": 0,
+        "routes": 0
+      },
+      "activePlanArea_m2": null,
+      "activePlanUse": "完整平面未覆盖 23F",
+      "designPeakPopulation": null,
+      "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireEgressVerified": false,
+      "accessibilityVerified": false,
+      "reviewGap": "3D类别节点只证明现有模型含相应示意；不能还原经核对的墙门柱尺寸、房间边界、机电与疏散路线。"
+    },
+    {
+      "id": "a2f24",
+      "floor": 24,
+      "elevation_m": 90.6,
+      "modelAsset": "/assets/5b53efe127fa22dd16ed41751016e2900aecdd71833101d99fe7885cc3c7ae34.glb",
+      "modelAssetSHA256": "5b53efe127fa22dd16ed41751016e2900aecdd71833101d99fe7885cc3c7ae34",
+      "modelTaggedNodes": {
+        "structure": 1,
+        "slabs": 1,
+        "core": 9,
+        "glass": 2,
+        "walls": 59,
+        "routes": 4,
+        "stairs": 6,
+        "lifts": 10,
+        "mep": 6,
+        "lighting": 11,
+        "ceiling": 3,
+        "furniture": 39,
+        "toilets": 1
+      },
+      "activePlanRecords": {
+        "furnitureEnvelopes": 56,
+        "zones": 0,
+        "columns": 0,
+        "doors": 0,
+        "routes": 0
+      },
+      "activePlanArea_m2": null,
+      "activePlanUse": "完整平面未覆盖 24F",
+      "designPeakPopulation": null,
+      "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireEgressVerified": false,
+      "accessibilityVerified": false,
+      "reviewGap": "3D类别节点只证明现有模型含相应示意；不能还原经核对的墙门柱尺寸、房间边界、机电与疏散路线。"
+    }
+  ],
+  "intakeRequirements": [
+    "逐层建筑平面：经核对的用途、面积、墙/柱/门/窗、核心筒、标高、世界坐标与版本。",
+    "逐层机电与卫生设施：竖井、排水、空调/排烟/喷淋及门洞净尺寸。",
+    "逐层运营人数与消防疏散：设计峰值人数、房间界限、出口、路线与桥廊使用条件。",
+    "逐层无障碍：从电梯和楼梯厅到主要空间及厕所的连续路线。",
+    "将获批图与现有3D节点对位，记录偏差并由相应专业复核。"
+  ],
+  "acceptance": "取得三层逐层可核对活动平面与专业审查记录后，重新测量净空、碰撞、疏散和无障碍；在此之前保持UNASSESSED。"
+}

@@ -17,6 +17,7 @@
     "lint": "node 源文件/check-delivery.mjs --syntax-only",
     "test": "node --test scripts/test-r828-interior.mjs scripts/test-r828-ui.mjs scripts/test-r828-drawings.mjs scripts/test-r829-*.mjs scripts/test-r8210-*.mjs scripts/test-r8211-*.mjs scripts/test-r8212-*.mjs scripts/test-r8213-*.mjs scripts/test-r8214.mjs scripts/test-r83-facade.mjs scripts/test-r83-light-ui.mjs && node 源文件/validate-r8214.mjs && node 源文件/validate-r8213.mjs && node 源文件/validate-r8212.mjs && node 源文件/validate-r8211.mjs && node 源文件/validate-r828.mjs",
     "test:browser": "node 源文件/test-r83-browser.mjs",
+    "test:browser:priorities": "node scripts/test-r83-priorities-browser.mjs",
     "test:offline": "node 源文件/test-r83-browser.mjs --offline",
     "serve": "python3 scripts/serve-preview.py --port 8779 --directory 发布",
     "workflow": "python3 scripts/run-workflow.py",
