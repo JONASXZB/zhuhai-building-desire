@@ -130,7 +130,14 @@ export async function validateR8214Model(base) {
  if(model.version!=='R8.2.14'||model.modelVersion!=='R8.2.14'||model.sourceSHA!=='0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4'||model.wholeCompressedSource!=='数据/R8214/whole-source.glb.gz'||!/^\/assets\/[a-f0-9]{64}\.glb$/.test(model.whole||'')||!gate.passed||gate.validatedWholeSHA!==path.basename(model.whole,'.glb'))throw Error('Invalid R8214 exact geometry gate');
  return true;
 }
+export async function validateR83Viewer(base) {
+ let spec;try{spec=JSON.parse(await fs.readFile(path.join(base,'数据/R83/viewer.json'),'utf8'));}catch(e){if(e.code==='ENOENT')return false;throw e;}
+ const model=JSON.parse(await fs.readFile(path.join(base,'数据/R8214/build.json'),'utf8'));
+ if(spec.version!=='R8.3'||spec.modelVersion!=='R8.2.14'||spec.modelBuild!=='数据/R8214/build.json'||spec.geometryRebuilt!==false||spec.wholeSHA!==model.wholeSHA||model.whole!=='/assets/'+spec.wholeSHA+'.glb'||!await validateR8214Model(base))throw Error('Invalid R8.3 pinned model');
+ return true;
+}
 export async function selectViewerVersion(base) {
+  if(await validateR83Viewer(base))return {key:'R83',version:'R8.3',builder:'build-viewer-r83.mjs'};
   if(await validateR8214Model(base))return {key:'R8214',version:'R8.2.14',builder:'build-viewer-r8214.mjs'};
   if (await validateR8213Model(base)) return {key:'R8213',version:'R8.2.13',builder:'build-viewer-r8213.mjs'};
   if (await validateR8212Model(base)) return {key:'R8212',version:'R8.2.12',builder:'build-viewer-r8212.mjs'};

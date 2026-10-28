@@ -1,6 +1,6 @@
 {
   "name": "zhuhai-building-desire",
-  "version": "8.2.14",
+  "version": "8.3.0",
   "private": true,
   "type": "module",
   "description": "HAI XU A1/A2 concept building workflow; frozen legacy models and scoped floor patches",
@@ -13,11 +13,11 @@
     "integrate": "node 源文件/integrate-r8214.mjs",
     "draw": "node 源文件/draw-r8214.mjs",
     "build:viewer": "node 源文件/build-viewer-r8214.mjs",
-    "build:offline": "python3 源文件/build-offline-r8214.py",
+    "build:offline": "python3 源文件/build-offline-r83.py",
     "lint": "node 源文件/check-delivery.mjs --syntax-only",
-    "test": "node --test scripts/test-r828-interior.mjs scripts/test-r828-ui.mjs scripts/test-r828-drawings.mjs scripts/test-r829-*.mjs scripts/test-r8210-*.mjs scripts/test-r8211-*.mjs scripts/test-r8212-*.mjs scripts/test-r8213-*.mjs scripts/test-r8214.mjs && node 源文件/validate-r8214.mjs && node 源文件/validate-r8213.mjs && node 源文件/validate-r8212.mjs && node 源文件/validate-r8211.mjs && node 源文件/validate-r828.mjs",
-    "test:browser": "node 源文件/test-r8214-browser.mjs",
-    "test:offline": "node 源文件/test-r8214-browser.mjs --offline",
+    "test": "node --test scripts/test-r828-interior.mjs scripts/test-r828-ui.mjs scripts/test-r828-drawings.mjs scripts/test-r829-*.mjs scripts/test-r8210-*.mjs scripts/test-r8211-*.mjs scripts/test-r8212-*.mjs scripts/test-r8213-*.mjs scripts/test-r8214.mjs scripts/test-r83-facade.mjs scripts/test-r83-light-ui.mjs && node 源文件/validate-r8214.mjs && node 源文件/validate-r8213.mjs && node 源文件/validate-r8212.mjs && node 源文件/validate-r8211.mjs && node 源文件/validate-r828.mjs",
+    "test:browser": "node 源文件/test-r83-browser.mjs",
+    "test:offline": "node 源文件/test-r83-browser.mjs --offline",
     "serve": "python3 scripts/serve-preview.py --port 8779 --directory 发布",
     "workflow": "python3 scripts/run-workflow.py",
     "assets:restore": "python3 scripts/assets.py --profile full",
@@ -88,7 +88,11 @@
     "build:viewer:r8213": "node 源文件/build-viewer-r8213.mjs",
     "build:offline:r8213": "python3 源文件/build-offline-r8213.py",
     "test:browser:r8213": "node 源文件/test-r8213-browser.mjs",
-    "test:offline:r8213": "node 源文件/test-r8213-browser.mjs --offline"
+    "test:offline:r8213": "node 源文件/test-r8213-browser.mjs --offline",
+    "build:viewer:r83": "node 源文件/build-viewer-r83.mjs",
+    "build:offline:r8214": "python3 源文件/build-offline-r8214.py",
+    "test:browser:r8214": "node 源文件/test-r8214-browser.mjs",
+    "test:offline:r8214": "node 源文件/test-r8214-browser.mjs --offline"
   },
   "dependencies": {
     "three": "0.180.0"

@@ -144,3 +144,7 @@ output/playwright/
 交付/R8214/
 
 工程协调记录.html
+
+海序_R8.3*离线3D查看器.html
+验证/R83/browser-failure.json
+验证/R83/post-publish-*.json

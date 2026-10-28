@@ -320,7 +320,7 @@ test('R8212 rejects missing or mismatched gates and edited immutable R8211 sourc
  await fs.writeFile(gate,JSON.stringify({passed:true,validatedWholeSHA:'2'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8212 geometry gate differs/);await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/R8212 requires the committed geometry validation gate/);
 });
 test('R8212 archived commands preserve the full archived R8211 pipeline',async()=>{
- const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.2.14');
+ const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.3.0');
  for(const key of ['build:local','validate:local','integrate','draw','build:viewer','build:offline','test:browser','test:offline']){assert.match(pkg.scripts[key+':r8212'],/r8212/);assert.match(pkg.scripts[key+':r8211'],/r8211/);}
  assert.match(pkg.scripts.test,/validate-r8212\.mjs/);assert.match(pkg.scripts.test,/validate-r8211\.mjs/);assert.match(pkg.scripts.test,/validate-r828\.mjs$/);
 });
@@ -340,7 +340,7 @@ test('R8213 rejects missing or mismatched gates and edited immutable R8212 sourc
  await fs.writeFile(gate,JSON.stringify({passed:true,validatedWholeSHA:'3'.repeat(64)}));await assert.rejects(selectViewerVersion(root),/R8213 geometry gate differs/);await fs.rm(gate);await assert.rejects(selectViewerVersion(root),/R8213 requires the committed geometry validation gate/);
 });
 test('R8213 commands keep every existing versioned geometry and browser pipeline',async()=>{
- const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.2.14');
- for(const key of ['build:local','validate:local','integrate','draw','build:viewer','build:offline','test:browser','test:offline']){assert.match(pkg.scripts[key],/r8214/);assert.match(pkg.scripts[key+':r8213'],/r8213/);assert.match(pkg.scripts[key+':r8212'],/r8212/);}
+ const pkg=JSON.parse(await fs.readFile(path.resolve(import.meta.dirname,'../package.json'),'utf8'));assert.equal(pkg.version,'8.3.0');
+ for(const key of ['build:local','validate:local','integrate','draw','build:viewer','build:offline','test:browser','test:offline']){assert.match(pkg.scripts[key],['build:offline','test:browser','test:offline'].includes(key)?/r83/:/r8214/);assert.match(pkg.scripts[key+':r8213'],/r8213/);assert.match(pkg.scripts[key+':r8212'],/r8212/);}
  for(const version of ['8213','8212','8211','828'])assert.match(pkg.scripts.test,new RegExp('validate-r'+version+'\\.mjs'));
 });

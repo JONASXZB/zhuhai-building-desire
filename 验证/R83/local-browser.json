@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "offline": false,
+  "version": "R8.3",
+  "model": "R8.2.14",
+  "fixtures": 28,
+  "night": {
+    "mode": "night",
+    "display": true
+  },
+  "floor": {
+    "chairs": 120,
+    "accent": false
+  },
+  "errors": []
+}
