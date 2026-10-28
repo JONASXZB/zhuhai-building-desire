@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "boardCards": 4,
+  "detailPages": 4,
+  "mobileWidth": 390,
+  "mobileScrollWidth": 390,
+  "a2WarningVisible": true,
+  "errors": []
+}
