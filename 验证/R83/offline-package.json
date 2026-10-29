@@ -20,5 +20,15 @@
     "bridge-fire-r83.html"
   ],
   "reviewPreview": "previews/R83/方向B外形对比.svg",
+  "serviceTransportIntake": "service-transport-r83-intake.csv",
+  "a2ReviewDrawings": [
+    "drawings/r73-a2-22f-plan.svg",
+    "drawings/r73-a2-23f-plan.svg",
+    "drawings/r75-a2-23f-plan.svg",
+    "drawings/r75-a2-24f-plan.svg",
+    "drawings/R828/a2f22.svg",
+    "drawings/R828/a2f23.svg",
+    "drawings/R828/a2f24.svg"
+  ],
   "runtimeReport": "window.HAIXU_OFFLINE_RUNTIME.report()"
 }

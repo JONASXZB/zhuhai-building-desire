@@ -152,5 +152,7 @@ output/playwright/
 /service-transport-r83.html
 /bridge-fire-r83.html
 /previews/R83/
+/drawings/
+/service-transport-r83-intake.csv
 验证/R83/browser-failure.json
 验证/R83/post-publish-*.json

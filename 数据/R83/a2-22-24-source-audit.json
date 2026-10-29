@@ -28,6 +28,11 @@
         "furniture": 53,
         "risk": 1
       },
+      "modelCandidates": {
+        "wallMeshes": 170,
+        "doorLeafMeshes": 6,
+        "routeMeshes": 8
+      },
       "activePlanRecords": {
         "furnitureEnvelopes": 60,
         "zones": 0,
@@ -37,6 +42,20 @@
       },
       "activePlanArea_m2": null,
       "activePlanUse": "完整平面未覆盖 22F",
+      "historicalDrawings": [
+        {
+          "version": "R7.3",
+          "title": "酒店扩容概念平面",
+          "file": "drawings/r73-a2-22f-plan.svg",
+          "sha256": "d74343671fd0b36608d3135d607e95b2e8d981c7faddfa75eca507503ef29784"
+        }
+      ],
+      "currentFurnitureProjection": {
+        "version": "R8.2.8",
+        "file": "drawings/R828/a2f22.svg",
+        "sha256": "94bb95237e0c11d9cc300d2e9a90a94a8a905298c01bf80098a3ababa225b4d0",
+        "alignment": "R8.2.14家具包络、轮廓与标高和本图所用R8.2.8输入一致；图上其他专业信息不可由此推定。"
+      },
       "designPeakPopulation": null,
       "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
       "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
@@ -65,6 +84,11 @@
         "furniture": 38,
         "toilets": 1
       },
+      "modelCandidates": {
+        "wallMeshes": 223,
+        "doorLeafMeshes": 6,
+        "routeMeshes": 13
+      },
       "activePlanRecords": {
         "furnitureEnvelopes": 98,
         "zones": 0,
@@ -74,6 +98,26 @@
       },
       "activePlanArea_m2": null,
       "activePlanUse": "完整平面未覆盖 23F",
+      "historicalDrawings": [
+        {
+          "version": "R7.5",
+          "title": "六间套房概念平面",
+          "file": "drawings/r75-a2-23f-plan.svg",
+          "sha256": "f2556b73e20bcc21d9276e786771409e321c3a6a3832270b9b8144d10089b353"
+        },
+        {
+          "version": "R7.3",
+          "title": "早期酒店扩容概念平面",
+          "file": "drawings/r73-a2-23f-plan.svg",
+          "sha256": "acd4b071f9557ff8174b66187a9bb1d90a1f8b475d8ad823697782d565412479"
+        }
+      ],
+      "currentFurnitureProjection": {
+        "version": "R8.2.8",
+        "file": "drawings/R828/a2f23.svg",
+        "sha256": "23d785249f2f7fbd1a2160a2700610d4181aa4c2dd9dd5491075e71a6760e97e",
+        "alignment": "R8.2.14家具包络、轮廓与标高和本图所用R8.2.8输入一致；图上其他专业信息不可由此推定。"
+      },
       "designPeakPopulation": null,
       "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
       "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
@@ -102,6 +146,11 @@
         "furniture": 39,
         "toilets": 1
       },
+      "modelCandidates": {
+        "wallMeshes": 92,
+        "doorLeafMeshes": 6,
+        "routeMeshes": 15
+      },
       "activePlanRecords": {
         "furnitureEnvelopes": 56,
         "zones": 0,
@@ -111,6 +160,20 @@
       },
       "activePlanArea_m2": null,
       "activePlanUse": "完整平面未覆盖 24F",
+      "historicalDrawings": [
+        {
+          "version": "R7.5",
+          "title": "酒店会所概念平面",
+          "file": "drawings/r75-a2-24f-plan.svg",
+          "sha256": "1faba54ae2412cf054734f0eb0eefa713866e3d87b075bb3bbdab07396367e54"
+        }
+      ],
+      "currentFurnitureProjection": {
+        "version": "R8.2.8",
+        "file": "drawings/R828/a2f24.svg",
+        "sha256": "a1a21e91436f36c30a3e13f7b3b66e1cb88f722a8ee876542980a77af5e07efe",
+        "alignment": "R8.2.14家具包络、轮廓与标高和本图所用R8.2.8输入一致；图上其他专业信息不可由此推定。"
+      },
       "designPeakPopulation": null,
       "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
       "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",

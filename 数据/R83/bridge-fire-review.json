@@ -76,6 +76,710 @@
     "status": "BLOCKED_SPECIALIST_EVIDENCE",
     "requiredRequest": "FIR-01"
   },
+  "floorFireCoverage": [
+    {
+      "id": "a2f1",
+      "tower": "A2",
+      "floor": 1,
+      "program": "首层礼宾与公共客厅",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f2",
+      "tower": "A2",
+      "floor": 2,
+      "program": "澜席品鉴餐厅 / 洁污分流",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f3",
+      "tower": "A2",
+      "floor": 3,
+      "program": "集团学习与内部会议",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f4",
+      "tower": "A2",
+      "floor": 4,
+      "program": "futureAI内部餐厅与员工客厅",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f5",
+      "tower": "A2",
+      "floor": 5,
+      "program": "平台工程",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f6",
+      "tower": "A2",
+      "floor": 6,
+      "program": "云基础设施与研发运维",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f7",
+      "tower": "A2",
+      "floor": 7,
+      "program": "算法研究",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f8",
+      "tower": "A2",
+      "floor": 8,
+      "program": "应用研发",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f9",
+      "tower": "A2",
+      "floor": 9,
+      "program": "产品设计",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f10",
+      "tower": "A2",
+      "floor": 10,
+      "program": "产品工程",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f11",
+      "tower": "A2",
+      "floor": 11,
+      "program": "AI研发总部",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f12",
+      "tower": "A2",
+      "floor": 12,
+      "program": "算法与产品总部",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f13",
+      "tower": "A2",
+      "floor": 13,
+      "program": "全球管理与跨塔协作",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f14",
+      "tower": "A2",
+      "floor": 14,
+      "program": "工程研发",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f15",
+      "tower": "A2",
+      "floor": 15,
+      "program": "产品验证",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f16",
+      "tower": "A2",
+      "floor": 16,
+      "program": "跨团队协作",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f17",
+      "tower": "A2",
+      "floor": 17,
+      "program": "人力与组织",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f18",
+      "tower": "A2",
+      "floor": 18,
+      "program": "财务法务与集团支持",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f19",
+      "tower": "A2",
+      "floor": 19,
+      "program": "国际业务",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f20",
+      "tower": "A2",
+      "floor": 20,
+      "program": "futureAI 董事会与高级管理层",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f21",
+      "tower": "A2",
+      "floor": 21,
+      "program": "静澜空中礼宾与住客服务",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f22",
+      "tower": "A2",
+      "floor": 22,
+      "program": "完整平面未覆盖 22F",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f23",
+      "tower": "A2",
+      "floor": 23,
+      "program": "完整平面未覆盖 23F",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f24",
+      "tower": "A2",
+      "floor": 24,
+      "program": "完整平面未覆盖 24F",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f25",
+      "tower": "A2",
+      "floor": 25,
+      "program": "静澜预约餐饮与安静会客",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f26",
+      "tower": "A2",
+      "floor": 26,
+      "program": "静澜高端客房",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f27",
+      "tower": "A2",
+      "floor": 27,
+      "program": "静澜自然艺术客房",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f28",
+      "tower": "A2",
+      "floor": 28,
+      "program": "静澜长住客房",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f29",
+      "tower": "A2",
+      "floor": 29,
+      "program": "静澜典藏客房",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2f30",
+      "tower": "A2",
+      "floor": 30,
+      "program": "冠部维护与设备研究预留",
+      "planCoverage": "PARTIAL_CORE_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "b2",
+      "tower": "A1/公共",
+      "floor": "B2",
+      "program": "B2 双塔地下停车场",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "b1",
+      "tower": "A1/公共",
+      "floor": "B1",
+      "program": "B1 双塔地下停车场",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "ground",
+      "tower": "A1/公共",
+      "floor": "1F",
+      "program": "1F 到达大堂 · 候选A",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "restaurant2",
+      "tower": "A1/公共",
+      "floor": "2F",
+      "program": "2F 海序·澜席餐厅",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "conference3",
+      "tower": "A1/公共",
+      "floor": "3F",
+      "program": "3F 商务会议中心",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "wellness4",
+      "tower": "A1/公共",
+      "floor": "4F",
+      "program": "4F 开放式精品健身",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "innovation5",
+      "tower": "A1/公共",
+      "floor": "5F",
+      "program": "5F 科技创新套房",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "innovation6",
+      "tower": "A1/公共",
+      "floor": "6F",
+      "program": "6F 科技创新套房",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "client7",
+      "tower": "A1/公共",
+      "floor": "7F",
+      "program": "7F 华南分部·客户业务层",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "research8",
+      "tower": "A1/公共",
+      "floor": "8F",
+      "program": "8F 华南分部·研发管理层",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental9",
+      "tower": "A1/公共",
+      "floor": "9F",
+      "program": "9F 成长型企业总部·商务运营",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental10",
+      "tower": "A1/公共",
+      "floor": "10F",
+      "program": "10F 成长型企业总部·产品研发",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental11",
+      "tower": "A1/公共",
+      "floor": "11F",
+      "program": "11F 专业服务·两家独立企业",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "office",
+      "tower": "A1/公共",
+      "floor": "12F",
+      "program": "12F 办公样板层",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental13",
+      "tower": "A1/公共",
+      "floor": "13F",
+      "program": "13F 大型企业总部·客户业务",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental14",
+      "tower": "A1/公共",
+      "floor": "14F",
+      "program": "14F 大型企业总部·研发管理",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental15",
+      "tower": "A1/公共",
+      "floor": "15F",
+      "program": "15F futureAI · AI研发",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental16",
+      "tower": "A1/公共",
+      "floor": "16F",
+      "program": "16F futureAI company 科技总部",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental17",
+      "tower": "A1/公共",
+      "floor": "17F",
+      "program": "17F 科技企业成长套房",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental18",
+      "tower": "A1/公共",
+      "floor": "18F",
+      "program": "18F 跨境商务与专业服务套房",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental19",
+      "tower": "A1/公共",
+      "floor": "19F",
+      "program": "19F 高管与战略办公",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "rental20",
+      "tower": "A1/公共",
+      "floor": "20F",
+      "program": "20F 安静行政与楼宇运营办公",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "hotel21",
+      "tower": "A1/公共",
+      "floor": "21F",
+      "program": "21F 静澜·高空大堂与澜晨早餐厅",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "hotel",
+      "tower": "A1/公共",
+      "floor": "22F",
+      "program": "22F 静澜艺术酒店",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "hotel23",
+      "tower": "A1/公共",
+      "floor": "23F",
+      "program": "23F 静澜·豪华套房（安缦自然静谧风）",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "hotel24",
+      "tower": "A1/公共",
+      "floor": "24F",
+      "program": "24F 静澜·高空休闲厅",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "bar",
+      "tower": "A1/公共",
+      "floor": "25F",
+      "program": "25F 潮序艺术酒吧与舞池",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "roof",
+      "tower": "A1/公共",
+      "floor": "屋面",
+      "program": "屋面预留",
+      "planCoverage": "LEGACY_NO_CURRENT_FULL_PLAN",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2b2",
+      "tower": "A2",
+      "floor": -2,
+      "program": "地下楼层 B2",
+      "planCoverage": "PARTIAL_CORE_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a2b1",
+      "tower": "A2",
+      "floor": -1,
+      "program": "地下楼层 B1",
+      "planCoverage": "PARTIAL_CORE_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "link22",
+      "tower": "LINK",
+      "floor": 22,
+      "program": "桥廊方案 A 22F",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "link25",
+      "tower": "LINK",
+      "floor": 25,
+      "program": "桥廊方案 A 25F",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f5",
+      "tower": "A1",
+      "floor": 5,
+      "program": "科技企业独立套房",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f6",
+      "tower": "A1",
+      "floor": 6,
+      "program": "科技企业独立套房",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f7",
+      "tower": "A1",
+      "floor": 7,
+      "program": "科技公司华南分部｜客户业务",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f8",
+      "tower": "A1",
+      "floor": 8,
+      "program": "科技公司华南分部｜研发管理",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f9",
+      "tower": "A1",
+      "floor": 9,
+      "program": "成长型企业总部·商务运营",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f10",
+      "tower": "A1",
+      "floor": 10,
+      "program": "成长型企业总部·产品研发",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f11",
+      "tower": "A1",
+      "floor": 11,
+      "program": "专业服务·两家独立企业",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f12",
+      "tower": "A1",
+      "floor": 12,
+      "program": "办公样板层",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f13",
+      "tower": "A1",
+      "floor": 13,
+      "program": "futureAI国内硬件与机器人 13F",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f14",
+      "tower": "A1",
+      "floor": 14,
+      "program": "futureAI国内硬件与机器人 14F",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f15",
+      "tower": "A1",
+      "floor": 15,
+      "program": "futureAI国内硬件与机器人 15F",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f16",
+      "tower": "A1",
+      "floor": 16,
+      "program": "futureAI 国内业务分部",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f17",
+      "tower": "A1",
+      "floor": 17,
+      "program": "科技企业成长套房",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f18",
+      "tower": "A1",
+      "floor": 18,
+      "program": "跨境商务与专业服务套房",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f19",
+      "tower": "A1",
+      "floor": 19,
+      "program": "高管与战略办公",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    },
+    {
+      "id": "a1f20",
+      "tower": "A1",
+      "floor": 20,
+      "program": "安静行政与楼宇运营办公",
+      "planCoverage": "PLAN_AVAILABLE_LOCAL_CHECKS_ONLY",
+      "fireDesignPopulation": null,
+      "fullEgressVerified": false
+    }
+  ],
   "actions": [
     {
       "id": "STR-01",

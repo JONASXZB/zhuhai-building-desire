@@ -102,6 +102,19 @@ def main():
         html = html.replace('href="./"', 'href="./' + name + '"')
         html = html.replace('href="./special/', 'href="./专项查看器/')
         (root / page).write_text(html)
+    intake = 'service-transport-r83-intake.csv'
+    shutil.copyfile(web / intake, root / intake)
+    a2_drawings = [
+        'drawings/r73-a2-22f-plan.svg',
+        'drawings/r73-a2-23f-plan.svg',
+        'drawings/r75-a2-23f-plan.svg',
+        'drawings/r75-a2-24f-plan.svg',
+        *[f'drawings/R828/a2f{floor}.svg' for floor in (22, 23, 24)],
+    ]
+    for drawing in a2_drawings:
+        dest = root / drawing
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(web / drawing, dest)
     preview = Path('previews/R83/方向B外形对比.svg')
     (root / preview).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(web / preview, root / preview)
@@ -111,6 +124,8 @@ def main():
               'assetLoading': 'requested resource scripts only', 'decompression': 'on-demand gzip to Blob',
               'bootstrapEagerAssetScripts': 0, 'bootstrapEagerDecompressions': 0,
               'reviewPages': list(review_pages), 'reviewPreview': str(preview),
+              'serviceTransportIntake': intake,
+              'a2ReviewDrawings': a2_drawings,
               'runtimeReport': 'window.HAIXU_OFFLINE_RUNTIME.report()'}
     out = root / '验证/R83'
     out.mkdir(parents=True, exist_ok=True)
