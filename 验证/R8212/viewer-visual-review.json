@@ -1,0 +1,35 @@
+{
+  "version": "R8.2.12",
+  "date": "2026-10-24",
+  "reviewed": true,
+  "reviewMethod": "Rendered Chrome screenshots visually inspected",
+  "geometryModifiedForScreenshots": false,
+  "views": [
+    {
+      "file": "预览图/R8212/r8212-ceo-readable-1280.png",
+      "result": "PASS",
+      "observed": "CEO room complete; rotated work desk and working display, relocated sofa and round meeting table with four actual chairs visible; original doors, walls, ceiling lights and adjacent rooms retained."
+    },
+    {
+      "file": "预览图/R8212/r8212-director_0-readable-1280.png",
+      "result": "PASS",
+      "observed": "COO office display and west filing cabinet clearly visible; existing task/visitor chairs, original storage and glass door retained."
+    },
+    {
+      "file": "预览图/R8212/r8211-ceo-readable-1280.png",
+      "result": "COMPARISON",
+      "observed": "Same camera before update shows original desk, sofa and unseated rectangular meeting table."
+    },
+    {
+      "file": "预览图/R8212/r8211-director_0-readable-1280.png",
+      "result": "COMPARISON",
+      "observed": "Same camera before update shows original desk without new screen and west cabinet."
+    },
+    {
+      "file": "预览图/R8212/main-mobile-ceo.png",
+      "result": "PASS",
+      "observed": "CEO room fits narrow mobile canvas; all four new chairs, screen and relocated sofa remain visible; toolbar fits viewport."
+    }
+  ],
+  "professionalApproval": false
+}

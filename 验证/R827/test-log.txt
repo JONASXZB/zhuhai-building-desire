@@ -1,0 +1,26 @@
+
+> zhuhai-building-desire@8.2.7 test
+> node --test scripts/test-r827-withdrawal.mjs scripts/test-r827-ui.mjs && node 源文件/validate-r827.mjs
+
+✔ Static models skip redraws and real control changes resume drawing (0.533333ms)
+✔ Animation, frame limits and blocked dialogs preserve pending redraws (0.125667ms)
+✔ The current R827 entry waits for real readiness even when historical R826 data is disabled (0.792875ms)
+✔ A changed frame anchor or misplaced guard fails rather than silently leaving the renderer unguarded (0.188333ms)
+✔ Repeated builds migrate a prior R827 cache and retain one cadence guard (0.134959ms)
+✔ Restored floor plans show original furniture and explicitly omit the withdrawn shaft footprint (0.324583ms)
+✔ The current overview is for retained bridges and keeps professional and egress limits (0.130292ms)
+✔ Published entry data points to the withdrawn whole, disables legacy shaft overlays, and routes to R827 (154.628167ms)
+✔ withdrawal removes rejected scene references and restores original furniture while retaining bridge changes (1.520375ms)
+✔ accepted mesh, material, node indexes and binary bytes are retained; input history remains unchanged (0.306042ms)
+✔ withdrawal fails closed if a retained bridge parent still references a rejected shaft addition (0.359375ms)
+✔ unexpected original node modifications outside accepted patch are rejected (0.148959ms)
+✔ current plan metadata removes obsolete SV1 acceptance and retains missing-floor coverage and bridge concept status (0.156167ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 289.791083
+{"passed":true,"checks":71,"failed":[],"professionalApproval":false}

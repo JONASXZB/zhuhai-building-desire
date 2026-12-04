@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.8 lint /Users/jonas/Documents/设计/HAIXU_R8_2_6_P0实施_2026-10-13/zhuhai-building-desire
+> node 源文件/check-delivery.mjs --syntax-only
+
+{"syntaxPassed":true,"files":130}

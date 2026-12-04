@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {clipTriangleOutsideBox,clipTrianglesOutsideBoxes} from '../源文件/r826-bridge.mjs';
+const vertex=(x,y,z)=>({world:[x,y,z],attributes:{POSITION:[x,y,z],TEXCOORD_0:[x,y]}}),area=triangles=>triangles.reduce((sum,t)=>{const [a,b,c]=t.map(v=>v.world);return sum+Math.abs((b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]))/2;},0);
+const original=[[vertex(0,0,0),vertex(4,0,0),vertex(0,4,0)],[vertex(4,0,0),vertex(4,4,0),vertex(0,4,0)]];
+const box={min:[1,1,-1],max:[3,3,1]},clipped=clipTrianglesOutsideBoxes(original,[box]);
+assert.ok(Math.abs(area(clipped)-12)<1e-8,'Facade remainder keeps every region except exact 2m x 2m portal');
+assert.ok(clipped.every(t=>t.every(v=>v.attributes.POSITION.every((x,k)=>Math.abs(x-v.world[k])<1e-8))),'Clipping interpolates original attributes consistently');
+assert.ok(clipped.every(t=>t.every(v=>v.attributes.TEXCOORD_0.every((x,k)=>Math.abs(x-v.world[k])<1e-8))),'Original facade UV coordinates survive clipping');
+assert.equal(area(clipTriangleOutsideBox(original[0],{min:[10,10,-1],max:[11,11,1]})),8,'Unrelated triangle is unchanged');
+assert.equal(clipTriangleOutsideBox(original[0],{min:[-1,-1,-1],max:[5,5,1]}).length,0,'Only a triangle fully inside the concept portal is omitted from new reference');
+assert.ok(Math.abs(area(clipTrianglesOutsideBoxes(original,[{min:[.5,.5,-1],max:[1,1,1]},{min:[2,2,-1],max:[3,3,1]}]))-14.75)<1e-8,'Two separated apertures on one long fin preserve intervening elevations');
+console.log('R826 bridge exact aperture clipping: 6 tests passed');

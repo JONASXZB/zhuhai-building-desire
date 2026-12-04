@@ -1,0 +1,204 @@
+{
+  "version": "R8.2.8",
+  "passed": true,
+  "validatedWholeSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "checks": [
+    {
+      "id": "bridge22_TRUSS_FACADE_COLUMNS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge22_EXISTING_OTHER_SOLIDS",
+      "pass": true,
+      "detail": {
+        "hits": [],
+        "intentionalDeckContacts": [
+          {
+            "member": 142077,
+            "node": 142024
+          },
+          {
+            "member": 142079,
+            "node": 142024
+          },
+          {
+            "member": 142081,
+            "node": 142024
+          },
+          {
+            "member": 142083,
+            "node": 142024
+          },
+          {
+            "member": 142085,
+            "node": 142024
+          },
+          {
+            "member": 142087,
+            "node": 142024
+          },
+          {
+            "member": 142089,
+            "node": 142024
+          },
+          {
+            "member": 142091,
+            "node": 142024
+          },
+          {
+            "member": 142093,
+            "node": 142024
+          },
+          {
+            "member": 142095,
+            "node": 142024
+          },
+          {
+            "member": 142097,
+            "node": 142024
+          }
+        ]
+      }
+    },
+    {
+      "id": "bridge22_INTERIOR_2_4M",
+      "pass": true,
+      "detail": [
+        {
+          "id": "bridge22_INTERIOR",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "bridge22_PORTALS_2_4M",
+      "pass": true,
+      "detail": [
+        {
+          "id": "bridge22_PORTAL_0",
+          "hits": []
+        },
+        {
+          "id": "bridge22_PORTAL_1",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "bridge22_MEP_RESERVATION",
+      "pass": true,
+      "detail": [
+        {
+          "id": "bridge22_MEP",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "bridge25_TRUSS_FACADE_COLUMNS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "bridge25_EXISTING_OTHER_SOLIDS",
+      "pass": true,
+      "detail": {
+        "hits": [],
+        "intentionalDeckContacts": [
+          {
+            "member": 142179,
+            "node": 142025
+          },
+          {
+            "member": 142181,
+            "node": 142025
+          },
+          {
+            "member": 142183,
+            "node": 142025
+          },
+          {
+            "member": 142185,
+            "node": 142025
+          },
+          {
+            "member": 142187,
+            "node": 142025
+          },
+          {
+            "member": 142189,
+            "node": 142025
+          },
+          {
+            "member": 142191,
+            "node": 142025
+          },
+          {
+            "member": 142193,
+            "node": 142025
+          },
+          {
+            "member": 142195,
+            "node": 142025
+          },
+          {
+            "member": 142197,
+            "node": 142025
+          },
+          {
+            "member": 142199,
+            "node": 142025
+          }
+        ]
+      }
+    },
+    {
+      "id": "bridge25_INTERIOR_2_4M",
+      "pass": true,
+      "detail": [
+        {
+          "id": "bridge25_INTERIOR",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "bridge25_PORTALS_2_4M",
+      "pass": true,
+      "detail": [
+        {
+          "id": "bridge25_PORTAL_0",
+          "hits": []
+        },
+        {
+          "id": "bridge25_PORTAL_1",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "bridge25_MEP_RESERVATION",
+      "pass": true,
+      "detail": [
+        {
+          "id": "bridge25_MEP",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "EXISTING_COLUMNS_REMAIN_ACTIVE",
+      "pass": true
+    },
+    {
+      "id": "TRUSS_HEIGHT_CONCEPT_RANGE",
+      "pass": true
+    },
+    {
+      "id": "BOTH_ENDS_SLIDING_AND_FIRE_PLANS",
+      "pass": true
+    }
+  ],
+  "professionalApproval": false
+}

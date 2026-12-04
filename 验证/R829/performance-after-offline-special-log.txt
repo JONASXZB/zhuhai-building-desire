@@ -1,0 +1,6 @@
+{"phase":"ready","label":"after","target":"offline-special","readyMs":2983.699999988079,"apiReadyMs":2981.099999964237}
+{"phase":"switch","id":"a2f7","selectMs":32.40000003576279,"firstFrameMs":117.10000002384186,"renderMs":79.80000001192093,"drawCalls":1210,"triangles":100836,"modelNodes":1603,"visibleMeshes":1185,"sceneNodes":1607,"longTasks":1}
+{"phase":"switch","id":"a2f20","selectMs":30.900000035762787,"firstFrameMs":36.30000001192093,"renderMs":4.5,"drawCalls":557,"triangles":61512,"modelNodes":718,"visibleMeshes":520,"sceneNodes":722,"longTasks":0}
+{"phase":"switch","id":"a1f7","selectMs":22.600000023841858,"firstFrameMs":379.60000002384186,"renderMs":5,"drawCalls":1436,"triangles":101064,"modelNodes":1874,"visibleMeshes":1436,"sceneNodes":1878,"longTasks":0}
+{"phase":"switch","id":"a2f7","selectMs":0.40000003576278687,"firstFrameMs":50.80000001192093,"renderMs":2.5,"drawCalls":1210,"triangles":100836,"modelNodes":1603,"visibleMeshes":1185,"sceneNodes":1607,"longTasks":0}
+{"phase":"complete","label":"after","target":"offline-special","motion":{"elapsedMs":3001.100000023842,"frames":64,"fps":21.325513978038572,"p50FrameIntervalMs":46.5,"p95FrameIntervalMs":55.10000002384186,"p95RenderMs":2.100000023841858,"pixelRatios":[1],"longTasks":0},"errors":[]}

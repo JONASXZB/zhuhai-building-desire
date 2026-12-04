@@ -1,0 +1,31 @@
+{
+  "version": "R8.2.8",
+  "checkedAt": "2026-10-15T15:36:33.674298+00:00",
+  "xmlFilesParsed": 51,
+  "identicalPublishedCopies": true,
+  "renderer": "PyMuPDF SVG renderer",
+  "representatives": [
+    "a1f5",
+    "a2f7",
+    "a2f20"
+  ],
+  "screenshots": [
+    "预览图/R828/r828-plan-a1f5.png",
+    "预览图/R828/r828-plan-a2f7.png",
+    "预览图/R828/r828-plan-a2f20.png"
+  ],
+  "visualInspection": "PASS",
+  "descriptionSource": "Final integrated 数据/R828/plans.json; original reading sofa and standing social bar corrected",
+  "finalDescriptionChecks": "PASS",
+  "browserCaptureAttempt": "Earlier Chrome screenshot timed out after fonts loaded; SVG rendered with PyMuPDF instead",
+  "limits": [
+    "A1 recorded furniture is not a complete interior plan",
+    "Full BFS is not verified",
+    "Lighting photometry is not verified"
+  ],
+  "findings": [
+    "最终三个代表图逐张查看，reading描述为原双人阅读沙发，social为原站立社交吧与高脚凳",
+    "编号、灯点、图例及页脚清晰，无截断或重叠",
+    "51张图纸已与最终plans逐项描述核对，发布副本一致"
+  ]
+}

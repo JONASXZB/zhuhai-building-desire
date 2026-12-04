@@ -1,0 +1,17 @@
+✔ WC probes reject malformed, nonfinite and reversed geometry instead of silently testing empty space (0.750042ms)
+✔ circle strip approximation covers the complete 1.5m circle and keeps floor elevation (2.021709ms)
+✔ source triangle replay rejects a new fixture penetrating a retained source wall (1.43125ms)
+✔ inflated merged source AABB cannot fabricate a WC fixture or clearance collision (0.561834ms)
+✔ clearance replay detects a contained source obstacle and an added fixture from actual scene geometry (0.257875ms)
+✔ protected service passage rejects added geometry independently of the floor probes (0.149208ms)
+✔ allowed removals come only from source WC reserves and exact legacy infill names (0.884917ms)
+✔ ambiguous source WC reserves or multiple entrance pivots fail closed (0.33075ms)
+✔ solid-angle containment follows closed mesh orientation and mirrored world placement (0.3105ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 80.914458

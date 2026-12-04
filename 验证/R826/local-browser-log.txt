@@ -1,0 +1,8 @@
+
+> zhuhai-building-desire@8.2.6 test:browser
+> node 源文件/test-r826-browser.mjs
+
+{"phase":"SPECIAL","checks":58}
+{"phase":"MASTER_CORE","state":{"ready":"true","panelDisabled":false,"r7Controls":false,"p0Controls":false,"r7API":false}}
+{"phase":"MASTER_READY"}
+{"mode":"LOCAL","passed":true,"checks":109,"failed":[],"errors":[]}

@@ -1,0 +1,2815 @@
+{
+  "version": "R8.2.12",
+  "passed": true,
+  "validatedWholeSHA": "0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52",
+  "sourceSHA": "d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077",
+  "checks": [
+    {
+      "id": "Declared mutable nodes are original unique node IDs",
+      "pass": true
+    },
+    {
+      "id": "Original nodes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 149104,
+        "current": 149375,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original meshes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 11524,
+        "current": 11540,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original accessors resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 21286,
+        "current": 21309,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original bufferViews resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 21322,
+        "current": 21345,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original materials resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 2365,
+        "current": 2375,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original textures resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original images resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original samplers resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 31,
+        "current": 31,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original binary prefix retained",
+      "pass": true
+    },
+    {
+      "id": "Patch source hash identifies exact original binary",
+      "pass": true
+    },
+    {
+      "id": "Raw glTF transforms contain finite numeric components",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Exact R8211 accepted source and source version are pinned",
+      "pass": true
+    },
+    {
+      "id": "Only source-derived executive nodes are declared mutable",
+      "pass": true
+    },
+    {
+      "id": "Only the source CEO table reference is detached",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_59271_ONLY_APPENDS_AND_TABLE_UNREFERENCE",
+      "pass": true
+    },
+    {
+      "id": "SOURCE_PARENT_111050_ONLY_APPENDS_AND_TABLE_UNREFERENCE",
+      "pass": true
+    },
+    {
+      "id": "CEO_DESK_PRECISE_AUTHORIZED_MOVE",
+      "pass": true
+    },
+    {
+      "id": "CEO_GUESTS_PRECISE_AUTHORIZED_MOVE",
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_PRECISE_AUTHORIZED_MOVE",
+      "pass": true
+    },
+    {
+      "id": "Exactly three known retained assets move",
+      "pass": true
+    },
+    {
+      "id": "All other original world transforms remain unchanged",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Only the legacy table subtree becomes inactive",
+      "pass": true
+    },
+    {
+      "id": "Every active appended node belongs only to A2 20F",
+      "pass": true
+    },
+    {
+      "id": "SV1 remains withdrawn",
+      "pass": true
+    },
+    {
+      "id": "Exactly 50 unique plan IDs and only a2f20 plan changes",
+      "pass": true
+    },
+    {
+      "id": "Every public WC record remains deeply identical",
+      "pass": true
+    },
+    {
+      "id": "Executive boundaries, columns, rooms, doors and declared routes remain unchanged",
+      "pass": true
+    },
+    {
+      "id": "Ten fixed jobs, eight offices and retained conference capacities remain",
+      "pass": true
+    },
+    {
+      "id": "CEO workstation location follows its actual moved desk; other jobs remain",
+      "pass": true
+    },
+    {
+      "id": "22–24F plan records remain explicitly uncovered and unchanged",
+      "pass": true
+    },
+    {
+      "id": "20F legacy CEO and CTO labels no longer describe ordinary shared work areas",
+      "pass": true
+    },
+    {
+      "id": "20F item inventory retains every old ID and exactly the declared additions",
+      "pass": true
+    },
+    {
+      "id": "Every other retained 20F item record remains deeply identical",
+      "pass": true
+    },
+    {
+      "id": "CEO_DESK_PLAN_ITEM_ACTUAL_RECT_LOCAL_Y_AND_OPERATION",
+      "pass": true
+    },
+    {
+      "id": "CEO_GUESTS_PLAN_ITEM_ACTUAL_RECT_LOCAL_Y_AND_OPERATION",
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_PLAN_ITEM_ACTUAL_RECT_LOCAL_Y_AND_OPERATION",
+      "pass": true
+    },
+    {
+      "id": "CEO_DESK_MONITOR_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          57.76,
+          -15.3725,
+          58.72,
+          -15.205
+        ],
+        "actualLocalY": [
+          0.7925,
+          1.38
+        ],
+        "actualWorldY": [
+          75.79249999999999,
+          76.38000000000001
+        ]
+      }
+    },
+    {
+      "id": "CTO_DESK_MONITOR_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          71.03,
+          -14.295,
+          71.99,
+          -14.1275
+        ],
+        "actualLocalY": [
+          0.7925,
+          1.38
+        ],
+        "actualWorldY": [
+          75.79249999999999,
+          76.38000000000001
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_0_DESK_MONITOR_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          48.18,
+          -15.795,
+          49.14,
+          -15.6275
+        ],
+        "actualLocalY": [
+          0.7925,
+          1.38
+        ],
+        "actualWorldY": [
+          75.79249999999999,
+          76.38000000000001
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_1_DESK_MONITOR_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          48.18,
+          -10.795,
+          49.14,
+          -10.6275
+        ],
+        "actualLocalY": [
+          0.7925,
+          1.38
+        ],
+        "actualWorldY": [
+          75.79249999999999,
+          76.38000000000001
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_2_DESK_MONITOR_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          48.18,
+          -5.795,
+          49.14,
+          -5.6275
+        ],
+        "actualLocalY": [
+          0.7925,
+          1.38
+        ],
+        "actualWorldY": [
+          75.79249999999999,
+          76.38000000000001
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_3_DESK_MONITOR_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          48.18,
+          5.205,
+          49.14,
+          5.3725
+        ],
+        "actualLocalY": [
+          0.7925,
+          1.38
+        ],
+        "actualWorldY": [
+          75.79249999999999,
+          76.38000000000001
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_4_DESK_MONITOR_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          48.18,
+          10.205,
+          49.14,
+          10.3725
+        ],
+        "actualLocalY": [
+          0.7925,
+          1.38
+        ],
+        "actualWorldY": [
+          75.79249999999999,
+          76.38000000000001
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_5_DESK_MONITOR_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          48.18,
+          15.205,
+          49.14,
+          15.3725
+        ],
+        "actualLocalY": [
+          0.7925,
+          1.38
+        ],
+        "actualWorldY": [
+          75.79249999999999,
+          76.38000000000001
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_0_FILING_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          46.15,
+          -16.1,
+          46.65,
+          -14.9
+        ],
+        "actualLocalY": [
+          0.02,
+          1.4
+        ],
+        "actualWorldY": [
+          75.02,
+          76.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_1_FILING_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          46.15,
+          -11.1,
+          46.65,
+          -9.9
+        ],
+        "actualLocalY": [
+          0.02,
+          1.4
+        ],
+        "actualWorldY": [
+          75.02,
+          76.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_2_FILING_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          46.15,
+          -6.1,
+          46.65,
+          -4.9
+        ],
+        "actualLocalY": [
+          0.02,
+          1.4
+        ],
+        "actualWorldY": [
+          75.02,
+          76.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_3_FILING_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          46.15,
+          4.9,
+          46.65,
+          6.1
+        ],
+        "actualLocalY": [
+          0.02,
+          1.4
+        ],
+        "actualWorldY": [
+          75.02,
+          76.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_4_FILING_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          46.15,
+          9.9,
+          46.65,
+          11.1
+        ],
+        "actualLocalY": [
+          0.02,
+          1.4
+        ],
+        "actualWorldY": [
+          75.02,
+          76.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "DIRECTOR_5_FILING_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          46.15,
+          14.9,
+          46.65,
+          16.1
+        ],
+        "actualLocalY": [
+          0.02,
+          1.4
+        ],
+        "actualWorldY": [
+          75.02,
+          76.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "CEO_MEETING_4_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          59.015,
+          -13.235,
+          61.285,
+          -10.965
+        ],
+        "actualLocalY": [
+          0.015,
+          1.07
+        ],
+        "actualWorldY": [
+          75.015,
+          76.07000005245209
+        ]
+      }
+    },
+    {
+      "id": "STRATEGY_AV_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          66.145,
+          -17.6365,
+          68.355,
+          -17.5625
+        ],
+        "actualLocalY": [
+          0.8475,
+          2.194
+        ],
+        "actualWorldY": [
+          75.84750002622604,
+          77.19400000572205
+        ]
+      }
+    },
+    {
+      "id": "BOARD_CREDENZA_STUDY_PLAN_AND_REAL_COMPONENT_AGREE",
+      "pass": true,
+      "detail": {
+        "actualRect": [
+          83.3,
+          9.4,
+          83.75,
+          11.2
+        ],
+        "actualLocalY": [
+          0.02,
+          1.1
+        ],
+        "actualWorldY": [
+          75.02,
+          76.10000000000001
+        ]
+      }
+    },
+    {
+      "id": "Exactly 17 expected functional additions and no metadata-only substitutions",
+      "pass": true
+    },
+    {
+      "id": "CEO_DESK_MONITOR_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          57.76,
+          75.79249999999999,
+          -15.372499999999999,
+          58.72,
+          76.38000000000001,
+          -15.204999999999998
+        ],
+        "zone": "PROJECT"
+      }
+    },
+    {
+      "id": "CEO_DESK_MONITOR_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CEO_DESK_MONITOR_FOLLOWS_RETAINED_DESK_LOCAL_COORDINATES",
+      "pass": true
+    },
+    {
+      "id": "CTO_DESK_MONITOR_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          71.03,
+          75.79249999999999,
+          -14.295,
+          71.99000000000001,
+          76.38000000000001,
+          -14.1275
+        ],
+        "zone": "FOCUS"
+      }
+    },
+    {
+      "id": "CTO_DESK_MONITOR_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CTO_DESK_MONITOR_FOLLOWS_RETAINED_DESK_LOCAL_COORDINATES",
+      "pass": true
+    },
+    {
+      "id": "DIRECTOR_0_DESK_MONITOR_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          48.18,
+          75.79249999999999,
+          -15.795,
+          49.14,
+          76.38000000000001,
+          -15.6275
+        ],
+        "zone": "DIRECTOR_0"
+      }
+    },
+    {
+      "id": "DIRECTOR_0_DESK_MONITOR_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_0_DESK_MONITOR_FOLLOWS_RETAINED_DESK_LOCAL_COORDINATES",
+      "pass": true
+    },
+    {
+      "id": "DIRECTOR_1_DESK_MONITOR_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          48.18,
+          75.79249999999999,
+          -10.795,
+          49.14,
+          76.38000000000001,
+          -10.6275
+        ],
+        "zone": "DIRECTOR_1"
+      }
+    },
+    {
+      "id": "DIRECTOR_1_DESK_MONITOR_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_1_DESK_MONITOR_FOLLOWS_RETAINED_DESK_LOCAL_COORDINATES",
+      "pass": true
+    },
+    {
+      "id": "DIRECTOR_2_DESK_MONITOR_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          48.18,
+          75.79249999999999,
+          -5.795000000000001,
+          49.14,
+          76.38000000000001,
+          -5.6275
+        ],
+        "zone": "DIRECTOR_2"
+      }
+    },
+    {
+      "id": "DIRECTOR_2_DESK_MONITOR_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_2_DESK_MONITOR_FOLLOWS_RETAINED_DESK_LOCAL_COORDINATES",
+      "pass": true
+    },
+    {
+      "id": "DIRECTOR_3_DESK_MONITOR_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          48.18,
+          75.79249999999999,
+          5.204999999999999,
+          49.14,
+          76.38000000000001,
+          5.3725
+        ],
+        "zone": "DIRECTOR_3"
+      }
+    },
+    {
+      "id": "DIRECTOR_3_DESK_MONITOR_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_3_DESK_MONITOR_FOLLOWS_RETAINED_DESK_LOCAL_COORDINATES",
+      "pass": true
+    },
+    {
+      "id": "DIRECTOR_4_DESK_MONITOR_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          48.18,
+          75.79249999999999,
+          10.205,
+          49.14,
+          76.38000000000001,
+          10.3725
+        ],
+        "zone": "DIRECTOR_4"
+      }
+    },
+    {
+      "id": "DIRECTOR_4_DESK_MONITOR_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_4_DESK_MONITOR_FOLLOWS_RETAINED_DESK_LOCAL_COORDINATES",
+      "pass": true
+    },
+    {
+      "id": "DIRECTOR_5_DESK_MONITOR_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          48.18,
+          75.79249999999999,
+          15.205,
+          49.14,
+          76.38000000000001,
+          15.3725
+        ],
+        "zone": "DIRECTOR_5"
+      }
+    },
+    {
+      "id": "DIRECTOR_5_DESK_MONITOR_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_5_DESK_MONITOR_FOLLOWS_RETAINED_DESK_LOCAL_COORDINATES",
+      "pass": true
+    },
+    {
+      "id": "DIRECTOR_0_FILING_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          46.15,
+          75.02,
+          -16.1,
+          46.65,
+          76.39999999999999,
+          -14.9
+        ],
+        "zone": "DIRECTOR_0"
+      }
+    },
+    {
+      "id": "DIRECTOR_0_FILING_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_1_FILING_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          46.15,
+          75.02,
+          -11.1,
+          46.65,
+          76.39999999999999,
+          -9.9
+        ],
+        "zone": "DIRECTOR_1"
+      }
+    },
+    {
+      "id": "DIRECTOR_1_FILING_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_2_FILING_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          46.15,
+          75.02,
+          -6.1000000000000005,
+          46.65,
+          76.39999999999999,
+          -4.8999999999999995
+        ],
+        "zone": "DIRECTOR_2"
+      }
+    },
+    {
+      "id": "DIRECTOR_2_FILING_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_3_FILING_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          46.15,
+          75.02,
+          4.8999999999999995,
+          46.65,
+          76.39999999999999,
+          6.1000000000000005
+        ],
+        "zone": "DIRECTOR_3"
+      }
+    },
+    {
+      "id": "DIRECTOR_3_FILING_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_4_FILING_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          46.15,
+          75.02,
+          9.9,
+          46.65,
+          76.39999999999999,
+          11.1
+        ],
+        "zone": "DIRECTOR_4"
+      }
+    },
+    {
+      "id": "DIRECTOR_4_FILING_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_5_FILING_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          46.15,
+          75.02,
+          14.9,
+          46.65,
+          76.39999999999999,
+          16.1
+        ],
+        "zone": "DIRECTOR_5"
+      }
+    },
+    {
+      "id": "DIRECTOR_5_FILING_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CEO_MEETING_4_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          59.01500000059605,
+          75.015,
+          -13.234999999403954,
+          61.28499999940395,
+          76.07000005245209,
+          -10.965000000596046
+        ],
+        "zone": "PROJECT"
+      }
+    },
+    {
+      "id": "CEO_MEETING_4_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "STRATEGY_AV_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          66.14499998092651,
+          75.84750002622604,
+          -17.63649999946356,
+          68.35500001907349,
+          77.19400000572205,
+          -17.562499998509885
+        ],
+        "zone": "MEET"
+      }
+    },
+    {
+      "id": "STRATEGY_AV_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "BOARD_CREDENZA_ACTUAL_BOUNDS_AND_ROOM",
+      "pass": true,
+      "detail": {
+        "actual": [
+          83.30000000000001,
+          75.02,
+          9.4,
+          83.75,
+          76.10000000000001,
+          11.200000000000001
+        ],
+        "zone": "E2"
+      }
+    },
+    {
+      "id": "BOARD_CREDENZA_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CEO_DESK_MOVED_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CEO_GUESTS_MOVED_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "STRATEGY_12_MOVED_SOURCE_TRIANGLE_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CEO_DESK_MONITOR_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CTO_DESK_MONITOR_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_0_DESK_MONITOR_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_1_DESK_MONITOR_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_2_DESK_MONITOR_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_3_DESK_MONITOR_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_4_DESK_MONITOR_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_5_DESK_MONITOR_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_0_FILING_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_1_FILING_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_2_FILING_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_3_FILING_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_4_FILING_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_5_FILING_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CEO_MEETING_4_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "STRATEGY_AV_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "BOARD_CREDENZA_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CEO_DESK_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "CEO_GUESTS_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "STRATEGY_12_CHANGED_ASSEMBLY_COLLISIONS",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_0_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_1_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_2_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_3_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_4_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DIRECTOR_5_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "PROJECT_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "MEET_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "FOCUS_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "E1_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "E2_ENTRY_CONTINUOUS_FULL_DOOR_SWEEP",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "EXEC_ARRIVAL_DECLARED_ROUTE_SEGMENT_0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "EXEC_ARRIVAL_DECLARED_ROUTE_SEGMENT_1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "EXEC_ARRIVAL_DECLARED_ROUTE_SEGMENT_2",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "BOARD_ARRIVAL_DECLARED_ROUTE_SEGMENT_0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "BOARD_ARRIVAL_DECLARED_ROUTE_SEGMENT_1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "BOARD_ARRIVAL_DECLARED_ROUTE_SEGMENT_2",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "WEST_DIRECTORS_DECLARED_ROUTE_SEGMENT_0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "WEST_DIRECTORS_DECLARED_ROUTE_SEGMENT_1",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "WEST_DIRECTORS_S_DECLARED_ROUTE_SEGMENT_0",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Every filing and board cabinet has the full recorded operating band",
+      "pass": true
+    },
+    {
+      "id": "DIRECTOR_0_FILING_FRONT_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "DIRECTOR_0_FILING_FRONT",
+          "role": "cabinet-operation",
+          "zone": "DIRECTOR_0",
+          "type": "box",
+          "bounds": [
+            46.7,
+            75.1,
+            -16.15,
+            47.7,
+            77.1,
+            -14.85
+          ],
+          "excludeIds": [
+            "DIRECTOR_0_FILING"
+          ],
+          "distance": 1,
+          "professionalApproval": false
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "DIRECTOR_1_FILING_FRONT_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "DIRECTOR_1_FILING_FRONT",
+          "role": "cabinet-operation",
+          "zone": "DIRECTOR_1",
+          "type": "box",
+          "bounds": [
+            46.7,
+            75.1,
+            -11.15,
+            47.7,
+            77.1,
+            -9.85
+          ],
+          "excludeIds": [
+            "DIRECTOR_1_FILING"
+          ],
+          "distance": 1,
+          "professionalApproval": false
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "DIRECTOR_2_FILING_FRONT_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "DIRECTOR_2_FILING_FRONT",
+          "role": "cabinet-operation",
+          "zone": "DIRECTOR_2",
+          "type": "box",
+          "bounds": [
+            46.7,
+            75.1,
+            -6.15,
+            47.7,
+            77.1,
+            -4.85
+          ],
+          "excludeIds": [
+            "DIRECTOR_2_FILING"
+          ],
+          "distance": 1,
+          "professionalApproval": false
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "DIRECTOR_3_FILING_FRONT_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "DIRECTOR_3_FILING_FRONT",
+          "role": "cabinet-operation",
+          "zone": "DIRECTOR_3",
+          "type": "box",
+          "bounds": [
+            46.7,
+            75.1,
+            4.85,
+            47.7,
+            77.1,
+            6.15
+          ],
+          "excludeIds": [
+            "DIRECTOR_3_FILING"
+          ],
+          "distance": 1,
+          "professionalApproval": false
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "DIRECTOR_4_FILING_FRONT_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "DIRECTOR_4_FILING_FRONT",
+          "role": "cabinet-operation",
+          "zone": "DIRECTOR_4",
+          "type": "box",
+          "bounds": [
+            46.7,
+            75.1,
+            9.85,
+            47.7,
+            77.1,
+            11.15
+          ],
+          "excludeIds": [
+            "DIRECTOR_4_FILING"
+          ],
+          "distance": 1,
+          "professionalApproval": false
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "DIRECTOR_5_FILING_FRONT_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "DIRECTOR_5_FILING_FRONT",
+          "role": "cabinet-operation",
+          "zone": "DIRECTOR_5",
+          "type": "box",
+          "bounds": [
+            46.7,
+            75.1,
+            14.85,
+            47.7,
+            77.1,
+            16.15
+          ],
+          "excludeIds": [
+            "DIRECTOR_5_FILING"
+          ],
+          "distance": 1,
+          "professionalApproval": false
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "CEO_MEETING_CHAIR_S_WITHDRAWAL_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "CEO_MEETING_CHAIR_S_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "seatId": "S",
+          "type": "box",
+          "bounds": [
+            59.825,
+            75.08,
+            -10.965,
+            60.475,
+            77.1,
+            -10.465
+          ],
+          "distance": 0.5,
+          "professionalApproval": false,
+          "zone": "PROJECT",
+          "excludeIds": [
+            "CEO_MEETING_4"
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "CEO_MEETING_CHAIR_E_WITHDRAWAL_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "CEO_MEETING_CHAIR_E_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "seatId": "E",
+          "type": "box",
+          "bounds": [
+            61.285,
+            75.08,
+            -12.425,
+            61.785,
+            77.1,
+            -11.775
+          ],
+          "distance": 0.5,
+          "professionalApproval": false,
+          "zone": "PROJECT",
+          "excludeIds": [
+            "CEO_MEETING_4"
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "CEO_MEETING_CHAIR_N_WITHDRAWAL_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "CEO_MEETING_CHAIR_N_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "seatId": "N",
+          "type": "box",
+          "bounds": [
+            59.825,
+            75.08,
+            -13.735,
+            60.475,
+            77.1,
+            -13.235
+          ],
+          "distance": 0.5,
+          "professionalApproval": false,
+          "zone": "PROJECT",
+          "excludeIds": [
+            "CEO_MEETING_4"
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "CEO_MEETING_CHAIR_W_WITHDRAWAL_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "CEO_MEETING_CHAIR_W_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "seatId": "W",
+          "type": "box",
+          "bounds": [
+            58.515,
+            75.08,
+            -12.425,
+            59.015,
+            77.1,
+            -11.775
+          ],
+          "distance": 0.5,
+          "professionalApproval": false,
+          "zone": "PROJECT",
+          "excludeIds": [
+            "CEO_MEETING_4"
+          ]
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "BOARD_CREDENZA_FRONT_RECORDED_OPERATION",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARD_CREDENZA_FRONT",
+          "role": "cabinet-operation",
+          "zone": "E2",
+          "type": "box",
+          "bounds": [
+            82.25,
+            75.1,
+            9.35,
+            83.25,
+            77.1,
+            11.25
+          ],
+          "excludeIds": [
+            "BOARD_CREDENZA"
+          ],
+          "distance": 1,
+          "professionalApproval": false
+        },
+        "hits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_RETAINED_CHAIRS_MATCH_FULL_ORIGINAL_VERTEX_STREAM",
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_RETAINED_CHAIRS_MATCH_FULL_ORIGINAL_VERTEX_STREAM",
+      "pass": true
+    },
+    {
+      "id": "CEO four seats correspond to four actual attached chair meshes",
+      "pass": true
+    },
+    {
+      "id": "All 32 recorded conference chairs match independently recovered geometry",
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_0_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_0_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            76.51500000059605,
+            75.08,
+            7.7550000147819524,
+            77.01500000059605,
+            77.1,
+            8.40499998521805
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_1_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_1_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            76.51500000059605,
+            75.08,
+            8.495000014781953,
+            77.01500000059605,
+            77.1,
+            9.144999985218048
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_2_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_2_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            76.51500000059605,
+            75.08,
+            9.235000014781953,
+            77.01500000059605,
+            77.1,
+            9.884999985218048
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_3_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_3_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            76.51500000059605,
+            75.08,
+            9.975000014781953,
+            77.01500000059605,
+            77.1,
+            10.624999985218048
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_4_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_4_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            76.51500000059605,
+            75.08,
+            10.715000014781953,
+            77.01500000059605,
+            77.1,
+            11.364999985218049
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_5_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_5_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            76.51500000059605,
+            75.08,
+            11.455000014781954,
+            77.01500000059605,
+            77.1,
+            12.104999985218049
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_6_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_6_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            76.51500000059605,
+            75.08,
+            12.195000014781952,
+            77.01500000059605,
+            77.1,
+            12.844999985218047
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_7_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_7_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            79.68499999940394,
+            75.08,
+            7.7550000147819524,
+            80.18499999940394,
+            77.1,
+            8.40499998521805
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_8_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_8_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            79.68499999940394,
+            75.08,
+            8.495000014781953,
+            80.18499999940394,
+            77.1,
+            9.144999985218048
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_9_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_9_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            79.68499999940394,
+            75.08,
+            9.235000014781953,
+            80.18499999940394,
+            77.1,
+            9.884999985218048
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_10_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_10_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            79.68499999940394,
+            75.08,
+            9.975000014781953,
+            80.18499999940394,
+            77.1,
+            10.624999985218048
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_11_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_11_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            79.68499999940394,
+            75.08,
+            10.715000014781953,
+            80.18499999940394,
+            77.1,
+            11.364999985218049
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_12_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_12_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            79.68499999940394,
+            75.08,
+            11.455000014781954,
+            80.18499999940394,
+            77.1,
+            12.104999985218049
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_13_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_13_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            79.68499999940394,
+            75.08,
+            12.195000014781952,
+            80.18499999940394,
+            77.1,
+            12.844999985218047
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_14_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_14_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            78.02500001478195,
+            75.08,
+            6.095000000596047,
+            78.67499998521804,
+            77.1,
+            6.595000000596047
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "BOARDROOM_16_15_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "BOARDROOM_16_15_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            78.02500001478195,
+            75.08,
+            14.004999999403953,
+            78.67499998521804,
+            77.1,
+            14.504999999403953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_0_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_0_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            65.41500000059605,
+            75.08,
+            -15.604999985218049,
+            65.91500000059605,
+            77.1,
+            -14.955000014781954
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_1_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_1_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            65.41500000059605,
+            75.08,
+            -14.864999985218049,
+            65.91500000059605,
+            77.1,
+            -14.215000014781953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_2_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_2_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            65.41500000059605,
+            75.08,
+            -14.124999985218048,
+            65.91500000059605,
+            77.1,
+            -13.475000014781953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_3_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_3_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            65.41500000059605,
+            75.08,
+            -13.384999985218048,
+            65.91500000059605,
+            77.1,
+            -12.735000014781953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_4_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_4_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            65.41500000059605,
+            75.08,
+            -12.644999985218048,
+            65.91500000059605,
+            77.1,
+            -11.995000014781953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_5_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_5_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            68.58499999940395,
+            75.08,
+            -15.604999985218049,
+            69.08499999940395,
+            77.1,
+            -14.955000014781954
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_6_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_6_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            68.58499999940395,
+            75.08,
+            -14.864999985218049,
+            69.08499999940395,
+            77.1,
+            -14.215000014781953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_7_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_7_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            68.58499999940395,
+            75.08,
+            -14.124999985218048,
+            69.08499999940395,
+            77.1,
+            -13.475000014781953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_8_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_8_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            68.58499999940395,
+            75.08,
+            -13.384999985218048,
+            69.08499999940395,
+            77.1,
+            -12.735000014781953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_9_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_9_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            68.58499999940395,
+            75.08,
+            -12.644999985218048,
+            69.08499999940395,
+            77.1,
+            -11.995000014781953
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_10_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_10_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            66.92500001478196,
+            75.08,
+            -17.264999999403955,
+            67.57499998521804,
+            77.1,
+            -16.764999999403955
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "STRATEGY_12_11_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "STRATEGY_12_11_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            66.92500001478196,
+            75.08,
+            -10.835000000596047,
+            67.57499998521804,
+            77.1,
+            -10.335000000596047
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "CEO_MEETING_4_S_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "CEO_MEETING_4_S_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            59.82500001478195,
+            75.08,
+            -10.965000000596046,
+            60.47499998521805,
+            77.1,
+            -10.465000000596046
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "CEO_MEETING_4_E_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "CEO_MEETING_4_E_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            61.28499999940395,
+            75.08,
+            -12.424999985218047,
+            61.78499999940395,
+            77.1,
+            -11.775000014781952
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "CEO_MEETING_4_N_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "CEO_MEETING_4_N_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            59.82500001478195,
+            75.08,
+            -13.734999999403954,
+            60.47499998521805,
+            77.1,
+            -13.234999999403954
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "CEO_MEETING_4_W_INDEPENDENT_0_5M_CHAIR_WITHDRAWAL",
+      "pass": true,
+      "detail": {
+        "probe": {
+          "id": "CEO_MEETING_4_W_WITHDRAWAL",
+          "role": "chair-withdrawal",
+          "type": "box",
+          "bounds": [
+            58.51500000059605,
+            75.08,
+            -12.424999985218047,
+            59.01500000059605,
+            77.1,
+            -11.775000014781952
+          ],
+          "distance": 0.5,
+          "professionalApproval": false
+        },
+        "hits": [],
+        "peerChairHits": []
+      }
+    },
+    {
+      "id": "Every conference chair has independently replayed half-metre withdrawal",
+      "pass": true
+    },
+    {
+      "id": "No engineering, full egress, acoustic, electrical or photometric approval is claimed",
+      "pass": true
+    },
+    {
+      "id": "Published alias keys exactly preserve the accepted alias inventory",
+      "pass": true
+    },
+    {
+      "id": "Every published alias except A2 20F remains deeply identical",
+      "pass": true
+    },
+    {
+      "id": "Published version, pinned source, one-floor scope and review flags are exact",
+      "pass": true
+    },
+    {
+      "id": "Published whole bytes match both content address and wholeSHA",
+      "pass": true
+    },
+    {
+      "id": "Current 20F alias is changed and names the actual floor bytes",
+      "pass": true
+    },
+    {
+      "id": "Published 20F is exactly the current whole subset including its retained core",
+      "pass": true
+    }
+  ],
+  "changedFloors": [
+    "a2f20"
+  ],
+  "derivedChairProbes": [
+    {
+      "id": "BOARDROOM_16_0_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        76.51500000059605,
+        75.08,
+        7.7550000147819524,
+        77.01500000059605,
+        77.1,
+        8.40499998521805
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_1_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        76.51500000059605,
+        75.08,
+        8.495000014781953,
+        77.01500000059605,
+        77.1,
+        9.144999985218048
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_2_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        76.51500000059605,
+        75.08,
+        9.235000014781953,
+        77.01500000059605,
+        77.1,
+        9.884999985218048
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_3_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        76.51500000059605,
+        75.08,
+        9.975000014781953,
+        77.01500000059605,
+        77.1,
+        10.624999985218048
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_4_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        76.51500000059605,
+        75.08,
+        10.715000014781953,
+        77.01500000059605,
+        77.1,
+        11.364999985218049
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_5_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        76.51500000059605,
+        75.08,
+        11.455000014781954,
+        77.01500000059605,
+        77.1,
+        12.104999985218049
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_6_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        76.51500000059605,
+        75.08,
+        12.195000014781952,
+        77.01500000059605,
+        77.1,
+        12.844999985218047
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_7_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        79.68499999940394,
+        75.08,
+        7.7550000147819524,
+        80.18499999940394,
+        77.1,
+        8.40499998521805
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_8_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        79.68499999940394,
+        75.08,
+        8.495000014781953,
+        80.18499999940394,
+        77.1,
+        9.144999985218048
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_9_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        79.68499999940394,
+        75.08,
+        9.235000014781953,
+        80.18499999940394,
+        77.1,
+        9.884999985218048
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_10_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        79.68499999940394,
+        75.08,
+        9.975000014781953,
+        80.18499999940394,
+        77.1,
+        10.624999985218048
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_11_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        79.68499999940394,
+        75.08,
+        10.715000014781953,
+        80.18499999940394,
+        77.1,
+        11.364999985218049
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_12_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        79.68499999940394,
+        75.08,
+        11.455000014781954,
+        80.18499999940394,
+        77.1,
+        12.104999985218049
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_13_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        79.68499999940394,
+        75.08,
+        12.195000014781952,
+        80.18499999940394,
+        77.1,
+        12.844999985218047
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_14_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        78.02500001478195,
+        75.08,
+        6.095000000596047,
+        78.67499998521804,
+        77.1,
+        6.595000000596047
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "BOARDROOM_16_15_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        78.02500001478195,
+        75.08,
+        14.004999999403953,
+        78.67499998521804,
+        77.1,
+        14.504999999403953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_0_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        65.41500000059605,
+        75.08,
+        -15.604999985218049,
+        65.91500000059605,
+        77.1,
+        -14.955000014781954
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_1_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        65.41500000059605,
+        75.08,
+        -14.864999985218049,
+        65.91500000059605,
+        77.1,
+        -14.215000014781953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_2_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        65.41500000059605,
+        75.08,
+        -14.124999985218048,
+        65.91500000059605,
+        77.1,
+        -13.475000014781953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_3_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        65.41500000059605,
+        75.08,
+        -13.384999985218048,
+        65.91500000059605,
+        77.1,
+        -12.735000014781953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_4_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        65.41500000059605,
+        75.08,
+        -12.644999985218048,
+        65.91500000059605,
+        77.1,
+        -11.995000014781953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_5_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        68.58499999940395,
+        75.08,
+        -15.604999985218049,
+        69.08499999940395,
+        77.1,
+        -14.955000014781954
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_6_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        68.58499999940395,
+        75.08,
+        -14.864999985218049,
+        69.08499999940395,
+        77.1,
+        -14.215000014781953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_7_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        68.58499999940395,
+        75.08,
+        -14.124999985218048,
+        69.08499999940395,
+        77.1,
+        -13.475000014781953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_8_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        68.58499999940395,
+        75.08,
+        -13.384999985218048,
+        69.08499999940395,
+        77.1,
+        -12.735000014781953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_9_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        68.58499999940395,
+        75.08,
+        -12.644999985218048,
+        69.08499999940395,
+        77.1,
+        -11.995000014781953
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_10_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        66.92500001478196,
+        75.08,
+        -17.264999999403955,
+        67.57499998521804,
+        77.1,
+        -16.764999999403955
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "STRATEGY_12_11_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        66.92500001478196,
+        75.08,
+        -10.835000000596047,
+        67.57499998521804,
+        77.1,
+        -10.335000000596047
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "CEO_MEETING_4_S_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        59.82500001478195,
+        75.08,
+        -10.965000000596046,
+        60.47499998521805,
+        77.1,
+        -10.465000000596046
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "CEO_MEETING_4_E_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        61.28499999940395,
+        75.08,
+        -12.424999985218047,
+        61.78499999940395,
+        77.1,
+        -11.775000014781952
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "CEO_MEETING_4_N_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        59.82500001478195,
+        75.08,
+        -13.734999999403954,
+        60.47499998521805,
+        77.1,
+        -13.234999999403954
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    },
+    {
+      "id": "CEO_MEETING_4_W_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "type": "box",
+      "bounds": [
+        58.51500000059605,
+        75.08,
+        -12.424999985218047,
+        59.01500000059605,
+        77.1,
+        -11.775000014781952
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "hits": [],
+      "peerChairHits": [],
+      "pass": true
+    }
+  ],
+  "meetingSeats": {
+    "board": 16,
+    "strategy": 12,
+    "ceo": 4
+  },
+  "professionalApproval": false,
+  "uncovered": [
+    {
+      "tower": "A2",
+      "floor": 22,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本次仅20F优化，不增加覆盖声明"
+    },
+    {
+      "tower": "A2",
+      "floor": 23,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本次仅20F优化，不增加覆盖声明"
+    },
+    {
+      "tower": "A2",
+      "floor": 24,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本次仅20F优化，不增加覆盖声明"
+    }
+  ],
+  "note": "概念家具、设备与使用空间表达；待建筑、结构、消防、电梯、电气及室内专业确认；未计算照度、眩光、声学或配电，不构成工程或规范合规结论"
+}

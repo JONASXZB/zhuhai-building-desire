@@ -1,0 +1,47 @@
+{
+  "version": "R8.2.9",
+  "modelWholeSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "method": "Actual R828 and R829 main viewers, same model/camera/viewport/layers, full resting detail; runtime batching enabled only after",
+  "records": [
+    {
+      "side": "before",
+      "path": "预览图/R829/a2f7-before.jpg",
+      "camera": {
+        "target": [
+          72.45,
+          25.45,
+          14.22
+        ],
+        "position": [
+          75.25,
+          27.6,
+          10.620000000000001
+        ]
+      },
+      "errors": [],
+      "visuallyReviewed": true,
+      "sha256": "66d40c50955a44527ae15e8a930d19f2d4db88663aa6a08aa09462086443203c"
+    },
+    {
+      "side": "after",
+      "path": "预览图/R829/a2f7-after.jpg",
+      "camera": {
+        "target": [
+          72.45,
+          25.45,
+          14.22
+        ],
+        "position": [
+          75.25,
+          27.6,
+          10.620000000000001
+        ]
+      },
+      "errors": [],
+      "visuallyReviewed": true,
+      "sha256": "6e99b6e360f52f73cbef16b56d14a45809a07471de4cb5b5dcf95ce5f63edafb"
+    }
+  ],
+  "passed": true,
+  "reviewNotes": "已逐张查看同相机、同图层的A2 7F近景。家具、吊灯、窗框、植物、地面颜色与位置一致；未发现运行时家具批处理引起的缺件、变形或材质偏差。此对照只覆盖所示近景，其余视图由204/206项浏览器检查覆盖。"
+}

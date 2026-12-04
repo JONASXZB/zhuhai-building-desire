@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="海序 R8.3 后勤运输替代方案与六类待核任务。">
+  <title>海序 R8.3 · 后勤运输方案比选</title>
+  <style>
+    :root{color-scheme:light;--ink:#1c3239;--muted:#536a6f;--line:#d4e2e1;--teal:#0d6b73;--pale:#eef5f2;--warn:#7b430f}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f5f8f6;color:var(--ink)}
+    a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible{outline:3px solid #127781;outline-offset:3px}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:0 auto}.topbar{padding:18px 0;border-bottom:1px solid var(--line);background:#fff}.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:13px;font-weight:800;letter-spacing:.12em;color:#184a52}.back{font-size:14px}
+    .hero{padding:66px 0 54px;background:linear-gradient(135deg,#e4f0ed,#f7faf7 65%);border-bottom:1px solid var(--line)}.eyebrow{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--teal);text-transform:uppercase}h1{font-size:clamp(32px,5vw,54px);line-height:1.15;letter-spacing:-.035em;margin:12px 0 20px}h2{font-size:clamp(24px,3.2vw,34px);line-height:1.25;margin:0 0 14px}h3{font-size:22px;line-height:1.25;margin:14px 0 4px}h4{font-size:14px;margin:22px 0 8px}.lead{max-width:760px;color:#334f55;font-size:18px}.callout{display:inline-block;background:#fff2de;border:1px solid #efd4af;color:var(--warn);border-radius:8px;padding:10px 14px;font-weight:800}.meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.meta span{background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:6px;font-size:14px}
+    main{padding:52px 0 78px}section+section{margin-top:62px}.section-intro{max-width:800px;color:var(--muted);margin:0 0 24px}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.option{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;box-shadow:0 8px 30px #173c3c08}.option-top{display:flex;align-items:center;justify-content:space-between}.option-num{font-size:32px;font-weight:800;line-height:1;color:#9cb8b6}.option-id{font-size:12px;letter-spacing:.06em;color:var(--muted);margin:0}.option ul{margin:0;padding-left:20px}.option li+li{margin-top:8px}.reject{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}.reject strong{font-size:14px}.reject p{margin:4px 0 0;color:var(--muted)}.badge{display:inline-block;background:#fff1dd;color:var(--warn);border:1px solid #eed5b0;border-radius:100px;padding:3px 10px;font-size:12px;font-weight:800;white-space:nowrap}
+    .table-scroll{overflow:auto;border:1px solid var(--line);border-radius:12px;background:#fff}table{width:100%;min-width:900px;border-collapse:collapse}th,td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}thead th{background:var(--pale);font-size:13px;white-space:nowrap}tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}tbody th{min-width:140px}.task-name{display:block}.task-name+small{display:block;color:var(--muted);font-size:11px;font-weight:400}.arrow{margin:0 5px;color:var(--teal);font-weight:800}
+    .gate{background:#eaf2ef;border-left:4px solid var(--teal);padding:24px 28px;border-radius:0 10px 10px 0}.gate p{margin:8px 0 0}.gate ul{margin:12px 0 0;padding-left:20px}.foot{padding:24px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+    .download{display:inline-flex;align-items:center;margin:0 0 22px;padding:9px 15px;border:1px solid var(--teal);border-radius:7px;background:#fff;font-weight:750}.route-list{display:grid;gap:10px}.route-card{background:#fff;border:1px solid var(--line);border-radius:9px}.route-card summary{display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;padding:14px 17px;font-weight:750}.route-card summary small{font-size:11px;color:var(--muted);font-weight:400}.route-content{padding:0 17px 18px}.route-content p{margin:10px 0}.route-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0;padding:0;list-style:none}.route-steps li{padding:10px;background:#f4f7f5;border:1px solid var(--line);border-radius:6px;font-size:13px}.route-steps strong{display:block;color:var(--warn);font-size:12px}
+    @media(max-width:750px){.hero{padding:42px 0}.options{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1160px)}main{padding-top:36px}.option{padding:20px}section+section{margin-top:44px}.route-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+<style id="r83-unified-nav-css">.r83-nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 18px;background:#eef4f1;border-bottom:1px solid #cddbd5;font:13px/1.4 system-ui,-apple-system,"PingFang SC",sans-serif}.r83-nav a{color:#184a52;text-decoration:none;padding:5px 10px;border-radius:7px;border:1px solid transparent;font-weight:600}.r83-nav a:hover{background:#dfece6}.r83-nav a[aria-current="page"]{background:#123d48;color:#fff}.r83-nav .r83-nav-right{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}.r83-nav .r83-ext{border-color:#bfd4d1;background:#fff;color:#0d6974}</style></head>
+<body><nav class="r83-nav" aria-label="R8.3 审阅导航"><a href="./r83-priorities.html">总览看板</a><a href="./direction-b-r83.html">01 外形比选</a><a href="./a2-22-24-review-r83.html">02 A2 22–24F</a><a href="./service-transport-r83.html" aria-current="page">03 后勤运输</a><a href="./bridge-fire-r83.html">04 连桥消防</a><span class="r83-nav-right"><a class="r83-ext" href="r8214-entry.html#coordination">R8.2.14 协调记录</a><a class="r83-ext" href="https://haixu-building-explorer-2.vercel.app" target="_blank" rel="noopener">在线 3D 查看器 ↗</a></span></nav>
+  <header class="topbar"><div class="wrap"><span class="brand">HAI XU / R8.3</span><a class="back" href="https://haixu-building-explorer-2.vercel.app" target="_blank" rel="noopener" title="打开在线 3D 查看器（当前审阅包不含完整离线 3D 模型）">返回大楼查看器 ↗</a></div></header>
+  <div class="hero"><div class="wrap"><div class="eyebrow">P0-01 / SERVICE TRANSPORT</div><h1>后勤运输方案比选</h1><p class="lead">六类后勤任务已列清，但垂直运输工具和连续路线尚未确定。以下两项是需要建筑、结构、消防、电梯及运营共同核对的候选方案。</p><div class="callout">全部待核 · 尚无可投用方案</div><div class="meta"><span>SV1 已撤回</span><span>候选方案 2 项，均未选定</span><span>运输任务 6 类，均未闭环</span></div></div></div>
+  <main class="wrap">
+    <section aria-labelledby="options-title"><h2 id="options-title">两个候选方向</h2><p class="section-intro">两种方案都没有指定井道或电梯。先补齐可行性资料，再决定是否更新建筑模型与运营方式。</p><div class="options">
+    <article class="option">
+      <div class="option-top"><span class="option-num">01</span><span class="badge">待核候选</span></div>
+      <h3>另选独立服务运输通道</h3>
+      <p class="option-id">NEW_INDEPENDENT_ROUTE</p>
+      <h4>缺少的关键资料</h4>
+      <ul><li>建筑提供地下收货至2F、4F、办公层、26—29F的连续通道及门位；A2 22—24F补齐完整平面</li><li>结构确认井道、底坑、顶层空间和逐层楼板开洞的可行性及影响</li><li>消防确认前室、防火分隔、排烟和竖向贯通要求</li><li>电梯厂商确认载荷、轿厢与门净尺寸、速度、停站和设备条件</li><li>运营提供食品、布草、垃圾、设备逐类峰值运量及交接制度</li></ul>
+      <div class="reject"><strong>否决条件</strong><p>任一楼层无法形成可核对的连续通道，或结构、消防、电梯专业判定不可实施</p></div>
+    </article>
+    <article class="option">
+      <div class="option-top"><span class="option-num">02</span><span class="badge">待核候选</span></div>
+      <h3>既有电梯经核准后分时服务</h3>
+      <p class="option-id">EXISTING_LIFT_CONTROLLED_USE</p>
+      <h4>缺少的关键资料</h4>
+      <ul><li>电梯厂商确认哪部梯可承担相应货物、车体、载荷及清洁要求</li><li>运营提供总部、酒店、食品、布草、垃圾、设备的分时峰值并完成叠加仿真</li><li>建筑和消防确认地下及各目的层的候梯空间、分隔、门净宽和路径</li><li>餐饮和酒店团队确认洁污分车、分时、密闭、暂存、清消和异味控制</li><li>停梯工况下证明客运和后勤均能满足选定服务指标</li></ul>
+      <div class="reject"><strong>否决条件</strong><p>梯种、卫生或消防条件不允许，或客货叠加及停梯仿真不能满足专业确定的服务指标</p></div>
+    </article></div></section>
+    <section aria-labelledby="tasks-title"><h2 id="tasks-title">六类任务的路线缺口</h2><p class="section-intro">以下起点、暂存与终点是功能需求。每一类都还缺少已核对的“起点到电梯、电梯到终点”实际路径。</p><div class="table-scroll"><table><thead><tr><th>任务</th><th>功能链</th><th>周转方式</th><th>重点核对</th><th>当前状态</th></tr></thead><tbody><tr>
+    <th scope="row"><span class="task-name">洁净食材</span><small>FOOD_CLEAN</small></th>
+    <td>地下收货/验收<span class="arrow">→</span>冷藏干货储存<span class="arrow">→</span>2F厨房/4F备餐</td>
+    <td>洁净密闭周转车</td>
+    <td>食品供应与温控、受控客货交叉、井道前室</td>
+    <td><span class="badge">路线未闭环</span></td>
+  </tr><tr>
+    <th scope="row"><span class="task-name">脏餐具</span><small>CROCKERY_DIRTY</small></th>
+    <td>2F/4F回收点<span class="arrow">→</span>脏餐具暂存<span class="arrow">→</span>洗消/垃圾外运</td>
+    <td>污物密闭车</td>
+    <td>不得与洁净出餐同批运输；核对回收门外共享空间</td>
+    <td><span class="badge">路线未闭环</span></td>
+  </tr><tr>
+    <th scope="row"><span class="task-name">洁净布草</span><small>LINEN_CLEAN</small></th>
+    <td>地下布草接收<span class="arrow">→</span>洁净布草储存<span class="arrow">→</span>26—29F工作间</td>
+    <td>洁净布草车</td>
+    <td>酒店服务梯/替代方案、每层工作间与门宽</td>
+    <td><span class="badge">路线未闭环</span></td>
+  </tr><tr>
+    <th scope="row"><span class="task-name">污布草</span><small>LINEN_DIRTY</small></th>
+    <td>26—29F回收<span class="arrow">→</span>污布草暂存<span class="arrow">→</span>地下外运</td>
+    <td>污布草密闭车</td>
+    <td>与洁净布草分车分时、清消与暂存</td>
+    <td><span class="badge">路线未闭环</span></td>
+  </tr><tr>
+    <th scope="row"><span class="task-name">垃圾</span><small>WASTE</small></th>
+    <td>厨房/客房分类收集<span class="arrow">→</span>各层密闭暂存<span class="arrow">→</span>地下垃圾交接</td>
+    <td>垃圾密闭车</td>
+    <td>异味排风、消防分隔、外运时段</td>
+    <td><span class="badge">路线未闭环</span></td>
+  </tr><tr>
+    <th scope="row"><span class="task-name">设备</span><small>EQUIPMENT</small></th>
+    <td>地下收货<span class="arrow">→</span>设备暂存<span class="arrow">→</span>办公/硬件实验室</td>
+    <td>设备搬运车</td>
+    <td>最大包装尺寸/重量、转弯、门净宽和楼板荷载</td>
+    <td><span class="badge">路线未闭环</span></td>
+  </tr></tbody></table></div></section>
+    <section aria-labelledby="evidence-title"><h2 id="evidence-title">逐段闭环与提资</h2><p class="section-intro">展开任务可逐项查看仍缺的路线证据。提资表保留已知功能描述，其余测量和专业结论字段留空，供后续核对。</p><a class="download" href="./service-transport-r83-intake.csv" download>下载六类任务提资表 CSV ↓</a><div class="route-list"><details class="route-card"><summary><span>洁净食材 <small>FOOD_CLEAN</small></span><span class="badge">4 项待核</span></summary><div class="route-content"><p><strong>功能链：</strong>地下收货/验收 → 冷藏干货储存 → 2F厨房/4F备餐</p><ol class="route-steps"><li><span>起点 → 候梯</span><strong>缺证据</strong></li><li><span>垂直运输工具</span><strong>缺证据</strong></li><li><span>出梯 → 终点</span><strong>缺证据</strong></li><li><span>洁污与交接控制</span><strong>缺证据</strong></li></ol><p><strong>运营提资：</strong>食材车外廓和总重、常温/冷藏分流、2F与4F峰值批次及到达时段、收货验收与温控交接</p><p><strong>路径提资：</strong>起点与暂存点世界坐标及门位；起点至候梯点的连续路线、最窄净宽与转弯校核；选定梯号、停站、额定载荷、轿厢及门净尺寸；出梯至目的地的连续路线、最窄净宽与转弯校核；洁污分车分时、暂存、清消和交接做法；建筑、结构、消防、电梯及运营相关专业意见。</p></div></details><details class="route-card"><summary><span>脏餐具 <small>CROCKERY_DIRTY</small></span><span class="badge">4 项待核</span></summary><div class="route-content"><p><strong>功能链：</strong>2F/4F回收点 → 脏餐具暂存 → 洗消/垃圾外运</p><ol class="route-steps"><li><span>起点 → 候梯</span><strong>缺证据</strong></li><li><span>垂直运输工具</span><strong>缺证据</strong></li><li><span>出梯 → 终点</span><strong>缺证据</strong></li><li><span>洁污与交接控制</span><strong>缺证据</strong></li></ol><p><strong>运营提资：</strong>脏餐具车外廓和总重、2F与4F回收峰值批次、洗消接收点、与洁净出餐错时及清消做法</p><p><strong>路径提资：</strong>起点与暂存点世界坐标及门位；起点至候梯点的连续路线、最窄净宽与转弯校核；选定梯号、停站、额定载荷、轿厢及门净尺寸；出梯至目的地的连续路线、最窄净宽与转弯校核；洁污分车分时、暂存、清消和交接做法；建筑、结构、消防、电梯及运营相关专业意见。</p></div></details><details class="route-card"><summary><span>洁净布草 <small>LINEN_CLEAN</small></span><span class="badge">4 项待核</span></summary><div class="route-content"><p><strong>功能链：</strong>地下布草接收 → 洁净布草储存 → 26—29F工作间</p><ol class="route-steps"><li><span>起点 → 候梯</span><strong>缺证据</strong></li><li><span>垂直运输工具</span><strong>缺证据</strong></li><li><span>出梯 → 终点</span><strong>缺证据</strong></li><li><span>洁污与交接控制</span><strong>缺证据</strong></li></ol><p><strong>运营提资：</strong>洁净布草车外廓和总重、26—29F逐层送达量及峰值批次、各层工作间门位与交接方式</p><p><strong>路径提资：</strong>起点与暂存点世界坐标及门位；起点至候梯点的连续路线、最窄净宽与转弯校核；选定梯号、停站、额定载荷、轿厢及门净尺寸；出梯至目的地的连续路线、最窄净宽与转弯校核；洁污分车分时、暂存、清消和交接做法；建筑、结构、消防、电梯及运营相关专业意见。</p></div></details><details class="route-card"><summary><span>污布草 <small>LINEN_DIRTY</small></span><span class="badge">4 项待核</span></summary><div class="route-content"><p><strong>功能链：</strong>26—29F回收 → 污布草暂存 → 地下外运</p><ol class="route-steps"><li><span>起点 → 候梯</span><strong>缺证据</strong></li><li><span>垂直运输工具</span><strong>缺证据</strong></li><li><span>出梯 → 终点</span><strong>缺证据</strong></li><li><span>洁污与交接控制</span><strong>缺证据</strong></li></ol><p><strong>运营提资：</strong>污布草车外廓和总重、26—29F逐层回收量及峰值批次、密闭暂存与洁净布草错时清消做法</p><p><strong>路径提资：</strong>起点与暂存点世界坐标及门位；起点至候梯点的连续路线、最窄净宽与转弯校核；选定梯号、停站、额定载荷、轿厢及门净尺寸；出梯至目的地的连续路线、最窄净宽与转弯校核；洁污分车分时、暂存、清消和交接做法；建筑、结构、消防、电梯及运营相关专业意见。</p></div></details><details class="route-card"><summary><span>垃圾 <small>WASTE</small></span><span class="badge">4 项待核</span></summary><div class="route-content"><p><strong>功能链：</strong>厨房/客房分类收集 → 各层密闭暂存 → 地下垃圾交接</p><ol class="route-steps"><li><span>起点 → 候梯</span><strong>缺证据</strong></li><li><span>垂直运输工具</span><strong>缺证据</strong></li><li><span>出梯 → 终点</span><strong>缺证据</strong></li><li><span>洁污与交接控制</span><strong>缺证据</strong></li></ol><p><strong>运营提资：</strong>厨房及客房逐类垃圾量、密闭车外廓和总重、峰值清运时段、异味与暂存控制、地下外运交接</p><p><strong>路径提资：</strong>起点与暂存点世界坐标及门位；起点至候梯点的连续路线、最窄净宽与转弯校核；选定梯号、停站、额定载荷、轿厢及门净尺寸；出梯至目的地的连续路线、最窄净宽与转弯校核；洁污分车分时、暂存、清消和交接做法；建筑、结构、消防、电梯及运营相关专业意见。</p></div></details><details class="route-card"><summary><span>设备 <small>EQUIPMENT</small></span><span class="badge">4 项待核</span></summary><div class="route-content"><p><strong>功能链：</strong>地下收货 → 设备暂存 → 办公/硬件实验室</p><ol class="route-steps"><li><span>起点 → 候梯</span><strong>缺证据</strong></li><li><span>垂直运输工具</span><strong>缺证据</strong></li><li><span>出梯 → 终点</span><strong>缺证据</strong></li><li><span>洁污与交接控制</span><strong>缺证据</strong></li></ol><p><strong>运营提资：</strong>最大包装长宽高及总重、搬运车外廓、目的层与批次、门净宽/转弯/楼板荷载核对</p><p><strong>路径提资：</strong>起点与暂存点世界坐标及门位；起点至候梯点的连续路线、最窄净宽与转弯校核；选定梯号、停站、额定载荷、轿厢及门净尺寸；出梯至目的地的连续路线、最窄净宽与转弯校核；洁污分车分时、暂存、清消和交接做法；建筑、结构、消防、电梯及运营相关专业意见。</p></div></details></div></section>
+    <section aria-labelledby="gate-title"><h2 id="gate-title">何时能选方案</h2><div class="gate"><strong>当前决策门槛：资料不足，保持未选定。</strong><p>六类任务均取得连续路线、运力、洁污控制和结构/消防/电梯/运营专业结论后，方可选择并建模实施方案</p><ul><li>现有五梯为三部总部电梯、两部酒店电梯；服务梯用途仍未确定。</li><li>尚无厂商额定载荷、酒店和后勤峰值、实际等候时间，不能据办公室算术表判断货运余量。</li><li>食品、布草、垃圾和设备的车体、重量、批次、时段与洁污交接需要运营方确认。</li></ul></div></section>
+  </main>
+  <footer class="foot"><div class="wrap">来源：R8.2.14 后勤任务、电梯敏感性研究及问题台账；R8.3 候选方案数据。此页为概念方案审查资料，不代表工程、消防或运营批准。</div></footer>
+</body>
+</html>

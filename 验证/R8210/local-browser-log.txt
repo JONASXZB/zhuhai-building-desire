@@ -1,0 +1,5 @@
+{"phase":"SPECIAL","checks":146}
+{"phase":"MAIN_READY","checks":146}
+{"phase":"MAIN_VIEWS","checks":182}
+{"phase":"MAIN_INTERIOR","checks":192}
+{"mode":"LOCAL","passed":true,"checks":212,"failed":[],"errors":[]}

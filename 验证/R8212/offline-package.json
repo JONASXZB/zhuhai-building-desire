@@ -1,0 +1,16 @@
+{
+  "offline": "/Users/jonas/Documents/设计/HAIXU_R8_2_6_P0实施_2026-10-13/zhuhai-building-desire/海序_R8.2.12_20F高管办公室优化_离线3D查看器.html",
+  "sharedAssets": 255,
+  "manifestCounts": {
+    "海序_R8.2.12_20F高管办公室优化_专项查看器.html": 56,
+    "海序_R8.2.12_20F高管办公室优化_离线3D查看器.html": 255
+  },
+  "MiB": 180.3,
+  "requiresFolderTogether": true,
+  "externalNetworkRequired": false,
+  "assetLoading": "requested resource scripts only",
+  "decompression": "on-demand gzip to Blob",
+  "bootstrapEagerAssetScripts": 0,
+  "bootstrapEagerDecompressions": 0,
+  "runtimeReport": "window.HAIXU_OFFLINE_RUNTIME.report()"
+}

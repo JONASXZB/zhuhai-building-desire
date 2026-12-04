@@ -1,0 +1,860 @@
+{
+  "version": "R8.2.6",
+  "baselineCommit": "92b9a5d",
+  "sourceWhole": "/assets/c8b3ce80a919b07f95b5c5f9dcde5e21d5e2af686cce712e7fadd544e61c5063.glb",
+  "sourceSHA": "c8b3ce80a919b07f95b5c5f9dcde5e21d5e2af686cce712e7fadd544e61c5063",
+  "mutableNodes": [
+    67617,
+    67618,
+    67619,
+    79749,
+    79754,
+    79716,
+    85900,
+    85981,
+    86896,
+    86977,
+    88594,
+    123934,
+    123964,
+    88675,
+    138308,
+    138357,
+    90292,
+    124002,
+    124032,
+    90373,
+    138416,
+    91869,
+    124070,
+    124100,
+    91950,
+    93446,
+    124112,
+    124142,
+    93527,
+    95023,
+    124154,
+    124184,
+    95104,
+    138562,
+    96600,
+    124196,
+    124226,
+    96681,
+    138619,
+    138660,
+    98177,
+    124238,
+    124268,
+    98258,
+    138682,
+    99754,
+    124280,
+    124310,
+    99835,
+    138723,
+    101331,
+    124322,
+    124352,
+    101412,
+    138783,
+    138829,
+    102911,
+    124364,
+    124394,
+    102992,
+    138852,
+    138886,
+    104488,
+    124406,
+    124436,
+    104569,
+    138895,
+    138944,
+    106065,
+    124448,
+    124478,
+    106146,
+    139003,
+    107642,
+    124490,
+    124520,
+    107723,
+    109219,
+    124532,
+    124562,
+    109300,
+    110796,
+    124574,
+    124604,
+    110877,
+    139129,
+    139444,
+    139390,
+    117470,
+    117449,
+    117460,
+    117461,
+    117462,
+    117496,
+    118174,
+    118178,
+    118176,
+    118180,
+    118172,
+    118188,
+    118199,
+    118191,
+    118896,
+    118875,
+    118886,
+    118887,
+    118888,
+    118922,
+    119600,
+    119604,
+    119602,
+    119606,
+    119598,
+    119614,
+    119625,
+    119617,
+    120322,
+    120301,
+    120312,
+    120313,
+    120314,
+    120348,
+    121026,
+    121030,
+    121028,
+    121032,
+    121024,
+    121040,
+    121051,
+    121043,
+    121748,
+    121727,
+    121738,
+    121739,
+    121740,
+    121774,
+    122452,
+    122456,
+    122454,
+    122458,
+    122450,
+    122466,
+    122477,
+    122469,
+    66624,
+    78994,
+    122747,
+    86968,
+    87000,
+    87032,
+    117109,
+    117137,
+    117141,
+    118535,
+    118563,
+    118567,
+    119961,
+    119989,
+    119993,
+    121387,
+    121415,
+    121419,
+    62805,
+    62617,
+    56757,
+    56893,
+    57025,
+    57157,
+    57289,
+    57421,
+    57553,
+    57685,
+    57817,
+    57949,
+    58081,
+    58213,
+    58345,
+    58479,
+    58611,
+    58743,
+    58875,
+    59007,
+    59139,
+    59271,
+    59403,
+    59535,
+    59669,
+    59803,
+    59937,
+    60071,
+    60203,
+    60335,
+    60467,
+    60599,
+    500,
+    574,
+    586,
+    59536,
+    59542,
+    59938,
+    59944,
+    54209,
+    54254,
+    54258,
+    54262,
+    54266,
+    54443,
+    54489,
+    54493,
+    54497,
+    54501
+  ],
+  "originalBinaryPreserved": true,
+  "changedFloors": [
+    "a2f1",
+    "a2f2",
+    "a2f3",
+    "a2f4",
+    "a2f5",
+    "a2f6",
+    "a2f7",
+    "a2f8",
+    "a2f9",
+    "a2f10",
+    "a2f11",
+    "a2f12",
+    "a2f13",
+    "a2f14",
+    "a2f15",
+    "a2f16",
+    "a2f17",
+    "a2f18",
+    "a2f19",
+    "a2f20",
+    "a2f21",
+    "a2f25",
+    "a2f30",
+    "a2f26",
+    "a2f27",
+    "a2f28",
+    "a2f29",
+    "a2b2",
+    "a2b1",
+    "a2f22",
+    "a2f23",
+    "a2f24",
+    "link22",
+    "link25"
+  ],
+  "sceneChanges": [
+    {
+      "scene": 0,
+      "removedRoots": [
+        54521
+      ],
+      "addedRoots": [
+        142027,
+        142129
+      ],
+      "originalNodeResourcesRetained": true,
+      "reason": "Replace obsolete multi-storey concept frame reference with two independent Scheme A concept roots",
+      "professionalStatus": "待结构/消防/电梯专业确认"
+    }
+  ],
+  "replacements": [
+    {
+      "sourceNode": 501,
+      "sourceName": "Blue_green_glass_band_82",
+      "sourceMesh": 2227,
+      "replacementNode": 142011,
+      "replacementMesh": 10649,
+      "parent": 500,
+      "apertures": [
+        {
+          "min": [
+            15.3,
+            82.80199999999999,
+            -6.32
+          ],
+          "max": [
+            16.1,
+            85.66,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 30,
+          "replacementTriangles": 62,
+          "material": 596,
+          "materialName": "HAIXU_12F_Exterior_Glazing"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 502,
+      "sourceName": "Horizontal_spandrel_82",
+      "sourceMesh": 2228,
+      "replacementNode": 142012,
+      "replacementMesh": 10650,
+      "parent": 500,
+      "apertures": [
+        {
+          "min": [
+            15.3,
+            82.80199999999999,
+            -6.32
+          ],
+          "max": [
+            16.1,
+            85.66,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 30,
+          "replacementTriangles": 64,
+          "material": 1,
+          "materialName": "Champagne anodized aluminium"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 575,
+      "sourceName": "Blue_green_glass_band_94",
+      "sourceMesh": 2233,
+      "replacementNode": 142013,
+      "replacementMesh": 10651,
+      "parent": 574,
+      "apertures": [
+        {
+          "min": [
+            15.3,
+            94.502,
+            -6.32
+          ],
+          "max": [
+            16.1,
+            97.36,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 30,
+          "replacementTriangles": 62,
+          "material": 596,
+          "materialName": "HAIXU_12F_Exterior_Glazing"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 576,
+      "sourceName": "Horizontal_spandrel_94",
+      "sourceMesh": 2234,
+      "replacementNode": 142014,
+      "replacementMesh": 10652,
+      "parent": 574,
+      "apertures": [
+        {
+          "min": [
+            15.3,
+            94.502,
+            -6.32
+          ],
+          "max": [
+            16.1,
+            97.36,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 30,
+          "replacementTriangles": 64,
+          "material": 1,
+          "materialName": "Champagne anodized aluminium"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 642,
+      "sourceName": "Vertical_aluminium_fin_56",
+      "sourceMesh": 2235,
+      "replacementNode": 142015,
+      "replacementMesh": 10653,
+      "parent": 586,
+      "apertures": [
+        {
+          "min": [
+            15.3,
+            82.80199999999999,
+            -6.32
+          ],
+          "max": [
+            16.1,
+            85.66,
+            -3.68
+          ]
+        },
+        {
+          "min": [
+            15.3,
+            94.502,
+            -6.32
+          ],
+          "max": [
+            16.1,
+            97.36,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 28,
+          "replacementTriangles": 68,
+          "material": 1,
+          "materialName": "Champagne anodized aluminium"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 59538,
+      "sourceName": "A2 structure / Pearl-silver futuristic folded facade",
+      "sourceMesh": 2586,
+      "replacementNode": 142016,
+      "replacementMesh": 10654,
+      "parent": 59536,
+      "apertures": [
+        {
+          "min": [
+            45.7,
+            82.80199999999999,
+            -6.32
+          ],
+          "max": [
+            46.2,
+            85.66,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 1308,
+          "replacementTriangles": 2160,
+          "material": 903,
+          "materialName": "Pearl-silver futuristic folded facade"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 59550,
+      "sourceName": "A2 glass / Low-reflection smoke-blue glass",
+      "sourceMesh": 2588,
+      "replacementNode": 142017,
+      "replacementMesh": 10655,
+      "parent": 59542,
+      "apertures": [
+        {
+          "min": [
+            45.7,
+            82.80199999999999,
+            -6.32
+          ],
+          "max": [
+            46.2,
+            85.66,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 84,
+          "replacementTriangles": 208,
+          "material": 905,
+          "materialName": "Low-reflection smoke-blue glass"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 59551,
+      "sourceName": "A2 glass / Dark metal",
+      "sourceMesh": 2589,
+      "replacementNode": 142018,
+      "replacementMesh": 10656,
+      "parent": 59542,
+      "apertures": [
+        {
+          "min": [
+            45.7,
+            82.80199999999999,
+            -6.32
+          ],
+          "max": [
+            46.2,
+            85.66,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 84,
+          "replacementTriangles": 120,
+          "material": 906,
+          "materialName": "Dark metal"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 59552,
+      "sourceName": "A2 glass / Brushed champagne",
+      "sourceMesh": 2590,
+      "replacementNode": 142019,
+      "replacementMesh": 10657,
+      "parent": 59542,
+      "apertures": [
+        {
+          "min": [
+            45.7,
+            82.80199999999999,
+            -6.32
+          ],
+          "max": [
+            46.2,
+            85.66,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 168,
+          "replacementTriangles": 328,
+          "material": 907,
+          "materialName": "Brushed champagne"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 59940,
+      "sourceName": "A2 structure / Pearl-silver futuristic folded facade",
+      "sourceMesh": 2586,
+      "replacementNode": 142020,
+      "replacementMesh": 10658,
+      "parent": 59938,
+      "apertures": [
+        {
+          "min": [
+            45.7,
+            94.502,
+            -6.32
+          ],
+          "max": [
+            46.2,
+            97.36,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 1308,
+          "replacementTriangles": 2160,
+          "material": 903,
+          "materialName": "Pearl-silver futuristic folded facade"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 59952,
+      "sourceName": "A2 glass / Low-reflection smoke-blue glass",
+      "sourceMesh": 2588,
+      "replacementNode": 142021,
+      "replacementMesh": 10659,
+      "parent": 59944,
+      "apertures": [
+        {
+          "min": [
+            45.7,
+            94.502,
+            -6.32
+          ],
+          "max": [
+            46.2,
+            97.36,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 84,
+          "replacementTriangles": 208,
+          "material": 905,
+          "materialName": "Low-reflection smoke-blue glass"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 59953,
+      "sourceName": "A2 glass / Dark metal",
+      "sourceMesh": 2589,
+      "replacementNode": 142022,
+      "replacementMesh": 10660,
+      "parent": 59944,
+      "apertures": [
+        {
+          "min": [
+            45.7,
+            94.502,
+            -6.32
+          ],
+          "max": [
+            46.2,
+            97.36,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 84,
+          "replacementTriangles": 120,
+          "material": 906,
+          "materialName": "Dark metal"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 59954,
+      "sourceName": "A2 glass / Brushed champagne",
+      "sourceMesh": 2590,
+      "replacementNode": 142023,
+      "replacementMesh": 10661,
+      "parent": 59944,
+      "apertures": [
+        {
+          "min": [
+            45.7,
+            94.502,
+            -6.32
+          ],
+          "max": [
+            46.2,
+            97.36,
+            -3.68
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "sourceTriangles": 168,
+          "replacementTriangles": 328,
+          "material": 907,
+          "materialName": "Brushed champagne"
+        }
+      ],
+      "resourceRetained": true,
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 54521,
+      "sourceName": "UPPER_CONNECTION_CONCEPT_FRAME",
+      "parent": null,
+      "scene": 0,
+      "replacementNode": null,
+      "resourceRetained": true,
+      "reason": "Superseded multi-storey conceptual frame; independent 22F/25F Scheme A trusses added",
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 54210,
+      "sourceName": "Actual connecting deck",
+      "sourceMesh": 2406,
+      "replacementNode": 142024,
+      "replacementMesh": 2406,
+      "parent": 54209,
+      "resourceRetained": true,
+      "reason": "Same deck mesh/material re-instanced at 29.98m to express 10mm end gaps at 16m/46m connection axes",
+      "status": "待结构/消防/电梯专业确认"
+    },
+    {
+      "sourceNode": 54444,
+      "sourceName": "Actual connecting deck",
+      "sourceMesh": 2406,
+      "replacementNode": 142025,
+      "replacementMesh": 2406,
+      "parent": 54443,
+      "resourceRetained": true,
+      "reason": "Same deck mesh/material re-instanced at 29.98m to express 10mm end gaps at 16m/46m connection axes",
+      "status": "待结构/消防/电梯专业确认"
+    }
+  ],
+  "professionalApproval": false,
+  "note": "待结构/消防/电梯专业确认",
+  "whole": "/assets/8eef36260e767de192984ba95b0072f394e9b09c47d0f19079885be59c8f6dcb.glb",
+  "assetUpdates": {
+    "a2f1": "/assets/3fd1aed44a45e625ab505f1c7d22dbda4a548c035bb8b30582a27247f6fa5080.glb",
+    "a2f2": "/assets/9dc0d81e8770a32acf87b4330cf01896085fa64ac5f8b8ca8215513cc51c2689.glb",
+    "a2f3": "/assets/7cd6e8c242ae44f9b50a4617e6cbb6e5c92fe943ded98ad496ba0882d2803f1d.glb",
+    "a2f4": "/assets/7ef36417bd99c82d8c945ceb136110b3d00afd983371511c81d8c188c90f0ee0.glb",
+    "a2f5": "/assets/69cbd8e0582c68c9e6f11375b218bcb2183a87546f0e2cc931b513f3c830153d.glb",
+    "a2f6": "/assets/fbea808d427cf40b7ad1348510cc1baaecdf0dece575e830e31d421f9ace01ac.glb",
+    "a2f7": "/assets/37be6e9ff520d06a6ac9f2c2ebbb419f93316431db507de36a33011001277b86.glb",
+    "a2f8": "/assets/d82aa7a0b7697d296a30dce4aa8a12f163260a0b6110783a18a0618b88ef7530.glb",
+    "a2f9": "/assets/af42c41f70f2bbd96b95113f044499c09f04d1f3f4c7eb4e9f9766d1ceea15e4.glb",
+    "a2f10": "/assets/d7fed83b061bc42f407bbd29c7b6d675c0f3ebebf1b20cd4549686d83ff307a5.glb",
+    "a2f11": "/assets/04518a26ddbb70b9341bae9a1d0effcdc7a2415e35ea8adfd04677e3c818f29f.glb",
+    "a2f12": "/assets/93dd7f66f52c38ed35138f8178bfc8db45ea590e02b60e42a846d3ba15714a43.glb",
+    "a2f13": "/assets/732206b5f05f3fab435efff7a1a3984d7276871783637c95a323dcd5369b5611.glb",
+    "a2f14": "/assets/2de12f98a2764f1a0705f6f5aea4196b803029a88cb0ad60c5012d788c02577e.glb",
+    "a2f15": "/assets/9d4a9797c42e23eac4839a558a65ad4a947b4cf1b6a137fdbcf2892fd131748e.glb",
+    "a2f16": "/assets/23b4ae307733434659c342d4900d4e0a094aebc08446cb4c8202afacfd43c6b3.glb",
+    "a2f17": "/assets/faa1a3a5926c25a65762b760bb7ba5e3fe8c069bfc44027c65de14dfd4bb13e7.glb",
+    "a2f18": "/assets/cf64e781deb282fad70ffdafcc79c72ef6f4112aff8fec38f890bb68ef4dceca.glb",
+    "a2f19": "/assets/4c1fee9fb20d2e73f80d3730188921efaf267f7ee7e265edc14924fc07c921e5.glb",
+    "a2f20": "/assets/d7b94d826f1ae60d4e99a133f0c8067fbf92ca6da2ffbe4f7e5cf00736554426.glb",
+    "a2f21": "/assets/55857b6c0f9eda33bd3d73555744ca93de137ad65600bef7c8368e0bd1956a02.glb",
+    "a2f25": "/assets/afe5bb66d75970efdd1d1388bace87c7240d90e787a96839d40d48d74035248a.glb",
+    "a2f30": "/assets/d45a6a6450e2da19060509897063fe88016d5fc0fb1e767d1805a5059f28ae2f.glb",
+    "a2f26": "/assets/8d804c2b3e4a8ba1f10284f74c72ff3873b06d15112122f0ef0a00c4c9170dc2.glb",
+    "a2f27": "/assets/bfd36a5f189e088dc2d91d8c49f9a18a946fe13834ac5bebcc29f553bb23ab60.glb",
+    "a2f28": "/assets/3edc97afb5302bbbe28293e21a701b01a84ce1afae249bbbdf6d057c32c5ae74.glb",
+    "a2f29": "/assets/bd36eb43922afe1b02b72eed904e1d9d7209a75288552344198c59da50f0e734.glb",
+    "a2b2": "/assets/94a45666a811ef9079d1e1a16037d7ff303f73588c58545e442848154d8a23ec.glb",
+    "a2b1": "/assets/3c159ef6ee6b79eb3883cbfb9c6fb5f8ff97cda4cf93bc27ff81630d3a9de721.glb",
+    "a2f22": "/assets/458f1eb372e4d260ec3a111193e6c63062cb58dfa026559e42608d09dab2a27d.glb",
+    "a2f23": "/assets/74d693f648ce3cdc5951e12483e4c7bd80c5207b6f1c5807542750d84918cf79.glb",
+    "a2f24": "/assets/21b76b8219fcd802a76a8376da505deb3a902b8abec32f0b06c90c47068e5f1e.glb",
+    "link22": "/assets/38a0c38e4203f8b6fae9ba43941459e11f9a1b1d5e0189179c1161f2236062ee.glb",
+    "link25": "/assets/bf513bff33c063efe9e2bb59f56f1064f0ba8470813fefd3b5076a121f279c9b.glb",
+    "p0overview": "/assets/457ad56d64c64a31523e2423dcb4201df42c596a7a6bba1e4e6be225e668ce9f.glb"
+  },
+  "wholeCompressedSource": "数据/R826/whole-source.glb.gz",
+  "overviewRootNames": [
+    "R826_66663_SERVICE entry 待结构/消防/电梯专业确认",
+    "R826_SV1_1F",
+    "R826_SV1_2F",
+    "R826_ROUTE_2F_CLEAN_TO_SV1",
+    "R826_ROUTE_2F_DIRTY_TO_SV1",
+    "R826_SV1_3F",
+    "R826_SV1_4F",
+    "R826_ROUTE_4F_CLEAN_TO_SV1",
+    "R826_ROUTE_4F_DIRTY_TO_SV1",
+    "R826_SV1_5F",
+    "R826_SV1_6F",
+    "R826_SV1_7F",
+    "R826_SV1_8F",
+    "R826_SV1_9F",
+    "R826_SV1_10F",
+    "R826_SV1_11F",
+    "R826_SV1_12F",
+    "R826_SV1_13F",
+    "R826_SV1_14F",
+    "R826_SV1_15F",
+    "R826_SV1_16F",
+    "R826_SV1_17F",
+    "R826_SV1_18F",
+    "R826_SV1_19F",
+    "R826_SV1_20F",
+    "R826_SV1_21F",
+    "R826_SV1_22F",
+    "R826_SV1_23F",
+    "R826_SV1_24F",
+    "R826_SV1_25F",
+    "R826_118173_2606_BATH wet floor 待结构/消防/电梯专业确认",
+    "R826_118175_Wet wall north 待结构/消防/电梯专业确认",
+    "R826_118177_Wet wall east 待结构/消防/电梯专业确认",
+    "R826_118179_Wet wall west 待结构/消防/电梯专业确认",
+    "R826_118181_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_118182_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_118183_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_118184_2606_BATH_DOOR 待结构/消防/电梯专业确认",
+    "R826_SV1_26F",
+    "R826_ROUTE_26F_CLEAN_LINEN_TO_SV1",
+    "R826_ROUTE_26F_USED_LINEN_TO_SV1",
+    "R826_119599_2706_BATH wet floor 待结构/消防/电梯专业确认",
+    "R826_119601_Wet wall north 待结构/消防/电梯专业确认",
+    "R826_119603_Wet wall east 待结构/消防/电梯专业确认",
+    "R826_119605_Wet wall west 待结构/消防/电梯专业确认",
+    "R826_119607_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_119608_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_119609_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_119610_2706_BATH_DOOR 待结构/消防/电梯专业确认",
+    "R826_SV1_27F",
+    "R826_ROUTE_27F_CLEAN_LINEN_TO_SV1",
+    "R826_ROUTE_27F_USED_LINEN_TO_SV1",
+    "R826_121025_2806_BATH wet floor 待结构/消防/电梯专业确认",
+    "R826_121027_Wet wall north 待结构/消防/电梯专业确认",
+    "R826_121029_Wet wall east 待结构/消防/电梯专业确认",
+    "R826_121031_Wet wall west 待结构/消防/电梯专业确认",
+    "R826_121033_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_121034_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_121035_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_121036_2806_BATH_DOOR 待结构/消防/电梯专业确认",
+    "R826_SV1_28F",
+    "R826_ROUTE_28F_CLEAN_LINEN_TO_SV1",
+    "R826_ROUTE_28F_USED_LINEN_TO_SV1",
+    "R826_122451_2906_BATH wet floor 待结构/消防/电梯专业确认",
+    "R826_122453_Wet wall north 待结构/消防/电梯专业确认",
+    "R826_122455_Wet wall east 待结构/消防/电梯专业确认",
+    "R826_122457_Wet wall west 待结构/消防/电梯专业确认",
+    "R826_122459_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_122460_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_122461_Wet wall entry 待结构/消防/电梯专业确认",
+    "R826_122462_2906_BATH_DOOR 待结构/消防/电梯专业确认",
+    "R826_SV1_29F",
+    "R826_ROUTE_29F_CLEAN_LINEN_TO_SV1",
+    "R826_ROUTE_29F_USED_LINEN_TO_SV1",
+    "R826_SV1_30F",
+    "R826_bridge22_deck_10mm_end_gaps 待结构/消防/电梯专业确认",
+    "R826_bridge25_deck_10mm_end_gaps 待结构/消防/电梯专业确认",
+    "R826_SV1_B1",
+    "R826_ROUTE_B1_UNLOADING_TO_SV1",
+    "R826_SV1_B2",
+    "R826_ROUTE_B2_UNLOADING_TO_SV1",
+    "R826_SV1_PIT_1_5M_CONCEPT",
+    "R826_bridge22 待结构/消防/电梯专业确认",
+    "R826_bridge25 待结构/消防/电梯专业确认"
+  ]
+}

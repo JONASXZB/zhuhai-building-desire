@@ -1,0 +1,608 @@
+{
+  "version": "R8.2.6",
+  "implemented": false,
+  "professionalApproval": false,
+  "studies": [
+    {
+      "floor": 26,
+      "room": "2606",
+      "bathNode": 118172,
+      "bathRoot": "2606_BATH",
+      "actualBounds": {
+        "min": [
+          70.34,
+          98.4,
+          -17.759999999999998
+        ],
+        "max": [
+          73.76,
+          101.45000000000002,
+          -13.535
+        ]
+      },
+      "actualFootprint": [
+        70.34,
+        -17.759999999999998,
+        73.76,
+        -13.535
+      ],
+      "originalRoomRect": [
+        67,
+        -18,
+        74,
+        -10
+      ],
+      "shaftRect": [
+        69,
+        -16,
+        72,
+        -13
+      ],
+      "rigidPlacementSearch": {
+        "method": "rigid whole wet-room footprint, angle0..165deg/15deg, centres0.15m grid,50mmwall/shaftmargin; conservative whole-functional footprint test",
+        "tested": 29256,
+        "contained": 3514,
+        "shaftClearPlacements": 0,
+        "scope": "bounded concept placement search, not an engineering or mathematical exhaustive proof"
+      },
+      "attempts": [
+        {
+          "name": "north",
+          "delta": [
+            0,
+            0,
+            -2.2
+          ],
+          "rotationYDeg": 0,
+          "reason": "越过北幕墙及北边结构范围"
+        },
+        {
+          "name": "south",
+          "delta": [
+            0,
+            0,
+            3.5
+          ],
+          "rotationYDeg": 0,
+          "reason": "跨过原z=-10客房前墙并侵占公共环廊"
+        },
+        {
+          "name": "west",
+          "delta": [
+            -3,
+            0,
+            0
+          ],
+          "rotationYDeg": 0,
+          "reason": "侵入客房05及原party wall x=67"
+        },
+        {
+          "name": "east",
+          "delta": [
+            1.8,
+            0,
+            0
+          ],
+          "rotationYDeg": 0,
+          "reason": "侵入客房09及原party wall x=74"
+        },
+        {
+          "name": "rotate90_front",
+          "delta": [
+            -2,
+            0,
+            4
+          ],
+          "rotationYDeg": 90,
+          "reason": "3.42m深度大于井道以南3m空带；侵占前墙/走廊"
+        }
+      ],
+      "smallestExceptionProposal": {
+        "status": "NOT_IMPLEMENTED_USER_SCOPE_REQUIRED",
+        "type": "L_SHAPED_WET_FUNCTION_BOUNDARY",
+        "proposedWetPolygon": [
+          [
+            70.4,
+            -17.7
+          ],
+          [
+            73.7,
+            -17.7
+          ],
+          [
+            73.7,
+            -13.6
+          ],
+          [
+            72.15,
+            -13.6
+          ],
+          [
+            72.15,
+            -16.15
+          ],
+          [
+            70.4,
+            -16.15
+          ]
+        ],
+        "retainFixtures": [
+          "原北侧vanity atx70.675..71.725,z-17.63..-16.975",
+          "原东侧WC atx72.2..72.7,z-17.57..-16.85",
+          "原东侧shower atx72.405..73.56,z-16..-14.8"
+        ],
+        "newDoor": {
+          "hinge": [
+            72.3,
+            -13.6
+          ],
+          "shutEnd": [
+            73.4,
+            -13.6
+          ],
+          "width": 1.1
+        },
+        "requiredBeyondCurrentRedline": [
+          "将原西湿墙井道范围片段解除引用后追加L形局部边界",
+          "原湿区入口移至东侧段，原形状不再是完整刚体平移",
+          "供排水、防水与消防做法全部待专业复核"
+        ],
+        "resourcePolicy": "全部原墙、门、材质、fixture、accessor、binary retained；只允许经批准的局部引用替换与新几何",
+        "areaApproxM2": 9.0675,
+        "note": "待结构/消防/电梯专业确认"
+      },
+      "note": "待结构/消防/电梯专业确认"
+    },
+    {
+      "floor": 27,
+      "room": "2706",
+      "bathNode": 119598,
+      "bathRoot": "2706_BATH",
+      "actualBounds": {
+        "min": [
+          70.34,
+          102.3,
+          -17.759999999999998
+        ],
+        "max": [
+          73.76,
+          105.35000000000001,
+          -13.535
+        ]
+      },
+      "actualFootprint": [
+        70.34,
+        -17.759999999999998,
+        73.76,
+        -13.535
+      ],
+      "originalRoomRect": [
+        67,
+        -18,
+        74,
+        -10
+      ],
+      "shaftRect": [
+        69,
+        -16,
+        72,
+        -13
+      ],
+      "rigidPlacementSearch": {
+        "method": "rigid whole wet-room footprint, angle0..165deg/15deg, centres0.15m grid,50mmwall/shaftmargin; conservative whole-functional footprint test",
+        "tested": 29256,
+        "contained": 3514,
+        "shaftClearPlacements": 0,
+        "scope": "bounded concept placement search, not an engineering or mathematical exhaustive proof"
+      },
+      "attempts": [
+        {
+          "name": "north",
+          "delta": [
+            0,
+            0,
+            -2.2
+          ],
+          "rotationYDeg": 0,
+          "reason": "越过北幕墙及北边结构范围"
+        },
+        {
+          "name": "south",
+          "delta": [
+            0,
+            0,
+            3.5
+          ],
+          "rotationYDeg": 0,
+          "reason": "跨过原z=-10客房前墙并侵占公共环廊"
+        },
+        {
+          "name": "west",
+          "delta": [
+            -3,
+            0,
+            0
+          ],
+          "rotationYDeg": 0,
+          "reason": "侵入客房05及原party wall x=67"
+        },
+        {
+          "name": "east",
+          "delta": [
+            1.8,
+            0,
+            0
+          ],
+          "rotationYDeg": 0,
+          "reason": "侵入客房09及原party wall x=74"
+        },
+        {
+          "name": "rotate90_front",
+          "delta": [
+            -2,
+            0,
+            4
+          ],
+          "rotationYDeg": 90,
+          "reason": "3.42m深度大于井道以南3m空带；侵占前墙/走廊"
+        }
+      ],
+      "smallestExceptionProposal": {
+        "status": "NOT_IMPLEMENTED_USER_SCOPE_REQUIRED",
+        "type": "L_SHAPED_WET_FUNCTION_BOUNDARY",
+        "proposedWetPolygon": [
+          [
+            70.4,
+            -17.7
+          ],
+          [
+            73.7,
+            -17.7
+          ],
+          [
+            73.7,
+            -13.6
+          ],
+          [
+            72.15,
+            -13.6
+          ],
+          [
+            72.15,
+            -16.15
+          ],
+          [
+            70.4,
+            -16.15
+          ]
+        ],
+        "retainFixtures": [
+          "原北侧vanity atx70.675..71.725,z-17.63..-16.975",
+          "原东侧WC atx72.2..72.7,z-17.57..-16.85",
+          "原东侧shower atx72.405..73.56,z-16..-14.8"
+        ],
+        "newDoor": {
+          "hinge": [
+            72.3,
+            -13.6
+          ],
+          "shutEnd": [
+            73.4,
+            -13.6
+          ],
+          "width": 1.1
+        },
+        "requiredBeyondCurrentRedline": [
+          "将原西湿墙井道范围片段解除引用后追加L形局部边界",
+          "原湿区入口移至东侧段，原形状不再是完整刚体平移",
+          "供排水、防水与消防做法全部待专业复核"
+        ],
+        "resourcePolicy": "全部原墙、门、材质、fixture、accessor、binary retained；只允许经批准的局部引用替换与新几何",
+        "areaApproxM2": 9.0675,
+        "note": "待结构/消防/电梯专业确认"
+      },
+      "note": "待结构/消防/电梯专业确认"
+    },
+    {
+      "floor": 28,
+      "room": "2806",
+      "bathNode": 121024,
+      "bathRoot": "2806_BATH",
+      "actualBounds": {
+        "min": [
+          70.34,
+          106.2,
+          -17.759999999999998
+        ],
+        "max": [
+          73.76,
+          109.25000000000001,
+          -13.535
+        ]
+      },
+      "actualFootprint": [
+        70.34,
+        -17.759999999999998,
+        73.76,
+        -13.535
+      ],
+      "originalRoomRect": [
+        67,
+        -18,
+        74,
+        -10
+      ],
+      "shaftRect": [
+        69,
+        -16,
+        72,
+        -13
+      ],
+      "rigidPlacementSearch": {
+        "method": "rigid whole wet-room footprint, angle0..165deg/15deg, centres0.15m grid,50mmwall/shaftmargin; conservative whole-functional footprint test",
+        "tested": 29256,
+        "contained": 3514,
+        "shaftClearPlacements": 0,
+        "scope": "bounded concept placement search, not an engineering or mathematical exhaustive proof"
+      },
+      "attempts": [
+        {
+          "name": "north",
+          "delta": [
+            0,
+            0,
+            -2.2
+          ],
+          "rotationYDeg": 0,
+          "reason": "越过北幕墙及北边结构范围"
+        },
+        {
+          "name": "south",
+          "delta": [
+            0,
+            0,
+            3.5
+          ],
+          "rotationYDeg": 0,
+          "reason": "跨过原z=-10客房前墙并侵占公共环廊"
+        },
+        {
+          "name": "west",
+          "delta": [
+            -3,
+            0,
+            0
+          ],
+          "rotationYDeg": 0,
+          "reason": "侵入客房05及原party wall x=67"
+        },
+        {
+          "name": "east",
+          "delta": [
+            1.8,
+            0,
+            0
+          ],
+          "rotationYDeg": 0,
+          "reason": "侵入客房09及原party wall x=74"
+        },
+        {
+          "name": "rotate90_front",
+          "delta": [
+            -2,
+            0,
+            4
+          ],
+          "rotationYDeg": 90,
+          "reason": "3.42m深度大于井道以南3m空带；侵占前墙/走廊"
+        }
+      ],
+      "smallestExceptionProposal": {
+        "status": "NOT_IMPLEMENTED_USER_SCOPE_REQUIRED",
+        "type": "L_SHAPED_WET_FUNCTION_BOUNDARY",
+        "proposedWetPolygon": [
+          [
+            70.4,
+            -17.7
+          ],
+          [
+            73.7,
+            -17.7
+          ],
+          [
+            73.7,
+            -13.6
+          ],
+          [
+            72.15,
+            -13.6
+          ],
+          [
+            72.15,
+            -16.15
+          ],
+          [
+            70.4,
+            -16.15
+          ]
+        ],
+        "retainFixtures": [
+          "原北侧vanity atx70.675..71.725,z-17.63..-16.975",
+          "原东侧WC atx72.2..72.7,z-17.57..-16.85",
+          "原东侧shower atx72.405..73.56,z-16..-14.8"
+        ],
+        "newDoor": {
+          "hinge": [
+            72.3,
+            -13.6
+          ],
+          "shutEnd": [
+            73.4,
+            -13.6
+          ],
+          "width": 1.1
+        },
+        "requiredBeyondCurrentRedline": [
+          "将原西湿墙井道范围片段解除引用后追加L形局部边界",
+          "原湿区入口移至东侧段，原形状不再是完整刚体平移",
+          "供排水、防水与消防做法全部待专业复核"
+        ],
+        "resourcePolicy": "全部原墙、门、材质、fixture、accessor、binary retained；只允许经批准的局部引用替换与新几何",
+        "areaApproxM2": 9.0675,
+        "note": "待结构/消防/电梯专业确认"
+      },
+      "note": "待结构/消防/电梯专业确认"
+    },
+    {
+      "floor": 29,
+      "room": "2906",
+      "bathNode": 122450,
+      "bathRoot": "2906_BATH",
+      "actualBounds": {
+        "min": [
+          70.34,
+          110.1,
+          -17.759999999999998
+        ],
+        "max": [
+          73.76,
+          113.15,
+          -13.535
+        ]
+      },
+      "actualFootprint": [
+        70.34,
+        -17.759999999999998,
+        73.76,
+        -13.535
+      ],
+      "originalRoomRect": [
+        67,
+        -18,
+        74,
+        -10
+      ],
+      "shaftRect": [
+        69,
+        -16,
+        72,
+        -13
+      ],
+      "rigidPlacementSearch": {
+        "method": "rigid whole wet-room footprint, angle0..165deg/15deg, centres0.15m grid,50mmwall/shaftmargin; conservative whole-functional footprint test",
+        "tested": 29256,
+        "contained": 3514,
+        "shaftClearPlacements": 0,
+        "scope": "bounded concept placement search, not an engineering or mathematical exhaustive proof"
+      },
+      "attempts": [
+        {
+          "name": "north",
+          "delta": [
+            0,
+            0,
+            -2.2
+          ],
+          "rotationYDeg": 0,
+          "reason": "越过北幕墙及北边结构范围"
+        },
+        {
+          "name": "south",
+          "delta": [
+            0,
+            0,
+            3.5
+          ],
+          "rotationYDeg": 0,
+          "reason": "跨过原z=-10客房前墙并侵占公共环廊"
+        },
+        {
+          "name": "west",
+          "delta": [
+            -3,
+            0,
+            0
+          ],
+          "rotationYDeg": 0,
+          "reason": "侵入客房05及原party wall x=67"
+        },
+        {
+          "name": "east",
+          "delta": [
+            1.8,
+            0,
+            0
+          ],
+          "rotationYDeg": 0,
+          "reason": "侵入客房09及原party wall x=74"
+        },
+        {
+          "name": "rotate90_front",
+          "delta": [
+            -2,
+            0,
+            4
+          ],
+          "rotationYDeg": 90,
+          "reason": "3.42m深度大于井道以南3m空带；侵占前墙/走廊"
+        }
+      ],
+      "smallestExceptionProposal": {
+        "status": "NOT_IMPLEMENTED_USER_SCOPE_REQUIRED",
+        "type": "L_SHAPED_WET_FUNCTION_BOUNDARY",
+        "proposedWetPolygon": [
+          [
+            70.4,
+            -17.7
+          ],
+          [
+            73.7,
+            -17.7
+          ],
+          [
+            73.7,
+            -13.6
+          ],
+          [
+            72.15,
+            -13.6
+          ],
+          [
+            72.15,
+            -16.15
+          ],
+          [
+            70.4,
+            -16.15
+          ]
+        ],
+        "retainFixtures": [
+          "原北侧vanity atx70.675..71.725,z-17.63..-16.975",
+          "原东侧WC atx72.2..72.7,z-17.57..-16.85",
+          "原东侧shower atx72.405..73.56,z-16..-14.8"
+        ],
+        "newDoor": {
+          "hinge": [
+            72.3,
+            -13.6
+          ],
+          "shutEnd": [
+            73.4,
+            -13.6
+          ],
+          "width": 1.1
+        },
+        "requiredBeyondCurrentRedline": [
+          "将原西湿墙井道范围片段解除引用后追加L形局部边界",
+          "原湿区入口移至东侧段，原形状不再是完整刚体平移",
+          "供排水、防水与消防做法全部待专业复核"
+        ],
+        "resourcePolicy": "全部原墙、门、材质、fixture、accessor、binary retained；只允许经批准的局部引用替换与新几何",
+        "areaApproxM2": 9.0675,
+        "note": "待结构/消防/电梯专业确认"
+      },
+      "note": "待结构/消防/电梯专业确认"
+    }
+  ],
+  "note": "待结构/消防/电梯专业确认"
+}

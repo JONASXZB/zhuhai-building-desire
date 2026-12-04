@@ -1,0 +1,59 @@
+{
+  "version": "R8.2.13",
+  "floorId": "a2f20",
+  "passed": true,
+  "professionalApproval": false,
+  "reviewedAt": "2026-10-24T09:53:11.064Z",
+  "sourceSVG": "图纸/R8213/a2f20.svg",
+  "sourcePNG": "验证/R8213/drawing-a2f20.png",
+  "sourceStudy": "数据/R8213/art-study.json",
+  "sourceLayout": "源文件/r8213-plan-svg.mjs",
+  "svgSHA": "af439e511b8724d378f96ad31cd20c9c708e26f021f17653fc2d958807143d0d",
+  "pngSHA": "bfcf829ff079ab87da9da778c474ac94707fbd65b86a529d0a9f340d1e8045bc",
+  "studySHA": "008d2b094144bba16aa263919be8f705c4b6da8fb737b514f6bf6a90db860fc1",
+  "layoutSourceSHA": "a4f9b8abb1dd3a4bc7b18707acde75749686a7c3796cdb25d93ef4282eb80a8e",
+  "render": {
+    "engine": "Playwright / local Google Chrome headless",
+    "source": "local file only",
+    "svgSize": [
+      1300,
+      1136.421
+    ],
+    "pngSize": [
+      1950,
+      1706
+    ],
+    "deviceScaleFactor": 1.5
+  },
+  "browserMeasurements": {
+    "artworkCount": 11,
+    "textCount": 76,
+    "markerTextOverlaps": [],
+    "textTextOverlaps": [],
+    "outOfCanvas": [],
+    "legend": [
+      "艺术品编号",
+      "固定岗位数",
+      "保留家具"
+    ]
+  },
+  "visualReview": {
+    "reviewedRenderedPNG": true,
+    "numberedArtworksReadable": true,
+    "roomLabelsReadable": true,
+    "legendReadable": true,
+    "professionalNotesReadable": true,
+    "scaleReadable": true,
+    "changes": [
+      "8号标记移至墙线右上侧，避开战略与法务主管标签",
+      "9号标记下移少许，避开CEO办公室标签",
+      "增加艺术品编号、固定岗位数和保留家具颜色图例"
+    ],
+    "scope": "艺术定位投影及文字布局视觉验收；不构成安装、照明或工程专业确认"
+  },
+  "tests": {
+    "command": "node --test scripts/test-r8213-build-draw.mjs",
+    "passed": 3,
+    "failed": 0
+  }
+}

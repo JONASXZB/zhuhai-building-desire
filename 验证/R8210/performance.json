@@ -1,0 +1,165 @@
+{
+  "version": "R8.2.10",
+  "modelVersion": "R8.2.8",
+  "wholeSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "baselineCommit": "2870693e43e46acfe41e588106ba9232b492cf63",
+  "method": "Same Chrome SwiftShader, 960x640, DPR1, fresh browser; real first frame, each whole/tower view rotation for approximately 3 seconds; eight pointer steps scheduled over800ms, actual acknowledgement can be slower. R829 full geometry vs explicitly labelled R8210 exterior subset; not equivalent displayed detail or a hardware FPS promise.",
+  "displayDetailsEquivalent": false,
+  "sourceModelPreserved": true,
+  "allSceneSmooth": false,
+  "metrics": {
+    "startupMs": {
+      "before": 17168.30000001192,
+      "afterWeb": 8221.300000011921,
+      "afterOffline": 7723.300000011921
+    },
+    "drag8StepsMs": {
+      "before": 82615,
+      "afterWeb": 1022,
+      "afterOffline": 1040
+    }
+  },
+  "views": [
+    {
+      "id": "whole",
+      "calls": {
+        "before": 75032,
+        "after": 1337
+      },
+      "renderedTriangles": {
+        "before": 7735714,
+        "after": 240310
+      },
+      "fps": {
+        "before": 0.18461936103198515,
+        "after": 7.33015693196702
+      },
+      "p95FrameIntervalMs": {
+        "before": 7308.600000023842,
+        "after": 146.79999995231628
+      },
+      "afterOriginalRootRestored": true,
+      "afterController": {
+        "builds": 1,
+        "cacheHits": 25,
+        "cacheMisses": 1,
+        "invalidations": 0,
+        "renders": 26,
+        "nestedRenders": 0,
+        "bypasses": 0,
+        "restores": 26,
+        "disposedGeometries": 0,
+        "sourceNodes": 88351,
+        "sourceMeshes": 70318,
+        "candidateMeshes": 3062,
+        "visibleCandidates": 3046,
+        "mergedSources": 2539,
+        "fallbackMeshes": 507,
+        "proxyMeshes": 603,
+        "triangles": 119362,
+        "signature": "{\"glass\":true,\"ceiling\":false,\"lighting\":true,\"chandeliers\":false,\"walls\":true,\"furniture\":true,\"toilets\":true,\"core\":true,\"mep\":true,\"routes\":false,\"clearances\":false,\"risk\":false,\"permissions\":false,\"night\":false,\"equipment\":true,\"combined\":false,\"restaurantDoors\":false,\"conferenceLayout\":\"classroom\",\"conferenceSplit\":false,\"conferenceDoors\":false,\"coordination\":false,\"publicWC\":true,\"wcClearances\":false,\"wcDoors\":false,\"hospitalityArt\":true,\"hospitalityRisk\":false,\"coreStairs\":true,\"coreElectrical\":true,\"coreWalls\":true,\"coreRisk\":false,\"coreRoutes\":false,\"coreClearances\":false,\"coreDoors\":false,\"coreLevel\":\"all\",\"rentalDoors\":false,\"slabs\":true,\"coreCeiling\":false,\"landscape\":true}"
+      }
+    },
+    {
+      "id": "a1whole",
+      "calls": {
+        "before": 47302,
+        "after": 915
+      },
+      "renderedTriangles": {
+        "before": 3699744,
+        "after": 57918
+      },
+      "fps": {
+        "before": 0.38810082859886014,
+        "after": 11.992005329780145
+      },
+      "p95FrameIntervalMs": {
+        "before": 3418.5,
+        "after": 87.10000002384186
+      },
+      "afterOriginalRootRestored": true,
+      "afterController": {
+        "builds": 1,
+        "cacheHits": 37,
+        "cacheMisses": 1,
+        "invalidations": 0,
+        "renders": 38,
+        "nestedRenders": 0,
+        "bypasses": 0,
+        "restores": 38,
+        "disposedGeometries": 0,
+        "sourceNodes": 43808,
+        "sourceMeshes": 35638,
+        "candidateMeshes": 1875,
+        "visibleCandidates": 1859,
+        "mergedSources": 1523,
+        "fallbackMeshes": 336,
+        "proxyMeshes": 395,
+        "triangles": 28142,
+        "signature": "{\"glass\":true,\"ceiling\":false,\"lighting\":true,\"chandeliers\":false,\"walls\":true,\"furniture\":true,\"toilets\":true,\"core\":true,\"mep\":true,\"routes\":false,\"clearances\":false,\"risk\":false,\"permissions\":false,\"night\":false,\"equipment\":true,\"combined\":false,\"restaurantDoors\":false,\"conferenceLayout\":\"classroom\",\"conferenceSplit\":false,\"conferenceDoors\":false,\"coordination\":false,\"publicWC\":true,\"wcClearances\":false,\"wcDoors\":false,\"hospitalityArt\":true,\"hospitalityRisk\":false,\"coreStairs\":true,\"coreElectrical\":true,\"coreWalls\":true,\"coreRisk\":false,\"coreRoutes\":false,\"coreClearances\":false,\"coreDoors\":false,\"coreLevel\":\"all\",\"rentalDoors\":false,\"slabs\":true,\"coreCeiling\":false,\"landscape\":true}"
+      }
+    },
+    {
+      "id": "a2whole",
+      "calls": {
+        "before": 26296,
+        "after": 264
+      },
+      "renderedTriangles": {
+        "before": 4016414,
+        "after": 129404
+      },
+      "fps": {
+        "before": 0.33120808147718805,
+        "after": 12.316910785619175
+      },
+      "p95FrameIntervalMs": {
+        "before": 4232.099999964237,
+        "after": 99.39999997615814
+      },
+      "afterOriginalRootRestored": true,
+      "afterController": {
+        "builds": 1,
+        "cacheHits": 38,
+        "cacheMisses": 1,
+        "invalidations": 0,
+        "renders": 39,
+        "nestedRenders": 0,
+        "bypasses": 0,
+        "restores": 39,
+        "disposedGeometries": 0,
+        "sourceNodes": 43335,
+        "sourceMeshes": 33722,
+        "candidateMeshes": 256,
+        "visibleCandidates": 256,
+        "mergedSources": 137,
+        "fallbackMeshes": 119,
+        "proxyMeshes": 125,
+        "triangles": 64628,
+        "signature": "{\"glass\":true,\"ceiling\":false,\"lighting\":true,\"chandeliers\":false,\"walls\":true,\"furniture\":true,\"toilets\":true,\"core\":true,\"mep\":true,\"routes\":false,\"clearances\":false,\"risk\":false,\"permissions\":false,\"night\":false,\"equipment\":true,\"combined\":false,\"restaurantDoors\":false,\"conferenceLayout\":\"classroom\",\"conferenceSplit\":false,\"conferenceDoors\":false,\"coordination\":false,\"publicWC\":true,\"wcClearances\":false,\"wcDoors\":false,\"hospitalityArt\":true,\"hospitalityRisk\":false,\"coreStairs\":true,\"coreElectrical\":true,\"coreWalls\":true,\"coreRisk\":false,\"coreRoutes\":false,\"coreClearances\":false,\"coreDoors\":false,\"coreLevel\":\"all\",\"rentalDoors\":false,\"slabs\":true,\"coreCeiling\":false,\"landscape\":true}"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "path": "performance-before.json",
+      "sha256": "ce61eb333db69c63761bee6ba069c6c208365f7b649e0d1bdfe964a4bbe2be83"
+    },
+    {
+      "path": "performance-after.json",
+      "sha256": "7f985e7926c3cc22f56e095895a1acb200fd21f596e193f53548d1633caf64f4"
+    },
+    {
+      "path": "performance-after-offline.json",
+      "sha256": "d0c815725a3d4571dbb63160e6e5c9e31fff3fcb8f8129d6909eb44e6ec39f1e"
+    }
+  ],
+  "limitations": [
+    "对照R829完整整栋和明确标注的R8210建筑外观subset，不是相同显示细节的性能对比；原室内没有删除，完整细节模式和单楼层可查看。",
+    "Chrome SwiftShader、960×640、DPR1的单次代表测量；软件渲染约7—12fps仍未达到高帧率流畅，不作硬件FPS或全设备零卡顿承诺。",
+    "整栋完整细节仍慢，初次加载仍需大GLB解析、模型准备与GPU上传；不会在靠近时自动恢复全部室内。",
+    "外观模式仅正常主相机的whole/a1whole/a2whole使用；独立绘图相机、剖切、楼层和专项保留原模型。"
+  ],
+  "professionalApproval": false
+}

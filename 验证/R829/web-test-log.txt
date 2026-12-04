@@ -1,0 +1,37 @@
+
+> zhuhai-building-desire@8.2.9 test:web
+> node --test scripts/test-web.mjs scripts/test-browser-profile.mjs
+
+✔ CI never generates preview screenshots, even in local-server mode (0.688667ms)
+✔ Local visual review keeps existing preview dimensions (0.082291ms)
+✔ Offline and online checks never generate local preview batches (0.076834ms)
+✔ A false CI flag does not change local rendering (0.402458ms)
+✔ fresh clone restores only two existing viewer input models (8.105709ms)
+✔ preflight checks binary integrity while final validation rejects stale viewer references (2.644416ms)
+✔ changed local input is preserved (3.329209ms)
+✔ new floor metadata takes precedence over frozen release history (4.57525ms)
+✔ missing browser model reference rejects deployment (1.779917ms)
+✔ corrupt hash rejects deployment (1.5995ms)
+✔ R8 viewer inputs restore both sample floors without changing R79 (3.534459ms)
+✔ R81 restores frozen R80 only and protects edited inputs (2.548875ms)
+✔ R82 viewer never restores its patched whole model under the frozen R81 filename (2.498458ms)
+✔ R827 viewer takes precedence while R826 remains available without current metadata (2.718459ms)
+✔ R827 fresh clone restores current and archived whole models while preserving edited resources (4.205ms)
+✔ R827 corrupted compressed source cannot create a published model (2.2585ms)
+✔ R828 current metadata takes precedence and its absence falls back to archived R827 (2.567625ms)
+✔ R828 fresh clone restores both versions and refuses to overwrite an edited current model (4.261834ms)
+✔ R828 checksum mismatch fails closed without publishing a partial current model (2.122875ms)
+✔ R828 invalid gzip fails closed without replacing an archived model (3.0035ms)
+✔ R829 viewer release takes priority while retaining the R828 model identity (2.014792ms)
+✔ R829 rejects altered model pins, geometry flags, and traversal metadata (2.87225ms)
+✔ R829 missing, malformed, or changed R828 gate fails closed instead of silently falling back (2.56ms)
+✔ R829 restores only committed model generations and never invents R829 geometry (2.597625ms)
+✔ R829 package scripts run the new viewer checks and retain R828 history and geometry validation (0.303708ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 110.685375

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "P0-01",
+    "title": "后勤运输",
+    "priority": "P0",
+    "status": "OPEN_PROFESSIONAL_DEPENDENCY",
+    "action": "六类后勤任务已建立，SV1保持撤回，尚无获批运输替代",
+    "acceptanceReference": "LFT-01/KIT-01"
+  },
+  {
+    "id": "P0-02",
+    "title": "桥廊支承与位移",
+    "priority": "P0",
+    "status": "OPEN_PROFESSIONAL_DEPENDENCY",
+    "action": "沿用原几何，新增反力/水平约束/位移/防火提资，不伪造支座计算",
+    "acceptanceReference": "STR-01/STR-02"
+  },
+  {
+    "id": "P0-03",
+    "title": "全楼消防疏散",
+    "priority": "P0",
+    "status": "OPEN_PROFESSIONAL_DEPENDENCY",
+    "action": "逐层覆盖与待核要求可追溯；仅新增4F局部通道验证",
+    "acceptanceReference": "FIR-01"
+  },
+  {
+    "id": "P0-04",
+    "title": "22—24F缺完整平面",
+    "priority": "P0",
+    "status": "OPEN_MISSING_SOURCE",
+    "action": "逐层UNASSESSED并列出缺失字段，未捏造房间与疏散路径",
+    "acceptanceReference": "ARC-01"
+  },
+  {
+    "id": "P1-01",
+    "title": "卫生间容量与无障碍",
+    "priority": "P1",
+    "status": "OPEN_PROFESSIONAL_DEPENDENCY",
+    "action": "已建立各层人数/现有/应配对账表，应配值待专业核定",
+    "acceptanceReference": "ARC-02"
+  },
+  {
+    "id": "P1-02",
+    "title": "员工餐厅座位",
+    "priority": "P1",
+    "status": "MODEL_FIX_VALIDATED_OPERATIONS_PENDING",
+    "action": "48→120实际座位；498人五批座位可排入，厨房电梯投用条件未通过",
+    "acceptanceReference": "KIT-01/LFT-01"
+  },
+  {
+    "id": "P1-03",
+    "title": "电梯高峰",
+    "priority": "P1",
+    "status": "OPEN_PROFESSIONAL_DEPENDENCY",
+    "action": "改用498人基数重算6工况；三梯150秒不足3人/5分钟，停一梯最慢不足27人",
+    "acceptanceReference": "LFT-01"
+  },
+  {
+    "id": "P1-04",
+    "title": "餐饮洁污与室内性能",
+    "priority": "P1",
+    "status": "OPEN_PROFESSIONAL_DEPENDENCY",
+    "action": "厨房/机电/照明/声学及艺术锚固逐项提资，现有构件保留",
+    "acceptanceReference": "KIT-01/MEP-01/INT-01/ART-01"
+  },
+  {
+    "id": "P2-01",
+    "title": "版本与资料一致性",
+    "priority": "P2",
+    "status": "IMPLEMENTED",
+    "action": "R8214当前入口、逐层索引、源SHA、修改与验证记录，独立分支和独立Drive归档",
+    "acceptanceReference": "RELEASE"
+  }
+]

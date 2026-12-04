@@ -1,0 +1,11 @@
+id,discipline,scope,requiredInputs,acceptance,status,value,approvedBy,approvalReference
+STR-01,结构,22F/25F桥廊,恒载/活载、支座反力、锚固、水平约束、防落梁,结构计算书及支座选型,AWAITING_SPECIALIST,,,
+STR-02,结构,两塔/全部桥廊,风/温度/地震下相对位移、缝宽、沉降、舒适度,位移包络及节点图；10mm示意值不得直接施工,AWAITING_SPECIALIST,,,
+FIR-01,消防,全楼,逐层用途/峰值人数、出口能力、距离、防火分区、避难和排烟,完整逐层消防设计；桥廊不计必要出口,AWAITING_SPECIALIST,,,
+ARC-01,建筑,A2 22F/23F/24F,完整墙/门/柱/家具/机电平面与世界坐标,三层逐层提供可核对的活动平面,AWAITING_SPECIALIST,,,
+ARC-02,建筑/无障碍,全楼公厕,人数/性别比例/用途及逐层无障碍设施与到达路线,洁具与无障碍配置核算，不默认仅1F充分,AWAITING_SPECIALIST,,,
+LFT-01,电梯/运营,A2五梯及后勤,厂商参数、办公/酒店/货运峰值和停梯工况,交通仿真、等候指标、服务梯替代方案与前室,AWAITING_SPECIALIST,,,
+KIT-01,餐饮/机电,2F/4F,食品流程、约5餐/分钟配餐、洗消复位、排烟补风隔油,实际运营试验及洁污完整路线,AWAITING_SPECIALIST,,,
+MEP-01,机电,办公/酒店/厨房/厕所,新风/冷负荷/竖向管线、排水坡度、防水、电力,机电系统图与综合吊顶协调,AWAITING_SPECIALIST,,,
+INT-01,室内/声学,办公和20F,照度眩光、声学、隔墙顶部封堵、喷淋配合,性能计算及实际产品参数,AWAITING_SPECIALIST,,,
+ART-01,结构/室内,20F艺术品,实物重量、锚固、柜体防倾倒、材料,安装节点与承载复核,AWAITING_SPECIALIST,,,

@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.8 build:offline
+> python3 源文件/build-offline-r828.py
+
+{"offline": "/Users/jonas/Documents/设计/HAIXU_R8_2_6_P0实施_2026-10-13/zhuhai-building-desire/海序_R8.2.8_办公室内环境_离线3D查看器.html", "sharedAssets": 223, "MiB": 139.7, "requiresFolderTogether": true, "externalNetworkRequired": false}

@@ -1,5 +1,8 @@
 """Resolve automatic CI scope using only paths in the current Git diff."""
-import os, subprocess
+import os, re, subprocess
+MODEL_SOURCE=re.compile(
+    r'源文件/(?:(?:build|integrate|validate)-r[0-9]+|'
+    r'r[0-9]+-(?:shell|plan|integrate|geometry|components|textures|resource|kit|lounge|shaft|bridge|withdrawal|interior|check-routes|audit(?:-baseline)?|wc-components))\.mjs')
 requested=os.environ.get('REQUESTED_SCOPE','auto')
 base=os.environ.get('BASE_SHA','')
 if requested!='auto':
@@ -12,7 +15,7 @@ else:
         ['git','cat-file','-e',base+':artifacts/asset-manifest.json'],capture_output=True).returncode!=0
     if bootstrap:
         scope='syntax'
-    elif any(p.startswith(('数据/','基线/')) or p in ['源文件/build-r79.mjs','源文件/integrate-r79.mjs','源文件/build-r80.mjs','源文件/r80-shell.mjs','源文件/r80-plan.mjs','源文件/r80-integrate.mjs',
+    elif any(p.startswith(('数据/','基线/')) or MODEL_SOURCE.fullmatch(p) or p in [
               '源文件/office-components.mjs','源文件/core-io.mjs','源文件/glb-append.mjs','源文件/glb-subset.mjs'] for p in paths):
         scope='floor'
     elif any(p.startswith('源文件/') and p.endswith(('.mjs','.css')) for p in paths):

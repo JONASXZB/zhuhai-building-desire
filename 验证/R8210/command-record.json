@@ -1,0 +1,87 @@
+{
+  "version": "R8.2.10",
+  "recordedAt": "2026-10-16T14:28:50.264859+00:00",
+  "branch": "codex/r8210-whole-view-performance",
+  "parent": "2870693e43e46acfe41e588106ba9232b492cf63",
+  "wholeSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "geometryRebuilt": false,
+  "commands": [
+    {
+      "command": "npm run build:web",
+      "exitCode": 0,
+      "log": "web-build-log.txt",
+      "sha256": "0474097bcc3293a9793b5defa741a45ed2c487205daf5dad217d35354a76f71f",
+      "passed": true
+    },
+    {
+      "command": "npm run build:offline",
+      "exitCode": 0,
+      "log": "offline-build-log.txt",
+      "sha256": "77db091d09446f087a8beb4b617dcf0fc0571df8be75e9f25b7626cfe69bfb9d",
+      "passed": true
+    },
+    {
+      "command": "pnpm lint",
+      "exitCode": 0,
+      "log": "pnpm-lint-log.txt",
+      "sha256": "f93f5cab990e81aa115b78c4038298cfc446d7cd070dcb7a53efe0f33bff9154",
+      "syntaxFiles": 146
+    },
+    {
+      "command": "pnpm test",
+      "exitCode": 0,
+      "log": "pnpm-test-log.txt",
+      "sha256": "aa6c459a0923471308b1771218b5e22802cc55bde2f8c3d84119b6288eced1a4",
+      "unitTests": 70,
+      "geometryChecks": 304
+    },
+    {
+      "command": "npm run test:web",
+      "exitCode": 0,
+      "log": "web-test-log.txt",
+      "sha256": "682d64f9964af756605da5a4c78f52201ef1d8c7184d9d6c17f23aec14287022",
+      "tests": 28
+    },
+    {
+      "command": "python3 scripts/test-workflow.py",
+      "exitCode": 0,
+      "log": "workflow-test-log.txt",
+      "sha256": "10f5b9565e2f8dfc466de28a71aaf26c5806f7854c2f05dde159c21557815112",
+      "tests": 29
+    },
+    {
+      "command": "npm run workflow:check",
+      "exitCode": 0,
+      "log": "workflow-contract-log.txt",
+      "sha256": "455e1b3d0c47b40a4c872af150e8206f13808631f6a319cec053054e17562aa9",
+      "passed": true
+    },
+    {
+      "command": "node 源文件/test-r8210-browser.mjs",
+      "exitCode": 0,
+      "log": "local-browser-log.txt",
+      "sha256": "db2ddfa68b9afc3e98aaf73cfbfab4d85016e320b68faca27246e8fe32de515c",
+      "checks": 212
+    },
+    {
+      "command": "node 源文件/test-r8210-browser.mjs --offline",
+      "exitCode": 0,
+      "log": "offline-browser-log.txt",
+      "sha256": "97b0097b534cf169efe2085377c9a85c8a578dc683a91386123a223359f4904a",
+      "checks": 214
+    }
+  ],
+  "measurementCommand": "node 源文件/measure-r8210-performance.mjs --label before|after [--offline]",
+  "browserEnvironment": {
+    "node": "existing bundled Node24",
+    "browser": "existing Google Chrome SwiftShader",
+    "localUrl": "http://127.0.0.1:8789",
+    "runtime": "project existing Playwright",
+    "offline": "file:// with HTTP(S) blocked"
+  },
+  "failedAttempt": "offline-initial-check.json retains 214-check first run with metadata ordering failure; corrected by head-script execution regression and final full214 rerun",
+  "notRun": {
+    "model build/integrate/draw": "viewer-only; original R828 geometry and drawings preserved"
+  },
+  "professionalApproval": false
+}

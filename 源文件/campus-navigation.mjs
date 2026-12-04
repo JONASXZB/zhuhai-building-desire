@@ -8,7 +8,7 @@ export function mountCampusNavigation({api,select}){
  const summary=document.createElement('p');summary.className='campus-summary';const nav=document.createElement('div');nav.id='campusNav';tabs.after(summary,nav);
  const legacy=document.createElement('div');legacy.hidden=true;legacy.innerHTML='<button id="r7-whole"></button><button id="r7-a2"></button><button id="r7-core"></button><button id="r7-basement"></button><select id="r7-floor"><option value=""></option>'+api.VIEWS.filter(v=>/^a2f\d+$/.test(v.id)).map(v=>`<option value="${v.id.slice(3)}">${v.id.slice(3)}</option>`).join('')+'</select><select id="r7-link"><option value=""></option>'+[13,22,23,24,25].map(f=>`<option>${f}</option>`).join('')+'</select>';
  left.append(legacy);const groundOptions=$('#groundAControls');if(groundOptions)$('#viewControls').append(groundOptions);
- let mode='overview';const special=new Set(['store','cafe','r6local','r6podium','r5ground']);
+ let mode='overview';const special=new Set(['store','cafe','r6local','r6podium','r5ground','p0overview']);
  const classify=id=>['whole','a1whole','a2whole','campus','section','floorcut','lifts'].includes(id)?'overview':id==='underground'||id.startsWith('link')||id==='a2core'?'links':(id.startsWith('a2f')||/^a2b[12]$/.test(id))?'a2':special.has(id)||id.startsWith('special-file-')?'special':'a1';
  const number=id=>['b2','a2b2'].includes(id)?-2:['b1','a2b1'].includes(id)?-1:id==='ground'?1:id==='roof'?26:id==='office'?12:id==='hotel'?22:id==='bar'?25:Number(id.match(/(?:rental|a2f|link)(\d+)/)?.[1]||id.match(/(\d+)$/)?.[1]||0);
  const staticViews=[{id:'whole',cn:'双塔整栋总览',en:'A1 + A2 / CAMPUS'},{id:'a1whole',cn:'A1 海序原塔',en:'100m / 25 FLOORS'},{id:'a2whole',cn:'A2 未来折帆',en:'120m / 30 FLOORS'},{id:'campus',cn:'首层与室外景观',en:'GROUND / LANDSCAPE'},{id:'section',cn:'双塔分层剖面',en:'EXPLODED VIEW'},{id:'floorcut',cn:'按楼层剖切',en:'FLOOR SECTION'},{id:'lifts',cn:'电梯与权限',en:'LIFT STRATEGY'}];
@@ -18,7 +18,7 @@ export function mountCampusNavigation({api,select}){
  function render(){
   const q=search.value.trim().toLowerCase();let rows=entries().filter(v=>(q||classify(v.id)===mode)&&(!q||(v.cn+' '+v.en+' '+badge(v.id)).toLowerCase().includes(q)));
   if(!q&&['a1','a2','links'].includes(mode))rows.sort((a,b)=>number(a.id)-number(b.id));
-  summary.textContent=q?`${rows.length} 个结果 · 跨塔搜索`:({overview:'从整体、塔楼到首层景观',a1:'A1 · 地下2层 / 地上25层',a2:'A2 · 瑞幸 / 酒店 / 顶级套房 / 高级会所',links:'13F及22—25F · 核心筒 / 双塔停车场',special:'19个独立专项查看器及局部视图'})[mode];
+  summary.textContent=q?`${rows.length} 个结果 · 跨塔搜索`:({overview:'从整体、塔楼到首层景观',a1:'A1 · 地下2层 / 地上25层',a2:(window.R828_DATA||window.R827_DATA)?'A2 · 商业餐饮 / 集团总部 / 高管 / 酒店':'A2 · 瑞幸 / 酒店 / 顶级套房 / 高级会所',links:'13F及22—25F · 核心筒 / 双塔停车场',special:specialtyFiles.length+'个独立专项查看器及局部视图'})[mode];
   nav.replaceChildren();if(!rows.length){const p=document.createElement('p');p.className='campus-summary';p.textContent='没有找到匹配项';nav.append(p)}
   for(const v of rows){const b=document.createElement('button');b.className='campus-view';b.dataset.campusView=v.id;b.classList.toggle('active',api.state.view===v.id);b.setAttribute('aria-current',api.state.view===v.id?'page':'false');
    const n=document.createElement('span');n.className='campus-number';n.textContent=badge(v.id);const text=document.createElement('span');text.className='campus-name';const cn=document.createElement('strong');cn.textContent=v.cn;const en=document.createElement('small');en.textContent=v.en;text.append(cn,en);b.append(n,text);

@@ -1,0 +1,147 @@
+{
+  "version": "R8.2.8",
+  "verifiedAt": "2026-10-16T10:34:25.001026+08:00",
+  "branch": "codex/r828-interior-environment",
+  "publicationParent": "d8037ce7fd70ee07678674c77f73992b42e6027c",
+  "frozenBaseline": "92b9a5d3288350ca6e24bb5de6158632d537242a",
+  "validatedWholeSHA": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+  "updatedOfficeFloors": 32,
+  "furnitureGroups": 91,
+  "lightingGroups": 91,
+  "fixtures": 273,
+  "skippedCandidates": 10,
+  "drawings": 51,
+  "unitTests": 20,
+  "webTests": 20,
+  "workflowTests": 23,
+  "syntaxFiles": 130,
+  "checks": {
+    "local-geometry": {
+      "passed": true,
+      "count": 303
+    },
+    "validation-report": {
+      "passed": true,
+      "count": 304
+    },
+    "bridge-geometry": {
+      "passed": true,
+      "count": 13
+    },
+    "local-browser": {
+      "passed": true,
+      "count": 200
+    },
+    "offline-browser": {
+      "passed": true,
+      "count": 200
+    }
+  },
+  "commands": [
+    {
+      "command": "node 源文件/build-r828.mjs (build:local)",
+      "evidence": "验证/R828/build-local-log.txt",
+      "evidenceSHA256": "a3c2c004c82d38d9f8dce427ae912bd4823aef876ea8d6c3f6190379c9d6cc0b"
+    },
+    {
+      "command": "node 源文件/validate-r828.mjs --local",
+      "evidence": "验证/R828/validate-local-log.txt",
+      "evidenceSHA256": "e91ff9bea6f09f6f4b4aeeb838af5ca568d51a462ddf53c40d625d4de893a260"
+    },
+    {
+      "command": "node 源文件/integrate-r828.mjs",
+      "evidence": "验证/R828/integrate-log.txt",
+      "evidenceSHA256": "dd1cb23360e7b56bf30ccb8b3c477d535e4aec1019c5783c247db8dbcbeedf8f"
+    },
+    {
+      "command": "node 源文件/validate-r828.mjs",
+      "evidence": "验证/R828/validate-log.txt",
+      "evidenceSHA256": "3b917b134730cf9c06075835f5af4b8d4f338dfdfa5bee9746139b5eaa38c64f"
+    },
+    {
+      "command": "npm run draw",
+      "evidence": "验证/R828/draw-log.txt",
+      "evidenceSHA256": "4a078018e483762ead9b3b2dbcce8e322d83eb4f33caf684622514b1486b3d98"
+    },
+    {
+      "command": "npm run build:web (repeat 1)",
+      "evidence": "验证/R828/web-repeat-1-log.txt",
+      "evidenceSHA256": "22701ec8fbef76b8a55eab9cd45afdb2ebe193abd352de8c6ef6b0f4870c1eb1"
+    },
+    {
+      "command": "npm run build:web (repeat 2)",
+      "evidence": "验证/R828/web-repeat-2-log.txt",
+      "evidenceSHA256": "22701ec8fbef76b8a55eab9cd45afdb2ebe193abd352de8c6ef6b0f4870c1eb1"
+    },
+    {
+      "command": "npm run build:offline",
+      "evidence": "验证/R828/offline-build-log.txt",
+      "evidenceSHA256": "547d2d054bccac56100e7b14521373104c4800a1cebddc80035597cb2fa4def8"
+    },
+    {
+      "command": "npm run lint",
+      "evidence": "验证/R828/lint-log.txt",
+      "evidenceSHA256": "7e8d2a8ed849f5bff6721864bcbb73cc84e09c4fc235a1d89d5d1d4d635db0bb"
+    },
+    {
+      "command": "npm test",
+      "evidence": "验证/R828/test-log.txt",
+      "evidenceSHA256": "fb26a9ab210dedc2cb3b35f1857221bd4c265adadffebdfbdc68f497ef5b1232"
+    },
+    {
+      "command": "pnpm lint",
+      "evidence": "验证/R828/pnpm-lint-log.txt",
+      "evidenceSHA256": "84cfceafa009d94c0897108453c4e62ab71475c84280946f70cecd1bb6877b29"
+    },
+    {
+      "command": "pnpm test",
+      "evidence": "验证/R828/pnpm-test-log.txt",
+      "evidenceSHA256": "d927f69379fa60c192e377628fbe642be08c55280a5c517fcbb568d62a2a1efa"
+    },
+    {
+      "command": "npm run test:web",
+      "evidence": "验证/R828/web-test-log.txt",
+      "evidenceSHA256": "00fe05a8f3e25298464bdedc88589c1b51280688c66d2cfcf0440ddd0786e556"
+    },
+    {
+      "command": "python3 scripts/test-workflow.py",
+      "evidence": "验证/R828/workflow-test-log.txt",
+      "evidenceSHA256": "9ec22a60bf6eeaf0ebf825d314f27729c6e268870c630d928fb0d43265185531"
+    },
+    {
+      "command": "python3 scripts/check-workflow.py",
+      "evidence": "验证/R828/workflow-check-log.txt",
+      "evidenceSHA256": "74ca7f3eeb60dc370d962bb11c9f9e759247f1e4206cbdcf4347e91f9309978a"
+    },
+    {
+      "command": "Node24 CI=true HAIXU_TEST_URL=http://127.0.0.1:8789 npm run test:browser",
+      "evidence": "验证/R828/local-browser-log.txt",
+      "evidenceSHA256": "3b4ef42bda9a057cd1a7f6dbb8f9fa902b073d0c39a03d4f17c317b3c826ba26"
+    },
+    {
+      "command": "Node24 CI=true npm run test:offline",
+      "evidence": "验证/R828/offline-browser-log.txt",
+      "evidenceSHA256": "43fde86f678a0f48a2e5706ee32448791c22abdbc76358dda398806a2665a313"
+    },
+    {
+      "command": "node 源文件/render-r828-comparison.mjs",
+      "evidence": "验证/R828/comparison-render-log.txt",
+      "evidenceSHA256": "593813b0214fb9292b97e83e19d48f14c621050808c7e940ed9fd3125413543e"
+    }
+  ],
+  "visualEvidence": "interior-comparison.json",
+  "shaftStatus": "WITHDRAWN",
+  "uncoveredFloors": [
+    22,
+    23,
+    24
+  ],
+  "fullBfsVerified": false,
+  "lightingPhotometryVerified": false,
+  "professionalApproval": false,
+  "publicationEvidence": [
+    "post-publish-github.json",
+    "post-publish-deployment.json",
+    "post-publish-ci.json"
+  ]
+}

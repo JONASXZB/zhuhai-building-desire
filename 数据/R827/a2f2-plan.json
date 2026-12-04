@@ -1,0 +1,3622 @@
+{
+  "version": "R8.2.7",
+  "tower": "A2",
+  "floor": 2,
+  "elevation": 4.8,
+  "height": 3.9,
+  "area": 1514.24,
+  "polygon": [
+    [
+      46,
+      -19
+    ],
+    [
+      83.6,
+      -19
+    ],
+    [
+      86,
+      -16.6
+    ],
+    [
+      86,
+      16.6
+    ],
+    [
+      83.6,
+      19
+    ],
+    [
+      46,
+      19
+    ]
+  ],
+  "core": [
+    56,
+    -8,
+    72,
+    8
+  ],
+  "ring": [
+    54,
+    -10,
+    74,
+    10
+  ],
+  "columns": [
+    [
+      47.1,
+      -12
+    ],
+    [
+      47.1,
+      -8
+    ],
+    [
+      47.1,
+      0
+    ],
+    [
+      47.1,
+      8
+    ],
+    [
+      47.1,
+      14
+    ],
+    [
+      53,
+      -17.1
+    ],
+    [
+      61,
+      -17.1
+    ],
+    [
+      73,
+      -17.1
+    ],
+    [
+      80.9,
+      -8
+    ],
+    [
+      80.9,
+      0
+    ],
+    [
+      80.9,
+      8
+    ],
+    [
+      80.9,
+      12
+    ],
+    [
+      73,
+      17.1
+    ],
+    [
+      61,
+      17.1
+    ],
+    [
+      53,
+      17.1
+    ]
+  ],
+  "coreLayout": {
+    "doors": [
+      {
+        "id": "A2-S1 stair door",
+        "width": 1.1000000000000014,
+        "closed": 0,
+        "open": 1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          56.525,
+          -2.8
+        ],
+        "shutEnd": [
+          57.625,
+          -2.8
+        ]
+      },
+      {
+        "id": "A2-S2 stair door",
+        "width": 1.1000000000000014,
+        "closed": 0,
+        "open": 1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          65.07499999999999,
+          -2.8
+        ],
+        "shutEnd": [
+          66.175,
+          -2.8
+        ]
+      },
+      {
+        "id": "MALE_WC service door",
+        "width": 1,
+        "closed": 0,
+        "open": -1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          57.875,
+          -0.95
+        ],
+        "shutEnd": [
+          58.875,
+          -0.95
+        ]
+      },
+      {
+        "id": "FEMALE_WC service door",
+        "width": 1,
+        "closed": 0,
+        "open": -1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          62.224999999999994,
+          -0.95
+        ],
+        "shutEnd": [
+          63.224999999999994,
+          -0.95
+        ]
+      },
+      {
+        "id": "ACCESSIBLE_WC service door",
+        "width": 1,
+        "closed": 0,
+        "open": -1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          65.725,
+          -0.95
+        ],
+        "shutEnd": [
+          66.725,
+          -0.95
+        ]
+      },
+      {
+        "id": "ELECTRICAL service door",
+        "width": 1,
+        "closed": 0,
+        "open": -1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          69.6,
+          -0.95
+        ],
+        "shutEnd": [
+          70.6,
+          -0.95
+        ]
+      }
+    ],
+    "lifts": [
+      {
+        "id": "A2-L1",
+        "centerX": 58.2,
+        "rect": [
+          56.925,
+          4.75,
+          59.475,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      },
+      {
+        "id": "A2-L2",
+        "centerX": 61.1,
+        "rect": [
+          59.824999999999996,
+          4.75,
+          62.375,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      },
+      {
+        "id": "A2-L3",
+        "centerX": 64,
+        "rect": [
+          62.724999999999994,
+          4.75,
+          65.275,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      },
+      {
+        "id": "A2-L4",
+        "centerX": 66.9,
+        "rect": [
+          65.625,
+          4.75,
+          68.175,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      },
+      {
+        "id": "A2-L5",
+        "centerX": 69.8,
+        "rect": [
+          68.52499999999999,
+          4.75,
+          71.075,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      }
+    ],
+    "stairs": [
+      {
+        "id": "A2-S1",
+        "rect": [
+          56.225,
+          -7.775,
+          63.225,
+          -2.8
+        ],
+        "flights": 2,
+        "risers": 26,
+        "rise": 0.15,
+        "tread": 0.28,
+        "flightWidth": 1.3,
+        "entryLanding": 1.26,
+        "intermediateLanding": 1.8000000000000047,
+        "entry": [
+          57.075,
+          -2.8
+        ],
+        "status": "CONCEPT_PENDING_FIRE_STRUCTURE"
+      },
+      {
+        "id": "A2-S2",
+        "rect": [
+          64.775,
+          -7.775,
+          71.775,
+          -2.8
+        ],
+        "flights": 2,
+        "risers": 26,
+        "rise": 0.15,
+        "tread": 0.28,
+        "flightWidth": 1.3,
+        "entryLanding": 1.26,
+        "intermediateLanding": 1.7999999999999976,
+        "entry": [
+          65.625,
+          -2.8
+        ],
+        "status": "CONCEPT_PENDING_FIRE_STRUCTURE"
+      }
+    ],
+    "reserves": [
+      {
+        "id": "MALE_WC",
+        "rect": [
+          56.3,
+          -0.95,
+          60.45,
+          1.35
+        ]
+      },
+      {
+        "id": "FEMALE_WC",
+        "rect": [
+          60.65,
+          -0.95,
+          64.8,
+          1.35
+        ]
+      },
+      {
+        "id": "ACCESSIBLE_WC",
+        "rect": [
+          65,
+          -0.95,
+          67.45,
+          1.35
+        ]
+      }
+    ],
+    "electrical": {
+      "rect": [
+        68.5,
+        -0.95,
+        71.7,
+        1.35
+      ],
+      "status": "PENDING_MEP"
+    },
+    "riser": {
+      "rect": [
+        63.35,
+        -7.65,
+        64.65,
+        -4.25
+      ],
+      "status": "PENDING_MEP"
+    },
+    "lobby": {
+      "rect": [
+        56.2,
+        1.55,
+        71.8,
+        4.6
+      ],
+      "netDepth": 3.05
+    },
+    "crossPassage": {
+      "rect": [
+        56.15,
+        -2.65,
+        71.85,
+        -1.1
+      ],
+      "width": 1.55
+    },
+    "wallThickness": 0.15,
+    "professionalApproval": false,
+    "labels": [
+      {
+        "cn": "A2 五梯候梯厅",
+        "en": "A2 / FIVE LIFTS",
+        "at": [
+          64,
+          2.2,
+          3
+        ]
+      },
+      {
+        "cn": "双楼梯与服务通道",
+        "en": "STAIRS / SERVICES",
+        "at": [
+          64,
+          2.2,
+          -1.8
+        ]
+      },
+      {
+        "cn": "电房预留",
+        "en": "ELECTRICAL RESERVE",
+        "at": [
+          70.1,
+          2.2,
+          0.25
+        ]
+      }
+    ],
+    "slabOpenings": [
+      [
+        56.375,
+        -7.625,
+        63.075,
+        -2.9499999999999997
+      ],
+      [
+        64.925,
+        -7.625,
+        71.625,
+        -2.9499999999999997
+      ],
+      [
+        57.044999999999995,
+        4.87,
+        59.355000000000004,
+        7.58
+      ],
+      [
+        59.94499999999999,
+        4.87,
+        62.255,
+        7.58
+      ],
+      [
+        62.84499999999999,
+        4.87,
+        65.155,
+        7.58
+      ],
+      [
+        65.745,
+        4.87,
+        68.05499999999999,
+        7.58
+      ],
+      [
+        68.645,
+        4.87,
+        70.955,
+        7.58
+      ],
+      [
+        63.35,
+        -7.65,
+        64.65,
+        -4.25
+      ]
+    ]
+  },
+  "zones": [
+    {
+      "id": "CORE",
+      "name": "既有五梯核心筒及本层卫生间",
+      "en": "EXISTING FIVE LIFTS / WC",
+      "poly": [
+        [
+          56,
+          -8
+        ],
+        [
+          72,
+          -8
+        ],
+        [
+          72,
+          8
+        ],
+        [
+          56,
+          8
+        ]
+      ],
+      "area": 256
+    },
+    {
+      "id": "RING",
+      "name": "保留2m公共环廊",
+      "en": "2m PUBLIC RING",
+      "poly": [
+        [
+          54,
+          -10
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          74,
+          10
+        ],
+        [
+          54,
+          10
+        ]
+      ],
+      "hole": [
+        [
+          56,
+          -8
+        ],
+        [
+          72,
+          -8
+        ],
+        [
+          72,
+          8
+        ],
+        [
+          56,
+          8
+        ]
+      ],
+      "area": 144
+    },
+    {
+      "id": "P1",
+      "name": "私密包房1",
+      "en": "PRIVATE DINING 1",
+      "poly": [
+        [
+          46,
+          -19
+        ],
+        [
+          52.4,
+          -19
+        ],
+        [
+          52.4,
+          -10
+        ],
+        [
+          46,
+          -10
+        ]
+      ],
+      "area": 57.6
+    },
+    {
+      "id": "P2",
+      "name": "私密包房2",
+      "en": "PRIVATE DINING 2",
+      "poly": [
+        [
+          46,
+          -10
+        ],
+        [
+          52.4,
+          -10
+        ],
+        [
+          52.4,
+          -1
+        ],
+        [
+          46,
+          -1
+        ]
+      ],
+      "area": 57.6
+    },
+    {
+      "id": "P3",
+      "name": "私密包房3",
+      "en": "PRIVATE DINING 3",
+      "poly": [
+        [
+          46,
+          -1
+        ],
+        [
+          52.4,
+          -1
+        ],
+        [
+          52.4,
+          8
+        ],
+        [
+          46,
+          8
+        ]
+      ],
+      "area": 57.6
+    },
+    {
+      "id": "P4",
+      "name": "私密包房4",
+      "en": "PRIVATE DINING 4",
+      "poly": [
+        [
+          46,
+          8
+        ],
+        [
+          52.4,
+          8
+        ],
+        [
+          52.4,
+          17
+        ],
+        [
+          46,
+          17
+        ]
+      ],
+      "area": 57.6
+    },
+    {
+      "id": "PRIVATE_HALL",
+      "name": "包房公共通道",
+      "en": "PRIVATE DINING ACCESS",
+      "poly": [
+        [
+          52.4,
+          -19
+        ],
+        [
+          54,
+          -19
+        ],
+        [
+          54,
+          19
+        ],
+        [
+          52.4,
+          19
+        ]
+      ],
+      "area": 60.8
+    },
+    {
+      "id": "LINEN",
+      "name": "洁净餐布及家具储存",
+      "en": "CLEAN LINEN / STORAGE",
+      "poly": [
+        [
+          46,
+          17
+        ],
+        [
+          52.4,
+          17
+        ],
+        [
+          52.4,
+          19
+        ],
+        [
+          46,
+          19
+        ]
+      ],
+      "area": 12.8
+    },
+    {
+      "id": "HOT_KITCHEN",
+      "name": "热厨、装盘及洁净餐具",
+      "en": "HOT KITCHEN / PASS",
+      "poly": [
+        [
+          54,
+          -19
+        ],
+        [
+          74,
+          -19
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          54,
+          -10
+        ]
+      ],
+      "area": 180
+    },
+    {
+      "id": "PREP_KITCHEN",
+      "name": "收货、冷藏、分类处理及洗消",
+      "en": "RECEIVING / PREP / WASH",
+      "poly": [
+        [
+          74,
+          -19
+        ],
+        [
+          80.8,
+          -19
+        ],
+        [
+          80.8,
+          -10
+        ],
+        [
+          74,
+          -10
+        ]
+      ],
+      "area": 61.2
+    },
+    {
+      "id": "STAFF",
+      "name": "员工、清洁及封闭垃圾暂存",
+      "en": "STAFF / CLEAN / WASTE",
+      "poly": [
+        [
+          80.8,
+          -19
+        ],
+        [
+          83.6,
+          -19
+        ],
+        [
+          86,
+          -16.6
+        ],
+        [
+          86,
+          -10
+        ],
+        [
+          80.8,
+          -10
+        ]
+      ],
+      "area": 43.92
+    },
+    {
+      "id": "DINING",
+      "name": "景观散座与品鉴餐厅",
+      "en": "SEASONAL TASTING DINING",
+      "poly": [
+        [
+          74,
+          -10
+        ],
+        [
+          86,
+          -10
+        ],
+        [
+          86,
+          10
+        ],
+        [
+          74,
+          10
+        ]
+      ],
+      "area": 240
+    },
+    {
+      "id": "WELCOME",
+      "name": "迎宾、预约核验及等候",
+      "en": "HOST / RESERVATIONS",
+      "poly": [
+        [
+          54,
+          10
+        ],
+        [
+          64.8,
+          10
+        ],
+        [
+          64.8,
+          19
+        ],
+        [
+          54,
+          19
+        ]
+      ],
+      "area": 97.2
+    },
+    {
+      "id": "LOUNGE",
+      "name": "茶酒品鉴与公共休息",
+      "en": "WINE / TEA LOUNGE",
+      "poly": [
+        [
+          64.8,
+          10
+        ],
+        [
+          74,
+          10
+        ],
+        [
+          74,
+          19
+        ],
+        [
+          64.8,
+          19
+        ]
+      ],
+      "area": 82.8
+    },
+    {
+      "id": "SOUTH_DINING",
+      "name": "安静双人品鉴与艺术廊",
+      "en": "INTIMATE DINING / ART",
+      "poly": [
+        [
+          74,
+          10
+        ],
+        [
+          86,
+          10
+        ],
+        [
+          86,
+          16.6
+        ],
+        [
+          83.6,
+          19
+        ],
+        [
+          74,
+          19
+        ]
+      ],
+      "area": 105.12
+    }
+  ],
+  "rooms": [
+    {
+      "id": "P1",
+      "name": "私密包房1",
+      "en": "PRIVATE DINING 1",
+      "poly": [
+        [
+          46,
+          -19
+        ],
+        [
+          52.4,
+          -19
+        ],
+        [
+          52.4,
+          -10
+        ],
+        [
+          46,
+          -10
+        ]
+      ],
+      "area": 57.6,
+      "entry": [
+        [
+          52.4,
+          -16.3
+        ],
+        [
+          52.4,
+          -14.9
+        ]
+      ],
+      "seats": 8,
+      "wallType": "FIXED ACOUSTIC"
+    },
+    {
+      "id": "P2",
+      "name": "私密包房2",
+      "en": "PRIVATE DINING 2",
+      "poly": [
+        [
+          46,
+          -10
+        ],
+        [
+          52.4,
+          -10
+        ],
+        [
+          52.4,
+          -1
+        ],
+        [
+          46,
+          -1
+        ]
+      ],
+      "area": 57.6,
+      "entry": [
+        [
+          52.4,
+          -9.2
+        ],
+        [
+          52.4,
+          -7.799999999999999
+        ]
+      ],
+      "seats": 8,
+      "wallType": "FIXED ACOUSTIC"
+    },
+    {
+      "id": "P3",
+      "name": "私密包房3",
+      "en": "PRIVATE DINING 3",
+      "poly": [
+        [
+          46,
+          -1
+        ],
+        [
+          52.4,
+          -1
+        ],
+        [
+          52.4,
+          8
+        ],
+        [
+          46,
+          8
+        ]
+      ],
+      "area": 57.6,
+      "entry": [
+        [
+          52.4,
+          -0.19999999999999996
+        ],
+        [
+          52.4,
+          1.2
+        ]
+      ],
+      "seats": 8,
+      "wallType": "ACOUSTIC DIVIDER / SPECIALIST PENDING"
+    },
+    {
+      "id": "P4",
+      "name": "私密包房4",
+      "en": "PRIVATE DINING 4",
+      "poly": [
+        [
+          46,
+          8
+        ],
+        [
+          52.4,
+          8
+        ],
+        [
+          52.4,
+          17
+        ],
+        [
+          46,
+          17
+        ]
+      ],
+      "area": 57.6,
+      "entry": [
+        [
+          52.4,
+          8.8
+        ],
+        [
+          52.4,
+          10.200000000000001
+        ]
+      ],
+      "seats": 8,
+      "wallType": "ACOUSTIC DIVIDER / SPECIALIST PENDING"
+    }
+  ],
+  "items": [
+    {
+      "id": "P1-TABLE",
+      "zone": "P1",
+      "rect": [
+        48.6,
+        -14.45,
+        50.7,
+        -12.35
+      ],
+      "y": [
+        0.01,
+        1.003
+      ],
+      "sourceNode": 79019,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-TABLE-S1",
+      "zone": "P1",
+      "rect": [
+        49.3575,
+        -11.94,
+        49.9425,
+        -11.445
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79078,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-TABLE-S2",
+      "zone": "P1",
+      "rect": [
+        50.5056,
+        -12.5444,
+        51.21447,
+        -11.83553
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79089,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-TABLE-S3",
+      "zone": "P1",
+      "rect": [
+        51.11,
+        -13.6925,
+        51.605,
+        -13.1075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79100,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-TABLE-S4",
+      "zone": "P1",
+      "rect": [
+        50.5056,
+        -14.96447,
+        51.21447,
+        -14.2556
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79111,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-TABLE-S5",
+      "zone": "P1",
+      "rect": [
+        49.3575,
+        -15.355,
+        49.9425,
+        -14.86
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79122,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-TABLE-S6",
+      "zone": "P1",
+      "rect": [
+        48.08553,
+        -14.96447,
+        48.7944,
+        -14.2556
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79133,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-TABLE-S7",
+      "zone": "P1",
+      "rect": [
+        47.695,
+        -13.6925,
+        48.19,
+        -13.1075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79144,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-TABLE-S8",
+      "zone": "P1",
+      "rect": [
+        48.08553,
+        -12.5444,
+        48.7944,
+        -11.83553
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79155,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P1-SIDE",
+      "zone": "P1",
+      "rect": [
+        51.3,
+        -11.2395,
+        52.1,
+        -10.79
+      ],
+      "y": [
+        0,
+        1.1
+      ],
+      "sourceNode": 79166,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE",
+      "zone": "P2",
+      "rect": [
+        48.6,
+        -6.55,
+        50.7,
+        -4.45
+      ],
+      "y": [
+        0.01,
+        1.003
+      ],
+      "sourceNode": 79180,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE-S1",
+      "zone": "P2",
+      "rect": [
+        49.3575,
+        -4.04,
+        49.9425,
+        -3.545
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79239,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE-S2",
+      "zone": "P2",
+      "rect": [
+        50.5056,
+        -4.6444,
+        51.21447,
+        -3.93553
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79250,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE-S3",
+      "zone": "P2",
+      "rect": [
+        51.11,
+        -5.7925,
+        51.605,
+        -5.2075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79261,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE-S4",
+      "zone": "P2",
+      "rect": [
+        50.5056,
+        -7.06447,
+        51.21447,
+        -6.3556
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79272,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE-S5",
+      "zone": "P2",
+      "rect": [
+        49.3575,
+        -7.455,
+        49.9425,
+        -6.96
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79283,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE-S6",
+      "zone": "P2",
+      "rect": [
+        48.08553,
+        -7.06447,
+        48.7944,
+        -6.3556
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79294,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE-S7",
+      "zone": "P2",
+      "rect": [
+        47.695,
+        -5.7925,
+        48.19,
+        -5.2075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79305,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-TABLE-S8",
+      "zone": "P2",
+      "rect": [
+        48.08553,
+        -4.6444,
+        48.7944,
+        -3.93553
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79316,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P2-SIDE",
+      "zone": "P2",
+      "rect": [
+        51.3,
+        -2.2395,
+        52.1,
+        -1.79
+      ],
+      "y": [
+        0,
+        1.1
+      ],
+      "sourceNode": 79327,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE",
+      "zone": "P3",
+      "rect": [
+        48.6,
+        2.45,
+        50.7,
+        4.55
+      ],
+      "y": [
+        0.01,
+        1.003
+      ],
+      "sourceNode": 79341,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE-S1",
+      "zone": "P3",
+      "rect": [
+        49.3575,
+        4.96,
+        49.9425,
+        5.455
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79400,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE-S2",
+      "zone": "P3",
+      "rect": [
+        50.5056,
+        4.3556,
+        51.21447,
+        5.06447
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79411,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE-S3",
+      "zone": "P3",
+      "rect": [
+        51.11,
+        3.2075,
+        51.605,
+        3.7925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79422,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE-S4",
+      "zone": "P3",
+      "rect": [
+        50.5056,
+        1.93553,
+        51.21447,
+        2.6444
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79433,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE-S5",
+      "zone": "P3",
+      "rect": [
+        49.3575,
+        1.545,
+        49.9425,
+        2.04
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79444,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE-S6",
+      "zone": "P3",
+      "rect": [
+        48.08553,
+        1.93553,
+        48.7944,
+        2.6444
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79455,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE-S7",
+      "zone": "P3",
+      "rect": [
+        47.695,
+        3.2075,
+        48.19,
+        3.7925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79466,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-TABLE-S8",
+      "zone": "P3",
+      "rect": [
+        48.08553,
+        4.3556,
+        48.7944,
+        5.06447
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79477,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P3-SIDE",
+      "zone": "P3",
+      "rect": [
+        51.3,
+        6.7605,
+        52.1,
+        7.21
+      ],
+      "y": [
+        0,
+        1.1
+      ],
+      "sourceNode": 79488,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE",
+      "zone": "P4",
+      "rect": [
+        48.6,
+        11.45,
+        50.7,
+        13.55
+      ],
+      "y": [
+        0.01,
+        1.003
+      ],
+      "sourceNode": 79502,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE-S1",
+      "zone": "P4",
+      "rect": [
+        49.3575,
+        13.96,
+        49.9425,
+        14.455
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79561,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE-S2",
+      "zone": "P4",
+      "rect": [
+        50.5056,
+        13.3556,
+        51.21447,
+        14.06447
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79572,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE-S3",
+      "zone": "P4",
+      "rect": [
+        51.11,
+        12.2075,
+        51.605,
+        12.7925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79583,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE-S4",
+      "zone": "P4",
+      "rect": [
+        50.5056,
+        10.93553,
+        51.21447,
+        11.6444
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79594,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE-S5",
+      "zone": "P4",
+      "rect": [
+        49.3575,
+        10.545,
+        49.9425,
+        11.04
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79605,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE-S6",
+      "zone": "P4",
+      "rect": [
+        48.08553,
+        10.93553,
+        48.7944,
+        11.6444
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79616,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE-S7",
+      "zone": "P4",
+      "rect": [
+        47.695,
+        12.2075,
+        48.19,
+        12.7925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79627,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-TABLE-S8",
+      "zone": "P4",
+      "rect": [
+        48.08553,
+        13.3556,
+        48.7944,
+        14.06447
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79638,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "P4-SIDE",
+      "zone": "P4",
+      "rect": [
+        51.3,
+        15.7605,
+        52.1,
+        16.21
+      ],
+      "y": [
+        0,
+        1.1
+      ],
+      "sourceNode": 79649,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "LINEN-STORE",
+      "zone": "LINEN",
+      "rect": [
+        48.4,
+        18.0955,
+        51.6,
+        18.675
+      ],
+      "y": [
+        0,
+        1.8
+      ],
+      "sourceNode": 79664,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-DRY",
+      "zone": "HOT_KITCHEN",
+      "rect": [
+        54.9,
+        -18.025,
+        57.1,
+        -17.375
+      ],
+      "y": [
+        0,
+        2
+      ],
+      "sourceNode": 79671,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-HOT1",
+      "zone": "HOT_KITCHEN",
+      "rect": [
+        57.64,
+        -17.76,
+        59.96,
+        -16.8075
+      ],
+      "y": [
+        0,
+        0.966
+      ],
+      "sourceNode": 79687,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-HOT2",
+      "zone": "HOT_KITCHEN",
+      "rect": [
+        63.74,
+        -17.76,
+        66.26,
+        -16.8075
+      ],
+      "y": [
+        0,
+        0.966
+      ],
+      "sourceNode": 79696,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-STEAM",
+      "zone": "HOT_KITCHEN",
+      "rect": [
+        69.24,
+        -17.76,
+        70.76,
+        -16.8075
+      ],
+      "y": [
+        0,
+        1.85
+      ],
+      "sourceNode": 79705,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-PREP",
+      "zone": "HOT_KITCHEN",
+      "rect": [
+        59.34,
+        -14.06,
+        62.66,
+        -13.1075
+      ],
+      "y": [
+        0,
+        0.95
+      ],
+      "sourceNode": 79711,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-PASS",
+      "zone": "HOT_KITCHEN",
+      "rect": [
+        67.44,
+        -13.96,
+        70.56,
+        -13.0075
+      ],
+      "y": [
+        0,
+        0.95
+      ],
+      "sourceNode": 79716,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-CLEAN",
+      "zone": "HOT_KITCHEN",
+      "rect": [
+        54.4,
+        -13.525,
+        55.6,
+        -12.875
+      ],
+      "y": [
+        0,
+        2
+      ],
+      "sourceNode": 79721,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-COLD",
+      "zone": "PREP_KITCHEN",
+      "rect": [
+        74.565,
+        -17.76,
+        75.835,
+        -16.8075
+      ],
+      "y": [
+        0,
+        2.15
+      ],
+      "sourceNode": 79737,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-FREEZE",
+      "zone": "PREP_KITCHEN",
+      "rect": [
+        76.765,
+        -17.76,
+        78.035,
+        -16.8075
+      ],
+      "y": [
+        0,
+        2.15
+      ],
+      "sourceNode": 79743,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-RECEIVE",
+      "zone": "PREP_KITCHEN",
+      "rect": [
+        74.665,
+        -13.66,
+        75.935,
+        -12.9075
+      ],
+      "y": [
+        0,
+        0.95
+      ],
+      "sourceNode": 79749,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "K-WASH",
+      "zone": "PREP_KITCHEN",
+      "rect": [
+        77.865,
+        -13.685,
+        79.535,
+        -12.8825
+      ],
+      "y": [
+        0,
+        1.3
+      ],
+      "sourceNode": 79754,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-CLEAN",
+      "zone": "STAFF",
+      "rect": [
+        82.45,
+        -17.5,
+        83.55,
+        -16.9
+      ],
+      "y": [
+        0,
+        2
+      ],
+      "sourceNode": 79762,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-WASTE",
+      "zone": "STAFF",
+      "rect": [
+        84.19,
+        -15.26,
+        85.01,
+        -14.5075
+      ],
+      "y": [
+        0,
+        0.95
+      ],
+      "sourceNode": 79778,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-LOCKERS",
+      "zone": "STAFF",
+      "rect": [
+        82.09,
+        -11.385,
+        83.91,
+        -10.7825
+      ],
+      "y": [
+        0,
+        1.95
+      ],
+      "sourceNode": 79783,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-6",
+      "zone": "DINING",
+      "rect": [
+        76.325,
+        -6.55,
+        77.475,
+        -5.45
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 79790,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-6-S56",
+      "zone": "DINING",
+      "rect": [
+        76.6075,
+        -7.425,
+        77.1925,
+        -6.93
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79807,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-6-S57",
+      "zone": "DINING",
+      "rect": [
+        76.6075,
+        -5.07,
+        77.1925,
+        -4.575
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79818,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-6-S58",
+      "zone": "DINING",
+      "rect": [
+        75.45,
+        -6.2925,
+        75.945,
+        -5.7075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79829,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-6-S59",
+      "zone": "DINING",
+      "rect": [
+        77.855,
+        -6.2925,
+        78.35,
+        -5.7075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79840,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-0.3",
+      "zone": "DINING",
+      "rect": [
+        76.325,
+        -0.85,
+        77.475,
+        0.25
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 79851,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-0.3-S61",
+      "zone": "DINING",
+      "rect": [
+        76.6075,
+        -1.725,
+        77.1925,
+        -1.23
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79868,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-0.3-S62",
+      "zone": "DINING",
+      "rect": [
+        76.6075,
+        0.63,
+        77.1925,
+        1.125
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79879,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-0.3-S63",
+      "zone": "DINING",
+      "rect": [
+        75.45,
+        -0.5925,
+        75.945,
+        -0.0075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79890,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W-0.3-S64",
+      "zone": "DINING",
+      "rect": [
+        77.855,
+        -0.5925,
+        78.35,
+        -0.0075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79901,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W4",
+      "zone": "DINING",
+      "rect": [
+        76.325,
+        3.45,
+        77.475,
+        4.55
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 79912,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W4-S66",
+      "zone": "DINING",
+      "rect": [
+        76.6075,
+        2.575,
+        77.1925,
+        3.07
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79929,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W4-S67",
+      "zone": "DINING",
+      "rect": [
+        76.6075,
+        4.93,
+        77.1925,
+        5.425
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79940,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W4-S68",
+      "zone": "DINING",
+      "rect": [
+        75.45,
+        3.7075,
+        75.945,
+        4.2925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79951,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W4-S69",
+      "zone": "DINING",
+      "rect": [
+        77.855,
+        3.7075,
+        78.35,
+        4.2925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79962,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W8",
+      "zone": "DINING",
+      "rect": [
+        76.325,
+        7.45,
+        77.475,
+        8.55
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 79973,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W8-S71",
+      "zone": "DINING",
+      "rect": [
+        76.6075,
+        6.575,
+        77.1925,
+        7.07
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 79990,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W8-S72",
+      "zone": "DINING",
+      "rect": [
+        76.6075,
+        8.93,
+        77.1925,
+        9.425
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80001,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W8-S73",
+      "zone": "DINING",
+      "rect": [
+        75.45,
+        7.7075,
+        75.945,
+        8.2925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80012,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-W8-S74",
+      "zone": "DINING",
+      "rect": [
+        77.855,
+        7.7075,
+        78.35,
+        8.2925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80023,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E-5",
+      "zone": "DINING",
+      "rect": [
+        82.875,
+        -5.55,
+        84.025,
+        -4.45
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 80034,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E-5-S76",
+      "zone": "DINING",
+      "rect": [
+        83.1575,
+        -6.425,
+        83.7425,
+        -5.93
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80051,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E-5-S77",
+      "zone": "DINING",
+      "rect": [
+        83.1575,
+        -4.07,
+        83.7425,
+        -3.575
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80062,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E-5-S78",
+      "zone": "DINING",
+      "rect": [
+        82,
+        -5.2925,
+        82.495,
+        -4.7075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80073,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E-5-S79",
+      "zone": "DINING",
+      "rect": [
+        84.405,
+        -5.2925,
+        84.9,
+        -4.7075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80084,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E4",
+      "zone": "DINING",
+      "rect": [
+        82.875,
+        3.45,
+        84.025,
+        4.55
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 80095,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E4-S81",
+      "zone": "DINING",
+      "rect": [
+        83.1575,
+        2.575,
+        83.7425,
+        3.07
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80112,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E4-S82",
+      "zone": "DINING",
+      "rect": [
+        83.1575,
+        4.93,
+        83.7425,
+        5.425
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80123,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E4-S83",
+      "zone": "DINING",
+      "rect": [
+        82,
+        3.7075,
+        82.495,
+        4.2925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80134,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-E4-S84",
+      "zone": "DINING",
+      "rect": [
+        84.405,
+        3.7075,
+        84.9,
+        4.2925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80145,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-TWO-0.7",
+      "zone": "DINING",
+      "rect": [
+        82.95,
+        -1.1,
+        83.85,
+        -0.3
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 80156,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-TWO-0.7-S1",
+      "zone": "DINING",
+      "rect": [
+        83.1075,
+        -1.975,
+        83.6925,
+        -1.48
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80173,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-TWO-0.7-S2",
+      "zone": "DINING",
+      "rect": [
+        83.1075,
+        0.08,
+        83.6925,
+        0.575
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80184,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-TWO8",
+      "zone": "DINING",
+      "rect": [
+        82.95,
+        7.6,
+        83.85,
+        8.4
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 80195,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-TWO8-S1",
+      "zone": "DINING",
+      "rect": [
+        83.1075,
+        6.725,
+        83.6925,
+        7.22
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80212,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "D-TWO8-S2",
+      "zone": "DINING",
+      "rect": [
+        83.1075,
+        8.78,
+        83.6925,
+        9.275
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80223,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "HOST",
+      "zone": "WELCOME",
+      "rect": [
+        57.8,
+        12.15,
+        60.6,
+        12.9275
+      ],
+      "y": [
+        0,
+        1.285
+      ],
+      "sourceNode": 80235,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "WELCOME-SOFA",
+      "zone": "WELCOME",
+      "rect": [
+        56.1,
+        15.575,
+        58.7,
+        16.425
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 80239,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "WINE-LIBRARY",
+      "zone": "LOUNGE",
+      "rect": [
+        66.8,
+        17.8455,
+        71.2,
+        18.425
+      ],
+      "y": [
+        0,
+        2.4
+      ],
+      "sourceNode": 80255,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "TEA-SOFA",
+      "zone": "LOUNGE",
+      "rect": [
+        67.5,
+        14.475,
+        70.1,
+        15.325
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 80259,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "TEA-TABLE",
+      "zone": "LOUNGE",
+      "rect": [
+        71.45,
+        11.65,
+        72.15,
+        12.35
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 80265,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "TEA-TABLE-S1",
+      "zone": "LOUNGE",
+      "rect": [
+        71.5075,
+        10.775,
+        72.0925,
+        11.27
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80282,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "TEA-TABLE-S2",
+      "zone": "LOUNGE",
+      "rect": [
+        71.5075,
+        12.73,
+        72.0925,
+        13.225
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80293,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-TWO1",
+      "zone": "SOUTH_DINING",
+      "rect": [
+        76.425,
+        13.975,
+        77.375,
+        14.825
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 80314,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-TWO1-S1",
+      "zone": "SOUTH_DINING",
+      "rect": [
+        76.6075,
+        13.1,
+        77.1925,
+        13.595
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80331,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-TWO1-S2",
+      "zone": "SOUTH_DINING",
+      "rect": [
+        76.6075,
+        15.205,
+        77.1925,
+        15.7
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80342,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-TWO2",
+      "zone": "SOUTH_DINING",
+      "rect": [
+        82.975,
+        13.975,
+        83.925,
+        14.825
+      ],
+      "y": [
+        0,
+        1.003
+      ],
+      "sourceNode": 80353,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-TWO2-S1",
+      "zone": "SOUTH_DINING",
+      "rect": [
+        83.1575,
+        13.1,
+        83.7425,
+        13.595
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80370,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    },
+    {
+      "id": "S-TWO2-S2",
+      "zone": "SOUTH_DINING",
+      "rect": [
+        83.1575,
+        15.205,
+        83.7425,
+        15.7
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 80381,
+      "dimensionBasis": "R827 restored R824 layout; retained bridge geometry"
+    }
+  ],
+  "doors": [
+    {
+      "id": "P1 entrance",
+      "width": 1.4000000000000004,
+      "closed": -1.5707963267948966,
+      "open": -3.141592653589793,
+      "sliding": false,
+      "hinge": [
+        52.4,
+        -16.3
+      ],
+      "shutEnd": [
+        52.4,
+        -14.9
+      ],
+      "zone": "P1"
+    },
+    {
+      "id": "P2 entrance",
+      "width": 1.4000000000000004,
+      "closed": -1.5707963267948966,
+      "open": -3.141592653589793,
+      "sliding": false,
+      "hinge": [
+        52.4,
+        -9.2
+      ],
+      "shutEnd": [
+        52.4,
+        -7.799999999999999
+      ],
+      "zone": "P2"
+    },
+    {
+      "id": "P3 entrance",
+      "width": 1.4,
+      "closed": -1.5707963267948966,
+      "open": -3.141592653589793,
+      "sliding": false,
+      "hinge": [
+        52.4,
+        -0.19999999999999996
+      ],
+      "shutEnd": [
+        52.4,
+        1.2
+      ],
+      "zone": "P3"
+    },
+    {
+      "id": "P4 entrance",
+      "width": 1.4000000000000004,
+      "closed": -1.5707963267948966,
+      "open": -3.141592653589793,
+      "sliding": false,
+      "hinge": [
+        52.4,
+        8.8
+      ],
+      "shutEnd": [
+        52.4,
+        10.200000000000001
+      ],
+      "zone": "P4"
+    },
+    {
+      "id": "Kitchen controlled entrance",
+      "width": 1.5,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        62.5,
+        -10
+      ],
+      "shutEnd": [
+        64,
+        -10
+      ],
+      "zone": "HOT_KITCHEN"
+    },
+    {
+      "id": "Kitchen clean pass door",
+      "width": 1.4000000000000057,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        72,
+        -10
+      ],
+      "shutEnd": [
+        73.4,
+        -10
+      ],
+      "zone": "HOT_KITCHEN"
+    },
+    {
+      "id": "Staff support access",
+      "width": 1.4000000000000004,
+      "closed": -1.5707963267948966,
+      "open": -3.141592653589793,
+      "sliding": false,
+      "hinge": [
+        80.8,
+        -13.8
+      ],
+      "shutEnd": [
+        80.8,
+        -12.4
+      ],
+      "zone": "STAFF"
+    },
+    {
+      "id": "Dining service pass",
+      "width": 1.4000000000000057,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        75.5,
+        -10.08
+      ],
+      "shutEnd": [
+        76.9,
+        -10.08
+      ],
+      "zone": "PREP_KITCHEN"
+    },
+    {
+      "id": "Dining guest entrance",
+      "width": 1.7999999999999998,
+      "closed": -1.5707963267948966,
+      "open": -3.141592653589793,
+      "sliding": false,
+      "hinge": [
+        74,
+        -3.8
+      ],
+      "shutEnd": [
+        74,
+        -2
+      ],
+      "zone": "DINING"
+    },
+    {
+      "id": "R82_DIRTY_DISH_RETURN",
+      "width": 1.4000000000000057,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        78.8,
+        -10.08
+      ],
+      "shutEnd": [
+        80.2,
+        -10.08
+      ],
+      "zone": "PREP_KITCHEN"
+    }
+  ],
+  "wallBoxes": [
+    {
+      "name": "Shared private acoustic wall 0",
+      "min": [
+        46,
+        0,
+        -10.06
+      ],
+      "max": [
+        52.400000000000006,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Shared private acoustic wall 1",
+      "min": [
+        46,
+        0,
+        -1.06
+      ],
+      "max": [
+        52.400000000000006,
+        3.05,
+        -0.94
+      ]
+    },
+    {
+      "name": "Shared private acoustic wall 2",
+      "min": [
+        46,
+        0,
+        7.94
+      ],
+      "max": [
+        52.400000000000006,
+        3.05,
+        8.06
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        0,
+        -19
+      ],
+      "max": [
+        52.46,
+        3.05,
+        -16.299999999999997
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        2.5,
+        -16.3
+      ],
+      "max": [
+        52.46,
+        3.05,
+        -14.9
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        0,
+        -14.900000000000002
+      ],
+      "max": [
+        52.46,
+        3.05,
+        -9.2
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        2.5,
+        -9.2
+      ],
+      "max": [
+        52.46,
+        3.05,
+        -7.8
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        0,
+        -7.799999999999999
+      ],
+      "max": [
+        52.46,
+        3.05,
+        -0.1999999999999993
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        2.5,
+        -0.1999999999999993
+      ],
+      "max": [
+        52.46,
+        3.05,
+        1.1999999999999993
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        0,
+        1.1999999999999993
+      ],
+      "max": [
+        52.46,
+        3.05,
+        8.8
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        2.5,
+        8.8
+      ],
+      "max": [
+        52.46,
+        3.05,
+        10.2
+      ]
+    },
+    {
+      "name": "Private corridor frontage",
+      "min": [
+        52.339999999999996,
+        0,
+        10.2
+      ],
+      "max": [
+        52.46,
+        3.05,
+        17
+      ]
+    },
+    {
+      "name": "Private dining south wall",
+      "min": [
+        46,
+        0,
+        16.94
+      ],
+      "max": [
+        52.400000000000006,
+        3.05,
+        17.06
+      ]
+    },
+    {
+      "name": "Kitchen private corridor boundary",
+      "min": [
+        53.94,
+        0,
+        -19
+      ],
+      "max": [
+        54.06,
+        3.05,
+        -10
+      ]
+    },
+    {
+      "name": "Kitchen ring boundary",
+      "min": [
+        54,
+        0,
+        -10.06
+      ],
+      "max": [
+        62.5,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Kitchen ring boundary",
+      "min": [
+        62.5,
+        2.5,
+        -10.06
+      ],
+      "max": [
+        64,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Kitchen ring boundary",
+      "min": [
+        64,
+        0,
+        -10.06
+      ],
+      "max": [
+        72,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Kitchen ring boundary",
+      "min": [
+        72,
+        2.5,
+        -10.06
+      ],
+      "max": [
+        73.4,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Kitchen ring boundary",
+      "min": [
+        73.4,
+        0,
+        -10.06
+      ],
+      "max": [
+        74,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Prep staff dividing wall",
+      "min": [
+        80.74,
+        0,
+        -19
+      ],
+      "max": [
+        80.86,
+        3.05,
+        -13.799999999999999
+      ]
+    },
+    {
+      "name": "Prep staff dividing wall",
+      "min": [
+        80.74,
+        2.5,
+        -13.799999999999999
+      ],
+      "max": [
+        80.86,
+        3.05,
+        -12.4
+      ]
+    },
+    {
+      "name": "Prep staff dividing wall",
+      "min": [
+        80.74,
+        0,
+        -12.399999999999999
+      ],
+      "max": [
+        80.86,
+        3.05,
+        -10
+      ]
+    },
+    {
+      "name": "Kitchen dining boundary",
+      "min": [
+        74,
+        0,
+        -10.06
+      ],
+      "max": [
+        75.5,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Kitchen dining boundary",
+      "min": [
+        75.5,
+        2.5,
+        -10.06
+      ],
+      "max": [
+        76.9,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Kitchen dining boundary",
+      "min": [
+        76.9,
+        0,
+        -10.06
+      ],
+      "max": [
+        80.79999999999998,
+        3.05,
+        -9.94
+      ]
+    },
+    {
+      "name": "Dining west glass frontage",
+      "min": [
+        73.94,
+        0,
+        -10
+      ],
+      "max": [
+        74.06,
+        3.05,
+        -3.8000000000000003
+      ]
+    },
+    {
+      "name": "Dining west glass frontage",
+      "min": [
+        73.94,
+        2.5,
+        -3.8000000000000003
+      ],
+      "max": [
+        74.06,
+        3.05,
+        -2.0000000000000004
+      ]
+    },
+    {
+      "name": "Dining west glass frontage",
+      "min": [
+        73.94,
+        0,
+        -2
+      ],
+      "max": [
+        74.06,
+        3.05,
+        10
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "GUEST ARRIVAL",
+      "points": [
+        [
+          64,
+          3
+        ],
+        [
+          73,
+          3
+        ],
+        [
+          73,
+          9
+        ],
+        [
+          64,
+          9
+        ],
+        [
+          60.5,
+          9
+        ],
+        [
+          60.5,
+          11.2
+        ]
+      ],
+      "width": 1.4
+    },
+    {
+      "id": "PUBLIC RING",
+      "points": [
+        [
+          55,
+          -9
+        ],
+        [
+          73,
+          -9
+        ],
+        [
+          73,
+          9
+        ],
+        [
+          55,
+          9
+        ],
+        [
+          55,
+          -9
+        ]
+      ],
+      "width": 2
+    },
+    {
+      "id": "PRIVATE DINING",
+      "points": [
+        [
+          60.5,
+          11.2
+        ],
+        [
+          60.5,
+          9
+        ],
+        [
+          55,
+          9
+        ],
+        [
+          53.23,
+          9
+        ],
+        [
+          53.23,
+          -16.2
+        ]
+      ],
+      "width": 1.5
+    },
+    {
+      "id": "MAIN DINING",
+      "points": [
+        [
+          73,
+          3
+        ],
+        [
+          73,
+          -2.9
+        ],
+        [
+          74.5,
+          -2.9
+        ],
+        [
+          79.7,
+          -2.9
+        ],
+        [
+          79.7,
+          14.4
+        ]
+      ],
+      "width": 1.35
+    },
+    {
+      "id": "CONTROLLED RECEIVING / WASTE",
+      "points": [
+        [
+          83,
+          -12
+        ],
+        [
+          83,
+          -15
+        ],
+        [
+          79.7,
+          -15
+        ],
+        [
+          79.7,
+          -10.8
+        ],
+        [
+          72.7,
+          -10.8
+        ],
+        [
+          73,
+          -9
+        ],
+        [
+          73,
+          3
+        ]
+      ],
+      "width": 1.1
+    },
+    {
+      "id": "CLEAN_FOOD_PASS",
+      "width": 1.2,
+      "points": [
+        [
+          69,
+          -12
+        ],
+        [
+          76.2,
+          -12
+        ],
+        [
+          76.2,
+          -8.4
+        ]
+      ]
+    },
+    {
+      "id": "DIRTY_DISH_RETURN",
+      "width": 1.1,
+      "points": [
+        [
+          79.5,
+          -8.4
+        ],
+        [
+          79.5,
+          -11.9
+        ],
+        [
+          78.7,
+          -11.9
+        ],
+        [
+          78.7,
+          -12.1
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "cn": "私密包房1",
+      "en": "PRIVATE DINING 1",
+      "at": [
+        49.7,
+        6.199999999999999,
+        -13.4
+      ]
+    },
+    {
+      "cn": "私密包房2",
+      "en": "PRIVATE DINING 2",
+      "at": [
+        49.7,
+        6.199999999999999,
+        -5.5
+      ]
+    },
+    {
+      "cn": "私密包房3",
+      "en": "PRIVATE DINING 3",
+      "at": [
+        49.7,
+        6.199999999999999,
+        3.5
+      ]
+    },
+    {
+      "cn": "私密包房4",
+      "en": "PRIVATE DINING 4",
+      "at": [
+        49.7,
+        6.199999999999999,
+        12.5
+      ]
+    },
+    {
+      "cn": "迎宾与预约",
+      "en": "HOST / RESERVATIONS",
+      "at": [
+        59,
+        6.3,
+        14
+      ]
+    },
+    {
+      "cn": "茶酒品鉴",
+      "en": "WINE / TEA LOUNGE",
+      "at": [
+        69,
+        6.3,
+        14
+      ]
+    },
+    {
+      "cn": "时令品鉴散座",
+      "en": "SEASONAL TASTING DINING",
+      "at": [
+        81,
+        6.3,
+        0
+      ]
+    },
+    {
+      "cn": "热厨与装盘",
+      "en": "HOT KITCHEN / PASS",
+      "at": [
+        64,
+        6.3,
+        -14
+      ]
+    },
+    {
+      "cn": "收货及洗消",
+      "en": "RECEIVING / WASH",
+      "at": [
+        77,
+        6.3,
+        -14
+      ]
+    },
+    {
+      "cn": "本层卫生间由核心筒通道到达",
+      "en": "WC VIA CORE SERVICE PASSAGE",
+      "at": [
+        64,
+        6.3,
+        -1.8
+      ]
+    },
+    {
+      "cn": "洁净出餐",
+      "en": "CLEAN PASS",
+      "at": [
+        76.2,
+        7.5,
+        -10
+      ]
+    },
+    {
+      "cn": "餐具回收",
+      "en": "DISH RETURN",
+      "at": [
+        79.5,
+        7.5,
+        -10
+      ]
+    }
+  ],
+  "lightPoints": [
+    [
+      49.2,
+      2.92,
+      -14.5,
+      3000
+    ],
+    [
+      49.2,
+      2.92,
+      -5.5,
+      3000
+    ],
+    [
+      49.2,
+      2.92,
+      3.5,
+      3000
+    ],
+    [
+      49.2,
+      2.92,
+      12.5,
+      3000
+    ],
+    [
+      64,
+      2.92,
+      -14.5,
+      3000
+    ],
+    [
+      77.4,
+      2.92,
+      -14.5,
+      3000
+    ],
+    [
+      83.44,
+      2.92,
+      -14.92,
+      3000
+    ],
+    [
+      80,
+      2.92,
+      0,
+      3000
+    ],
+    [
+      59.4,
+      2.92,
+      14.5,
+      3000
+    ],
+    [
+      69.4,
+      2.92,
+      14.5,
+      3000
+    ],
+    [
+      80.72,
+      2.92,
+      14.920000000000002,
+      3000
+    ]
+  ],
+  "dimensionStatus": "CONCEPT DIMENSIONS; manufacturers and specialist teams to confirm",
+  "professionalApproval": false,
+  "michelinAward": false,
+  "michelinNote": "Fine-dining design brief, not a Michelin award or certification. Stars evaluate cooking; interior design alone cannot establish a star.",
+  "totalDiningSeats": 64,
+  "nonDiningLoungeSeats": 2,
+  "kitchenWorkflow": [
+    "Receiving → dry/cold storage → classified prep → cooking → plating → clean pass",
+    "Dirty tableware → dish return → wash/sanitize → clean storage"
+  ],
+  "unresolved": [
+    "No dedicated full-height service lift exists in the current model; daily supplies and waste operation cannot rely on the five public lifts without a specialist logistics design.",
+    "Exhaust, make-up air, kitchen power, drainage/grease interceptor, food licensing, fire/egress, acoustic and structural review remain pending.",
+    "Dedicated portals and short preparation divider added; dining service circulation is still shared. Raw-food receiving, waste transport and food-safety approval remain unresolved."
+  ],
+  "id": "a2f2",
+  "name": [
+    "澜席品鉴餐厅 / 洁污分流",
+    "Fine dining / separated service portals"
+  ],
+  "diningSeats": 64,
+  "fixedWorkstations": 0,
+  "serviceSeparation": {
+    "cleanPortal": [
+      75.5,
+      -10,
+      76.9,
+      -10
+    ],
+    "dirtyPortal": [
+      78.8,
+      -10,
+      80.2,
+      -10
+    ],
+    "centreDistance": 3.3,
+    "minimumClearDoorWidths": [
+      1.4,
+      1.4
+    ],
+    "cleanBuffer": [
+      75,
+      -12.25,
+      77.35,
+      -10
+    ],
+    "dirtyBuffer": [
+      78.5,
+      -12.25,
+      80.4,
+      -10
+    ],
+    "sharedDiningCirculation": true,
+    "foodSafetyApproval": false
+  },
+  "rootName": "A2_02F",
+  "viewId": "a2f2",
+  "p0": {
+    "shaftStatus": "WITHDRAWN",
+    "professionalApproval": false,
+    "note": "待结构/消防/电梯专业确认"
+  },
+  "floorRoot": 56893
+}

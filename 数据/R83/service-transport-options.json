@@ -1,0 +1,100 @@
+{
+  "version": "R8.3",
+  "issueId": "P0-01",
+  "sourceTaskLedger": "数据/R8214/logistics-tasks.json",
+  "sourceLiftStudy": "数据/R8214/lift-traffic.json",
+  "shaftSV1": "WITHDRAWN",
+  "selectedOption": null,
+  "approved": false,
+  "decisionStatus": "BLOCKED_MISSING_ARCHITECTURAL_AND_SPECIALIST_INPUT",
+  "options": [
+    {
+      "id": "NEW_INDEPENDENT_ROUTE",
+      "title": "另选独立服务运输通道",
+      "status": "CANDIDATE_UNASSESSED",
+      "location": null,
+      "shaftAndLandingsModeled": false,
+      "knownAdvantages": [
+        "可在设计阶段单独组织货物和污物时段，避免预设公共客梯为货梯"
+      ],
+      "blockingInputs": [
+        "建筑提供地下收货至2F、4F、办公层、26—29F的连续通道及门位；A2 22—24F补齐完整平面",
+        "结构确认井道、底坑、顶层空间和逐层楼板开洞的可行性及影响",
+        "消防确认前室、防火分隔、排烟和竖向贯通要求",
+        "电梯厂商确认载荷、轿厢与门净尺寸、速度、停站和设备条件",
+        "运营提供食品、布草、垃圾、设备逐类峰值运量及交接制度"
+      ],
+      "rejectionCondition": "任一楼层无法形成可核对的连续通道，或结构、消防、电梯专业判定不可实施"
+    },
+    {
+      "id": "EXISTING_LIFT_CONTROLLED_USE",
+      "title": "既有电梯经核准后分时服务",
+      "status": "CANDIDATE_UNASSESSED",
+      "candidateLift": null,
+      "liftDesignationChanged": false,
+      "knownConstraints": [
+        "现有五梯分为三部总部、两部酒店；没有已批准服务梯",
+        "现有运力表仅含办公室敏感性算术，未计酒店与货运峰值、实际等候时间"
+      ],
+      "blockingInputs": [
+        "电梯厂商确认哪部梯可承担相应货物、车体、载荷及清洁要求",
+        "运营提供总部、酒店、食品、布草、垃圾、设备的分时峰值并完成叠加仿真",
+        "建筑和消防确认地下及各目的层的候梯空间、分隔、门净宽和路径",
+        "餐饮和酒店团队确认洁污分车、分时、密闭、暂存、清消和异味控制",
+        "停梯工况下证明客运和后勤均能满足选定服务指标"
+      ],
+      "rejectionCondition": "梯种、卫生或消防条件不允许，或客货叠加及停梯仿真不能满足专业确定的服务指标"
+    }
+  ],
+  "routeClosure": [
+    {
+      "taskId": "FOOD_CLEAN",
+      "verticalCarrierChosen": false,
+      "originToLiftVerified": false,
+      "liftToDestinationVerified": false,
+      "cleanDirtyControlsApproved": false,
+      "status": "BLOCKED"
+    },
+    {
+      "taskId": "CROCKERY_DIRTY",
+      "verticalCarrierChosen": false,
+      "originToLiftVerified": false,
+      "liftToDestinationVerified": false,
+      "cleanDirtyControlsApproved": false,
+      "status": "BLOCKED"
+    },
+    {
+      "taskId": "LINEN_CLEAN",
+      "verticalCarrierChosen": false,
+      "originToLiftVerified": false,
+      "liftToDestinationVerified": false,
+      "cleanDirtyControlsApproved": false,
+      "status": "BLOCKED"
+    },
+    {
+      "taskId": "LINEN_DIRTY",
+      "verticalCarrierChosen": false,
+      "originToLiftVerified": false,
+      "liftToDestinationVerified": false,
+      "cleanDirtyControlsApproved": false,
+      "status": "BLOCKED"
+    },
+    {
+      "taskId": "WASTE",
+      "verticalCarrierChosen": false,
+      "originToLiftVerified": false,
+      "liftToDestinationVerified": false,
+      "cleanDirtyControlsApproved": false,
+      "status": "BLOCKED"
+    },
+    {
+      "taskId": "EQUIPMENT",
+      "verticalCarrierChosen": false,
+      "originToLiftVerified": false,
+      "liftToDestinationVerified": false,
+      "cleanDirtyControlsApproved": false,
+      "status": "BLOCKED"
+    }
+  ],
+  "selectionGate": "六类任务均取得连续路线、运力、洁污控制和结构/消防/电梯/运营专业结论后，方可选择并建模实施方案"
+}

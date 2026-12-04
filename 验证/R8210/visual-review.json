@@ -1,0 +1,31 @@
+{
+  "version": "R8.2.10",
+  "method": "Actual current viewer, two retained bridge levels in exterior mode and A2 7F in full floor mode; main camera, original R828 model.",
+  "records": [
+    {
+      "id": "whole",
+      "path": "预览图/R8210/bridges-exterior.jpg",
+      "proof": {
+        "display": "exterior",
+        "mode": "exterior",
+        "calls": 849
+      },
+      "visuallyReviewed": true,
+      "sha256": "419f6ec39c7af3eccfa24608e5b66b36f8ab4f3ed2832d5736b7027873ce1a1c"
+    },
+    {
+      "id": "a2f7",
+      "path": "预览图/R8210/a2f7-interior.jpg",
+      "proof": {
+        "display": "full",
+        "mode": "full",
+        "calls": 120
+      },
+      "visuallyReviewed": true,
+      "sha256": "019b2a66ee04068f99248a9c7e3803995ef1a8a0a53d9dbb31ad7de368452c3a"
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "reviewNotes": "已逐张查看：外观近景保留上下两座钢桁架桥廊、两端幕墙及周边楼板；A2 7F切层为full，家具、灯具、窗边配套与原R828布局可见。整栋before/after远景另核对两塔轮廓、冠部和地面景观；外观模式未显示全部远景内装，不作同细节保真或工程确认结论。"
+}

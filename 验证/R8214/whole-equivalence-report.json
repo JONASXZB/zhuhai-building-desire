@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checkedNodes": 94250,
+  "checkedPrimitives": 75256,
+  "checkedInstanced": 30,
+  "origBytes": 110248200,
+  "compBytes": 44502896,
+  "reductionPct": 59.63
+}

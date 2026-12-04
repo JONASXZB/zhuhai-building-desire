@@ -1,0 +1,53 @@
+{
+  "version": "R8.2.12",
+  "date": "2026-10-24",
+  "passed": true,
+  "lint": {
+    "passed": true,
+    "sourceFiles": 164
+  },
+  "unit": {
+    "passed": true,
+    "total": 130
+  },
+  "localGeometry": {
+    "passed": true,
+    "checks": 190
+  },
+  "currentGeometry": {
+    "passed": true,
+    "checks": 196
+  },
+  "retainedR8211": {
+    "passed": true,
+    "checks": 559
+  },
+  "retainedR828": {
+    "passed": true,
+    "checks": 304
+  },
+  "web": {
+    "passed": true,
+    "total": 34
+  },
+  "workflow": {
+    "passed": true,
+    "total": 31
+  },
+  "workflowContract": "PASS",
+  "localBrowser": {
+    "passed": true,
+    "checks": 53
+  },
+  "offlineBrowser": {
+    "passed": true,
+    "checks": 54
+  },
+  "modelSHA": "0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52",
+  "offlineZip": {
+    "crcReadback": "PASS",
+    "sha256": "a1e84472670c624b79931246fb234e80e4898d6aa0e891f1703fd0dcb9cd8b01",
+    "entries": 350
+  },
+  "professionalApproval": false
+}

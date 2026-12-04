@@ -1,0 +1,146 @@
+{
+  "version": "R8.2.7",
+  "verifiedAt": "2026-10-15T12:52:21.224248+08:00",
+  "branch": "codex/r826-p0-implementation",
+  "publicationParent": "a6463c6209ef19faa608ad667aed415acce2f0ee",
+  "frozenBaseline": "92b9a5d3288350ca6e24bb5de6158632d537242a",
+  "validatedWholeSHA": "fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f",
+  "shaftStatus": "WITHDRAWN",
+  "currentShaftAcceptance": "NOT_APPLICABLE_WITHDRAWN",
+  "uncoveredFloors": [
+    22,
+    23,
+    24
+  ],
+  "professionalApproval": false,
+  "checks": {
+    "validation-report": {
+      "passed": true,
+      "count": 71
+    },
+    "local-geometry": {
+      "passed": true,
+      "count": 70
+    },
+    "bridge-geometry": {
+      "passed": true,
+      "count": 13
+    },
+    "withdrawal": {
+      "passed": true,
+      "count": 71
+    },
+    "local-browser": {
+      "passed": true,
+      "count": 96
+    },
+    "offline-browser": {
+      "passed": true,
+      "count": 96
+    }
+  },
+  "commands": [
+    {
+      "command": "node 源文件/build-r827.mjs",
+      "evidence": "数据/R827/build.json",
+      "evidenceSHA256": "483d319aea80150216bee081525eb2927327ea3ae06dd98390836c77daead150"
+    },
+    {
+      "command": "npm run validate:local",
+      "evidence": "验证/R827/local-geometry.json",
+      "evidenceSHA256": "e6ef0cb0503b7f801a916dfd696cdce69b4ac9173f4550fe605c0a4a4773253a"
+    },
+    {
+      "command": "npm run integrate",
+      "evidence": "验证/R827/integrate-log.txt",
+      "evidenceSHA256": "3041c8d8d9fb50a6343d7f535e7248a9da402247c610237aea3276618c2180b6"
+    },
+    {
+      "command": "node 源文件/validate-r827.mjs",
+      "evidence": "验证/R827/validate-log.txt",
+      "evidenceSHA256": "a268ed52846cb729697168814515e8b657d9074719296355f9e19ab36b2bd967"
+    },
+    {
+      "command": "npm run draw",
+      "evidence": "验证/R827/draw-log.txt",
+      "evidenceSHA256": "be730549ff535404c69e41e48a2a2e8dd1ff30900bc081f8802e7e7e90eb3a53"
+    },
+    {
+      "command": "npm run build:web (repeat 1)",
+      "evidence": "验证/R827/web-repeat-1-log.txt",
+      "evidenceSHA256": "ddcf7cdd31eae1d9dbb12e5ff1a337fb44dfe66548c6d46807cc74741c068d49"
+    },
+    {
+      "command": "npm run build:web (repeat 2)",
+      "evidence": "验证/R827/web-repeat-2-log.txt",
+      "evidenceSHA256": "ddcf7cdd31eae1d9dbb12e5ff1a337fb44dfe66548c6d46807cc74741c068d49"
+    },
+    {
+      "command": "npm run build:offline",
+      "evidence": "验证/R827/offline-build-log.txt",
+      "evidenceSHA256": "04d7a2f4e0eef97e0791e968213a95c487ae76d1b1994f7672945461f3f4a1a1"
+    },
+    {
+      "command": "npm run lint",
+      "evidence": "验证/R827/lint-log.txt",
+      "evidenceSHA256": "d2804dc96d344c8f06ad50ae14b50890d177f3d58a9dbcc1dbcb31c41790572c"
+    },
+    {
+      "command": "npm test",
+      "evidence": "验证/R827/test-log.txt",
+      "evidenceSHA256": "7f9b406e6b442cc10960391745c13e5d9cef7a2f160f742110dea5304dbd3c2b"
+    },
+    {
+      "command": "pnpm lint",
+      "evidence": "验证/R827/pnpm-lint-log.txt",
+      "evidenceSHA256": "2cbc666f3c441d5a4c116c08ee4c9e37802a627998e8cc05f03eda0f887545b3"
+    },
+    {
+      "command": "pnpm test",
+      "evidence": "验证/R827/pnpm-test-log.txt",
+      "evidenceSHA256": "c0ae9ab3343c9014e4d597792c5c477d04713b36605935554f3ee91d0401775d"
+    },
+    {
+      "command": "npm run test:web",
+      "evidence": "验证/R827/web-test-log.txt",
+      "evidenceSHA256": "575a1be64c1095c8236cb1eda67973a08a1af8db871883dc2f229750a2d9860f"
+    },
+    {
+      "command": "python3 scripts/test-workflow.py",
+      "evidence": "验证/R827/workflow-test-log.txt",
+      "evidenceSHA256": "cc22f7e699ed8d0ef1dc10072cfc3fb442d46a6366334c2861a1614d9691a2bf"
+    },
+    {
+      "command": "python3 scripts/check-workflow.py",
+      "evidence": "验证/R827/workflow-check-log.txt",
+      "evidenceSHA256": "74ca7f3eeb60dc370d962bb11c9f9e759247f1e4206cbdcf4347e91f9309978a"
+    },
+    {
+      "command": "CI=true npm run test:browser",
+      "evidence": "验证/R827/local-browser-log.txt",
+      "evidenceSHA256": "95581ddca7e5c40e9173fba3fa5e89406370d4c9471c3e2915efe4f988cc32d0"
+    },
+    {
+      "command": "CI=true npm run test:offline",
+      "evidence": "验证/R827/offline-browser-log.txt",
+      "evidenceSHA256": "f21c81c6f66708e4d5d3691bc181b68901ae17922f59aec427e48fb993ea60a8"
+    }
+  ],
+  "syntaxFiles": 115,
+  "unitTests": 13,
+  "webTests": 16,
+  "workflowTests": 21,
+  "repeatedBuilds": 2,
+  "externalNetworkUsedByOfflineViewer": false,
+  "publicationRecords": [
+    "post-publish-github.json",
+    "post-publish-deployment.json",
+    "post-publish-ci.json"
+  ],
+  "finalVisualReview": {
+    "record": "验证/R827/final-visual.json",
+    "reviewed": true,
+    "desktopModelVisible": true,
+    "mobileModelAndLayersVisible": true
+  }
+}

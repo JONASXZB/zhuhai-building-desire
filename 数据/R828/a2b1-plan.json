@@ -1,0 +1,43 @@
+{
+  "id": "a2b1",
+  "viewId": "a2b1",
+  "tower": "A2",
+  "floor": -1,
+  "elevation": -4.2,
+  "rootName": "A2_B1",
+  "version": "R8.2.8",
+  "name": [
+    "地下楼层 B1",
+    "Basement B1"
+  ],
+  "polygon": [
+    [
+      32,
+      -32
+    ],
+    [
+      96,
+      -32
+    ],
+    [
+      96,
+      32
+    ],
+    [
+      32,
+      32
+    ]
+  ],
+  "zones": [],
+  "items": [],
+  "columns": [],
+  "doors": [],
+  "routes": [],
+  "note": "SV1新增井道、厅门与卸货路径表达已撤回；原地下资源保留。待结构/消防/电梯专业确认",
+  "floorRoot": 62617,
+  "p0": {
+    "shaftStatus": "WITHDRAWN",
+    "professionalApproval": false,
+    "note": "待结构/消防/电梯专业确认"
+  }
+}

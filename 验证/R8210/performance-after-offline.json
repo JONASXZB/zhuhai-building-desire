@@ -1,0 +1,449 @@
+{
+  "version": "R8.2.10",
+  "baselineVersion": "R8.2.9",
+  "label": "after",
+  "offline": true,
+  "url": "file:///Users/jonas/Documents/%E8%AE%BE%E8%AE%A1/HAIXU_R8_2_6_P0%E5%AE%9E%E6%96%BD_2026-10-13/zhuhai-building-desire/%E6%B5%B7%E5%BA%8F_R8.2.10_%E6%95%B4%E6%A0%8B%E6%B5%81%E7%95%85%E6%9F%A5%E7%9C%8B_%E7%A6%BB%E7%BA%BF3D%E6%9F%A5%E7%9C%8B%E5%99%A8.html",
+  "method": "Same Chrome SwiftShader, 960x640, DPR1, fresh browser; real first frame, each whole/tower view rotation for approximately 3 seconds; eight pointer steps scheduled over800ms, actual acknowledgement can be slower. R829 full geometry vs explicitly labelled R8210 exterior subset; not equivalent displayed detail or a hardware FPS promise.",
+  "startup": {
+    "firstFrameMs": 7723.300000011921,
+    "calls": 1337,
+    "triangles": 240310,
+    "hardware": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "offline": {
+      "version": "R8.2.9",
+      "manifestAssets": 223,
+      "requests": 23,
+      "loadAttempts": 23,
+      "scriptLoads": 23,
+      "cacheHits": 0,
+      "decompressed": 23,
+      "compressedBytes": 26700368,
+      "decompressedBytes": 199354728,
+      "errors": 0,
+      "inFlight": 0,
+      "resources": [
+        {
+          "id": "33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b",
+          "url": "./离线资源/33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 12877231,
+          "decompressedBytes": 107633092,
+          "durationMs": 425.5
+        },
+        {
+          "id": "5dd89829ff3127fdb5c2c4024578a3a6cba7897c254126e9fd883cf770595564",
+          "url": "./离线资源/5dd89829ff3127fdb5c2c4024578a3a6cba7897c254126e9fd883cf770595564.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 3266397,
+          "decompressedBytes": 13473680,
+          "durationMs": 245.5
+        },
+        {
+          "id": "ed90ef892858c0b2c103b82c54973029d2ec1fee9b8ecf6242517cdf0e0d5afa",
+          "url": "./离线资源/ed90ef892858c0b2c103b82c54973029d2ec1fee9b8ecf6242517cdf0e0d5afa.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 183755,
+          "decompressedBytes": 605832,
+          "durationMs": 120.80000001192093
+        },
+        {
+          "id": "ac04fa5d709a79fca38dfc946d2503ed4f0aa233a3e3cf38d7e983e4ca23461b",
+          "url": "./离线资源/ac04fa5d709a79fca38dfc946d2503ed4f0aa233a3e3cf38d7e983e4ca23461b.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 402038,
+          "decompressedBytes": 2872240,
+          "durationMs": 170.80000001192093
+        },
+        {
+          "id": "8ce0356af442000968745df92d824a000f7172be400db2a2361960eee449f26f",
+          "url": "./离线资源/8ce0356af442000968745df92d824a000f7172be400db2a2361960eee449f26f.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 418825,
+          "decompressedBytes": 3006448,
+          "durationMs": 194.60000002384186
+        },
+        {
+          "id": "a3884873a5f85921240a5dba2324b7b4f51f78e64653017776be69eed7487728",
+          "url": "./离线资源/a3884873a5f85921240a5dba2324b7b4f51f78e64653017776be69eed7487728.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 387233,
+          "decompressedBytes": 2795840,
+          "durationMs": 148
+        },
+        {
+          "id": "d78ebe35e6180a420dada6e1e1008b2fa816bfbcf905653f77d238a83cd1aeac",
+          "url": "./离线资源/d78ebe35e6180a420dada6e1e1008b2fa816bfbcf905653f77d238a83cd1aeac.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 371874,
+          "decompressedBytes": 2649912,
+          "durationMs": 144.80000001192093
+        },
+        {
+          "id": "7c1f718b5cf8fbcd2bb77816361b6350c51be88e53963085defbe190f8ee1f67",
+          "url": "./离线资源/7c1f718b5cf8fbcd2bb77816361b6350c51be88e53963085defbe190f8ee1f67.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 374551,
+          "decompressedBytes": 2748272,
+          "durationMs": 147.9000000357628
+        },
+        {
+          "id": "aaaa5dde715ff76a5db3f4163f381dfc064caf05b2301428ada1d99280f8a380",
+          "url": "./离线资源/aaaa5dde715ff76a5db3f4163f381dfc064caf05b2301428ada1d99280f8a380.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 369081,
+          "decompressedBytes": 2644184,
+          "durationMs": 145.30000001192093
+        },
+        {
+          "id": "8d45473c838d1355e81af33df1ded91af0b26f6c5a6b45831d4ead17a1f56267",
+          "url": "./离线资源/8d45473c838d1355e81af33df1ded91af0b26f6c5a6b45831d4ead17a1f56267.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 111682,
+          "decompressedBytes": 201340,
+          "durationMs": 5.099999964237213
+        },
+        {
+          "id": "edabd8ee7d19967816dfb0fa817e2734175338bc5472e826aa64d37542b23bf5",
+          "url": "./离线资源/edabd8ee7d19967816dfb0fa817e2734175338bc5472e826aa64d37542b23bf5.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 391198,
+          "decompressedBytes": 2931700,
+          "durationMs": 8.099999964237213
+        },
+        {
+          "id": "f9d0a13a0a20656084a475d3f44c9dd24debeafef30687ff9af5580d157d0418",
+          "url": "./离线资源/f9d0a13a0a20656084a475d3f44c9dd24debeafef30687ff9af5580d157d0418.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 26153,
+          "decompressedBytes": 246608,
+          "durationMs": 2.699999988079071
+        },
+        {
+          "id": "77bff559eced276cfafac211561ccb970f82426b0719815fe2f9b6ca8d06e344",
+          "url": "./离线资源/77bff559eced276cfafac211561ccb970f82426b0719815fe2f9b6ca8d06e344.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 352114,
+          "decompressedBytes": 1162608,
+          "durationMs": 5.400000035762787
+        },
+        {
+          "id": "912032cc8d56bc5c42258030fa967245351b925889615b4680ce05d9c138fbc2",
+          "url": "./离线资源/912032cc8d56bc5c42258030fa967245351b925889615b4680ce05d9c138fbc2.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 709952,
+          "decompressedBytes": 3389136,
+          "durationMs": 10.699999988079071
+        },
+        {
+          "id": "5ab911ff2ef970825771ceecff064fd402da4dd164f80e84c27af72c29536880",
+          "url": "./离线资源/5ab911ff2ef970825771ceecff064fd402da4dd164f80e84c27af72c29536880.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 67563,
+          "decompressedBytes": 164436,
+          "durationMs": 2.699999988079071
+        },
+        {
+          "id": "7ab43684d11d96ad174895a7113a1f6585181432aca7564c2bfb22164bc02599",
+          "url": "./离线资源/7ab43684d11d96ad174895a7113a1f6585181432aca7564c2bfb22164bc02599.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 149216,
+          "decompressedBytes": 291912,
+          "durationMs": 3.199999988079071
+        },
+        {
+          "id": "cf80a08a1e0fccc0a6d2a9b92ca0c77c12b57361ba66101532a5e7b1bb6f4e7b",
+          "url": "./离线资源/cf80a08a1e0fccc0a6d2a9b92ca0c77c12b57361ba66101532a5e7b1bb6f4e7b.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 385452,
+          "decompressedBytes": 2961248,
+          "durationMs": 7.800000011920929
+        },
+        {
+          "id": "5362a7a81cc10069490162190d8c2fc80a2831f26b7157ee9eba0b7b36f5ed6e",
+          "url": "./离线资源/5362a7a81cc10069490162190d8c2fc80a2831f26b7157ee9eba0b7b36f5ed6e.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 374315,
+          "decompressedBytes": 2729008,
+          "durationMs": 7.400000035762787
+        },
+        {
+          "id": "6a48450a8d95c08be3a1421bf5cd9c1738bfc8eca138f76afaf6085228584202",
+          "url": "./离线资源/6a48450a8d95c08be3a1421bf5cd9c1738bfc8eca138f76afaf6085228584202.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 378796,
+          "decompressedBytes": 2867724,
+          "durationMs": 6.599999964237213
+        },
+        {
+          "id": "d93a3a997ac777b8fc522b40b1efbb2a03e5f55e453b85f785d16271b0b45e8e",
+          "url": "./离线资源/d93a3a997ac777b8fc522b40b1efbb2a03e5f55e453b85f785d16271b0b45e8e.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 379910,
+          "decompressedBytes": 2893388,
+          "durationMs": 7.600000023841858
+        },
+        {
+          "id": "b1dc88c7c7076a0c1b9eef68d62e964851d1d11707ed145c2cbed3d9c1ab4ddc",
+          "url": "./离线资源/b1dc88c7c7076a0c1b9eef68d62e964851d1d11707ed145c2cbed3d9c1ab4ddc.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 557223,
+          "decompressedBytes": 4389404,
+          "durationMs": 11.899999976158142
+        },
+        {
+          "id": "4fe0d4f355c86b71c1d129126076ae91e567b818053934aae27121c6d861662f",
+          "url": "./离线资源/4fe0d4f355c86b71c1d129126076ae91e567b818053934aae27121c6d861662f.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 3720819,
+          "decompressedBytes": 33434724,
+          "durationMs": 64.29999995231628
+        },
+        {
+          "id": "f3c9d47b2558475f5d41f2cca257ae185719d12e87e106022a00a5afb6ef8e63",
+          "url": "./离线资源/f3c9d47b2558475f5d41f2cca257ae185719d12e87e106022a00a5afb6ef8e63.js",
+          "requests": 1,
+          "attempts": 1,
+          "scriptLoads": 1,
+          "failures": 0,
+          "status": "ready",
+          "compressedBytes": 444990,
+          "decompressedBytes": 3261992,
+          "durationMs": 9.200000047683716
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "whole",
+      "select": {
+        "elapsedMs": 656.1999999880791,
+        "calls": 1337,
+        "triangles": 240310
+      },
+      "motion": {
+        "elapsedMs": 3001.199999988079,
+        "frames": 22,
+        "fps": 7.330401172893304,
+        "p95FrameIntervalMs": 149.20000004768372,
+        "p95RenderMs": 10.699999988079071,
+        "calls": 1337,
+        "triangles": 240310,
+        "ratios": [
+          1
+        ],
+        "longTasks": []
+      },
+      "proof": {
+        "display": "exterior",
+        "controller": {
+          "builds": 1,
+          "cacheHits": 25,
+          "cacheMisses": 1,
+          "invalidations": 0,
+          "renders": 26,
+          "nestedRenders": 0,
+          "bypasses": 0,
+          "restores": 26,
+          "disposedGeometries": 0,
+          "sourceNodes": 88351,
+          "sourceMeshes": 70318,
+          "candidateMeshes": 3062,
+          "visibleCandidates": 3046,
+          "mergedSources": 2539,
+          "fallbackMeshes": 507,
+          "proxyMeshes": 603,
+          "triangles": 119362,
+          "signature": "{\"glass\":true,\"ceiling\":false,\"lighting\":true,\"chandeliers\":false,\"walls\":true,\"furniture\":true,\"toilets\":true,\"core\":true,\"mep\":true,\"routes\":false,\"clearances\":false,\"risk\":false,\"permissions\":false,\"night\":false,\"equipment\":true,\"combined\":false,\"restaurantDoors\":false,\"conferenceLayout\":\"classroom\",\"conferenceSplit\":false,\"conferenceDoors\":false,\"coordination\":false,\"publicWC\":true,\"wcClearances\":false,\"wcDoors\":false,\"hospitalityArt\":true,\"hospitalityRisk\":false,\"coreStairs\":true,\"coreElectrical\":true,\"coreWalls\":true,\"coreRisk\":false,\"coreRoutes\":false,\"coreClearances\":false,\"coreDoors\":false,\"coreLevel\":\"all\",\"rentalDoors\":false,\"slabs\":true,\"coreCeiling\":false,\"landscape\":true}"
+        },
+        "originalRootRestored": true
+      }
+    },
+    {
+      "id": "a1whole",
+      "select": {
+        "elapsedMs": 586.3000000119209,
+        "calls": 915,
+        "triangles": 57918
+      },
+      "motion": {
+        "elapsedMs": 3000.400000035763,
+        "frames": 35,
+        "fps": 11.665111318351828,
+        "p95FrameIntervalMs": 91.89999997615814,
+        "p95RenderMs": 6.900000035762787,
+        "calls": 915,
+        "triangles": 57918,
+        "ratios": [
+          1
+        ],
+        "longTasks": []
+      },
+      "proof": {
+        "display": "exterior",
+        "controller": {
+          "builds": 1,
+          "cacheHits": 36,
+          "cacheMisses": 1,
+          "invalidations": 0,
+          "renders": 37,
+          "nestedRenders": 0,
+          "bypasses": 0,
+          "restores": 37,
+          "disposedGeometries": 0,
+          "sourceNodes": 43808,
+          "sourceMeshes": 35638,
+          "candidateMeshes": 1875,
+          "visibleCandidates": 1859,
+          "mergedSources": 1523,
+          "fallbackMeshes": 336,
+          "proxyMeshes": 395,
+          "triangles": 28142,
+          "signature": "{\"glass\":true,\"ceiling\":false,\"lighting\":true,\"chandeliers\":false,\"walls\":true,\"furniture\":true,\"toilets\":true,\"core\":true,\"mep\":true,\"routes\":false,\"clearances\":false,\"risk\":false,\"permissions\":false,\"night\":false,\"equipment\":true,\"combined\":false,\"restaurantDoors\":false,\"conferenceLayout\":\"classroom\",\"conferenceSplit\":false,\"conferenceDoors\":false,\"coordination\":false,\"publicWC\":true,\"wcClearances\":false,\"wcDoors\":false,\"hospitalityArt\":true,\"hospitalityRisk\":false,\"coreStairs\":true,\"coreElectrical\":true,\"coreWalls\":true,\"coreRisk\":false,\"coreRoutes\":false,\"coreClearances\":false,\"coreDoors\":false,\"coreLevel\":\"all\",\"rentalDoors\":false,\"slabs\":true,\"coreCeiling\":false,\"landscape\":true}"
+        },
+        "originalRootRestored": true
+      }
+    },
+    {
+      "id": "a2whole",
+      "select": {
+        "elapsedMs": 492,
+        "calls": 264,
+        "triangles": 129404
+      },
+      "motion": {
+        "elapsedMs": 3001.2000000476837,
+        "frames": 35,
+        "fps": 11.662001865735009,
+        "p95FrameIntervalMs": 107.29999995231628,
+        "p95RenderMs": 3.100000023841858,
+        "calls": 264,
+        "triangles": 129404,
+        "ratios": [
+          1
+        ],
+        "longTasks": []
+      },
+      "proof": {
+        "display": "exterior",
+        "controller": {
+          "builds": 1,
+          "cacheHits": 37,
+          "cacheMisses": 1,
+          "invalidations": 0,
+          "renders": 38,
+          "nestedRenders": 0,
+          "bypasses": 0,
+          "restores": 38,
+          "disposedGeometries": 0,
+          "sourceNodes": 43335,
+          "sourceMeshes": 33722,
+          "candidateMeshes": 256,
+          "visibleCandidates": 256,
+          "mergedSources": 137,
+          "fallbackMeshes": 119,
+          "proxyMeshes": 125,
+          "triangles": 64628,
+          "signature": "{\"glass\":true,\"ceiling\":false,\"lighting\":true,\"chandeliers\":false,\"walls\":true,\"furniture\":true,\"toilets\":true,\"core\":true,\"mep\":true,\"routes\":false,\"clearances\":false,\"risk\":false,\"permissions\":false,\"night\":false,\"equipment\":true,\"combined\":false,\"restaurantDoors\":false,\"conferenceLayout\":\"classroom\",\"conferenceSplit\":false,\"conferenceDoors\":false,\"coordination\":false,\"publicWC\":true,\"wcClearances\":false,\"wcDoors\":false,\"hospitalityArt\":true,\"hospitalityRisk\":false,\"coreStairs\":true,\"coreElectrical\":true,\"coreWalls\":true,\"coreRisk\":false,\"coreRoutes\":false,\"coreClearances\":false,\"coreDoors\":false,\"coreLevel\":\"all\",\"rentalDoors\":false,\"slabs\":true,\"coreCeiling\":false,\"landscape\":true}"
+        },
+        "originalRootRestored": true
+      }
+    }
+  ],
+  "drag": {
+    "steps": 8,
+    "scheduledMs": 800,
+    "elapsedMs": 1040
+  },
+  "errors": [],
+  "measuredAt": "2026-10-16T08:16:02.634Z"
+}

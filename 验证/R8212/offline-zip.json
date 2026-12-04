@@ -1,0 +1,12 @@
+{
+  "version": "R8.2.12",
+  "passed": true,
+  "archive": "/Users/jonas/Documents/设计/海序_R8.2.12_20F高管办公室优化_离线包.zip",
+  "bytes": 151323602,
+  "sha256": "a1e84472670c624b79931246fb234e80e4898d6aa0e891f1703fd0dcb9cd8b01",
+  "entries": 350,
+  "crcReadback": "PASS",
+  "retainedHistoricalOfflineEntries": 36,
+  "scope": "CURRENT_ENTRY_PLUS_PRESERVED_SHARED_OFFLINE_FOLDERS",
+  "professionalApproval": false
+}

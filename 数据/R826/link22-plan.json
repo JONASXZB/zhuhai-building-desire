@@ -1,0 +1,271 @@
+{
+  "id": "link22",
+  "viewId": "link22",
+  "tower": "LINK",
+  "floor": 22,
+  "elevation": 82.8,
+  "rootName": "LINK_22F",
+  "version": "R8.2.6",
+  "name": [
+    "桥廊方案 A 22F",
+    "Scheme A bridge 22F"
+  ],
+  "polygon": [
+    [
+      16,
+      -9
+    ],
+    [
+      46,
+      -9
+    ],
+    [
+      46,
+      -1
+    ],
+    [
+      16,
+      -1
+    ]
+  ],
+  "zones": [],
+  "items": [
+    {
+      "id": "L22-SOFA-20--8.25",
+      "rect": [
+        18.95,
+        -8.675,
+        21.05,
+        -7.825
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 56090,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-TABLE-20--8.25",
+      "rect": [
+        19.54,
+        -7.28,
+        20.46,
+        -6.86
+      ],
+      "y": [
+        0.35,
+        0.41
+      ],
+      "sourceNode": 56096,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-SOFA-20--1.75",
+      "rect": [
+        18.95,
+        -2.175,
+        21.05,
+        -1.325
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 56097,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-TABLE-20--1.75",
+      "rect": [
+        19.54,
+        -3.14,
+        20.46,
+        -2.72
+      ],
+      "y": [
+        0.35,
+        0.41
+      ],
+      "sourceNode": 56103,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-SOFA-39--8.25",
+      "rect": [
+        37.95,
+        -8.675,
+        40.05,
+        -7.825
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 56104,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-TABLE-39--8.25",
+      "rect": [
+        38.54,
+        -7.28,
+        39.46,
+        -6.86
+      ],
+      "y": [
+        0.35,
+        0.41
+      ],
+      "sourceNode": 56110,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-SOFA-39--1.75",
+      "rect": [
+        37.95,
+        -2.175,
+        40.05,
+        -1.325
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 56111,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-TABLE-39--1.75",
+      "rect": [
+        38.54,
+        -3.14,
+        39.46,
+        -2.72
+      ],
+      "y": [
+        0.35,
+        0.41
+      ],
+      "sourceNode": 56117,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-ARM-N-25.5",
+      "rect": [
+        25.2075,
+        -8.055,
+        25.7925,
+        -7.56
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 56118,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-ARM-S-25.5",
+      "rect": [
+        25.2075,
+        -2.44,
+        25.7925,
+        -1.945
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 56129,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-ARM-N-34.5",
+      "rect": [
+        34.2075,
+        -8.055,
+        34.7925,
+        -7.56
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 56140,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-ARM-S-34.5",
+      "rect": [
+        34.2075,
+        -2.44,
+        34.7925,
+        -1.945
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 56151,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-ART-29",
+      "rect": [
+        28.44787,
+        -8.18,
+        29.55213,
+        -7.42
+      ],
+      "y": [
+        0,
+        1.72302
+      ],
+      "sourceNode": 56162,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "L22-ART-33",
+      "rect": [
+        32.44787,
+        -8.18,
+        33.55213,
+        -7.42
+      ],
+      "y": [
+        0,
+        1.72302
+      ],
+      "sourceNode": 56165,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    }
+  ],
+  "columns": [],
+  "doors": [],
+  "routes": [],
+  "p0": {
+    "bridge": "bridge22",
+    "scheme": "A",
+    "notNecessaryEgress": true,
+    "note": "待结构/消防/电梯专业确认",
+    "shaft": "SV1"
+  },
+  "note": "桥廊不计为必要疏散出口；待结构/消防/电梯专业确认",
+  "floorRoot": 54208,
+  "p0Routes": [],
+  "focusViews": {
+    "SV1": {
+      "position": [
+        76,
+        90.8,
+        -9
+      ],
+      "target": [
+        70.5,
+        84.3,
+        -14.5
+      ]
+    }
+  }
+}

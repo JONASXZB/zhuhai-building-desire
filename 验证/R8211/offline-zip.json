@@ -1,0 +1,12 @@
+{
+  "version": "R8.2.11",
+  "date": "2026-10-21",
+  "archive": "/Users/jonas/Documents/设计/海序_R8.2.11_A2公共卫生间_离线包.zip",
+  "bytes": 114009170,
+  "sha256": "d5040cd8144da4fcb81397c0e4fe765a0954fa06ce4ac99c20c8bf01bedee0cc",
+  "entries": 340,
+  "crcReadbackPassed": true,
+  "mainEntrySHA256": "3bca1985862378c7dce6c3cf5311eb3cd954c36800ed1139683e19fabd02b3ae",
+  "offlineBrowserChecks": 28,
+  "requiresCompleteExtraction": true
+}

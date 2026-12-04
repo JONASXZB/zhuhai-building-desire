@@ -1,0 +1,31 @@
+import {annotateP0} from './r826-plan-annotations.mjs';
+import {guardR826FirstFrame} from './r826-render-readiness.mjs';
+import fs from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {createRequire} from 'node:module';
+const root=import.meta.dirname+'/..',get=async p=>JSON.parse(await fs.readFile(root+'/'+p));
+const gate=await get('验证/R826/validation-report.json');
+if(!gate.passed)throw Error('R826 geometry gate required');
+const b=await get('数据/R826/build.json'),plans=await get('数据/R826/plans.json'),shaft=await get('数据/R826/shaft-study.json'),bridge=await get('数据/R826/bridge-study.json');
+for(const p of plans)annotateP0(p,shaft);
+await fs.writeFile(root+'/数据/R826/plans.json',JSON.stringify(plans,null,2)+'\n');
+if(gate.validatedWholeSHA!==b.whole.split('/').pop().replace('.glb',''))throw Error('R826 published geometry gate is stale');
+execFileSync(process.execPath,[root+'/源文件/build-viewer-r824.mjs'],{cwd:root,stdio:'inherit'});
+const appFile=root+'/发布/app.js',appSource=await fs.readFile(appFile,'utf8');
+await fs.writeFile(appFile,guardR826FirstFrame(appSource));
+let s=await fs.readFile(root+'/发布/data.js','utf8'),a=JSON.parse(s.match(/window.ASSETS=(\{.*?\});/s)[1]);a['whole.glb']=b.whole;s=s.replace(/window.ASSETS=\{.*?\};/s,'window.ASSETS='+JSON.stringify(a)+';');
+const data={version:'R8.2.6',plans:plans.map(p=>({...p,drawingUrl:'/drawings/R826/'+p.id+'.svg'})),assets:b.assetUpdates,shaft,bridge,overviewRootNames:b.overviewRootNames,approved:false,note:'待结构/消防/电梯专业确认',uncoveredFloors:[22,23,24]};
+s+='\nwindow.R826_DATA='+JSON.stringify(data)+';';
+s+='\nif(window.R824_DATA)window.R824_DATA.plans=window.R824_DATA.plans.map(p=>{const current=window.R826_DATA.plans.find(q=>q.id===p.id);return current?{...p,...current}:p;});';
+const drawingText=await fs.readFile(root+'/发布/drawings-index.js','utf8'),drawingRows=JSON.parse(drawingText.match(/window.FLOOR_DRAWINGS=(\[.*?\]);/s)[1]);
+for(const p of data.plans){const row={id:p.viewId,floor:'A2 '+p.floor+'F',elevation:p.elevation,title:'R8.2.6 P0 / '+p.id,url:p.drawingUrl,drawingVersion:'R8.2.6',modelVersion:'R8.2.6',type:'概念几何 / 待结构/消防/电梯专业确认',projection:'Metres; north=-Z'};const old=drawingRows.find(q=>q.id===row.id);if(old)Object.assign(old,row);else drawingRows.push(row);}
+await fs.writeFile(root+'/发布/drawings-index.js',drawingText.replace(/window.FLOOR_DRAWINGS=\[.*?\];/s,'window.FLOOR_DRAWINGS='+JSON.stringify(drawingRows)+';'));
+
+const campus=JSON.parse(s.match(/window.CAMPUS_SPECIAL=(\[.*?\]);/s)[1]);campus.push({cn:'R8.2.6 P0井道与桥廊实施',url:'/special/海序_R8.2.6_P0实施_专项查看器.html'});s=s.replace(/window.CAMPUS_SPECIAL=\[.*?\];/s,'window.CAMPUS_SPECIAL='+JSON.stringify(campus)+';');
+await fs.writeFile(root+'/发布/data.js',s);await fs.writeFile(root+'/发布/special/r826-special-data.js','window.R826_DATA='+JSON.stringify(data)+';');
+const options=Object.keys(data.assets).map(id=>'<option value="'+id+'">'+(id==='p0overview'?'井道与桥廊专项总览':id.startsWith('link')?'桥廊方案A '+id.slice(4)+'F':(()=>{const p=plans.find(p=>p.id===id);return 'A2 '+(p.floor<0?'B'+Math.abs(p.floor):p.floor+'F')+' · '+p.name[0];})())+'</option>').join('');
+const html='<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>海序 R8.2.6 P0实施专项</title><style>*{box-sizing:border-box}body{margin:0;color:#264f4a;background:#e7ece8;font:14px system-ui}header{height:60px;padding:18px;background:#f8faf6}main{display:flex;height:calc(100vh - 60px)}aside{width:310px;padding:15px;overflow:auto;background:#f8faf6}#canvas{flex:1;min-width:0}label{display:flex;justify-content:space-between;margin:12px 0}select{width:100%;padding:8px}p{font-size:12px;line-height:1.6}button{padding:8px;margin:4px}@media(max-width:700px){aside{width:190px}}</style></head><body><header><strong>海序 HAI XU / R8.2.6</strong> P0井道与桥廊概念</header><main><aside><select id="floor">'+options+'</select><p id="info"></p><p id="professional">待结构/消防/电梯专业确认</p><p id="uncovered">A2 22、23、24F：缺完整平面数据，SV1冲突消解及净空检查未覆盖。</p><p id="egress">桥廊不计为必要疏散出口。</p>'+[['walls','隔墙与门'],['glass','幕墙'],['furniture','家具'],['ceiling','天花'],['mep','P0井道与机电示意'],['routes','后勤路径'],['core','核心筒']].map(([k,n])=>'<label>'+n+'<input type="checkbox" data-layer="'+k+'" '+(k==='ceiling'?'':'checked')+'></label>').join('')+'<button id="persp">轴测</button><button id="top">俯视</button><button id="focus">P0接口近看</button><p><a id="drawing" target="_blank">查看P0平面</a></p><a href="/index.html">返回主体查看器</a></aside><div id="canvas"></div></main><script src="r826-special-data.js"></script><script src="r826-special.js"></script></body></html>';
+await fs.writeFile(root+'/发布/special/海序_R8.2.6_P0实施_专项查看器.html',html);
+await createRequire(import.meta.url)('esbuild').build({entryPoints:[root+'/源文件/r826-special-viewer.mjs'],bundle:true,format:'iife',minify:true,target:'es2022',outfile:root+'/发布/special/r826-special.js'});
+let index=await fs.readFile(root+'/发布/index.html','utf8');await fs.writeFile(root+'/发布/index.html',index.replaceAll('R8.2.4','R8.2.6'));
+console.log(JSON.stringify({version:data.version,plans:plans.length,geometryRebuilt:false}));

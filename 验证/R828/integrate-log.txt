@@ -1,0 +1,1 @@
+{"stage":"INTEGRATED","version":"R8.2.8","whole":"/assets/33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b.glb","plans":50,"updatedFloors":32,"assemblies":91,"fixtures":273,"shaftStatus":"WITHDRAWN"}

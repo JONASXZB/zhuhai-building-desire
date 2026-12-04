@@ -1,0 +1,9 @@
+
+> zhuhai-building-desire@8.2.9 test:offline
+> node 源文件/test-r829-browser.mjs --offline
+
+{"phase":"SPECIAL","checks":147}
+{"phase":"MAIN_READY","checks":147}
+{"phase":"MAIN_VIEWS","checks":176}
+{"phase":"MAIN_INTERIOR","checks":186}
+{"mode":"OFFLINE","passed":true,"checks":206,"failed":[],"errors":[]}

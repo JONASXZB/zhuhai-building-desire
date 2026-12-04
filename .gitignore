@@ -59,3 +59,88 @@ output/playwright/
 发布/assets/c8b3ce80a919b07f95b5c5f9dcde5e21d5e2af686cce712e7fadd544e61c5063.glb
 
 验证/R824/browser-failure.json
+
+模型/R826/
+海序_R8.2.6*离线3D查看器.html
+验证/R826/browser-failure.json
+验证/R826/post-publish*.json
+
+# R827 current model is restored from its committed compressed source.
+模型/R827/
+模型/R828/
+海序_R8.2.8_办公室内环境_离线3D查看器.html
+验证/R828/browser-failure.json
+验证/R828/post-publish-*.json
+海序_R8.2.7*离线3D查看器.html
+验证/R827/browser-failure.json
+验证/R827/post-publish*.json
+
+发布/assets/7912bbb67e693027973b55d87010d234d3a41b86b48d81d6e0a172ed9c079bad.glb
+
+发布/assets/7c8b3a55f753f4022be8170d580d52a25e010191feb9760f182e4ecc13c6ea44.glb
+
+发布/assets/8eef36260e767de192984ba95b0072f394e9b09c47d0f19079885be59c8f6dcb.glb
+
+# Retain local R826 intermediate geometry without publishing inactive iterations.
+发布/assets/01db69efd4a87958f67806d2102b373a5736c7b73278b3a9b1a1c4e98f6904ce.glb
+发布/assets/12e0d5b44f358d3c7f6e8eea0460f687674e83bf04be199f2391fc709434dc13.glb
+发布/assets/32a01c568977e346b1cde4157e50230e760cb4401850a4604ad9ac041c8ffc9d.glb
+发布/assets/49b5b7b36a9fc36caf7c3be357adcc9bfcfa16eb552603792408091d9dda67af.glb
+发布/assets/4a5c96236c1b0383fa060571ad1642c5f00193cf66a8b0bda4d75faa1c3932b4.glb
+发布/assets/7366ef227ff4e3f50553cbc126e4e0a6df292d2dacb6651222a906ad24758289.glb
+发布/assets/881574d58cc6a2f43526e171052c7f31c84028195a7571354f2120da07c90b33.glb
+发布/assets/970d79b9d07e2451a6347b711d1d3e7bc68faa4e518f0e625e69434acda2cf45.glb
+发布/assets/ae6fcbfbad45585c365d76e892a08ca7a34f874d2a105989a7b6cb31c9c228f5.glb
+发布/assets/c1765625aef9bb092f81f18f7a68dc2d323b0a4763b90472c656b8a8e1d352ab.glb
+发布/assets/cc31a6c72828bb8e1b15bc7a95976062dca56b874200b74d7be1c2a833849caa.glb
+发布/assets/de66074cf257077c83a6e2281d683f9a8ef1397a872ee2a814ae2848c3039e6b.glb
+发布/assets/e37da3826689a0d03ae9bc18cd17f9f5acb94512b83095df3b41b3c73dd8b279.glb
+发布/assets/f08a47b5e910ac9ee393c17900cb1d2fd65c156a201c94c4c985b33baba48bbc.glb
+
+发布/assets/fa4671df947b7abe01d9c92a37119397490c642c44d835e0583462be6e6b0c7f.glb
+
+发布/assets/33ab4de2c5509c2273eefeea7585a530e1727aff5894352f2089c493a5457a9b.glb
+
+# R829 changes the viewer only; keep generated offline files and publication receipts local.
+海序_R8.2.9*离线3D查看器.html
+验证/R829/browser-failure.json
+验证/R829/post-publish-*.json
+
+# R8210 is a viewer-only release; generated offline entry and publication receipts stay local.
+海序_R8.2.10*离线3D查看器.html
+验证/R8210/browser-failure.json
+验证/R8210/post-publish-*.json
+
+发布/assets/d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077.glb
+
+# R8211 model output is reproducible from the committed compressed source.
+模型/R8211/
+海序_R8.2.11*离线3D查看器.html
+验证/R8211/browser-failure.json
+验证/R8211/post-publish-*.json
+
+# R8212 raw models and offline entry are reproducible outputs.
+模型/R8212/
+海序_R8.2.12*离线3D查看器.html
+验证/R8212/browser-failure.json
+验证/R8212/post-publish-*.json
+
+# R8213 current art geometry is restored from its committed compressed source.
+模型/R8213/
+海序_R8.2.13*离线3D查看器.html
+验证/R8213/browser-failure.json
+验证/R8213/post-publish-*.json
+
+发布/assets/0ee622d2401e036b9366793427ca83187b353571ca6154ce9a39487b7802cf52.glb
+
+发布/assets/0febaa4dfd25961926215c409b7f4edab0c3db244086ce20b918471b38211cd4.glb
+
+发布/assets/1f9e15e64153e6f2b9d4ad8d06d1ddacc0f6d4c7ed5495b2ee8ee8c874472823.glb
+
+模型/R8214/
+海序_R8.2.14*离线3D查看器.html
+验证/R8214/browser-failure.json
+验证/R8214/post-publish-*.json
+交付/R8214/
+
+工程协调记录.html

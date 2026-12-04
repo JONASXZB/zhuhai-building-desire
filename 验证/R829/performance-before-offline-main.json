@@ -1,0 +1,99 @@
+{
+  "version": "R8.2.9",
+  "label": "before",
+  "target": "offline-main",
+  "method": "Same local Chrome SwiftShader, 960x640, deviceScaleFactor 1; real first rendered frame, model switches, existing auto rotation and 20-step pointer drag. Software-rendering evidence, not a hardware FPS guarantee.",
+  "url": "file:///Users/jonas/Documents/%E8%AE%BE%E8%AE%A1/HAIXU_R8_2_6_P0%E5%AE%9E%E6%96%BD_2026-10-13/zhuhai-building-desire/%E6%B5%B7%E5%BA%8F_R8.2.8_%E5%8A%9E%E5%85%AC%E5%AE%A4%E5%86%85%E7%8E%AF%E5%A2%83_%E7%A6%BB%E7%BA%BF3D%E6%9F%A5%E7%9C%8B%E5%99%A8.html",
+  "startup": {
+    "readyMs": 28993.5,
+    "longTasks": [
+      {
+        "start": 273.7000000476837,
+        "duration": 2777
+      },
+      {
+        "start": 4391.900000035763,
+        "duration": 137
+      },
+      {
+        "start": 4545.5,
+        "duration": 892
+      },
+      {
+        "start": 5437.900000035763,
+        "duration": 187
+      },
+      {
+        "start": 5952.300000011921,
+        "duration": 105
+      },
+      {
+        "start": 6091.100000023842,
+        "duration": 1956
+      },
+      {
+        "start": 8680.100000023842,
+        "duration": 1062
+      },
+      {
+        "start": 9862.600000023842,
+        "duration": 66
+      },
+      {
+        "start": 9983.400000035763,
+        "duration": 111
+      },
+      {
+        "start": 10117.800000011921,
+        "duration": 2366
+      },
+      {
+        "start": 12498.600000023842,
+        "duration": 7444
+      },
+      {
+        "start": 19963.900000035763,
+        "duration": 5072
+      },
+      {
+        "start": 25038.900000035763,
+        "duration": 3951
+      }
+    ],
+    "hardware": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "offline": {
+      "legacyEagerAssets": 223,
+      "dataUriCharacters": 810540230
+    },
+    "apiReadyMs": 25038.700000047684
+  },
+  "switches": [],
+  "motion": {
+    "elapsedMs": 7482.599999964237,
+    "frames": 3,
+    "fps": 0.4009301579683985,
+    "p50FrameIntervalMs": 366.9000000357628,
+    "p95FrameIntervalMs": 3553.5,
+    "p95RenderMs": 3558.699999988079,
+    "pixelRatios": [
+      1
+    ],
+    "longTasks": [
+      {
+        "start": 32612.400000035763,
+        "duration": 369
+      },
+      {
+        "start": 32982.10000002384,
+        "duration": 3551
+      }
+    ]
+  },
+  "drag": null,
+  "offlineStats": {
+    "legacyEagerAssets": 223,
+    "dataUriCharacters": 810540230
+  },
+  "errors": [],
+  "measuredAt": "2026-10-16T03:37:39.796Z"
+}

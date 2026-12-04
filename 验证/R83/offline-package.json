@@ -1,0 +1,34 @@
+{
+  "offline": "/workspace/haixu-r8214/海序_R8.3_未来科技地标_离线3D查看器.html",
+  "sharedAssets": 259,
+  "manifestCounts": {
+    "海序_R8.2.14_餐厅扩容与工程协调_专项查看器.html": 57,
+    "海序_R8.3_未来科技地标_离线3D查看器.html": 259
+  },
+  "MiB": 183.0,
+  "requiresFolderTogether": true,
+  "externalNetworkRequired": false,
+  "assetLoading": "requested resource scripts only",
+  "decompression": "on-demand gzip to Blob",
+  "bootstrapEagerAssetScripts": 0,
+  "bootstrapEagerDecompressions": 0,
+  "reviewPages": [
+    "r83-priorities.html",
+    "direction-b-r83.html",
+    "a2-22-24-review-r83.html",
+    "service-transport-r83.html",
+    "bridge-fire-r83.html"
+  ],
+  "reviewPreview": "previews/R83/方向B外形对比.svg",
+  "serviceTransportIntake": "service-transport-r83-intake.csv",
+  "a2ReviewDrawings": [
+    "drawings/r73-a2-22f-plan.svg",
+    "drawings/r73-a2-23f-plan.svg",
+    "drawings/r75-a2-23f-plan.svg",
+    "drawings/r75-a2-24f-plan.svg",
+    "drawings/R828/a2f22.svg",
+    "drawings/R828/a2f23.svg",
+    "drawings/R828/a2f24.svg"
+  ],
+  "runtimeReport": "window.HAIXU_OFFLINE_RUNTIME.report()"
+}

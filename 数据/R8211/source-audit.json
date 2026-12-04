@@ -1,0 +1,2584 @@
+{
+  "scope": "READ_ONLY_A2_PUBLIC_WC_AUDIT",
+  "source": "数据/R828/whole-source.glb.gz + 数据/R828/plans.json",
+  "summary": {
+    "publicFullyDetailedFloors": [],
+    "simplifiedLegacyFloors": [
+      1,
+      2,
+      24
+    ],
+    "fullPlanMissing": [
+      22,
+      23,
+      24
+    ],
+    "privateHotelBathsRetained": 48,
+    "coreReservesAcross": "B2, B1, 1—30F",
+    "recommendedPrimaryFloors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      25
+    ],
+    "optionalCoreOnly": [
+      -2,
+      -1,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "template": {
+    "worldCore": [
+      56,
+      -8,
+      72,
+      8
+    ],
+    "reserves": [
+      {
+        "id": "MALE_WC",
+        "rect": [
+          56.3,
+          -0.95,
+          60.45,
+          1.35
+        ]
+      },
+      {
+        "id": "FEMALE_WC",
+        "rect": [
+          60.65,
+          -0.95,
+          64.8,
+          1.35
+        ]
+      },
+      {
+        "id": "ACCESSIBLE_WC",
+        "rect": [
+          65,
+          -0.95,
+          67.45,
+          1.35
+        ]
+      }
+    ],
+    "wallThickness": 0.15,
+    "doorWidth": 1,
+    "publicEntryDoors": [
+      {
+        "id": "MALE_WC service door",
+        "width": 1,
+        "closed": 0,
+        "open": -1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          57.875,
+          -0.95
+        ],
+        "shutEnd": [
+          58.875,
+          -0.95
+        ]
+      },
+      {
+        "id": "FEMALE_WC service door",
+        "width": 1,
+        "closed": 0,
+        "open": -1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          62.224999999999994,
+          -0.95
+        ],
+        "shutEnd": [
+          63.224999999999994,
+          -0.95
+        ]
+      },
+      {
+        "id": "ACCESSIBLE_WC service door",
+        "width": 1,
+        "closed": 0,
+        "open": -1.5707963267948966,
+        "sliding": false,
+        "hinge": [
+          65.725,
+          -0.95
+        ],
+        "shutEnd": [
+          66.725,
+          -0.95
+        ]
+      }
+    ],
+    "riser": {
+      "rect": [
+        63.35,
+        -7.65,
+        64.65,
+        -4.25
+      ],
+      "status": "PENDING_MEP"
+    },
+    "electrical": {
+      "rect": [
+        68.5,
+        -0.95,
+        71.7,
+        1.35
+      ],
+      "status": "PENDING_MEP"
+    },
+    "crossPassage": {
+      "rect": [
+        56.15,
+        -2.65,
+        71.85,
+        -1.1
+      ],
+      "width": 1.55
+    },
+    "lobby": {
+      "rect": [
+        56.2,
+        1.55,
+        71.8,
+        4.6
+      ],
+      "netDepth": 3.05
+    },
+    "stairs": [
+      {
+        "id": "A2-S1",
+        "rect": [
+          56.225,
+          -7.775,
+          63.225,
+          -2.8
+        ],
+        "flights": 2,
+        "risers": 26,
+        "rise": 0.15,
+        "tread": 0.28,
+        "flightWidth": 1.3,
+        "entryLanding": 1.26,
+        "intermediateLanding": 1.8000000000000047,
+        "entry": [
+          57.075,
+          -2.8
+        ],
+        "status": "CONCEPT_PENDING_FIRE_STRUCTURE"
+      },
+      {
+        "id": "A2-S2",
+        "rect": [
+          64.775,
+          -7.775,
+          71.775,
+          -2.8
+        ],
+        "flights": 2,
+        "risers": 26,
+        "rise": 0.15,
+        "tread": 0.28,
+        "flightWidth": 1.3,
+        "entryLanding": 1.26,
+        "intermediateLanding": 1.7999999999999976,
+        "entry": [
+          65.625,
+          -2.8
+        ],
+        "status": "CONCEPT_PENDING_FIRE_STRUCTURE"
+      }
+    ],
+    "lifts": [
+      {
+        "id": "A2-L1",
+        "centerX": 58.2,
+        "rect": [
+          56.925,
+          4.75,
+          59.475,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      },
+      {
+        "id": "A2-L2",
+        "centerX": 61.1,
+        "rect": [
+          59.824999999999996,
+          4.75,
+          62.375,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      },
+      {
+        "id": "A2-L3",
+        "centerX": 64,
+        "rect": [
+          62.724999999999994,
+          4.75,
+          65.275,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      },
+      {
+        "id": "A2-L4",
+        "centerX": 66.9,
+        "rect": [
+          65.625,
+          4.75,
+          68.175,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      },
+      {
+        "id": "A2-L5",
+        "centerX": 69.8,
+        "rect": [
+          68.52499999999999,
+          4.75,
+          71.075,
+          7.7
+        ],
+        "doorWidth": 1.25,
+        "landingDoorZ": 4.75,
+        "referenceCabin": false,
+        "capacity": "PENDING_LIFT_STUDY",
+        "speed": "PENDING_LIFT_STUDY"
+      }
+    ]
+  },
+  "hazards": [
+    "Actual A2 core root has world x translation +2; existing child meshes and door metadata are authored at x minus 2. Adding world-coordinate fixtures under core root without inverse transform would shift fixtures +2m. Prefer world-aware floor-root append.",
+    "Legacy A2 1F and 2F infill is outside core subtree, so replacing only child nodes under core misses duplicate old fixtures.",
+    "A2 24F legacy fixture infill exists, but full floor plan still missing; never count it as fully assessed.",
+    "No public fixture count, accessibility or sanitary engineering compliance is proven by this audit.",
+    "SV1 withdrawn; no new shafts or changes to five lifts/two stairs/electrical/reserved riser.",
+    "WC named subgroups retain mainly door geometry; static wall meshes were merged into A2_core_static__walls outside room subtrees, so reserve subgroup bounds do not represent room footprint. Use coreLayout.reserves plus actual merged-wall triangle checks."
+  ],
+  "floors": [
+    {
+      "id": "a2f1",
+      "floor": 1,
+      "elevation": 0,
+      "floorHeight": 4.8,
+      "floorRoot": 56757,
+      "coreRoot": 56777,
+      "coreWorldTranslation": [
+        2,
+        0,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 56827,
+          "name": "MALE_WC",
+          "bounds": [
+            [
+              57.875,
+              0.010000000000000009,
+              -1.05
+            ],
+            [
+              58.875,
+              2.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 56837,
+          "name": "FEMALE_WC",
+          "bounds": [
+            [
+              62.224999999999994,
+              0.010000000000000009,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              2.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 56847,
+          "name": "ACCESSIBLE_WC",
+          "bounds": [
+            [
+              65.725,
+              0.010000000000000009,
+              -1.05
+            ],
+            [
+              66.725,
+              2.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [
+        67988,
+        67996,
+        68004
+      ],
+      "existingPublicFitout": "SIMPLIFIED_LEGACY_INFIXTURE",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f2",
+      "floor": 2,
+      "elevation": 4.8,
+      "floorHeight": 3.9,
+      "floorRoot": 56893,
+      "coreRoot": 56912,
+      "coreWorldTranslation": [
+        2,
+        4.8,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 56962,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              4.8100000000000005,
+              -1.05
+            ],
+            [
+              58.875,
+              7.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 56972,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              4.8100000000000005,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              7.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 56982,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              4.8100000000000005,
+              -1.05
+            ],
+            [
+              66.725,
+              7.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [
+        80524,
+        80529,
+        80534
+      ],
+      "existingPublicFitout": "SIMPLIFIED_LEGACY_INFIXTURE",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f3",
+      "floor": 3,
+      "elevation": 8.7,
+      "floorHeight": 3.9,
+      "floorRoot": 57025,
+      "coreRoot": 57044,
+      "coreWorldTranslation": [
+        2,
+        8.7,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 57094,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              8.709999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              11.309999999999999,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57104,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              8.709999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              11.309999999999999,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57114,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              8.709999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              11.309999999999999,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f4",
+      "floor": 4,
+      "elevation": 12.6,
+      "floorHeight": 3.9,
+      "floorRoot": 57157,
+      "coreRoot": 57176,
+      "coreWorldTranslation": [
+        2,
+        12.6,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 57226,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              12.61,
+              -1.05
+            ],
+            [
+              58.875,
+              15.209999999999999,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57236,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              12.61,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              15.209999999999999,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57246,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              12.61,
+              -1.05
+            ],
+            [
+              66.725,
+              15.209999999999999,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f5",
+      "floor": 5,
+      "elevation": 16.5,
+      "floorHeight": 3.9,
+      "floorRoot": 57289,
+      "coreRoot": 57308,
+      "coreWorldTranslation": [
+        2,
+        16.5,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 57358,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              16.51,
+              -1.05
+            ],
+            [
+              58.875,
+              19.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57368,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              16.51,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              19.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57378,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              16.51,
+              -1.05
+            ],
+            [
+              66.725,
+              19.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f6",
+      "floor": 6,
+      "elevation": 20.4,
+      "floorHeight": 3.9,
+      "floorRoot": 57421,
+      "coreRoot": 57440,
+      "coreWorldTranslation": [
+        2,
+        20.4,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 57490,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              20.41,
+              -1.05
+            ],
+            [
+              58.875,
+              23.009999999999998,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57500,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              20.41,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              23.009999999999998,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57510,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              20.41,
+              -1.05
+            ],
+            [
+              66.725,
+              23.009999999999998,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f7",
+      "floor": 7,
+      "elevation": 24.3,
+      "floorHeight": 3.9,
+      "floorRoot": 57553,
+      "coreRoot": 57572,
+      "coreWorldTranslation": [
+        2,
+        24.3,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 57622,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              24.310000000000002,
+              -1.05
+            ],
+            [
+              58.875,
+              26.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57632,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              24.310000000000002,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              26.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57642,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              24.310000000000002,
+              -1.05
+            ],
+            [
+              66.725,
+              26.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f8",
+      "floor": 8,
+      "elevation": 28.2,
+      "floorHeight": 3.9,
+      "floorRoot": 57685,
+      "coreRoot": 57704,
+      "coreWorldTranslation": [
+        2,
+        28.2,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 57754,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              28.21,
+              -1.05
+            ],
+            [
+              58.875,
+              30.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57764,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              28.21,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              30.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57774,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              28.21,
+              -1.05
+            ],
+            [
+              66.725,
+              30.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f9",
+      "floor": 9,
+      "elevation": 32.1,
+      "floorHeight": 3.9,
+      "floorRoot": 57817,
+      "coreRoot": 57836,
+      "coreWorldTranslation": [
+        2,
+        32.1,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 57886,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              32.11,
+              -1.05
+            ],
+            [
+              58.875,
+              34.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57896,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              32.11,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              34.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 57906,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              32.11,
+              -1.05
+            ],
+            [
+              66.725,
+              34.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f10",
+      "floor": 10,
+      "elevation": 36,
+      "floorHeight": 3.9,
+      "floorRoot": 57949,
+      "coreRoot": 57968,
+      "coreWorldTranslation": [
+        2,
+        36,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 58018,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              36.01,
+              -1.05
+            ],
+            [
+              58.875,
+              38.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58028,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              36.01,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              38.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58038,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              36.01,
+              -1.05
+            ],
+            [
+              66.725,
+              38.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f11",
+      "floor": 11,
+      "elevation": 39.9,
+      "floorHeight": 3.9,
+      "floorRoot": 58081,
+      "coreRoot": 58100,
+      "coreWorldTranslation": [
+        2,
+        39.9,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 58150,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              39.91,
+              -1.05
+            ],
+            [
+              58.875,
+              42.51,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58160,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              39.91,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              42.51,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58170,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              39.91,
+              -1.05
+            ],
+            [
+              66.725,
+              42.51,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f12",
+      "floor": 12,
+      "elevation": 43.8,
+      "floorHeight": 3.9,
+      "floorRoot": 58213,
+      "coreRoot": 58232,
+      "coreWorldTranslation": [
+        2,
+        43.8,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 58282,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              43.809999999999995,
+              -1.05
+            ],
+            [
+              58.875,
+              46.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58292,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              43.809999999999995,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              46.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58302,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              43.809999999999995,
+              -1.05
+            ],
+            [
+              66.725,
+              46.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f13",
+      "floor": 13,
+      "elevation": 47.7,
+      "floorHeight": 3.9,
+      "floorRoot": 58345,
+      "coreRoot": 58366,
+      "coreWorldTranslation": [
+        2,
+        47.7,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 58416,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              47.71,
+              -1.05
+            ],
+            [
+              58.875,
+              50.31,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58426,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              47.71,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              50.31,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58436,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              47.71,
+              -1.05
+            ],
+            [
+              66.725,
+              50.31,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f14",
+      "floor": 14,
+      "elevation": 51.6,
+      "floorHeight": 3.9,
+      "floorRoot": 58479,
+      "coreRoot": 58498,
+      "coreWorldTranslation": [
+        2,
+        51.6,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 58548,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              51.61,
+              -1.05
+            ],
+            [
+              58.875,
+              54.21,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58558,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              51.61,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              54.21,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58568,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              51.61,
+              -1.05
+            ],
+            [
+              66.725,
+              54.21,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f15",
+      "floor": 15,
+      "elevation": 55.5,
+      "floorHeight": 3.9,
+      "floorRoot": 58611,
+      "coreRoot": 58630,
+      "coreWorldTranslation": [
+        2,
+        55.5,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 58680,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              55.51,
+              -1.05
+            ],
+            [
+              58.875,
+              58.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58690,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              55.51,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              58.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58700,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              55.51,
+              -1.05
+            ],
+            [
+              66.725,
+              58.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f16",
+      "floor": 16,
+      "elevation": 59.4,
+      "floorHeight": 3.9,
+      "floorRoot": 58743,
+      "coreRoot": 58762,
+      "coreWorldTranslation": [
+        2,
+        59.4,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 58812,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              59.41,
+              -1.05
+            ],
+            [
+              58.875,
+              62.01,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58822,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              59.41,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              62.01,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58832,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              59.41,
+              -1.05
+            ],
+            [
+              66.725,
+              62.01,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f17",
+      "floor": 17,
+      "elevation": 63.3,
+      "floorHeight": 3.9,
+      "floorRoot": 58875,
+      "coreRoot": 58894,
+      "coreWorldTranslation": [
+        2,
+        63.3,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 58944,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              63.309999999999995,
+              -1.05
+            ],
+            [
+              58.875,
+              65.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58954,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              63.309999999999995,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              65.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 58964,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              63.309999999999995,
+              -1.05
+            ],
+            [
+              66.725,
+              65.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f18",
+      "floor": 18,
+      "elevation": 67.2,
+      "floorHeight": 3.9,
+      "floorRoot": 59007,
+      "coreRoot": 59026,
+      "coreWorldTranslation": [
+        2,
+        67.2,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 59076,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              67.21,
+              -1.05
+            ],
+            [
+              58.875,
+              69.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59086,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              67.21,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              69.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59096,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              67.21,
+              -1.05
+            ],
+            [
+              66.725,
+              69.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f19",
+      "floor": 19,
+      "elevation": 71.1,
+      "floorHeight": 3.9,
+      "floorRoot": 59139,
+      "coreRoot": 59158,
+      "coreWorldTranslation": [
+        2,
+        71.1,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 59208,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              71.10999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              73.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59218,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              71.10999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              73.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59228,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              71.10999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              73.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f20",
+      "floor": 20,
+      "elevation": 75,
+      "floorHeight": 3.9,
+      "floorRoot": 59271,
+      "coreRoot": 59290,
+      "coreWorldTranslation": [
+        2,
+        75,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 59340,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              75.00999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              77.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59350,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              75.00999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              77.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59360,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              75.00999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              77.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f21",
+      "floor": 21,
+      "elevation": 78.9,
+      "floorHeight": 3.9,
+      "floorRoot": 59403,
+      "coreRoot": 59422,
+      "coreWorldTranslation": [
+        2,
+        78.9,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 59472,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              78.91,
+              -1.05
+            ],
+            [
+              58.875,
+              81.51,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59482,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              78.91,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              81.51,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59492,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              78.91,
+              -1.05
+            ],
+            [
+              66.725,
+              81.51,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f25",
+      "floor": 25,
+      "elevation": 94.5,
+      "floorHeight": 3.9,
+      "floorRoot": 59937,
+      "coreRoot": 59958,
+      "coreWorldTranslation": [
+        2,
+        94.5,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 60008,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              94.50999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              97.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60018,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              94.50999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              97.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60028,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              94.50999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              97.11,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": true,
+      "recommendation": "Build public WC fitout inside fixed reserves; unreference prior simplified fixture roots only where present, preserve originals."
+    },
+    {
+      "id": "a2f30",
+      "floor": 30,
+      "elevation": 114,
+      "floorHeight": 3.9,
+      "floorRoot": 60599,
+      "coreRoot": 60618,
+      "coreWorldTranslation": [
+        2,
+        114,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 60668,
+          "name": "MALE_WC_29",
+          "bounds": [
+            [
+              57.875,
+              114.00999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              116.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60678,
+          "name": "FEMALE_WC_29",
+          "bounds": [
+            [
+              62.224999999999994,
+              114.00999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              116.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60688,
+          "name": "ACCESSIBLE_WC_29",
+          "bounds": [
+            [
+              65.725,
+              114.00999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              116.61,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_PROGRAM_RESERVATION",
+      "fullPlanCovered": false,
+      "recommendation": "Core-only optional infill; floor function remains reservation only."
+    },
+    {
+      "id": "a2f26",
+      "floor": 26,
+      "elevation": 98.4,
+      "floorHeight": 3.9,
+      "floorRoot": 60071,
+      "coreRoot": 60090,
+      "coreWorldTranslation": [
+        2,
+        98.4,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 60140,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              98.41,
+              -1.05
+            ],
+            [
+              58.875,
+              101.01,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60150,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              98.41,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              101.01,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60160,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              98.41,
+              -1.05
+            ],
+            [
+              66.725,
+              101.01,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "PUBLIC_RESERVES_AND_12_PRIVATE_BATHROOMS",
+      "fullPlanCovered": true,
+      "recommendation": "Retain 12 guest-room bathrooms. Public-core infill may be added in fixed reserves only."
+    },
+    {
+      "id": "a2f27",
+      "floor": 27,
+      "elevation": 102.3,
+      "floorHeight": 3.9,
+      "floorRoot": 60203,
+      "coreRoot": 60222,
+      "coreWorldTranslation": [
+        2,
+        102.3,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 60272,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              102.30999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              104.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60282,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              102.30999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              104.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60292,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              102.30999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              104.91,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "PUBLIC_RESERVES_AND_12_PRIVATE_BATHROOMS",
+      "fullPlanCovered": true,
+      "recommendation": "Retain 12 guest-room bathrooms. Public-core infill may be added in fixed reserves only."
+    },
+    {
+      "id": "a2f28",
+      "floor": 28,
+      "elevation": 106.2,
+      "floorHeight": 3.9,
+      "floorRoot": 60335,
+      "coreRoot": 60354,
+      "coreWorldTranslation": [
+        2,
+        106.2,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 60404,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              106.21,
+              -1.05
+            ],
+            [
+              58.875,
+              108.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60414,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              106.21,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              108.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60424,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              106.21,
+              -1.05
+            ],
+            [
+              66.725,
+              108.81,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "PUBLIC_RESERVES_AND_12_PRIVATE_BATHROOMS",
+      "fullPlanCovered": true,
+      "recommendation": "Retain 12 guest-room bathrooms. Public-core infill may be added in fixed reserves only."
+    },
+    {
+      "id": "a2f29",
+      "floor": 29,
+      "elevation": 110.1,
+      "floorHeight": 3.9,
+      "floorRoot": 60467,
+      "coreRoot": 60486,
+      "coreWorldTranslation": [
+        2,
+        110.1,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 60536,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              110.10999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              112.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60546,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              110.10999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              112.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 60556,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              110.10999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              112.71,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "PUBLIC_RESERVES_AND_12_PRIVATE_BATHROOMS",
+      "fullPlanCovered": true,
+      "recommendation": "Retain 12 guest-room bathrooms. Public-core infill may be added in fixed reserves only."
+    },
+    {
+      "id": "a2b2",
+      "floor": -2,
+      "elevation": -7.8,
+      "floorHeight": 3.6,
+      "floorRoot": 62805,
+      "coreRoot": 64013,
+      "coreWorldTranslation": [
+        2,
+        -7.8,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 64063,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              -7.789999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              -5.1899999999999995,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 64073,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              -7.789999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              -5.1899999999999995,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 64083,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              -7.789999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              -5.1899999999999995,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": false,
+      "recommendation": "Existing core-only optional infill; no claim of complete basement functional plan."
+    },
+    {
+      "id": "a2b1",
+      "floor": -1,
+      "elevation": -4.2,
+      "floorHeight": 4.2,
+      "floorRoot": 62617,
+      "coreRoot": 63447,
+      "coreWorldTranslation": [
+        2,
+        -4.2,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 63497,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              -4.19,
+              -1.05
+            ],
+            [
+              58.875,
+              -1.59,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 63507,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              -4.19,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              -1.59,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 63517,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              -4.19,
+              -1.05
+            ],
+            [
+              66.725,
+              -1.59,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "CORE_RESERVES_ONLY",
+      "fullPlanCovered": false,
+      "recommendation": "Existing core-only optional infill; no claim of complete basement functional plan."
+    },
+    {
+      "id": "a2f22",
+      "floor": 22,
+      "elevation": 82.8,
+      "floorHeight": 3.9,
+      "floorRoot": 59535,
+      "coreRoot": 59556,
+      "coreWorldTranslation": [
+        2,
+        82.8,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 59606,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              82.80999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              85.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59616,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              82.80999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              85.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59626,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              82.80999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              85.41,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "INCOMPLETE_PLAN_RESERVES_ONLY",
+      "fullPlanCovered": false,
+      "recommendation": "Explicitly exclude full-plan coverage. Retain existing reserves."
+    },
+    {
+      "id": "a2f23",
+      "floor": 23,
+      "elevation": 86.7,
+      "floorHeight": 3.9,
+      "floorRoot": 59669,
+      "coreRoot": 59690,
+      "coreWorldTranslation": [
+        2,
+        86.7,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 59740,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              86.71,
+              -1.05
+            ],
+            [
+              58.875,
+              89.31,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59750,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              86.71,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              89.31,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59760,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              86.71,
+              -1.05
+            ],
+            [
+              66.725,
+              89.31,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [],
+      "existingPublicFitout": "INCOMPLETE_PLAN_RESERVES_ONLY",
+      "fullPlanCovered": false,
+      "recommendation": "Explicitly exclude full-plan coverage. Retain existing reserves."
+    },
+    {
+      "id": "a2f24",
+      "floor": 24,
+      "elevation": 90.6,
+      "floorHeight": 3.9,
+      "floorRoot": 59803,
+      "coreRoot": 59824,
+      "coreWorldTranslation": [
+        2,
+        90.6,
+        0
+      ],
+      "reserves": [
+        {
+          "node": 59874,
+          "name": "MALE_WC_1",
+          "bounds": [
+            [
+              57.875,
+              90.60999999999999,
+              -1.05
+            ],
+            [
+              58.875,
+              93.21,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59884,
+          "name": "FEMALE_WC_1",
+          "bounds": [
+            [
+              62.224999999999994,
+              90.60999999999999,
+              -1.05
+            ],
+            [
+              63.224999999999994,
+              93.21,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        },
+        {
+          "node": 59894,
+          "name": "ACCESSIBLE_WC_1",
+          "bounds": [
+            [
+              65.725,
+              90.60999999999999,
+              -1.05
+            ],
+            [
+              66.725,
+              93.21,
+              -0.8849999999999999
+            ]
+          ],
+          "boundsScope": "Named subgroup only; excludes merged static room walls. Not the room footprint."
+        }
+      ],
+      "legacyInfillRoots": [
+        66541,
+        66549,
+        66557
+      ],
+      "existingPublicFitout": "INCOMPLETE_PLAN_RESERVES_ONLY",
+      "fullPlanCovered": false,
+      "recommendation": "Explicitly exclude full-plan coverage. Retain existing reserves."
+    }
+  ],
+  "sourceEntries": [
+    {
+      "path": "源文件/build-r79.mjs",
+      "line": 72,
+      "purpose": "Minimal legacy public M/F/A WC infill; useful for exact unreference targeting only."
+    },
+    {
+      "path": "源文件/build-r80.mjs",
+      "line": 14,
+      "purpose": "Private hotel bathroom geometry and fixtures; retain unchanged."
+    },
+    {
+      "path": "源文件/r81-integrate.mjs",
+      "line": 2,
+      "purpose": "Historical append/preserve floor-child strategy."
+    },
+    {
+      "path": "源文件/r82-geometry.mjs",
+      "line": 2,
+      "purpose": "Active scene index, bounds and triangle collision functions."
+    },
+    {
+      "path": "数据/R828/plans.json",
+      "field": "a2f2.coreLayout.reserves/doors/riser/lobby/crossPassage",
+      "purpose": "Current world-coordinate public sanitary room footprint and interfaces."
+    }
+  ]
+}

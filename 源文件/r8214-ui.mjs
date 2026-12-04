@@ -1,0 +1,18 @@
+export function mountR8214({api,select,specialist=false}){
+ const data=window.R8214_DATA;if(!data)return;
+ const existing=document.getElementById('r8214Panel');if(existing)return;
+ const host=document.querySelector(specialist?'aside':'#r827NavigationPanel')||document.querySelector('aside')||document.body;
+ const panel=document.createElement('section');panel.id='r8214Panel';panel.className='r828-interior-updates';panel.setAttribute('aria-label','R8.2.14 餐厅与工程协调');
+ const heading=document.createElement('h3');heading.textContent='R8.2.14 · 员工餐厅与工程协调';panel.append(heading);
+ const summary=document.createElement('p');summary.textContent='4F餐厅48→120席。五批座位可容纳498个总部岗位；厨房、电梯和后勤运营仍待验证。';panel.append(summary);
+ const button=document.createElement('button');button.id='r8214DiningFocus';button.className='r827-button';button.textContent='查看4F新餐厅';panel.append(button);
+ const plan=document.createElement('a');plan.id='r8214DiningPlan';plan.href='/drawings/R8214/a2f4.svg';plan.textContent='120席米制平面 ↗';plan.target='_blank';plan.rel='noopener';
+ plan.onclick=e=>{const dlg=document.getElementById('r827PlanDialog'),img=document.getElementById('r827PlanImage'),title=document.getElementById('r827PlanTitle');if(dlg&&img){e.preventDefault();img.src=plan.href;if(title)title.textContent='A2 4F · 120席员工餐厅米制平面';dlg.showModal();}};
+ panel.append(plan);
+ const report=document.createElement('a');report.id='r8214Coordination';report.href=location.protocol==='file:'?new URL((location.pathname.includes('/专项查看器/')?'../':'./')+'工程协调记录.html',location.href).href:'/coordination-r8214.html';report.textContent='问题、运营方案与专业待办 ↗';report.target='_blank';report.rel='noopener';panel.append(report);
+ const scope=document.createElement('p');scope.textContent='SV1保持撤回；22—24F缺完整平面；桥廊结构、全楼消防及无障碍尚未确认。';panel.append(scope);host.prepend(panel);
+ const style=document.createElement('style');style.textContent='#r8214Panel{padding:12px;margin:12px 0;background:#eef3eb;border:1px solid #c3d2c0;border-radius:10px;color:#294137}#r8214Panel h3{font-size:15px}#r8214Panel p{font-size:12px;line-height:1.7}#r8214Panel a{display:block;margin:10px 0;font-size:13px}';document.head.append(style);
+ button.onclick=async()=>{await select('a2f4');if(!specialist)document.getElementById('r827Top')?.click();};
+ for(const v of api.VIEWS||[]){if(v.id==='a2f4'){v.cn='A2 4F 员工餐厅 · 120席';v.sub='R8.2.14 · 30张四人桌 / 厨房及原配套保留';v.desc='在四个既有餐饮区调整真实桌椅至120席。按五批预约的座位容量改善，厨房、电梯及后勤仍需验证。';v.note='1.2m局部通道与0.5m拉椅检查不代表全楼消防或无障碍认证。';}else if(['whole','a1whole','a2whole'].includes(v.id)){v.sub='R8.2.14 · 4F餐厅扩容与工程协调';v.note='120席餐厅；全楼工程问题仍有专业待办。SV1撤回，22—24F未覆盖。';}}
+ window[specialist?'HAIXU_R8214_SPECIAL':'HAIXU_R8214_UI']={data,focusDining:button.onclick};document.body.dataset.r8214Ready='true';
+}

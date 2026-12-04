@@ -1,0 +1,759 @@
+{
+  "version": "R8.2.14",
+  "mode": "PUBLISHED",
+  "passed": true,
+  "checks": [
+    {
+      "id": "Compacted build pins exact uncompacted geometry",
+      "pass": true
+    },
+    {
+      "id": "Declared mutable nodes are original unique node IDs",
+      "pass": true
+    },
+    {
+      "id": "Original nodes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 149472,
+        "current": 150493,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original meshes resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 11572,
+        "current": 11575,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original accessors resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 21397,
+        "current": 21401,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original bufferViews resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 21433,
+        "current": 21437,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original materials resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 2379,
+        "current": 2382,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original textures resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original images resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 36,
+        "current": 36,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original samplers resource entries retained",
+      "pass": true,
+      "detail": {
+        "original": 31,
+        "current": 31,
+        "changed": []
+      }
+    },
+    {
+      "id": "Original binary prefix retained",
+      "pass": true
+    },
+    {
+      "id": "Patch source hash identifies exact original binary",
+      "pass": true
+    },
+    {
+      "id": "Raw glTF transforms contain finite numeric components",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "Exact R8213 source pinned",
+      "pass": true
+    },
+    {
+      "id": "Only A2 4F plan changed; all other 49 records retained",
+      "pass": true
+    },
+    {
+      "id": "Only the eight old dining roots detached",
+      "pass": true
+    },
+    {
+      "id": "All original active objects except recorded dining remain active and unmoved",
+      "pass": true,
+      "detail": {
+        "lost": [],
+        "moved": []
+      }
+    },
+    {
+      "id": "Exact declared child references 86155",
+      "pass": true
+    },
+    {
+      "id": "Exact declared child references 57157",
+      "pass": true
+    },
+    {
+      "id": "Exactly 30 tables and 120 real chair roots",
+      "pass": true
+    },
+    {
+      "id": "DINING_01_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_01_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_01_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_01_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_02_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_02_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_02_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_02_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_03_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_03_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_03_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_03_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_04_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_04_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_04_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_04_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_05_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_05_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_05_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_05_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_06_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_06_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_06_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_06_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_07_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_07_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_07_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_07_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_08_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_08_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_08_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_08_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_09_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_09_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_09_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_09_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_10_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_10_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_10_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_10_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_11_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_11_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_11_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_11_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_12_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_12_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_12_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_12_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_13_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_13_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_13_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_13_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_14_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_14_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_14_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_14_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_15_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_15_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_15_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_15_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_16_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_16_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_16_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_16_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_17_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_17_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_17_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_17_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_18_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_18_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_18_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_18_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_19_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_19_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_19_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_19_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_20_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_20_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_20_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_20_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_21_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_21_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_21_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_21_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_22_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_22_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_22_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_22_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_23_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_23_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_23_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_23_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_24_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_24_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_24_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_24_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_25_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_25_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_25_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_25_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_26_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_26_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_26_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_26_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_27_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_27_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_27_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_27_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_28_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_28_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_28_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_28_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_29_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_29_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_29_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_29_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_30_actual_mesh_bounds",
+      "pass": true
+    },
+    {
+      "id": "DINING_30_room_and_floor_containment",
+      "pass": true
+    },
+    {
+      "id": "DINING_30_retained_solids_and_05m_chair_pullback",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "DINING_30_other_table_operations",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "WEST_SOUTH_12m_width_22m_height_to_public_ring",
+      "pass": true,
+      "detail": [
+        {
+          "segment": 0,
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 1,
+          "hits": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "WEST_NORTH_12m_width_22m_height_to_public_ring",
+      "pass": true,
+      "detail": [
+        {
+          "segment": 0,
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 1,
+          "hits": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "EAST_SOUTH_12m_width_22m_height_to_public_ring",
+      "pass": true,
+      "detail": [
+        {
+          "segment": 0,
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 1,
+          "hits": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "EAST_NORTH_12m_width_22m_height_to_public_ring",
+      "pass": true,
+      "detail": [
+        {
+          "segment": 0,
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 1,
+          "hits": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "No kitchen or structural engineering approval inferred",
+      "pass": true
+    },
+    {
+      "id": "Only 4F published alias changes",
+      "pass": true
+    },
+    {
+      "id": "Published content hash and withdrawn shaft retained",
+      "pass": true
+    },
+    {
+      "id": "Published compacted whole GLB is 1:1 scene-equivalent to local model",
+      "pass": true
+    },
+    {
+      "id": "Published 4F is exact whole-model subset",
+      "pass": true
+    }
+  ],
+  "validatedWholeSHA": "1b8282f35136753f3a3fe6718b341c229e771e41de66904bd089dccd23966c8f",
+  "professionalApproval": false,
+  "scope": "Only changed 4F dining geometry, declared local aisles and source preservation; no whole-building egress certification"
+}

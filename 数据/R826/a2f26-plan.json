@@ -1,0 +1,4692 @@
+{
+  "version": "R8.2.6",
+  "tower": "A2",
+  "floor": 26,
+  "elevation": 98.4,
+  "height": 3.9,
+  "area": 1279,
+  "polygon": [
+    [
+      46,
+      -18
+    ],
+    [
+      77,
+      -18
+    ],
+    [
+      82,
+      -13
+    ],
+    [
+      82,
+      15
+    ],
+    [
+      79,
+      18
+    ],
+    [
+      46,
+      18
+    ]
+  ],
+  "columns": [
+    {
+      "rect": [
+        46.875,
+        -12.225000381469727,
+        47.32500076293945,
+        -11.774999618530273
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        -8.225000381469727,
+        47.32500076293945,
+        -7.775000095367432
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        -0.22499999403953552,
+        47.32500076293945,
+        0.22499999403953552
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        7.775000095367432,
+        47.32500076293945,
+        8.225000381469727
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        46.875,
+        13.774999618530273,
+        47.32500076293945,
+        14.225000381469727
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        52.775001525878906,
+        -17.325000762939453,
+        53.224998474121094,
+        -16.875
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        60.775001525878906,
+        -17.325000762939453,
+        61.224998474121094,
+        -16.875
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        72.7750015258789,
+        -17.325000762939453,
+        73.2249984741211,
+        -16.875
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        -8.225000381469727,
+        81.125,
+        -7.775000095367432
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        -0.22499999403953552,
+        81.125,
+        0.22499999403953552
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        7.775000095367432,
+        81.125,
+        8.225000381469727
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        80.67500305175781,
+        11.774999618530273,
+        81.125,
+        12.225000381469727
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        72.7750015258789,
+        16.875,
+        73.2249984741211,
+        17.325000762939453
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        60.775001525878906,
+        16.875,
+        61.224998474121094,
+        17.325000762939453
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    },
+    {
+      "rect": [
+        52.775001525878906,
+        16.875,
+        53.224998474121094,
+        17.325000762939453
+      ],
+      "y": [
+        98.4,
+        102.12000002861024
+      ],
+      "name": "A2 structure / Pale mineral architectural support"
+    }
+  ],
+  "core": [
+    56,
+    -8,
+    72,
+    8
+  ],
+  "zones": [
+    {
+      "id": "CORE",
+      "name": "既有核心筒 / EXISTING CORE",
+      "poly": [
+        [
+          56,
+          -8
+        ],
+        [
+          72,
+          -8
+        ],
+        [
+          72,
+          8
+        ],
+        [
+          56,
+          8
+        ]
+      ],
+      "kind": "core",
+      "area": 256,
+      "entry": null,
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again"
+    },
+    {
+      "id": "RING",
+      "name": "公共环廊 / PUBLIC RING",
+      "poly": [
+        [
+          54,
+          -10
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          74,
+          10
+        ],
+        [
+          54,
+          10
+        ]
+      ],
+      "kind": "corridor",
+      "area": 144,
+      "entry": null,
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "holes": [
+        [
+          [
+            56,
+            -8
+          ],
+          [
+            72,
+            -8
+          ],
+          [
+            72,
+            8
+          ],
+          [
+            56,
+            8
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "2601",
+      "name": "北西转角套房 / NW CORNER SUITE",
+      "poly": [
+        [
+          46,
+          -18
+        ],
+        [
+          60,
+          -18
+        ],
+        [
+          60,
+          -10
+        ],
+        [
+          54,
+          -10
+        ],
+        [
+          54,
+          -9
+        ],
+        [
+          46,
+          -9
+        ]
+      ],
+      "kind": "suite",
+      "area": 120,
+      "entry": [
+        [
+          56.2,
+          -10
+        ],
+        [
+          57.4,
+          -10
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          50.2,
+          -17.7,
+          53.7,
+          -12.6
+        ],
+        "area": 17.849999999999998,
+        "entry": [
+          [
+            50.55,
+            -12.6
+          ],
+          [
+            51.65,
+            -12.6
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2602",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          46,
+          -9
+        ],
+        [
+          54,
+          -9
+        ],
+        [
+          54,
+          0
+        ],
+        [
+          46,
+          0
+        ]
+      ],
+      "kind": "room",
+      "area": 72,
+      "entry": [
+        [
+          54,
+          -2.4
+        ],
+        [
+          54,
+          -1.2
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          50.4,
+          -8.7,
+          53.7,
+          -4.7
+        ],
+        "area": 13.200000000000014,
+        "entry": [
+          [
+            50.75,
+            -4.7
+          ],
+          [
+            51.85,
+            -4.7
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2603",
+      "name": "无障碍需求客房 / ACCESSIBLE CONCEPT",
+      "poly": [
+        [
+          46,
+          0
+        ],
+        [
+          54,
+          0
+        ],
+        [
+          54,
+          9
+        ],
+        [
+          46,
+          9
+        ]
+      ],
+      "kind": "accessible",
+      "area": 72,
+      "entry": [
+        [
+          54,
+          1.2
+        ],
+        [
+          54,
+          2.4
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          49.6,
+          3.9,
+          53.7,
+          8.7
+        ],
+        "area": 19.680000000000003,
+        "entry": [
+          [
+            49.95,
+            3.9
+          ],
+          [
+            51.05,
+            3.9
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2604",
+      "name": "南西转角套房 / SW CORNER SUITE",
+      "poly": [
+        [
+          46,
+          9
+        ],
+        [
+          54,
+          9
+        ],
+        [
+          54,
+          10
+        ],
+        [
+          60,
+          10
+        ],
+        [
+          60,
+          18
+        ],
+        [
+          46,
+          18
+        ]
+      ],
+      "kind": "suite",
+      "area": 120,
+      "entry": [
+        [
+          56.2,
+          10
+        ],
+        [
+          57.4,
+          10
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          50.2,
+          12.6,
+          53.7,
+          17.7
+        ],
+        "area": 17.849999999999998,
+        "entry": [
+          [
+            50.55,
+            12.6
+          ],
+          [
+            51.65,
+            12.6
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2605",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          60,
+          -18
+        ],
+        [
+          67,
+          -18
+        ],
+        [
+          67,
+          -10
+        ],
+        [
+          60,
+          -10
+        ]
+      ],
+      "kind": "room",
+      "area": 56,
+      "entry": [
+        [
+          63,
+          -10
+        ],
+        [
+          64.2,
+          -10
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          63.4,
+          -17.7,
+          66.7,
+          -13.6
+        ],
+        "area": 13.530000000000017,
+        "entry": [
+          [
+            63.75,
+            -13.6
+          ],
+          [
+            64.85,
+            -13.6
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2606",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          67,
+          -18
+        ],
+        [
+          74,
+          -18
+        ],
+        [
+          74,
+          -10
+        ],
+        [
+          67,
+          -10
+        ]
+      ],
+      "kind": "room",
+      "area": 56,
+      "entry": [
+        [
+          70,
+          -10
+        ],
+        [
+          71.2,
+          -10
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          70.4,
+          -17.7,
+          73.7,
+          -13.6
+        ],
+        "area": 13.529999999999987,
+        "entry": [
+          [
+            70.75,
+            -13.6
+          ],
+          [
+            71.85,
+            -13.6
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2607",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          60,
+          10
+        ],
+        [
+          67,
+          10
+        ],
+        [
+          67,
+          18
+        ],
+        [
+          60,
+          18
+        ]
+      ],
+      "kind": "room",
+      "area": 56,
+      "entry": [
+        [
+          63,
+          10
+        ],
+        [
+          64.2,
+          10
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          63.4,
+          13.6,
+          66.7,
+          17.7
+        ],
+        "area": 13.530000000000017,
+        "entry": [
+          [
+            63.75,
+            13.6
+          ],
+          [
+            64.85,
+            13.6
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2608",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          67,
+          10
+        ],
+        [
+          74,
+          10
+        ],
+        [
+          74,
+          18
+        ],
+        [
+          67,
+          18
+        ]
+      ],
+      "kind": "room",
+      "area": 56,
+      "entry": [
+        [
+          70,
+          10
+        ],
+        [
+          71.2,
+          10
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          70.4,
+          13.6,
+          73.7,
+          17.7
+        ],
+        "area": 13.529999999999987,
+        "entry": [
+          [
+            70.75,
+            13.6
+          ],
+          [
+            71.85,
+            13.6
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2609",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          74,
+          -18
+        ],
+        [
+          77,
+          -18
+        ],
+        [
+          82,
+          -13
+        ],
+        [
+          82,
+          -8.7
+        ],
+        [
+          74,
+          -8.7
+        ]
+      ],
+      "kind": "room",
+      "area": 61.89999999999998,
+      "entry": [
+        [
+          74,
+          -9.95
+        ],
+        [
+          74,
+          -8.75
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          77.2,
+          -13.1,
+          81.7,
+          -9.3
+        ],
+        "area": 17.099999999999994,
+        "entry": [
+          [
+            77.55,
+            -9.3
+          ],
+          [
+            78.65,
+            -9.3
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2610",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          77,
+          -8.7
+        ],
+        [
+          82,
+          -8.7
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          74,
+          0
+        ],
+        [
+          74,
+          -3
+        ],
+        [
+          77,
+          -3
+        ]
+      ],
+      "kind": "room",
+      "area": 52.5,
+      "entry": [
+        [
+          74,
+          -2.5
+        ],
+        [
+          74,
+          -1.3
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          77.2,
+          -8.7,
+          81.7,
+          -5
+        ],
+        "area": 16.65,
+        "entry": [
+          [
+            77.55,
+            -5
+          ],
+          [
+            78.65,
+            -5
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2611",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          74,
+          0
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          82,
+          8.7
+        ],
+        [
+          77,
+          8.7
+        ],
+        [
+          77,
+          3
+        ],
+        [
+          74,
+          3
+        ]
+      ],
+      "kind": "room",
+      "area": 52.5,
+      "entry": [
+        [
+          74,
+          1.3
+        ],
+        [
+          74,
+          2.5
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          77.2,
+          5,
+          81.7,
+          8.7
+        ],
+        "area": 16.65,
+        "entry": [
+          [
+            77.55,
+            5
+          ],
+          [
+            78.65,
+            5
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "2612",
+      "name": "精品客房 / BOUTIQUE",
+      "poly": [
+        [
+          74,
+          8.7
+        ],
+        [
+          82,
+          8.7
+        ],
+        [
+          82,
+          15
+        ],
+        [
+          79,
+          18
+        ],
+        [
+          74,
+          18
+        ]
+      ],
+      "kind": "room",
+      "area": 69.89999999999998,
+      "entry": [
+        [
+          74,
+          8.79
+        ],
+        [
+          74,
+          9.989999999999998
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again",
+      "bathroom": {
+        "rect": [
+          77.2,
+          9.3,
+          81.7,
+          13.1
+        ],
+        "area": 17.099999999999994,
+        "entry": [
+          [
+            77.55,
+            9.3
+          ],
+          [
+            78.65,
+            9.3
+          ]
+        ]
+      },
+      "features": [
+        "独立卫生间",
+        "衣柜与迷你吧",
+        "行李台",
+        "观景座",
+        "遮光帘",
+        "艺术品",
+        "床侧照明",
+        "感应灯预留"
+      ]
+    },
+    {
+      "id": "LINEN",
+      "name": "洁净布草 / CLEAN LINEN",
+      "poly": [
+        [
+          74,
+          -8.7
+        ],
+        [
+          77,
+          -8.7
+        ],
+        [
+          77,
+          -3
+        ],
+        [
+          74,
+          -3
+        ]
+      ],
+      "kind": "support",
+      "area": 17.100000000000023,
+      "entry": [
+        [
+          74,
+          -7.2
+        ],
+        [
+          74,
+          -6
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again"
+    },
+    {
+      "id": "CLEANER",
+      "name": "用后布草与清洁 / USED LINEN & CLEANER",
+      "poly": [
+        [
+          74,
+          3
+        ],
+        [
+          77,
+          3
+        ],
+        [
+          77,
+          8.7
+        ],
+        [
+          74,
+          8.7
+        ]
+      ],
+      "kind": "support",
+      "area": 17.100000000000023,
+      "entry": [
+        [
+          74,
+          6
+        ],
+        [
+          74,
+          7.2
+        ]
+      ],
+      "netAreaMethod": "gross polygon less 0.12m nonstructural wall footprints and preserved column projections; subrooms not counted again"
+    }
+  ],
+  "doors": [
+    {
+      "id": "2601_ENTRY",
+      "width": 1.1999999999999957,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        56.2,
+        -10
+      ],
+      "shutEnd": [
+        57.4,
+        -10
+      ],
+      "zone": "2601"
+    },
+    {
+      "id": "2602_ENTRY",
+      "width": 1.2,
+      "closed": -1.5707963267948966,
+      "open": -3.141592653589793,
+      "sliding": false,
+      "hinge": [
+        54,
+        -2.4
+      ],
+      "shutEnd": [
+        54,
+        -1.2
+      ],
+      "zone": "2602"
+    },
+    {
+      "id": "2603_ENTRY",
+      "width": 1.2,
+      "closed": -1.5707963267948966,
+      "open": -3.141592653589793,
+      "sliding": false,
+      "hinge": [
+        54,
+        1.2
+      ],
+      "shutEnd": [
+        54,
+        2.4
+      ],
+      "zone": "2603"
+    },
+    {
+      "id": "2604_ENTRY",
+      "width": 1.1999999999999957,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        56.2,
+        10
+      ],
+      "shutEnd": [
+        57.4,
+        10
+      ],
+      "zone": "2604"
+    },
+    {
+      "id": "2605_ENTRY",
+      "width": 1.2000000000000028,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        63,
+        -10
+      ],
+      "shutEnd": [
+        64.2,
+        -10
+      ],
+      "zone": "2605"
+    },
+    {
+      "id": "2606_ENTRY",
+      "width": 1.2000000000000028,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        70,
+        -10
+      ],
+      "shutEnd": [
+        71.2,
+        -10
+      ],
+      "zone": "2606"
+    },
+    {
+      "id": "2607_ENTRY",
+      "width": 1.2000000000000028,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        63,
+        10
+      ],
+      "shutEnd": [
+        64.2,
+        10
+      ],
+      "zone": "2607"
+    },
+    {
+      "id": "2608_ENTRY",
+      "width": 1.2000000000000028,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        70,
+        10
+      ],
+      "shutEnd": [
+        71.2,
+        10
+      ],
+      "zone": "2608"
+    },
+    {
+      "id": "2609_ENTRY",
+      "width": 1.1999999999999993,
+      "closed": -1.5707963267948966,
+      "open": 0,
+      "sliding": false,
+      "hinge": [
+        74,
+        -9.95
+      ],
+      "shutEnd": [
+        74,
+        -8.75
+      ],
+      "zone": "2609"
+    },
+    {
+      "id": "2610_ENTRY",
+      "width": 1.2,
+      "closed": -1.5707963267948966,
+      "open": 0,
+      "sliding": false,
+      "hinge": [
+        74,
+        -2.5
+      ],
+      "shutEnd": [
+        74,
+        -1.3
+      ],
+      "zone": "2610"
+    },
+    {
+      "id": "2611_ENTRY",
+      "width": 1.2,
+      "closed": -1.5707963267948966,
+      "open": 0,
+      "sliding": false,
+      "hinge": [
+        74,
+        1.3
+      ],
+      "shutEnd": [
+        74,
+        2.5
+      ],
+      "zone": "2611"
+    },
+    {
+      "id": "2612_ENTRY",
+      "width": 1.1999999999999993,
+      "closed": -1.5707963267948966,
+      "open": 0,
+      "sliding": false,
+      "hinge": [
+        74,
+        8.79
+      ],
+      "shutEnd": [
+        74,
+        9.989999999999998
+      ],
+      "zone": "2612",
+      "leafWidth": 1.1
+    },
+    {
+      "id": "LINEN_ENTRY",
+      "width": 1.2000000000000002,
+      "closed": -1.5707963267948966,
+      "open": 0,
+      "sliding": false,
+      "hinge": [
+        74,
+        -7.2
+      ],
+      "shutEnd": [
+        74,
+        -6
+      ],
+      "zone": "LINEN"
+    },
+    {
+      "id": "CLEANER_ENTRY",
+      "width": 1.2000000000000002,
+      "closed": -1.5707963267948966,
+      "open": 0,
+      "sliding": false,
+      "hinge": [
+        74,
+        6
+      ],
+      "shutEnd": [
+        74,
+        7.2
+      ],
+      "zone": "CLEANER"
+    },
+    {
+      "id": "2601_BATH_DOOR",
+      "width": 1.1000000000000014,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        50.55,
+        -12.6
+      ],
+      "shutEnd": [
+        51.65,
+        -12.6
+      ],
+      "zone": "2601"
+    },
+    {
+      "id": "2602_BATH_DOOR",
+      "width": 1.1000000000000014,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        50.75,
+        -4.7
+      ],
+      "shutEnd": [
+        51.85,
+        -4.7
+      ],
+      "zone": "2602"
+    },
+    {
+      "id": "2603_BATH_DOOR",
+      "width": 1.1000000000000014,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        49.95,
+        3.9
+      ],
+      "shutEnd": [
+        51.05,
+        3.9
+      ],
+      "zone": "2603"
+    },
+    {
+      "id": "2604_BATH_DOOR",
+      "width": 1.1000000000000014,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        50.55,
+        12.6
+      ],
+      "shutEnd": [
+        51.65,
+        12.6
+      ],
+      "zone": "2604"
+    },
+    {
+      "id": "2605_BATH_DOOR",
+      "width": 1.0999999999999943,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        63.75,
+        -13.6
+      ],
+      "shutEnd": [
+        64.85,
+        -13.6
+      ],
+      "zone": "2605"
+    },
+    {
+      "id": "2606_BATH_DOOR",
+      "width": 1.1000000000000085,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        70.75,
+        -13.6
+      ],
+      "shutEnd": [
+        71.85,
+        -13.6
+      ],
+      "zone": "2606"
+    },
+    {
+      "id": "2607_BATH_DOOR",
+      "width": 1.0999999999999943,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        63.75,
+        13.6
+      ],
+      "shutEnd": [
+        64.85,
+        13.6
+      ],
+      "zone": "2607"
+    },
+    {
+      "id": "2608_BATH_DOOR",
+      "width": 1.1000000000000085,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        70.75,
+        13.6
+      ],
+      "shutEnd": [
+        71.85,
+        13.6
+      ],
+      "zone": "2608"
+    },
+    {
+      "id": "2609_BATH_DOOR",
+      "width": 1.1000000000000085,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        77.55,
+        -9.3
+      ],
+      "shutEnd": [
+        78.65,
+        -9.3
+      ],
+      "zone": "2609"
+    },
+    {
+      "id": "2610_BATH_DOOR",
+      "width": 1.1000000000000085,
+      "closed": 0,
+      "open": 1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        77.55,
+        -5
+      ],
+      "shutEnd": [
+        78.65,
+        -5
+      ],
+      "zone": "2610"
+    },
+    {
+      "id": "2611_BATH_DOOR",
+      "width": 1.1000000000000085,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        77.55,
+        5
+      ],
+      "shutEnd": [
+        78.65,
+        5
+      ],
+      "zone": "2611"
+    },
+    {
+      "id": "2612_BATH_DOOR",
+      "width": 1.1000000000000085,
+      "closed": 0,
+      "open": -1.5707963267948966,
+      "sliding": false,
+      "hinge": [
+        77.55,
+        9.3
+      ],
+      "shutEnd": [
+        78.65,
+        9.3
+      ],
+      "zone": "2612"
+    }
+  ],
+  "items": [
+    {
+      "id": "2601_BED",
+      "zone": "2601",
+      "rect": [
+        46.945,
+        -15.775,
+        50.055,
+        -13.555
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117160,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2601_WARDROBE",
+      "zone": "2601",
+      "rect": [
+        47.3,
+        -9.9795,
+        49.3,
+        -9.35
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117174,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2601_DESK",
+      "zone": "2601",
+      "rect": [
+        56.625,
+        -17.7,
+        57.775,
+        -16.36
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117181,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2601_LOUNGE",
+      "zone": "2601",
+      "rect": [
+        56.8075,
+        -14.14,
+        58.04,
+        -13.645
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117194,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2601_SUITE_SOFA",
+      "zone": "2601",
+      "rect": [
+        55.55,
+        -15.425,
+        58.05,
+        -14.575
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 117215,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2602_BED",
+      "zone": "2602",
+      "rect": [
+        46.845,
+        -5.375,
+        49.955,
+        -3.155
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117222,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2602_WARDROBE",
+      "zone": "2602",
+      "rect": [
+        49.4,
+        -0.8295,
+        51.6,
+        -0.2
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117236,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2602_DESK",
+      "zone": "2602",
+      "rect": [
+        47.525,
+        -8.8,
+        48.675,
+        -7.46
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117243,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2602_LOUNGE",
+      "zone": "2602",
+      "rect": [
+        47.7075,
+        -1.64,
+        48.94,
+        -1.145
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117256,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2603_BED",
+      "zone": "2603",
+      "rect": [
+        46.545,
+        2.655,
+        49.655,
+        4.875
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117277,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2603_WARDROBE",
+      "zone": "2603",
+      "rect": [
+        49.2,
+        0.2705,
+        51,
+        0.9
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117291,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2603_DESK",
+      "zone": "2603",
+      "rect": [
+        47.325,
+        5.86,
+        48.475,
+        7.2
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117298,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2603_LOUNGE",
+      "zone": "2603",
+      "rect": [
+        47.6075,
+        1.06,
+        48.84,
+        1.555
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117311,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2604_BED",
+      "zone": "2604",
+      "rect": [
+        46.945,
+        15.355,
+        50.055,
+        17.575
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117332,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2604_WARDROBE",
+      "zone": "2604",
+      "rect": [
+        47.5,
+        9.2705,
+        49.5,
+        9.9
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117346,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2604_DESK",
+      "zone": "2604",
+      "rect": [
+        56.625,
+        16.36,
+        57.775,
+        17.7
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117353,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2604_LOUNGE",
+      "zone": "2604",
+      "rect": [
+        56.8075,
+        13.66,
+        58.04,
+        14.155
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117366,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2604_SUITE_SOFA",
+      "zone": "2604",
+      "rect": [
+        55.55,
+        14.775,
+        58.05,
+        15.625
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 117387,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2605_BED",
+      "zone": "2605",
+      "rect": [
+        60.145,
+        -16.375,
+        63.255,
+        -14.155
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117394,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2605_WARDROBE",
+      "zone": "2605",
+      "rect": [
+        66.15,
+        -11.8295,
+        66.75,
+        -10.4
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117408,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2605_DESK",
+      "zone": "2605",
+      "rect": [
+        61.025,
+        -11.7,
+        62.175,
+        -10.36
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117415,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2605_LOUNGE",
+      "zone": "2605",
+      "rect": [
+        64.3075,
+        -12.04,
+        65.54,
+        -11.545
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117428,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2606_BED",
+      "zone": "2606",
+      "rect": [
+        67.145,
+        -12.575,
+        72.755,
+        -10.355
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117449,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2606_WARDROBE",
+      "zone": "2606",
+      "rect": [
+        73.15,
+        -11.8295,
+        73.75,
+        -10.4
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117463,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2606_DESK",
+      "zone": "2606",
+      "rect": [
+        72.575,
+        -15,
+        73.725,
+        -13.66
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117470,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2606_LOUNGE",
+      "zone": "2606",
+      "rect": [
+        71.3075,
+        -12.04,
+        72.54,
+        -11.545
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117483,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2607_BED",
+      "zone": "2607",
+      "rect": [
+        60.145,
+        14.055,
+        63.255,
+        16.275
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117504,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2607_WARDROBE",
+      "zone": "2607",
+      "rect": [
+        66.15,
+        10.3705,
+        66.75,
+        11.8
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117518,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2607_DESK",
+      "zone": "2607",
+      "rect": [
+        61.025,
+        10.36,
+        62.175,
+        11.7
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117525,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2607_LOUNGE",
+      "zone": "2607",
+      "rect": [
+        64.3075,
+        11.56,
+        65.54,
+        12.055
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117538,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2608_BED",
+      "zone": "2608",
+      "rect": [
+        67.145,
+        15.355,
+        70.255,
+        17.575
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117559,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2608_WARDROBE",
+      "zone": "2608",
+      "rect": [
+        73.15,
+        10.3705,
+        73.75,
+        11.8
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117573,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2608_DESK",
+      "zone": "2608",
+      "rect": [
+        68.025,
+        10.36,
+        69.175,
+        11.7
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117580,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2608_LOUNGE",
+      "zone": "2608",
+      "rect": [
+        70.8075,
+        11.56,
+        72.04,
+        12.055
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117593,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2609_BED",
+      "zone": "2609",
+      "rect": [
+        74.145,
+        -15.975,
+        77.255,
+        -13.755
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117614,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2609_WARDROBE",
+      "zone": "2609",
+      "rect": [
+        74.2,
+        -12.2795,
+        74.8,
+        -10.75
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117628,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2609_DESK",
+      "zone": "2609",
+      "rect": [
+        76.125,
+        -17.55,
+        77.275,
+        -16.21
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117635,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2609_LOUNGE",
+      "zone": "2609",
+      "rect": [
+        78.3075,
+        -14.44,
+        79.54,
+        -13.945
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117648,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2610_BED",
+      "zone": "2610",
+      "rect": [
+        77.945,
+        -3.275,
+        81.055,
+        -1.055
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117669,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2610_WARDROBE",
+      "zone": "2610",
+      "rect": [
+        74.2,
+        -0.8795,
+        75.6,
+        -0.25
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117683,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2610_DESK",
+      "zone": "2610",
+      "rect": [
+        75.325,
+        -2.85,
+        76.475,
+        -1.51
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117690,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2610_LOUNGE",
+      "zone": "2610",
+      "rect": [
+        75.6075,
+        -1.34,
+        76.84,
+        -0.845
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117703,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2611_BED",
+      "zone": "2611",
+      "rect": [
+        77.945,
+        1.055,
+        81.055,
+        3.275
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117724,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2611_WARDROBE",
+      "zone": "2611",
+      "rect": [
+        74.2,
+        0.2205,
+        75.6,
+        0.85
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117738,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2611_DESK",
+      "zone": "2611",
+      "rect": [
+        75.325,
+        1.51,
+        76.475,
+        2.85
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117745,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2611_LOUNGE",
+      "zone": "2611",
+      "rect": [
+        75.6075,
+        0.86,
+        76.84,
+        1.355
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117758,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2612_BED",
+      "zone": "2612",
+      "rect": [
+        74.145,
+        13.855,
+        77.255,
+        16.075
+      ],
+      "y": [
+        0.05,
+        1.65
+      ],
+      "sourceNode": 117779,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2612_WARDROBE",
+      "zone": "2612",
+      "rect": [
+        74.2,
+        11.1205,
+        74.8,
+        12.65
+      ],
+      "y": [
+        0,
+        1.9
+      ],
+      "sourceNode": 117793,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2612_DESK",
+      "zone": "2612",
+      "rect": [
+        76.425,
+        16.41,
+        77.575,
+        17.75
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117800,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2612_LOUNGE",
+      "zone": "2612",
+      "rect": [
+        79.7075,
+        14.56,
+        80.94,
+        15.055
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 117813,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLEAN_LINEN_CAB",
+      "zone": "LINEN",
+      "rect": [
+        76.35,
+        -8.1295,
+        76.85,
+        -3.9
+      ],
+      "y": [
+        0,
+        2
+      ],
+      "sourceNode": 117834,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "USED_LINEN_CAB",
+      "zone": "CLEANER",
+      "rect": [
+        76.35,
+        3.8705,
+        76.85,
+        8.1
+      ],
+      "y": [
+        0,
+        2
+      ],
+      "sourceNode": 117839,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2601_BATH_WC",
+      "zone": "2601",
+      "rect": [
+        52.2,
+        -17.57,
+        52.7,
+        -16.85
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118024,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2601_BATH_VANITY",
+      "zone": "2601",
+      "rect": [
+        50.475,
+        -17.63,
+        51.525,
+        -16.975
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118027,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2601_BATH_SHOWER",
+      "zone": "2601",
+      "rect": [
+        52.405,
+        -15,
+        53.56,
+        -13.8
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118035,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2602_BATH_WC",
+      "zone": "2602",
+      "rect": [
+        52.9,
+        -8.57,
+        53.4,
+        -7.85
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118056,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2602_BATH_VANITY",
+      "zone": "2602",
+      "rect": [
+        50.675,
+        -8.63,
+        51.725,
+        -7.975
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118059,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2602_BATH_SHOWER",
+      "zone": "2602",
+      "rect": [
+        52.405,
+        -7.1,
+        53.56,
+        -5.9
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118067,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2603_BATH_WC",
+      "zone": "2603",
+      "rect": [
+        52.9,
+        4.03,
+        53.4,
+        4.75
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118088,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2603_BATH_VANITY",
+      "zone": "2603",
+      "rect": [
+        49.875,
+        7.9455,
+        50.925,
+        8.63
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118091,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2603_BATH_SHOWER",
+      "zone": "2603",
+      "rect": [
+        52.405,
+        7.1,
+        53.56,
+        8.3
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118099,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2604_BATH_WC",
+      "zone": "2604",
+      "rect": [
+        52.9,
+        12.73,
+        53.4,
+        13.45
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118124,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2604_BATH_VANITY",
+      "zone": "2604",
+      "rect": [
+        50.475,
+        16.9455,
+        51.525,
+        17.63
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118127,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2604_BATH_SHOWER",
+      "zone": "2604",
+      "rect": [
+        51.555,
+        16.1,
+        52.71,
+        17.3
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118135,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2605_BATH_WC",
+      "zone": "2605",
+      "rect": [
+        65.9,
+        -17.57,
+        66.4,
+        -16.85
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118156,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2605_BATH_VANITY",
+      "zone": "2605",
+      "rect": [
+        63.675,
+        -17.63,
+        64.725,
+        -16.975
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118159,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2605_BATH_SHOWER",
+      "zone": "2605",
+      "rect": [
+        65.405,
+        -16,
+        66.56,
+        -14.8
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118167,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2606_BATH_WC",
+      "zone": "2606",
+      "rect": [
+        67.45,
+        -16.245,
+        67.95,
+        -15.525
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118188,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2606_BATH_VANITY",
+      "zone": "2606",
+      "rect": [
+        67.2725,
+        -15.125,
+        67.9275,
+        -14.075
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118191,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2606_BATH_SHOWER",
+      "zone": "2606",
+      "rect": [
+        67.46,
+        -17.55,
+        68.615,
+        -16.35
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118199,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2607_BATH_WC",
+      "zone": "2607",
+      "rect": [
+        65.9,
+        13.73,
+        66.4,
+        14.45
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118220,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2607_BATH_VANITY",
+      "zone": "2607",
+      "rect": [
+        63.675,
+        16.9455,
+        64.725,
+        17.63
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118223,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2607_BATH_SHOWER",
+      "zone": "2607",
+      "rect": [
+        65.405,
+        16.1,
+        66.56,
+        17.3
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118231,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2608_BATH_WC",
+      "zone": "2608",
+      "rect": [
+        72.9,
+        13.73,
+        73.4,
+        14.45
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118252,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2608_BATH_VANITY",
+      "zone": "2608",
+      "rect": [
+        70.675,
+        16.9455,
+        71.725,
+        17.63
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118255,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2608_BATH_SHOWER",
+      "zone": "2608",
+      "rect": [
+        72.405,
+        14.55,
+        73.56,
+        15.75
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118263,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2609_BATH_WC",
+      "zone": "2609",
+      "rect": [
+        80.9,
+        -12.97,
+        81.4,
+        -12.25
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118284,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2609_BATH_VANITY",
+      "zone": "2609",
+      "rect": [
+        77.475,
+        -13.03,
+        78.525,
+        -12.375
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118287,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2609_BATH_SHOWER",
+      "zone": "2609",
+      "rect": [
+        80.405,
+        -11.7,
+        81.56,
+        -10.5
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118295,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2610_BATH_WC",
+      "zone": "2610",
+      "rect": [
+        80,
+        -8.57,
+        80.5,
+        -7.85
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118316,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2610_BATH_VANITY",
+      "zone": "2610",
+      "rect": [
+        77.475,
+        -8.63,
+        78.525,
+        -7.975
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118319,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2610_BATH_SHOWER",
+      "zone": "2610",
+      "rect": [
+        80.405,
+        -7.4,
+        81.56,
+        -6.2
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118327,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2611_BATH_WC",
+      "zone": "2611",
+      "rect": [
+        80.9,
+        5.13,
+        81.4,
+        5.85
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118348,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2611_BATH_VANITY",
+      "zone": "2611",
+      "rect": [
+        77.475,
+        7.9455,
+        78.525,
+        8.63
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118351,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2611_BATH_SHOWER",
+      "zone": "2611",
+      "rect": [
+        79.405,
+        7.1,
+        80.56,
+        8.3
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118359,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2612_BATH_WC",
+      "zone": "2612",
+      "rect": [
+        80.9,
+        9.43,
+        81.4,
+        10.15
+      ],
+      "y": [
+        0.19,
+        0.99
+      ],
+      "sourceNode": 118380,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2612_BATH_VANITY",
+      "zone": "2612",
+      "rect": [
+        77.475,
+        12.3455,
+        78.525,
+        13.03
+      ],
+      "y": [
+        0,
+        2.1
+      ],
+      "sourceNode": 118383,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "2612_BATH_SHOWER",
+      "zone": "2612",
+      "rect": [
+        79.405,
+        11.5,
+        80.56,
+        12.7
+      ],
+      "y": [
+        0.055,
+        2.48
+      ],
+      "sourceNode": 118391,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    }
+  ],
+  "labels": [
+    {
+      "cn": "2601 北西转角套房",
+      "en": "NW CORNER SUITE",
+      "at": [
+        53,
+        100.85000000000001,
+        -13.5
+      ],
+      "zone": "2601"
+    },
+    {
+      "cn": "2602 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        50,
+        100.85000000000001,
+        -4.5
+      ],
+      "zone": "2602"
+    },
+    {
+      "cn": "2603 无障碍需求客房",
+      "en": "ACCESSIBLE CONCEPT",
+      "at": [
+        50,
+        100.85000000000001,
+        4.5
+      ],
+      "zone": "2603"
+    },
+    {
+      "cn": "2604 南西转角套房",
+      "en": "SW CORNER SUITE",
+      "at": [
+        53,
+        100.85000000000001,
+        13.5
+      ],
+      "zone": "2604"
+    },
+    {
+      "cn": "2605 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        63.5,
+        100.85000000000001,
+        -14
+      ],
+      "zone": "2605"
+    },
+    {
+      "cn": "2606 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        70.5,
+        100.85000000000001,
+        -14
+      ],
+      "zone": "2606"
+    },
+    {
+      "cn": "2607 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        63.5,
+        100.85000000000001,
+        14
+      ],
+      "zone": "2607"
+    },
+    {
+      "cn": "2608 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        70.5,
+        100.85000000000001,
+        14
+      ],
+      "zone": "2608"
+    },
+    {
+      "cn": "2609 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        78,
+        100.85000000000001,
+        -13.35
+      ],
+      "zone": "2609"
+    },
+    {
+      "cn": "2610 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        78,
+        100.85000000000001,
+        -4.35
+      ],
+      "zone": "2610"
+    },
+    {
+      "cn": "2611 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        78,
+        100.85000000000001,
+        4.35
+      ],
+      "zone": "2611"
+    },
+    {
+      "cn": "2612 精品客房",
+      "en": "BOUTIQUE",
+      "at": [
+        78,
+        100.85000000000001,
+        13.35
+      ],
+      "zone": "2612"
+    },
+    {
+      "cn": "洁净布草",
+      "en": "CLEAN LINEN",
+      "at": [
+        75.5,
+        100.85000000000001,
+        -5.85
+      ],
+      "zone": "LINEN"
+    },
+    {
+      "cn": "用后布草与清洁",
+      "en": "USED LINEN & CLEANER",
+      "at": [
+        75.5,
+        100.85000000000001,
+        5.85
+      ],
+      "zone": "CLEANER"
+    }
+  ],
+  "lightPoints": [
+    [
+      53,
+      2.92,
+      -13.5,
+      3000
+    ],
+    [
+      50,
+      2.92,
+      -4.5,
+      3000
+    ],
+    [
+      50,
+      2.92,
+      4.5,
+      3000
+    ],
+    [
+      53,
+      2.92,
+      13.5,
+      3000
+    ],
+    [
+      63.5,
+      2.92,
+      -14,
+      3000
+    ],
+    [
+      70.5,
+      2.92,
+      -14,
+      3000
+    ],
+    [
+      63.5,
+      2.92,
+      14,
+      3000
+    ],
+    [
+      70.5,
+      2.92,
+      14,
+      3000
+    ],
+    [
+      78,
+      2.92,
+      -13.35,
+      3000
+    ],
+    [
+      78,
+      2.92,
+      -4.35,
+      3000
+    ],
+    [
+      78,
+      2.92,
+      4.35,
+      3000
+    ],
+    [
+      78,
+      2.92,
+      13.35,
+      3000
+    ],
+    [
+      75.5,
+      2.92,
+      -5.85,
+      3000
+    ],
+    [
+      75.5,
+      2.92,
+      5.85,
+      3000
+    ]
+  ],
+  "routes": [
+    {
+      "id": "HOTEL GUEST",
+      "points": [
+        [
+          64,
+          3
+        ],
+        [
+          55,
+          3
+        ],
+        [
+          55,
+          9
+        ],
+        [
+          73.4,
+          9
+        ],
+        [
+          73.4,
+          -9
+        ],
+        [
+          55,
+          -9
+        ]
+      ]
+    },
+    {
+      "id": "AUTHORIZED SERVICE",
+      "points": [
+        [
+          64,
+          -1.8
+        ],
+        [
+          55,
+          -1.8
+        ],
+        [
+          55,
+          -9
+        ],
+        [
+          73.4,
+          -9
+        ],
+        [
+          73.4,
+          6
+        ]
+      ]
+    }
+  ],
+  "workstations": [],
+  "professionalApproval": false,
+  "notes": [
+    "桥廊支承与消防未解决",
+    "全楼服务电梯尚未贯通",
+    "电梯运力、消防和调度待专项计算",
+    "酒店定位不代表星级评级",
+    "保留柱在环廊局部突出，净宽须专项复核"
+  ],
+  "permissions": {
+    "conceptOnly": true,
+    "dispatchCalculation": "PENDING",
+    "lifts": [
+      {
+        "id": "A2-L1",
+        "group": "HQ",
+        "floors": "B2/B1/1F/3—20F",
+        "rule": "员工卡或受邀访客权限；不构成专用电梯"
+      },
+      {
+        "id": "A2-L2",
+        "group": "HQ",
+        "floors": "B2/B1/1F/3—20F",
+        "rule": "员工卡或受邀访客权限；不构成专用电梯"
+      },
+      {
+        "id": "A2-L3",
+        "group": "HQ",
+        "floors": "B2/B1/1F/3—20F",
+        "rule": "员工卡或受邀访客权限；不构成专用电梯"
+      },
+      {
+        "id": "A2-L4",
+        "group": "HOTEL",
+        "floors": "B2/B1/1F/2F/21—29F",
+        "rule": "住客房卡、餐饮预约及授权员工；井道与门位不改"
+      },
+      {
+        "id": "A2-L5",
+        "group": "HOTEL",
+        "floors": "B2/B1/1F/2F/21—29F",
+        "rule": "住客房卡、餐饮预约及授权员工；井道与门位不改"
+      }
+    ],
+    "bridges": [
+      {
+        "floor": 13,
+        "rule": "授权跨塔商务；公共候梯区接驳，不借道其他租户办公室"
+      },
+      {
+        "floor": 22,
+        "rule": "住客权限；观景公共休息不穿越客房"
+      },
+      {
+        "floor": 23,
+        "rule": "典藏套房住客及邀请权限"
+      },
+      {
+        "floor": 24,
+        "rule": "酒店咖啡厅与预约公共休息"
+      },
+      {
+        "floor": 25,
+        "rule": "夜间预约核验；声学前室意图，隔声待专项计算"
+      }
+    ],
+    "unresolved": [
+      "桥廊支承与消防未解决",
+      "全楼服务电梯尚未贯通",
+      "电梯运力、消防和调度待专项计算",
+      "酒店定位不代表星级评级",
+      "保留柱在环廊局部突出，净宽须专项复核"
+    ]
+  },
+  "wallSegments": [
+    {
+      "a": [
+        60,
+        -18
+      ],
+      "b": [
+        60,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        60,
+        10
+      ],
+      "b": [
+        60,
+        18
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        54,
+        -10
+      ],
+      "b": [
+        56.2,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        57.4,
+        -10
+      ],
+      "b": [
+        60,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        60,
+        -10
+      ],
+      "b": [
+        63,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        64.2,
+        -10
+      ],
+      "b": [
+        67,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        67,
+        -10
+      ],
+      "b": [
+        70,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        71.2,
+        -10
+      ],
+      "b": [
+        74,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        54,
+        -10
+      ],
+      "b": [
+        54,
+        -9
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        54,
+        -9
+      ],
+      "b": [
+        54,
+        -2.400000000000001
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        54,
+        -1.2000000000000006
+      ],
+      "b": [
+        54,
+        0
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        54,
+        0
+      ],
+      "b": [
+        54,
+        1.1999999999999997
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        54,
+        2.4
+      ],
+      "b": [
+        54,
+        9
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        54,
+        9
+      ],
+      "b": [
+        54,
+        10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        46,
+        -9
+      ],
+      "b": [
+        54,
+        -9
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        46,
+        0
+      ],
+      "b": [
+        54,
+        0
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        0
+      ],
+      "b": [
+        82,
+        0
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        46,
+        9
+      ],
+      "b": [
+        54,
+        9
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        54,
+        10
+      ],
+      "b": [
+        56.2,
+        10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        57.4,
+        10
+      ],
+      "b": [
+        60,
+        10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        60,
+        10
+      ],
+      "b": [
+        63,
+        10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        64.2,
+        10
+      ],
+      "b": [
+        67,
+        10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        67,
+        10
+      ],
+      "b": [
+        70,
+        10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        71.2,
+        10
+      ],
+      "b": [
+        74,
+        10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        67,
+        -18
+      ],
+      "b": [
+        67,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        67,
+        10
+      ],
+      "b": [
+        67,
+        18
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -18
+      ],
+      "b": [
+        74,
+        -10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -10
+      ],
+      "b": [
+        74,
+        -9.95
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -8.75
+      ],
+      "b": [
+        74,
+        -8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -8.7
+      ],
+      "b": [
+        74,
+        -7.199999999999999
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -6
+      ],
+      "b": [
+        74,
+        -3
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -3
+      ],
+      "b": [
+        74,
+        -2.5
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -1.2999999999999998
+      ],
+      "b": [
+        74,
+        0
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        0
+      ],
+      "b": [
+        74,
+        1.2999999999999998
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        2.5
+      ],
+      "b": [
+        74,
+        3
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        3
+      ],
+      "b": [
+        74,
+        6
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        7.199999999999999
+      ],
+      "b": [
+        74,
+        8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        8.7
+      ],
+      "b": [
+        74,
+        8.79
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        9.99
+      ],
+      "b": [
+        74,
+        10
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        10
+      ],
+      "b": [
+        74,
+        18
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        82,
+        -13
+      ],
+      "b": [
+        82,
+        -8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        82,
+        -8.7
+      ],
+      "b": [
+        82,
+        0
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        82,
+        0
+      ],
+      "b": [
+        82,
+        8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        82,
+        8.7
+      ],
+      "b": [
+        82,
+        15
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -8.7
+      ],
+      "b": [
+        77,
+        -8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        77,
+        -8.7
+      ],
+      "b": [
+        82,
+        -8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        -3
+      ],
+      "b": [
+        77,
+        -3
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        77,
+        -8.7
+      ],
+      "b": [
+        77,
+        -3
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        77,
+        3
+      ],
+      "b": [
+        77,
+        8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        8.7
+      ],
+      "b": [
+        77,
+        8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        77,
+        8.7
+      ],
+      "b": [
+        82,
+        8.7
+      ],
+      "thickness": 0.12
+    },
+    {
+      "a": [
+        74,
+        3
+      ],
+      "b": [
+        77,
+        3
+      ],
+      "thickness": 0.12
+    }
+  ],
+  "roomCount": 12,
+  "suiteCount": 2,
+  "accessible": {
+    "room": "2603",
+    "turningCircle": {
+      "center": [
+        51.65,
+        6.3
+      ],
+      "diameter": 1.5
+    },
+    "certified": false
+  },
+  "coordinateCorrection": {
+    "x": 0,
+    "removedMatrixX": -2,
+    "reason": "Removed conflicting old matrix; room coordinates and physical fitout now coincide"
+  },
+  "id": "a2f26",
+  "name": [
+    "静澜高端客房",
+    "STILLWAVE luxury rooms"
+  ],
+  "repairs": [
+    {
+      "id": "2601_BATH_WC",
+      "translation": [
+        -0.7,
+        0,
+        0
+      ],
+      "reason": "avoid retained active structural column; original size unchanged"
+    },
+    {
+      "id": "2604_BATH_SHOWER",
+      "translation": [
+        -0.85,
+        0,
+        0
+      ],
+      "reason": "avoid retained active structural column; original size unchanged"
+    },
+    {
+      "id": "2606_BATH_WC",
+      "translation": [
+        -0.7,
+        0,
+        0
+      ],
+      "reason": "avoid retained active structural column; original size unchanged"
+    },
+    {
+      "id": "2607_BED",
+      "translation": [
+        0,
+        0,
+        -1.3
+      ],
+      "reason": "avoid retained active structural column; original size unchanged"
+    },
+    {
+      "id": "2608_BATH_SHOWER",
+      "translation": [
+        0,
+        0,
+        -1.55
+      ],
+      "reason": "avoid retained active structural column; original size unchanged"
+    },
+    {
+      "id": "2610_BATH_WC",
+      "translation": [
+        -0.9,
+        0,
+        0
+      ],
+      "reason": "avoid retained active structural column; original size unchanged"
+    },
+    {
+      "id": "2611_BATH_SHOWER",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "reason": "avoid retained active structural column; original size unchanged"
+    },
+    {
+      "id": "2612_BATH_SHOWER",
+      "translation": [
+        -1,
+        0,
+        0
+      ],
+      "reason": "avoid retained active structural column; original size unchanged"
+    },
+    {
+      "id": "2612_ENTRY",
+      "translation": [
+        0,
+        0,
+        0.04
+      ],
+      "openingWidth": 1.2,
+      "leafWidth": 1.1,
+      "reason": "Clear perpendicular partition; entry remains directly on public ring. Hardware / actual clear width pending detail design"
+    },
+    {
+      "id": "2612_WARDROBE",
+      "translation": [
+        0,
+        0,
+        1.4
+      ],
+      "reason": "Keep wardrobe outside entry leaf sweep without changing room boundary"
+    }
+  ],
+  "serviceTransport": "UNRESOLVED",
+  "hotelContainment": true,
+  "rootName": "A2_26F",
+  "viewId": "a2f26",
+  "wetZoneReplan": {
+    "room": "2606",
+    "newRect": [
+      67.15,
+      -17.7,
+      68.8,
+      -13.6
+    ],
+    "note": "待结构/消防/电梯专业确认"
+  },
+  "p0": {
+    "shaft": "SV1",
+    "rect": [
+      69,
+      -16,
+      72,
+      -13
+    ],
+    "relocation": "SV1_26F",
+    "furniturePass": true,
+    "functionVolumePass": true,
+    "note": "待结构/消防/电梯专业确认",
+    "landing": {
+      "id": "a2f26",
+      "level": "26F",
+      "floor": 26,
+      "elevation": 98.4,
+      "rootName": "A2_26F",
+      "covered": true,
+      "status": "CONCEPT_LANDING_POSITION",
+      "door": {
+        "face": "SOUTH",
+        "from": [
+          69.8,
+          -13
+        ],
+        "to": [
+          71.2,
+          -13
+        ],
+        "width": 1.4,
+        "height": 2.4,
+        "clearHeightVendorConfirmed": false
+      },
+      "landingProbe": {
+        "rect": [
+          69.8,
+          -13,
+          71.2,
+          -11.8
+        ],
+        "y": [
+          98.52000000000001,
+          100.92
+        ]
+      },
+      "note": "待结构/消防/电梯专业确认",
+      "node": 141872,
+      "landingHits": [],
+      "clearance": "CONCEPT_PROBE_CLEAR"
+    }
+  },
+  "floorRoot": 60071,
+  "p0Routes": [
+    {
+      "id": "26F_CLEAN_LINEN_TO_SV1",
+      "floor": 26,
+      "elevation": 98.4,
+      "purpose": "洁净布草间到 SV1；原客梯不作货运节点",
+      "width": 1.05,
+      "points": [
+        [
+          75.2,
+          -6.6
+        ],
+        [
+          73,
+          -6.6
+        ],
+        [
+          73,
+          -9.25
+        ],
+        [
+          70.6,
+          -9.25
+        ],
+        [
+          70.6,
+          -12.3
+        ],
+        [
+          70.5,
+          -12.3
+        ]
+      ],
+      "height": 2.1,
+      "clearanceOffset": 0.15,
+      "checks": [
+        {
+          "segment": 0,
+          "from": [
+            75.2,
+            -6.6
+          ],
+          "to": [
+            73,
+            -6.6
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -1.1000000000000014,
+              -1.05,
+              -0.525
+            ],
+            [
+              1.1000000000000014,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            -1,
+            0,
+            1.2246467991473532e-16,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1.2246467991473532e-16,
+            0,
+            -1,
+            0,
+            74.1,
+            99.60000000000001,
+            -6.6,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 1,
+          "from": [
+            73,
+            -6.6
+          ],
+          "to": [
+            73,
+            -9.25
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -1.3250000000000002,
+              -1.05,
+              -0.525
+            ],
+            [
+              1.3250000000000002,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            6.123233995736766e-17,
+            0,
+            73,
+            99.60000000000001,
+            -7.925,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 2,
+          "from": [
+            73,
+            -9.25
+          ],
+          "to": [
+            70.6,
+            -9.25
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -1.2000000000000028,
+              -1.05,
+              -0.525
+            ],
+            [
+              1.2000000000000028,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            -1,
+            0,
+            1.2246467991473532e-16,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1.2246467991473532e-16,
+            0,
+            -1,
+            0,
+            71.8,
+            99.60000000000001,
+            -9.25,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 3,
+          "from": [
+            70.6,
+            -9.25
+          ],
+          "to": [
+            70.6,
+            -12.3
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -1.5250000000000004,
+              -1.05,
+              -0.525
+            ],
+            [
+              1.5250000000000004,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            6.123233995736766e-17,
+            0,
+            70.6,
+            99.60000000000001,
+            -10.775,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 4,
+          "from": [
+            70.6,
+            -12.3
+          ],
+          "to": [
+            70.5,
+            -12.3
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -0.04999999999999716,
+              -1.05,
+              -0.525
+            ],
+            [
+              0.04999999999999716,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            -1,
+            0,
+            1.2246467991473532e-16,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1.2246467991473532e-16,
+            0,
+            -1,
+            0,
+            70.55,
+            99.60000000000001,
+            -12.3,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "passengerLiftUsed": false,
+      "operatingLift": false,
+      "note": "待结构/消防/电梯专业确认"
+    },
+    {
+      "id": "26F_USED_LINEN_TO_SV1",
+      "floor": 26,
+      "elevation": 98.4,
+      "purpose": "用后布草/封闭垃圾到 SV1；洁污分时",
+      "width": 1.05,
+      "points": [
+        [
+          75.2,
+          6.6
+        ],
+        [
+          73,
+          6.6
+        ],
+        [
+          73,
+          -9.25
+        ],
+        [
+          70.6,
+          -9.25
+        ],
+        [
+          70.6,
+          -12.3
+        ],
+        [
+          70.5,
+          -12.3
+        ]
+      ],
+      "height": 2.1,
+      "clearanceOffset": 0.15,
+      "checks": [
+        {
+          "segment": 0,
+          "from": [
+            75.2,
+            6.6
+          ],
+          "to": [
+            73,
+            6.6
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -1.1000000000000014,
+              -1.05,
+              -0.525
+            ],
+            [
+              1.1000000000000014,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            -1,
+            0,
+            1.2246467991473532e-16,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1.2246467991473532e-16,
+            0,
+            -1,
+            0,
+            74.1,
+            99.60000000000001,
+            6.6,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 1,
+          "from": [
+            73,
+            6.6
+          ],
+          "to": [
+            73,
+            -9.25
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -7.925,
+              -1.05,
+              -0.525
+            ],
+            [
+              7.925,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            6.123233995736766e-17,
+            0,
+            73,
+            99.60000000000001,
+            -1.3250000000000002,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 2,
+          "from": [
+            73,
+            -9.25
+          ],
+          "to": [
+            70.6,
+            -9.25
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -1.2000000000000028,
+              -1.05,
+              -0.525
+            ],
+            [
+              1.2000000000000028,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            -1,
+            0,
+            1.2246467991473532e-16,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1.2246467991473532e-16,
+            0,
+            -1,
+            0,
+            71.8,
+            99.60000000000001,
+            -9.25,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 3,
+          "from": [
+            70.6,
+            -9.25
+          ],
+          "to": [
+            70.6,
+            -12.3
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -1.5250000000000004,
+              -1.05,
+              -0.525
+            ],
+            [
+              1.5250000000000004,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            6.123233995736766e-17,
+            0,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            6.123233995736766e-17,
+            0,
+            70.6,
+            99.60000000000001,
+            -10.775,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        },
+        {
+          "segment": 4,
+          "from": [
+            70.6,
+            -12.3
+          ],
+          "to": [
+            70.5,
+            -12.3
+          ],
+          "width": 1.05,
+          "height": 2.1,
+          "elevation": 98.55000000000001,
+          "localBox": [
+            [
+              -0.04999999999999716,
+              -1.05,
+              -0.525
+            ],
+            [
+              0.04999999999999716,
+              1.05,
+              0.525
+            ]
+          ],
+          "pose": [
+            -1,
+            0,
+            1.2246467991473532e-16,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1.2246467991473532e-16,
+            0,
+            -1,
+            0,
+            70.55,
+            99.60000000000001,
+            -12.3,
+            1
+          ],
+          "hits": [],
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "passengerLiftUsed": false,
+      "operatingLift": false,
+      "note": "待结构/消防/电梯专业确认"
+    }
+  ],
+  "focusViews": {
+    "SV1": {
+      "position": [
+        76,
+        106.4,
+        -9
+      ],
+      "target": [
+        70.5,
+        99.9,
+        -14.5
+      ]
+    }
+  }
+}

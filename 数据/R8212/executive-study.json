@@ -1,0 +1,2090 @@
+{
+  "version": "R8.2.12",
+  "sourceVersion": "R8.2.11",
+  "sourceWhole": "/assets/d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077.glb",
+  "sourceSHA": "d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077",
+  "mutableNodes": [
+    59271,
+    139435,
+    139503,
+    139460,
+    111050
+  ],
+  "removedReferences": [
+    {
+      "floorId": "a2f20",
+      "oldNode": 139533,
+      "parent": 111050,
+      "name": "R824_a2f20_CEO_MEETING_4",
+      "reason": "原资源保留；解除仅有桌体的旧四席会议组引用，以有四把实际椅子的新组替代"
+    }
+  ],
+  "changedFloors": [
+    "a2f20"
+  ],
+  "originalBinaryPreserved": true,
+  "professionalApproval": false,
+  "note": "概念家具、设备与使用空间表达；待建筑、结构、消防、电梯、电气及室内专业确认；未计算照度、眩光、声学或配电，不构成工程或规范合规结论",
+  "date": "2026-10-24",
+  "floorId": "a2f20",
+  "elevation": 75,
+  "addedComponents": [
+    {
+      "id": "CEO_DESK_MONITOR",
+      "kind": "monitor",
+      "role": "executive-monitor",
+      "zone": "PROJECT",
+      "rootName": "R8212_CEO_DESK_MONITOR",
+      "rootNode": 149105,
+      "rect": [
+        57.76,
+        -15.3725,
+        58.72,
+        -15.205
+      ],
+      "bounds": [
+        57.76,
+        75.7925,
+        -15.3725,
+        58.72,
+        76.38,
+        -15.205
+      ],
+      "y": [
+        75.7925,
+        76.38
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        58,
+        75,
+        -15.099999999999998,
+        1
+      ],
+      "professionalApproval": false,
+      "hostNode": 139435
+    },
+    {
+      "id": "CTO_DESK_MONITOR",
+      "kind": "monitor",
+      "role": "executive-monitor",
+      "zone": "FOCUS",
+      "rootName": "R8212_CTO_DESK_MONITOR",
+      "rootNode": 149118,
+      "rect": [
+        71.03,
+        -14.295,
+        71.99,
+        -14.1275
+      ],
+      "bounds": [
+        71.03,
+        75.7925,
+        -14.295,
+        71.99,
+        76.38,
+        -14.1275
+      ],
+      "y": [
+        75.7925,
+        76.38
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        71.75,
+        75,
+        -14.4,
+        1
+      ],
+      "professionalApproval": false,
+      "hostNode": 139444
+    },
+    {
+      "id": "DIRECTOR_0_DESK_MONITOR",
+      "kind": "monitor",
+      "role": "executive-monitor",
+      "zone": "DIRECTOR_0",
+      "rootName": "R8212_DIRECTOR_0_DESK_MONITOR",
+      "rootNode": 149131,
+      "rect": [
+        48.18,
+        -15.795,
+        49.14,
+        -15.6275
+      ],
+      "bounds": [
+        48.18,
+        75.7925,
+        -15.795,
+        49.14,
+        76.38,
+        -15.6275
+      ],
+      "y": [
+        75.7925,
+        76.38
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        48.9,
+        75,
+        -15.9,
+        1
+      ],
+      "professionalApproval": false,
+      "hostNode": 139164
+    },
+    {
+      "id": "DIRECTOR_1_DESK_MONITOR",
+      "kind": "monitor",
+      "role": "executive-monitor",
+      "zone": "DIRECTOR_1",
+      "rootName": "R8212_DIRECTOR_1_DESK_MONITOR",
+      "rootNode": 149144,
+      "rect": [
+        48.18,
+        -10.795,
+        49.14,
+        -10.6275
+      ],
+      "bounds": [
+        48.18,
+        75.7925,
+        -10.795,
+        49.14,
+        76.38,
+        -10.6275
+      ],
+      "y": [
+        75.7925,
+        76.38
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        48.9,
+        75,
+        -10.9,
+        1
+      ],
+      "professionalApproval": false,
+      "hostNode": 139173
+    },
+    {
+      "id": "DIRECTOR_2_DESK_MONITOR",
+      "kind": "monitor",
+      "role": "executive-monitor",
+      "zone": "DIRECTOR_2",
+      "rootName": "R8212_DIRECTOR_2_DESK_MONITOR",
+      "rootNode": 149157,
+      "rect": [
+        48.18,
+        -5.795,
+        49.14,
+        -5.6275
+      ],
+      "bounds": [
+        48.18,
+        75.7925,
+        -5.795,
+        49.14,
+        76.38,
+        -5.6275
+      ],
+      "y": [
+        75.7925,
+        76.38
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        48.9,
+        75,
+        -5.9,
+        1
+      ],
+      "professionalApproval": false,
+      "hostNode": 139182
+    },
+    {
+      "id": "DIRECTOR_3_DESK_MONITOR",
+      "kind": "monitor",
+      "role": "executive-monitor",
+      "zone": "DIRECTOR_3",
+      "rootName": "R8212_DIRECTOR_3_DESK_MONITOR",
+      "rootNode": 149170,
+      "rect": [
+        48.18,
+        5.205,
+        49.14,
+        5.3725
+      ],
+      "bounds": [
+        48.18,
+        75.7925,
+        5.205,
+        49.14,
+        76.38,
+        5.3725
+      ],
+      "y": [
+        75.7925,
+        76.38
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        48.9,
+        75,
+        5.1,
+        1
+      ],
+      "professionalApproval": false,
+      "hostNode": 139191
+    },
+    {
+      "id": "DIRECTOR_4_DESK_MONITOR",
+      "kind": "monitor",
+      "role": "executive-monitor",
+      "zone": "DIRECTOR_4",
+      "rootName": "R8212_DIRECTOR_4_DESK_MONITOR",
+      "rootNode": 149183,
+      "rect": [
+        48.18,
+        10.205,
+        49.14,
+        10.3725
+      ],
+      "bounds": [
+        48.18,
+        75.7925,
+        10.205,
+        49.14,
+        76.38,
+        10.3725
+      ],
+      "y": [
+        75.7925,
+        76.38
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        48.9,
+        75,
+        10.1,
+        1
+      ],
+      "professionalApproval": false,
+      "hostNode": 139200
+    },
+    {
+      "id": "DIRECTOR_5_DESK_MONITOR",
+      "kind": "monitor",
+      "role": "executive-monitor",
+      "zone": "DIRECTOR_5",
+      "rootName": "R8212_DIRECTOR_5_DESK_MONITOR",
+      "rootNode": 149196,
+      "rect": [
+        48.18,
+        15.205,
+        49.14,
+        15.3725
+      ],
+      "bounds": [
+        48.18,
+        75.7925,
+        15.205,
+        49.14,
+        76.38,
+        15.3725
+      ],
+      "y": [
+        75.7925,
+        76.38
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        48.9,
+        75,
+        15.1,
+        1
+      ],
+      "professionalApproval": false,
+      "hostNode": 139209
+    },
+    {
+      "id": "DIRECTOR_0_FILING",
+      "kind": "filing-cabinet",
+      "role": "filing-cabinet",
+      "zone": "DIRECTOR_0",
+      "rootName": "R8212_DIRECTOR_0_FILING",
+      "rootNode": 149209,
+      "rect": [
+        46.15,
+        -16.1,
+        46.65,
+        -14.9
+      ],
+      "bounds": [
+        46.15,
+        75.02,
+        -16.1,
+        46.65,
+        76.4,
+        -14.9
+      ],
+      "y": [
+        75.02,
+        76.4
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        6.123233995736766e-17,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        6.123233995736766e-17,
+        0,
+        46.4,
+        75.02,
+        -15.5,
+        1
+      ],
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_1_FILING",
+      "kind": "filing-cabinet",
+      "role": "filing-cabinet",
+      "zone": "DIRECTOR_1",
+      "rootName": "R8212_DIRECTOR_1_FILING",
+      "rootNode": 149229,
+      "rect": [
+        46.15,
+        -11.1,
+        46.65,
+        -9.9
+      ],
+      "bounds": [
+        46.15,
+        75.02,
+        -11.1,
+        46.65,
+        76.4,
+        -9.9
+      ],
+      "y": [
+        75.02,
+        76.4
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        6.123233995736766e-17,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        6.123233995736766e-17,
+        0,
+        46.4,
+        75.02,
+        -10.5,
+        1
+      ],
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_2_FILING",
+      "kind": "filing-cabinet",
+      "role": "filing-cabinet",
+      "zone": "DIRECTOR_2",
+      "rootName": "R8212_DIRECTOR_2_FILING",
+      "rootNode": 149249,
+      "rect": [
+        46.15,
+        -6.1,
+        46.65,
+        -4.9
+      ],
+      "bounds": [
+        46.15,
+        75.02,
+        -6.1,
+        46.65,
+        76.4,
+        -4.9
+      ],
+      "y": [
+        75.02,
+        76.4
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        6.123233995736766e-17,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        6.123233995736766e-17,
+        0,
+        46.4,
+        75.02,
+        -5.5,
+        1
+      ],
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_3_FILING",
+      "kind": "filing-cabinet",
+      "role": "filing-cabinet",
+      "zone": "DIRECTOR_3",
+      "rootName": "R8212_DIRECTOR_3_FILING",
+      "rootNode": 149269,
+      "rect": [
+        46.15,
+        4.9,
+        46.65,
+        6.1
+      ],
+      "bounds": [
+        46.15,
+        75.02,
+        4.9,
+        46.65,
+        76.4,
+        6.1
+      ],
+      "y": [
+        75.02,
+        76.4
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        6.123233995736766e-17,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        6.123233995736766e-17,
+        0,
+        46.4,
+        75.02,
+        5.5,
+        1
+      ],
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_4_FILING",
+      "kind": "filing-cabinet",
+      "role": "filing-cabinet",
+      "zone": "DIRECTOR_4",
+      "rootName": "R8212_DIRECTOR_4_FILING",
+      "rootNode": 149289,
+      "rect": [
+        46.15,
+        9.9,
+        46.65,
+        11.1
+      ],
+      "bounds": [
+        46.15,
+        75.02,
+        9.9,
+        46.65,
+        76.4,
+        11.1
+      ],
+      "y": [
+        75.02,
+        76.4
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        6.123233995736766e-17,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        6.123233995736766e-17,
+        0,
+        46.4,
+        75.02,
+        10.5,
+        1
+      ],
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_5_FILING",
+      "kind": "filing-cabinet",
+      "role": "filing-cabinet",
+      "zone": "DIRECTOR_5",
+      "rootName": "R8212_DIRECTOR_5_FILING",
+      "rootNode": 149309,
+      "rect": [
+        46.15,
+        14.9,
+        46.65,
+        16.1
+      ],
+      "bounds": [
+        46.15,
+        75.02,
+        14.9,
+        46.65,
+        76.4,
+        16.1
+      ],
+      "y": [
+        75.02,
+        76.4
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        6.123233995736766e-17,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        6.123233995736766e-17,
+        0,
+        46.4,
+        75.02,
+        15.5,
+        1
+      ],
+      "professionalApproval": false
+    },
+    {
+      "id": "CEO_MEETING_4",
+      "kind": "meeting-four",
+      "role": "four-seat-meeting",
+      "zone": "PROJECT",
+      "rootName": "R8212_CEO_MEETING_4",
+      "rootNode": 149329,
+      "rect": [
+        59.015,
+        -13.235,
+        61.285,
+        -10.965
+      ],
+      "bounds": [
+        59.015,
+        75.015,
+        -13.235,
+        61.285,
+        76.07,
+        -10.965
+      ],
+      "y": [
+        75.015,
+        76.07
+      ],
+      "seats": 4,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        60.15,
+        75,
+        -12.1,
+        1
+      ],
+      "professionalApproval": false
+    },
+    {
+      "id": "STRATEGY_AV",
+      "kind": "strategy-av",
+      "role": "strategy-av",
+      "zone": "MEET",
+      "rootName": "R8212_STRATEGY_AV",
+      "rootNode": 149351,
+      "rect": [
+        66.145,
+        -17.6365,
+        68.355,
+        -17.5625
+      ],
+      "bounds": [
+        66.145,
+        75.8475,
+        -17.6365,
+        68.355,
+        77.194,
+        -17.5625
+      ],
+      "y": [
+        75.8475,
+        77.194
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        67.25,
+        75,
+        -17.6,
+        1
+      ],
+      "professionalApproval": false
+    },
+    {
+      "id": "BOARD_CREDENZA",
+      "kind": "board-credenza",
+      "role": "board-credenza",
+      "zone": "E2",
+      "rootName": "R8212_BOARD_CREDENZA",
+      "rootNode": 149355,
+      "rect": [
+        83.3,
+        9.4,
+        83.75,
+        11.2
+      ],
+      "bounds": [
+        83.3,
+        75.02,
+        9.4,
+        83.75,
+        76.1,
+        11.2
+      ],
+      "y": [
+        75.02,
+        76.1
+      ],
+      "seats": 0,
+      "fixedWorkstations": 0,
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        83.525,
+        75.02,
+        10.3,
+        1
+      ],
+      "professionalApproval": false
+    }
+  ],
+  "moves": [
+    {
+      "assetId": "CEO_DESK",
+      "sourceNode": 139435,
+      "parent": 111050,
+      "from": [
+        58,
+        -14.8
+      ],
+      "to": [
+        58,
+        -15.1
+      ],
+      "angle": 3.141592653589793,
+      "fromRect": [
+        56.95,
+        -15.975,
+        60.1,
+        -12.89
+      ],
+      "toRect": [
+        55.9,
+        -17.01,
+        59.05,
+        -13.925
+      ],
+      "worldMatrix": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        58,
+        75,
+        -15.099999999999998,
+        1
+      ]
+    },
+    {
+      "assetId": "CEO_GUESTS",
+      "sourceNode": 139503,
+      "parent": 111050,
+      "from": [
+        55.25,
+        -16.6
+      ],
+      "to": [
+        55.25,
+        -11.9
+      ],
+      "angle": 0,
+      "fromRect": [
+        54.375,
+        -17.465,
+        56.125,
+        -15.975
+      ],
+      "toRect": [
+        54.375,
+        -12.765,
+        56.125,
+        -11.275
+      ],
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        55.25,
+        75,
+        -11.9,
+        1
+      ]
+    },
+    {
+      "assetId": "STRATEGY_12",
+      "sourceNode": 139460,
+      "parent": 111050,
+      "from": [
+        66,
+        -14.2
+      ],
+      "to": [
+        67.25,
+        -13.8
+      ],
+      "angle": 0,
+      "fromRect": [
+        64.665,
+        -17.165,
+        67.335,
+        -11.235
+      ],
+      "toRect": [
+        65.915,
+        -16.765,
+        68.585,
+        -10.835
+      ],
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        67.25,
+        75,
+        -13.8,
+        1
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "CEO_DESK",
+      "type": "MOVE_RETAINED",
+      "zone": "PROJECT",
+      "summary": "CEO工作桌转向入口并向北移0.3m"
+    },
+    {
+      "id": "CEO_GUESTS",
+      "type": "MOVE_RETAINED",
+      "zone": "PROJECT",
+      "summary": "会客沙发移至西南侧，分离办公与会客"
+    },
+    {
+      "id": "STRATEGY_12",
+      "type": "MOVE_RETAINED",
+      "zone": "MEET",
+      "summary": "战略会议桌向南移0.4m、向东移1.25m，避让入口门扫及显示端退让"
+    },
+    {
+      "id": "CEO_DESK_MONITOR",
+      "type": "ADD",
+      "zone": "PROJECT",
+      "summary": "增加工作显示屏及桌面线缆收纳，保留原桌、台灯和键鼠"
+    },
+    {
+      "id": "CTO_DESK_MONITOR",
+      "type": "ADD",
+      "zone": "FOCUS",
+      "summary": "增加工作显示屏及桌面线缆收纳，保留原桌、台灯和键鼠"
+    },
+    {
+      "id": "DIRECTOR_0_DESK_MONITOR",
+      "type": "ADD",
+      "zone": "DIRECTOR_0",
+      "summary": "增加工作显示屏及桌面线缆收纳，保留原桌、台灯和键鼠"
+    },
+    {
+      "id": "DIRECTOR_1_DESK_MONITOR",
+      "type": "ADD",
+      "zone": "DIRECTOR_1",
+      "summary": "增加工作显示屏及桌面线缆收纳，保留原桌、台灯和键鼠"
+    },
+    {
+      "id": "DIRECTOR_2_DESK_MONITOR",
+      "type": "ADD",
+      "zone": "DIRECTOR_2",
+      "summary": "增加工作显示屏及桌面线缆收纳，保留原桌、台灯和键鼠"
+    },
+    {
+      "id": "DIRECTOR_3_DESK_MONITOR",
+      "type": "ADD",
+      "zone": "DIRECTOR_3",
+      "summary": "增加工作显示屏及桌面线缆收纳，保留原桌、台灯和键鼠"
+    },
+    {
+      "id": "DIRECTOR_4_DESK_MONITOR",
+      "type": "ADD",
+      "zone": "DIRECTOR_4",
+      "summary": "增加工作显示屏及桌面线缆收纳，保留原桌、台灯和键鼠"
+    },
+    {
+      "id": "DIRECTOR_5_DESK_MONITOR",
+      "type": "ADD",
+      "zone": "DIRECTOR_5",
+      "summary": "增加工作显示屏及桌面线缆收纳，保留原桌、台灯和键鼠"
+    },
+    {
+      "id": "DIRECTOR_0_FILING",
+      "type": "ADD",
+      "zone": "DIRECTOR_0",
+      "summary": "增加资料分类收纳及层板灯概念"
+    },
+    {
+      "id": "DIRECTOR_1_FILING",
+      "type": "ADD",
+      "zone": "DIRECTOR_1",
+      "summary": "增加资料分类收纳及层板灯概念"
+    },
+    {
+      "id": "DIRECTOR_2_FILING",
+      "type": "ADD",
+      "zone": "DIRECTOR_2",
+      "summary": "增加资料分类收纳及层板灯概念"
+    },
+    {
+      "id": "DIRECTOR_3_FILING",
+      "type": "ADD",
+      "zone": "DIRECTOR_3",
+      "summary": "增加资料分类收纳及层板灯概念"
+    },
+    {
+      "id": "DIRECTOR_4_FILING",
+      "type": "ADD",
+      "zone": "DIRECTOR_4",
+      "summary": "增加资料分类收纳及层板灯概念"
+    },
+    {
+      "id": "DIRECTOR_5_FILING",
+      "type": "ADD",
+      "zone": "DIRECTOR_5",
+      "summary": "增加资料分类收纳及层板灯概念"
+    },
+    {
+      "id": "CEO_MEETING_4",
+      "type": "ADD",
+      "zone": "PROJECT",
+      "summary": "补齐四把实际会议椅与圆桌"
+    },
+    {
+      "id": "STRATEGY_AV",
+      "type": "ADD",
+      "zone": "MEET",
+      "summary": "增加战略会议显示、摄像及声条概念"
+    },
+    {
+      "id": "BOARD_CREDENZA",
+      "type": "ADD",
+      "zone": "E2",
+      "summary": "增加董事会低柜收纳"
+    }
+  ],
+  "probes": [
+    {
+      "id": "DIRECTOR_0_FILING_FRONT",
+      "role": "cabinet-operation",
+      "zone": "DIRECTOR_0",
+      "type": "box",
+      "bounds": [
+        46.7,
+        75.1,
+        -16.15,
+        47.7,
+        77.1,
+        -14.85
+      ],
+      "excludeIds": [
+        "DIRECTOR_0_FILING"
+      ],
+      "distance": 1,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_1_FILING_FRONT",
+      "role": "cabinet-operation",
+      "zone": "DIRECTOR_1",
+      "type": "box",
+      "bounds": [
+        46.7,
+        75.1,
+        -11.15,
+        47.7,
+        77.1,
+        -9.85
+      ],
+      "excludeIds": [
+        "DIRECTOR_1_FILING"
+      ],
+      "distance": 1,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_2_FILING_FRONT",
+      "role": "cabinet-operation",
+      "zone": "DIRECTOR_2",
+      "type": "box",
+      "bounds": [
+        46.7,
+        75.1,
+        -6.15,
+        47.7,
+        77.1,
+        -4.85
+      ],
+      "excludeIds": [
+        "DIRECTOR_2_FILING"
+      ],
+      "distance": 1,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_3_FILING_FRONT",
+      "role": "cabinet-operation",
+      "zone": "DIRECTOR_3",
+      "type": "box",
+      "bounds": [
+        46.7,
+        75.1,
+        4.85,
+        47.7,
+        77.1,
+        6.15
+      ],
+      "excludeIds": [
+        "DIRECTOR_3_FILING"
+      ],
+      "distance": 1,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_4_FILING_FRONT",
+      "role": "cabinet-operation",
+      "zone": "DIRECTOR_4",
+      "type": "box",
+      "bounds": [
+        46.7,
+        75.1,
+        9.85,
+        47.7,
+        77.1,
+        11.15
+      ],
+      "excludeIds": [
+        "DIRECTOR_4_FILING"
+      ],
+      "distance": 1,
+      "professionalApproval": false
+    },
+    {
+      "id": "DIRECTOR_5_FILING_FRONT",
+      "role": "cabinet-operation",
+      "zone": "DIRECTOR_5",
+      "type": "box",
+      "bounds": [
+        46.7,
+        75.1,
+        14.85,
+        47.7,
+        77.1,
+        16.15
+      ],
+      "excludeIds": [
+        "DIRECTOR_5_FILING"
+      ],
+      "distance": 1,
+      "professionalApproval": false
+    },
+    {
+      "id": "CEO_MEETING_CHAIR_S_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "seatId": "S",
+      "type": "box",
+      "bounds": [
+        59.825,
+        75.08,
+        -10.965,
+        60.475,
+        77.1,
+        -10.465
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "zone": "PROJECT",
+      "excludeIds": [
+        "CEO_MEETING_4"
+      ]
+    },
+    {
+      "id": "CEO_MEETING_CHAIR_E_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "seatId": "E",
+      "type": "box",
+      "bounds": [
+        61.285,
+        75.08,
+        -12.425,
+        61.785,
+        77.1,
+        -11.775
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "zone": "PROJECT",
+      "excludeIds": [
+        "CEO_MEETING_4"
+      ]
+    },
+    {
+      "id": "CEO_MEETING_CHAIR_N_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "seatId": "N",
+      "type": "box",
+      "bounds": [
+        59.825,
+        75.08,
+        -13.735,
+        60.475,
+        77.1,
+        -13.235
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "zone": "PROJECT",
+      "excludeIds": [
+        "CEO_MEETING_4"
+      ]
+    },
+    {
+      "id": "CEO_MEETING_CHAIR_W_WITHDRAWAL",
+      "role": "chair-withdrawal",
+      "seatId": "W",
+      "type": "box",
+      "bounds": [
+        58.515,
+        75.08,
+        -12.425,
+        59.015,
+        77.1,
+        -11.775
+      ],
+      "distance": 0.5,
+      "professionalApproval": false,
+      "zone": "PROJECT",
+      "excludeIds": [
+        "CEO_MEETING_4"
+      ]
+    },
+    {
+      "id": "BOARD_CREDENZA_FRONT",
+      "role": "cabinet-operation",
+      "zone": "E2",
+      "type": "box",
+      "bounds": [
+        82.25,
+        75.1,
+        9.35,
+        83.25,
+        77.1,
+        11.25
+      ],
+      "excludeIds": [
+        "BOARD_CREDENZA"
+      ],
+      "distance": 1,
+      "professionalApproval": false
+    }
+  ],
+  "meetingChairs": [
+    {
+      "id": "BOARDROOM_16_0",
+      "rect": [
+        77.015,
+        7.7895,
+        77.485,
+        8.3705
+      ],
+      "bounds": [
+        77.015,
+        75.03,
+        7.7895,
+        77.485,
+        76.07,
+        8.3705
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_1",
+      "rect": [
+        77.015,
+        8.5295,
+        77.485,
+        9.1105
+      ],
+      "bounds": [
+        77.015,
+        75.03,
+        8.5295,
+        77.485,
+        76.07,
+        9.1105
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_2",
+      "rect": [
+        77.015,
+        9.2695,
+        77.485,
+        9.8505
+      ],
+      "bounds": [
+        77.015,
+        75.03,
+        9.2695,
+        77.485,
+        76.07,
+        9.8505
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_3",
+      "rect": [
+        77.015,
+        10.0095,
+        77.485,
+        10.5905
+      ],
+      "bounds": [
+        77.015,
+        75.03,
+        10.0095,
+        77.485,
+        76.07,
+        10.5905
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_4",
+      "rect": [
+        77.015,
+        10.7495,
+        77.485,
+        11.3305
+      ],
+      "bounds": [
+        77.015,
+        75.03,
+        10.7495,
+        77.485,
+        76.07,
+        11.3305
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_5",
+      "rect": [
+        77.015,
+        11.4895,
+        77.485,
+        12.0705
+      ],
+      "bounds": [
+        77.015,
+        75.03,
+        11.4895,
+        77.485,
+        76.07,
+        12.0705
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_6",
+      "rect": [
+        77.015,
+        12.2295,
+        77.485,
+        12.8105
+      ],
+      "bounds": [
+        77.015,
+        75.03,
+        12.2295,
+        77.485,
+        76.07,
+        12.8105
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_7",
+      "rect": [
+        79.215,
+        7.7895,
+        79.685,
+        8.3705
+      ],
+      "bounds": [
+        79.215,
+        75.03,
+        7.7895,
+        79.685,
+        76.07,
+        8.3705
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_8",
+      "rect": [
+        79.215,
+        8.5295,
+        79.685,
+        9.1105
+      ],
+      "bounds": [
+        79.215,
+        75.03,
+        8.5295,
+        79.685,
+        76.07,
+        9.1105
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_9",
+      "rect": [
+        79.215,
+        9.2695,
+        79.685,
+        9.8505
+      ],
+      "bounds": [
+        79.215,
+        75.03,
+        9.2695,
+        79.685,
+        76.07,
+        9.8505
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_10",
+      "rect": [
+        79.215,
+        10.0095,
+        79.685,
+        10.5905
+      ],
+      "bounds": [
+        79.215,
+        75.03,
+        10.0095,
+        79.685,
+        76.07,
+        10.5905
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_11",
+      "rect": [
+        79.215,
+        10.7495,
+        79.685,
+        11.3305
+      ],
+      "bounds": [
+        79.215,
+        75.03,
+        10.7495,
+        79.685,
+        76.07,
+        11.3305
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_12",
+      "rect": [
+        79.215,
+        11.4895,
+        79.685,
+        12.0705
+      ],
+      "bounds": [
+        79.215,
+        75.03,
+        11.4895,
+        79.685,
+        76.07,
+        12.0705
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_13",
+      "rect": [
+        79.215,
+        12.2295,
+        79.685,
+        12.8105
+      ],
+      "bounds": [
+        79.215,
+        75.03,
+        12.2295,
+        79.685,
+        76.07,
+        12.8105
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_14",
+      "rect": [
+        78.0595,
+        6.595,
+        78.6405,
+        7.065
+      ],
+      "bounds": [
+        78.0595,
+        75.03,
+        6.595,
+        78.6405,
+        76.07,
+        7.065
+      ],
+      "rotationY": 3.141592653589793,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "BOARDROOM_16_15",
+      "rect": [
+        78.0595,
+        13.535,
+        78.6405,
+        14.005
+      ],
+      "bounds": [
+        78.0595,
+        75.03,
+        13.535,
+        78.6405,
+        76.07,
+        14.005
+      ],
+      "rotationY": 0,
+      "seats": 1,
+      "sourceNode": 139453,
+      "reconstructionVerified": true,
+      "group": "BOARDROOM_16"
+    },
+    {
+      "id": "STRATEGY_12_0",
+      "rect": [
+        65.915,
+        -15.5705,
+        66.385,
+        -14.9895
+      ],
+      "bounds": [
+        65.915,
+        75.03,
+        -15.5705,
+        66.385,
+        76.07,
+        -14.9895
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_1",
+      "rect": [
+        65.915,
+        -14.8305,
+        66.385,
+        -14.2495
+      ],
+      "bounds": [
+        65.915,
+        75.03,
+        -14.8305,
+        66.385,
+        76.07,
+        -14.2495
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_2",
+      "rect": [
+        65.915,
+        -14.0905,
+        66.385,
+        -13.5095
+      ],
+      "bounds": [
+        65.915,
+        75.03,
+        -14.0905,
+        66.385,
+        76.07,
+        -13.5095
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_3",
+      "rect": [
+        65.915,
+        -13.3505,
+        66.385,
+        -12.7695
+      ],
+      "bounds": [
+        65.915,
+        75.03,
+        -13.3505,
+        66.385,
+        76.07,
+        -12.7695
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_4",
+      "rect": [
+        65.915,
+        -12.6105,
+        66.385,
+        -12.0295
+      ],
+      "bounds": [
+        65.915,
+        75.03,
+        -12.6105,
+        66.385,
+        76.07,
+        -12.0295
+      ],
+      "rotationY": -1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_5",
+      "rect": [
+        68.115,
+        -15.5705,
+        68.585,
+        -14.9895
+      ],
+      "bounds": [
+        68.115,
+        75.03,
+        -15.5705,
+        68.585,
+        76.07,
+        -14.9895
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_6",
+      "rect": [
+        68.115,
+        -14.8305,
+        68.585,
+        -14.2495
+      ],
+      "bounds": [
+        68.115,
+        75.03,
+        -14.8305,
+        68.585,
+        76.07,
+        -14.2495
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_7",
+      "rect": [
+        68.115,
+        -14.0905,
+        68.585,
+        -13.5095
+      ],
+      "bounds": [
+        68.115,
+        75.03,
+        -14.0905,
+        68.585,
+        76.07,
+        -13.5095
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_8",
+      "rect": [
+        68.115,
+        -13.3505,
+        68.585,
+        -12.7695
+      ],
+      "bounds": [
+        68.115,
+        75.03,
+        -13.3505,
+        68.585,
+        76.07,
+        -12.7695
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_9",
+      "rect": [
+        68.115,
+        -12.6105,
+        68.585,
+        -12.0295
+      ],
+      "bounds": [
+        68.115,
+        75.03,
+        -12.6105,
+        68.585,
+        76.07,
+        -12.0295
+      ],
+      "rotationY": 1.5707963267948966,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_10",
+      "rect": [
+        66.9595,
+        -16.765,
+        67.5405,
+        -16.295
+      ],
+      "bounds": [
+        66.9595,
+        75.03,
+        -16.765,
+        67.5405,
+        76.07,
+        -16.295
+      ],
+      "rotationY": 3.141592653589793,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "STRATEGY_12_11",
+      "rect": [
+        66.9595,
+        -11.305,
+        67.5405,
+        -10.835
+      ],
+      "bounds": [
+        66.9595,
+        75.03,
+        -11.305,
+        67.5405,
+        76.07,
+        -10.835
+      ],
+      "rotationY": 0,
+      "seats": 1,
+      "sourceNode": 139460,
+      "reconstructionVerified": true,
+      "group": "STRATEGY_12"
+    },
+    {
+      "id": "CEO_MEETING_4_S",
+      "position": [
+        0,
+        0,
+        0.9
+      ],
+      "rotationY": 0,
+      "bounds": [
+        59.8595,
+        75.03,
+        -11.435,
+        60.4405,
+        76.07,
+        -10.965
+      ],
+      "seats": 1,
+      "group": "CEO_MEETING_4",
+      "rect": [
+        59.8595,
+        -11.435,
+        60.4405,
+        -10.965
+      ],
+      "sourceNode": 149329,
+      "reconstructionVerified": false,
+      "actualAddedChair": true
+    },
+    {
+      "id": "CEO_MEETING_4_E",
+      "position": [
+        0.9,
+        0,
+        0
+      ],
+      "rotationY": 1.5707963267948966,
+      "bounds": [
+        60.815,
+        75.03,
+        -12.3905,
+        61.285,
+        76.07,
+        -11.8095
+      ],
+      "seats": 1,
+      "group": "CEO_MEETING_4",
+      "rect": [
+        60.815,
+        -12.3905,
+        61.285,
+        -11.8095
+      ],
+      "sourceNode": 149329,
+      "reconstructionVerified": false,
+      "actualAddedChair": true
+    },
+    {
+      "id": "CEO_MEETING_4_N",
+      "position": [
+        0,
+        0,
+        -0.9
+      ],
+      "rotationY": 3.141592653589793,
+      "bounds": [
+        59.8595,
+        75.03,
+        -13.235,
+        60.4405,
+        76.07,
+        -12.765
+      ],
+      "seats": 1,
+      "group": "CEO_MEETING_4",
+      "rect": [
+        59.8595,
+        -13.235,
+        60.4405,
+        -12.765
+      ],
+      "sourceNode": 149329,
+      "reconstructionVerified": false,
+      "actualAddedChair": true
+    },
+    {
+      "id": "CEO_MEETING_4_W",
+      "position": [
+        -0.9,
+        0,
+        0
+      ],
+      "rotationY": -1.5707963267948966,
+      "bounds": [
+        59.015,
+        75.03,
+        -12.3905,
+        59.485,
+        76.07,
+        -11.8095
+      ],
+      "seats": 1,
+      "group": "CEO_MEETING_4",
+      "rect": [
+        59.015,
+        -12.3905,
+        59.485,
+        -11.8095
+      ],
+      "sourceNode": 149329,
+      "reconstructionVerified": false,
+      "actualAddedChair": true
+    }
+  ],
+  "legacyMeetingVerification": [
+    {
+      "id": "BOARDROOM_16",
+      "sourceNode": 139453,
+      "seats": 16,
+      "geometrySHA": "552f6c42b3b92735c0e49ca0be9caf54e0b8c90ab316742176a9fdad8b6d6e1f",
+      "fullGeometryMatched": true
+    },
+    {
+      "id": "STRATEGY_12",
+      "sourceNode": 139460,
+      "seats": 12,
+      "geometrySHA": "40d5aabd836651fea20cadb3d1f2415ec2026b19efdf120cfbd3880aaa5e2d1d",
+      "fullGeometryMatched": true
+    }
+  ],
+  "privateOffices": 8,
+  "fixedWorkstations": 10,
+  "meetingSeats": {
+    "board": 16,
+    "strategy": 12,
+    "ceo": 4
+  },
+  "addedScreens": 8,
+  "addedFilingCabinets": 6,
+  "photometryVerified": false,
+  "acousticsVerified": false,
+  "electricalConnected": false,
+  "fullFloorEgressVerified": false,
+  "uncovered": [
+    {
+      "tower": "A2",
+      "floor": 22,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本次仅20F优化，不增加覆盖声明"
+    },
+    {
+      "tower": "A2",
+      "floor": 23,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本次仅20F优化，不增加覆盖声明"
+    },
+    {
+      "tower": "A2",
+      "floor": 24,
+      "status": "UNASSESSED",
+      "reason": "缺完整平面数据，本次仅20F优化，不增加覆盖声明"
+    }
+  ]
+}

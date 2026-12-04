@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "source": "本聊天用户对范围问题的明确答复",
+  "answer": "允许仅4个湿区局部重排，继续达到24/24验收",
+  "scope": {
+    "floors": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "tower": "A2",
+    "room": "06",
+    "geometryReplanPermitted": true,
+    "originalResourcesRetained": true,
+    "originalMaterialsRetained": true
+  },
+  "professionalApproval": false
+}

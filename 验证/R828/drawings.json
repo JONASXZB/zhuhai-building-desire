@@ -1,0 +1,511 @@
+{
+  "version": "R8.2.8",
+  "plans": 50,
+  "drawings": 51,
+  "officeFloorsUpdated": 32,
+  "furnitureUpdates": 91,
+  "lightingGroups": 91,
+  "fixtureCount": 273,
+  "shaftStatus": "WITHDRAWN",
+  "professionalApproval": false,
+  "records": [
+    {
+      "id": "a2f1",
+      "drawing": "图纸/R828/a2f1.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f2",
+      "drawing": "图纸/R828/a2f2.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f3",
+      "drawing": "图纸/R828/a2f3.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f4",
+      "drawing": "图纸/R828/a2f4.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f5",
+      "drawing": "图纸/R828/a2f5.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f6",
+      "drawing": "图纸/R828/a2f6.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f7",
+      "drawing": "图纸/R828/a2f7.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f8",
+      "drawing": "图纸/R828/a2f8.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f9",
+      "drawing": "图纸/R828/a2f9.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f10",
+      "drawing": "图纸/R828/a2f10.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f11",
+      "drawing": "图纸/R828/a2f11.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f12",
+      "drawing": "图纸/R828/a2f12.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f13",
+      "drawing": "图纸/R828/a2f13.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f14",
+      "drawing": "图纸/R828/a2f14.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f15",
+      "drawing": "图纸/R828/a2f15.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f16",
+      "drawing": "图纸/R828/a2f16.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f17",
+      "drawing": "图纸/R828/a2f17.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f18",
+      "drawing": "图纸/R828/a2f18.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f19",
+      "drawing": "图纸/R828/a2f19.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f20",
+      "drawing": "图纸/R828/a2f20.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f21",
+      "drawing": "图纸/R828/a2f21.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f25",
+      "drawing": "图纸/R828/a2f25.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f30",
+      "drawing": "图纸/R828/a2f30.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f26",
+      "drawing": "图纸/R828/a2f26.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f27",
+      "drawing": "图纸/R828/a2f27.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f28",
+      "drawing": "图纸/R828/a2f28.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f29",
+      "drawing": "图纸/R828/a2f29.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2b2",
+      "drawing": "图纸/R828/a2b2.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2b1",
+      "drawing": "图纸/R828/a2b1.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f22",
+      "drawing": "图纸/R828/a2f22.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f23",
+      "drawing": "图纸/R828/a2f23.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a2f24",
+      "drawing": "图纸/R828/a2f24.svg",
+      "updates": 0,
+      "lightingGroups": 0,
+      "fixtureCount": 0,
+      "drawnFixturePositions": 0,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "link22",
+      "drawing": "图纸/R828/link22.svg",
+      "retainedFrom": "R8.2.7",
+      "bridgeGeometryChanged": false
+    },
+    {
+      "id": "link25",
+      "drawing": "图纸/R828/link25.svg",
+      "retainedFrom": "R8.2.7",
+      "bridgeGeometryChanged": false
+    },
+    {
+      "id": "a1f5",
+      "drawing": "图纸/R828/a1f5.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f6",
+      "drawing": "图纸/R828/a1f6.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f7",
+      "drawing": "图纸/R828/a1f7.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f8",
+      "drawing": "图纸/R828/a1f8.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f9",
+      "drawing": "图纸/R828/a1f9.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f10",
+      "drawing": "图纸/R828/a1f10.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f11",
+      "drawing": "图纸/R828/a1f11.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f12",
+      "drawing": "图纸/R828/a1f12.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f13",
+      "drawing": "图纸/R828/a1f13.svg",
+      "updates": 1,
+      "lightingGroups": 1,
+      "fixtureCount": 3,
+      "drawnFixturePositions": 3,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f14",
+      "drawing": "图纸/R828/a1f14.svg",
+      "updates": 2,
+      "lightingGroups": 2,
+      "fixtureCount": 6,
+      "drawnFixturePositions": 6,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f15",
+      "drawing": "图纸/R828/a1f15.svg",
+      "updates": 1,
+      "lightingGroups": 1,
+      "fixtureCount": 3,
+      "drawnFixturePositions": 3,
+      "routeCoverage": "DECLARED_ROUTE_SEGMENTS_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f16",
+      "drawing": "图纸/R828/a1f16.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f17",
+      "drawing": "图纸/R828/a1f17.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f18",
+      "drawing": "图纸/R828/a1f18.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f19",
+      "drawing": "图纸/R828/a1f19.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "a1f20",
+      "drawing": "图纸/R828/a1f20.svg",
+      "updates": 3,
+      "lightingGroups": 3,
+      "fixtureCount": 9,
+      "drawnFixturePositions": 9,
+      "routeCoverage": "NO_DECLARED_ROUTE_DATA_GEOMETRY_ONLY",
+      "fullBfsVerified": false
+    },
+    {
+      "id": "p0-overview",
+      "drawing": "图纸/R828/p0-overview.svg",
+      "retainedFrom": "R8.2.7",
+      "bridgeGeometryChanged": false
+    }
+  ]
+}

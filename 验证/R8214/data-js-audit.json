@@ -1,0 +1,16 @@
+{
+  "losslessEquivalence": {
+    "keysVerified": 39,
+    "origBytes": 19191319,
+    "optBytes": 8156030,
+    "reductionPct": 57.5
+  },
+  "finalPublished": {
+    "keysVerified": 39,
+    "origBytes": 19191319,
+    "optBytes": 8156030,
+    "reductionPct": 57.5,
+    "wholeSHA": "1b8282f35136753f3a3fe6718b341c229e771e41de66904bd089dccd23966c8f",
+    "a2f4Asset": "/assets/707e13bfbcdddce2d4dd43946f88a500872b26cedd8b913db45902d573f8b448.glb"
+  }
+}

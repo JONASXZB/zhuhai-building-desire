@@ -1,0 +1,5 @@
+{"phase":"ready","label":"after","ms":7723.300000011921,"calls":1337}
+{"phase":"view","id":"whole","select":{"elapsedMs":656.1999999880791,"calls":1337,"triangles":240310},"motion":{"elapsedMs":3001.199999988079,"frames":22,"fps":7.330401172893304,"p95FrameIntervalMs":149.20000004768372,"p95RenderMs":10.699999988079071,"calls":1337,"triangles":240310,"ratios":[1],"longTasks":0}}
+{"phase":"view","id":"a1whole","select":{"elapsedMs":586.3000000119209,"calls":915,"triangles":57918},"motion":{"elapsedMs":3000.400000035763,"frames":35,"fps":11.665111318351828,"p95FrameIntervalMs":91.89999997615814,"p95RenderMs":6.900000035762787,"calls":915,"triangles":57918,"ratios":[1],"longTasks":0}}
+{"phase":"view","id":"a2whole","select":{"elapsedMs":492,"calls":264,"triangles":129404},"motion":{"elapsedMs":3001.2000000476837,"frames":35,"fps":11.662001865735009,"p95FrameIntervalMs":107.29999995231628,"p95RenderMs":3.100000023841858,"calls":264,"triangles":129404,"ratios":[1],"longTasks":0}}
+{"phase":"complete","label":"after","dragMs":1040,"errors":[]}

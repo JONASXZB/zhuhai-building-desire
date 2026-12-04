@@ -1,0 +1,16 @@
+{
+  "offline": "/Users/jonas/Documents/设计/HAIXU_R8_2_6_P0实施_2026-10-13/zhuhai-building-desire/海序_R8.2.13_20F科技艺术陈设_离线3D查看器.html",
+  "sharedAssets": 257,
+  "manifestCounts": {
+    "海序_R8.2.13_20F科技艺术陈设_专项查看器.html": 57,
+    "海序_R8.2.13_20F科技艺术陈设_离线3D查看器.html": 257
+  },
+  "MiB": 198.4,
+  "requiresFolderTogether": true,
+  "externalNetworkRequired": false,
+  "assetLoading": "requested resource scripts only",
+  "decompression": "on-demand gzip to Blob",
+  "bootstrapEagerAssetScripts": 0,
+  "bootstrapEagerDecompressions": 0,
+  "runtimeReport": "window.HAIXU_OFFLINE_RUNTIME.report()"
+}

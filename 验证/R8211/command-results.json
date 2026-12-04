@@ -1,0 +1,68 @@
+{
+  "version": "R8.2.11",
+  "buildLocal": "PASS",
+  "validateLocal": {
+    "passed": true,
+    "checks": 558
+  },
+  "integrate": "PASS",
+  "draw": {
+    "passed": true,
+    "drawings": 30
+  },
+  "lint": {
+    "passed": true,
+    "files": 155
+  },
+  "pnpmTest": {
+    "passed": true,
+    "unitTests": 99,
+    "newModelChecks": 559,
+    "retainedR828Checks": 304
+  },
+  "webTests": {
+    "passed": true,
+    "checks": 31
+  },
+  "workflowTests": {
+    "passed": true,
+    "checks": 30
+  },
+  "workflowContract": "PASS",
+  "browser": {
+    "local": {
+      "passed": true,
+      "checks": 27
+    },
+    "offline": {
+      "passed": true,
+      "checks": 28
+    },
+    "runtimeErrors": 0,
+    "consoleErrors": 0,
+    "networkFailures": 0
+  },
+  "professionalApproval": false,
+  "implementationDate": "2026-10-17",
+  "finalLocalAcceptanceDate": "2026-10-21",
+  "environment": {
+    "qaRoot": "/private/tmp/haixu-r8211-qa-20261021",
+    "node": "24.19.0",
+    "workflowPython": "3.13.13",
+    "dependencies": "unchanged package-lock: three 0.180.0 / esbuild 0.25.9",
+    "browser": "Chrome / SwiftShader"
+  },
+  "validatedWholeSHA": "d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077",
+  "webBuild": {
+    "passed": true,
+    "staticModels": 311
+  },
+  "offlineBuild": {
+    "passed": true,
+    "networkBlockedBrowserPass": true
+  },
+  "publication": {
+    "sourceOfTruth": "post-publish-github.json / post-publish-ci.json / post-publish-deployment.json",
+    "notIncludedInLocalAcceptance": true
+  }
+}

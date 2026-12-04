@@ -1,0 +1,11 @@
+﻿楼层ID,候选配套ID,类型,未采用原因
+a1f10,AMENITY_5,studio,"Retained operation bay contains other triangle surfaces: 176,177,596"
+a1f13,AMENITY_0,studio,Declared route intersects new assembly: AUTHORIZED_CROSS_TOWER
+a1f13,AMENITY_5,display,"Retained operation bay contains other triangle surfaces: 244,245,620"
+a1f14,AMENITY_3,storage,"Retained operation bay contains other triangle surfaces: 272,273,634"
+a1f15,AMENITY_3,storage,"Retained operation bay contains other triangle surfaces: 309,310,635"
+a1f15,AMENITY_5,display,"Retained operation bay contains other triangle surfaces: 309,310"
+a1f15,AMENITY_12,display,"Retained operation bay contains other triangle surfaces: 303,304,630"
+a1f18,AMENITY_2,bench,Retained operation bay contains other triangle surfaces: 402
+a1f18,AMENITY_5,studio,"Retained operation bay contains other triangle surfaces: 405,406,615"
+a1f19,AMENITY_0,studio,"Retained operation bay contains other triangle surfaces: 436,437,623,625"

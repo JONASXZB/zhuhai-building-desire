@@ -1,0 +1,31 @@
+
+> zhuhai-building-desire@8.2.6 test
+> node --test scripts/test-r826.mjs scripts/test-r826-bridge.mjs && node 源文件/validate-r826.mjs
+
+R826 bridge exact aperture clipping: 6 tests passed
+✔ scripts/test-r826-bridge.mjs (67.909ms)
+✔ R826 takes precedence over frozen R824 during Vercel viewer selection (5.56425ms)
+✔ Declared relocation and child detachment preserve original resources (0.828708ms)
+✔ An undeclared relocation cannot pass the preservation gate (0.106708ms)
+✔ Declaring a node mutable does not authorize replacing its mesh or metadata (0.176125ms)
+✔ Deleting resources, changing original materials, or rewriting binary bytes is rejected (0.129917ms)
+✔ The coverage gate rejects missing conflicts and false 22–24F coverage (0.504584ms)
+✔ A residual furniture hit cannot pass even when the relocation record says pass (0.1065ms)
+✔ Geometry replay checks current world placement and catches a contained furniture mesh (0.951375ms)
+✔ A broad merged-envelope box does not fabricate a physical intersection (0.447166ms)
+✔ Freight route replay catches an obstacle even if stored route checks say clear (0.37875ms)
+✔ The wet-zone exception cannot expand to another room or intrude intoSV1 (0.136167ms)
+✔ A null serialized transform cannot masquerade as a finite composed world matrix (0.09975ms)
+✔ Current furniture labels follow relocation exactly once across repeated viewer builds (0.12575ms)
+✔ Bridge plan symbols leave both 2.64m fire openings and distinguish joints from sliding bearings (2.398041ms)
+✔ R826 first-frame guard always schedules and waits only for unfinished R826 initialization (0.368875ms)
+✔ R826 first-frame guard preserves unrelated handlers and fails closed on changed bundle anchors (3.115791ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 98.446792
+{"passed":true,"checks":881,"failed":[],"professionalApproval":false}

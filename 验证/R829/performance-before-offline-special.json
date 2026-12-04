@@ -1,0 +1,117 @@
+{
+  "version": "R8.2.9",
+  "label": "before",
+  "target": "offline-special",
+  "method": "Same local Chrome SwiftShader, 960x640, deviceScaleFactor 1; real model first frame and matching model-switch frame, existing auto rotation, and 20 pointer steps scheduled over 1000ms (slow input acknowledgement may exceed that duration). Software-rendering evidence, not a hardware FPS guarantee.",
+  "url": "file:///Users/jonas/Documents/%E8%AE%BE%E8%AE%A1/HAIXU_R8_2_6_P0%E5%AE%9E%E6%96%BD_2026-10-13/zhuhai-building-desire/%E4%B8%93%E9%A1%B9%E6%9F%A5%E7%9C%8B%E5%99%A8/%E6%B5%B7%E5%BA%8F_R8.2.8_%E5%8A%9E%E5%85%AC%E5%AE%A4%E5%86%85%E7%8E%AF%E5%A2%83_%E4%B8%93%E9%A1%B9%E6%9F%A5%E7%9C%8B%E5%99%A8.html",
+  "startup": {
+    "readyMs": 3382.5,
+    "longTasks": [
+      {
+        "start": 117.19999998807907,
+        "duration": 892
+      },
+      {
+        "start": 1821.3999999761581,
+        "duration": 1415
+      },
+      {
+        "start": 3275.2999999523163,
+        "duration": 100
+      }
+    ],
+    "hardware": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "offline": {
+      "legacyEagerAssets": 53,
+      "dataUriCharacters": 257132182
+    },
+    "apiReadyMs": 3380.5
+  },
+  "switches": [
+    {
+      "id": "a2f7",
+      "selectMs": 49,
+      "firstFrameMs": 126.29999995231628,
+      "renderMs": 77.09999996423721,
+      "drawCalls": 1210,
+      "triangles": 100836,
+      "modelNodes": 1603,
+      "visibleMeshes": 1185,
+      "sceneNodes": 1812,
+      "longTasks": [
+        {
+          "start": 3641.5,
+          "duration": 78
+        }
+      ]
+    },
+    {
+      "id": "a2f20",
+      "selectMs": 111.80000001192093,
+      "firstFrameMs": 387.80000001192093,
+      "renderMs": 5.300000011920929,
+      "drawCalls": 557,
+      "triangles": 61512,
+      "modelNodes": 718,
+      "visibleMeshes": 520,
+      "sceneNodes": 2530,
+      "longTasks": [
+        {
+          "start": 3768.2999999523163,
+          "duration": 62
+        }
+      ]
+    },
+    {
+      "id": "a1f7",
+      "selectMs": 40.299999952316284,
+      "firstFrameMs": 63.39999997615814,
+      "renderMs": 5.699999988079071,
+      "drawCalls": 1436,
+      "triangles": 101064,
+      "modelNodes": 1874,
+      "visibleMeshes": 1436,
+      "sceneNodes": 4404,
+      "longTasks": []
+    },
+    {
+      "id": "a2f7",
+      "selectMs": 1.5,
+      "firstFrameMs": 40.89999997615814,
+      "renderMs": 3.099999964237213,
+      "drawCalls": 1210,
+      "triangles": 100836,
+      "modelNodes": 1603,
+      "visibleMeshes": 1185,
+      "sceneNodes": 4404,
+      "longTasks": []
+    }
+  ],
+  "motion": {
+    "elapsedMs": 3001.699999988079,
+    "frames": 63,
+    "fps": 20.988106739597626,
+    "p50FrameIntervalMs": 46.40000003576279,
+    "p95FrameIntervalMs": 50,
+    "p95RenderMs": 2.599999964237213,
+    "pixelRatios": [
+      1
+    ],
+    "longTasks": []
+  },
+  "drag": {
+    "elapsedMs": 1037.3999999761581,
+    "frames": 20,
+    "p95FrameIntervalMs": 50.09999996423721,
+    "pixelRatios": [
+      1
+    ],
+    "longTasks": []
+  },
+  "offlineStats": {
+    "legacyEagerAssets": 53,
+    "dataUriCharacters": 257132182
+  },
+  "errors": [],
+  "measuredAt": "2026-10-16T07:30:19.612Z"
+}

@@ -1,0 +1,33 @@
+{
+  "version": "R8.2.12",
+  "date": "2026-10-24",
+  "floorId": "a2f20",
+  "method": "Temporary unauthenticated Chrome, SVG embedded inline in a local HTML page",
+  "viewport": {
+    "width": 1300,
+    "height": 1137
+  },
+  "paths": {
+    "svg": "图纸/R8212/a2f20.svg",
+    "png": "验证/R8212/drawing-a2f20.png",
+    "study": "数据/R8212/executive-study.json"
+  },
+  "sha256": {
+    "svg": "720c80841469cb106f15e6e9053a48e417b38cd2b23d7820d34eede0c1c84b75",
+    "png": "d7c390ebbd238ce042c67408ce4d0d65b96773633234df42ae3821c056662005",
+    "study": "df1ad5c42fbc89e8be51d076d68ba0c4733c78f80b98076357f6ccc73d2eabbc"
+  },
+  "reviewed": true,
+  "checks": [
+    "Whole metric furniture plan, legend and professional notes fit the canvas",
+    "CTO and reception labels use separate lines without overlap",
+    "Three movement envelopes and current strategy chair positions shown",
+    "Actual 16+12+4 meeting chairs, fixed posts 10 counted separately",
+    "Retained columns, doors, circulation and toilet reserves shown",
+    "Original and published SVG copies byte-equal"
+  ],
+  "limitations": [
+    "Concept furniture/functional-area drawing; no construction or professional certification",
+    "A2 22F, 23F and 24F full plans remain outside scope"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": "R8.2.12",
+  "floorId": "a2f20",
+  "offices": 8,
+  "fixedWorkstations": 10,
+  "meetingSeats": {
+    "BOARDROOM_16": 16,
+    "STRATEGY_12": 12,
+    "CEO_MEETING_4": 4
+  },
+  "meetingChairs": 32,
+  "addedComponents": 17,
+  "moves": 3,
+  "changes": 20,
+  "drawings": 1,
+  "professionalApproval": false,
+  "fullFloorBfsVerified": false,
+  "source": "数据/R8212/plans.json",
+  "study": "数据/R8212/executive-study.json",
+  "drawing": "图纸/R8212/a2f20.svg",
+  "url": "/drawings/R8212/a2f20.svg",
+  "preview": "预览图/R8212/a2f20-plan.svg",
+  "copies": [
+    "图纸/R8212/a2f20.svg",
+    "发布/drawings/R8212/a2f20.svg",
+    "预览图/R8212/a2f20-plan.svg",
+    "发布/previews/R8212/a2f20-plan.svg"
+  ],
+  "otherFloorDrawings": "RETAINED_UNCHANGED"
+}

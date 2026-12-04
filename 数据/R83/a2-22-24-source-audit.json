@@ -1,0 +1,193 @@
+{
+  "version": "R8.3",
+  "basisModelSHA256": "1b8282f35136753f3a3fe6718b341c229e771e41de66904bd089dccd23966c8f",
+  "sourcePlan": "数据/R8214/plans.json",
+  "sourcePlanSHA256": "fa3698339d68f7d186cab73c5962bc7940c93e481a6190685e84bc7f7aa80759",
+  "sourceCoverage": "数据/R8214/floor-coverage.json",
+  "sourceCoverageSHA256": "8479f2aae5cb1c5597e92ca0f5318a703a1f4d9c041086d79882236d0abbd69c",
+  "status": "SOURCE_INVENTORIED_APPROVED_PLANS_REQUIRED",
+  "floors": [
+    {
+      "id": "a2f22",
+      "floor": 22,
+      "elevation_m": 82.8,
+      "modelAsset": "/assets/85d3ecdde391e1f5193439cdb53814c6fa8c1cae3ed2fcef7576472eb973e2c7.glb",
+      "modelAssetSHA256": "85d3ecdde391e1f5193439cdb53814c6fa8c1cae3ed2fcef7576472eb973e2c7",
+      "modelTaggedNodes": {
+        "structure": 2,
+        "slabs": 1,
+        "core": 9,
+        "glass": 5,
+        "walls": 112,
+        "routes": 4,
+        "stairs": 6,
+        "lifts": 10,
+        "mep": 6,
+        "lighting": 11,
+        "ceiling": 3,
+        "furniture": 53,
+        "risk": 1
+      },
+      "modelCandidates": {
+        "wallMeshes": 170,
+        "doorLeafMeshes": 6,
+        "routeMeshes": 8
+      },
+      "activePlanRecords": {
+        "furnitureEnvelopes": 60,
+        "zones": 0,
+        "columns": 0,
+        "doors": 0,
+        "routes": 0
+      },
+      "activePlanArea_m2": null,
+      "activePlanUse": "完整平面未覆盖 22F",
+      "historicalDrawings": [
+        {
+          "version": "R7.3",
+          "title": "酒店扩容概念平面",
+          "file": "drawings/r73-a2-22f-plan.svg",
+          "sha256": "d74343671fd0b36608d3135d607e95b2e8d981c7faddfa75eca507503ef29784"
+        }
+      ],
+      "currentFurnitureProjection": {
+        "version": "R8.2.8",
+        "file": "drawings/R828/a2f22.svg",
+        "sha256": "94bb95237e0c11d9cc300d2e9a90a94a8a905298c01bf80098a3ababa225b4d0",
+        "alignment": "R8.2.14家具包络、轮廓与标高和本图所用R8.2.8输入一致；图上其他专业信息不可由此推定。"
+      },
+      "designPeakPopulation": null,
+      "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireEgressVerified": false,
+      "accessibilityVerified": false,
+      "reviewGap": "3D类别节点只证明现有模型含相应示意；不能还原经核对的墙门柱尺寸、房间边界、机电与疏散路线。"
+    },
+    {
+      "id": "a2f23",
+      "floor": 23,
+      "elevation_m": 86.7,
+      "modelAsset": "/assets/3496d8f20b5e35eb17cba1518df5c255d388d494161f1aaf3f7c8b50a5b45cb5.glb",
+      "modelAssetSHA256": "3496d8f20b5e35eb17cba1518df5c255d388d494161f1aaf3f7c8b50a5b45cb5",
+      "modelTaggedNodes": {
+        "structure": 1,
+        "slabs": 1,
+        "core": 9,
+        "glass": 2,
+        "walls": 107,
+        "routes": 4,
+        "stairs": 6,
+        "lifts": 10,
+        "mep": 6,
+        "lighting": 10,
+        "ceiling": 3,
+        "furniture": 38,
+        "toilets": 1
+      },
+      "modelCandidates": {
+        "wallMeshes": 223,
+        "doorLeafMeshes": 6,
+        "routeMeshes": 13
+      },
+      "activePlanRecords": {
+        "furnitureEnvelopes": 98,
+        "zones": 0,
+        "columns": 0,
+        "doors": 0,
+        "routes": 0
+      },
+      "activePlanArea_m2": null,
+      "activePlanUse": "完整平面未覆盖 23F",
+      "historicalDrawings": [
+        {
+          "version": "R7.5",
+          "title": "六间套房概念平面",
+          "file": "drawings/r75-a2-23f-plan.svg",
+          "sha256": "f2556b73e20bcc21d9276e786771409e321c3a6a3832270b9b8144d10089b353"
+        },
+        {
+          "version": "R7.3",
+          "title": "早期酒店扩容概念平面",
+          "file": "drawings/r73-a2-23f-plan.svg",
+          "sha256": "acd4b071f9557ff8174b66187a9bb1d90a1f8b475d8ad823697782d565412479"
+        }
+      ],
+      "currentFurnitureProjection": {
+        "version": "R8.2.8",
+        "file": "drawings/R828/a2f23.svg",
+        "sha256": "23d785249f2f7fbd1a2160a2700610d4181aa4c2dd9dd5491075e71a6760e97e",
+        "alignment": "R8.2.14家具包络、轮廓与标高和本图所用R8.2.8输入一致；图上其他专业信息不可由此推定。"
+      },
+      "designPeakPopulation": null,
+      "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireEgressVerified": false,
+      "accessibilityVerified": false,
+      "reviewGap": "3D类别节点只证明现有模型含相应示意；不能还原经核对的墙门柱尺寸、房间边界、机电与疏散路线。"
+    },
+    {
+      "id": "a2f24",
+      "floor": 24,
+      "elevation_m": 90.6,
+      "modelAsset": "/assets/5b53efe127fa22dd16ed41751016e2900aecdd71833101d99fe7885cc3c7ae34.glb",
+      "modelAssetSHA256": "5b53efe127fa22dd16ed41751016e2900aecdd71833101d99fe7885cc3c7ae34",
+      "modelTaggedNodes": {
+        "structure": 1,
+        "slabs": 1,
+        "core": 9,
+        "glass": 2,
+        "walls": 59,
+        "routes": 4,
+        "stairs": 6,
+        "lifts": 10,
+        "mep": 6,
+        "lighting": 11,
+        "ceiling": 3,
+        "furniture": 39,
+        "toilets": 1
+      },
+      "modelCandidates": {
+        "wallMeshes": 92,
+        "doorLeafMeshes": 6,
+        "routeMeshes": 15
+      },
+      "activePlanRecords": {
+        "furnitureEnvelopes": 56,
+        "zones": 0,
+        "columns": 0,
+        "doors": 0,
+        "routes": 0
+      },
+      "activePlanArea_m2": null,
+      "activePlanUse": "完整平面未覆盖 24F",
+      "historicalDrawings": [
+        {
+          "version": "R7.5",
+          "title": "酒店会所概念平面",
+          "file": "drawings/r75-a2-24f-plan.svg",
+          "sha256": "1faba54ae2412cf054734f0eb0eefa713866e3d87b075bb3bbdab07396367e54"
+        }
+      ],
+      "currentFurnitureProjection": {
+        "version": "R8.2.8",
+        "file": "drawings/R828/a2f24.svg",
+        "sha256": "a1a21e91436f36c30a3e13f7b3b66e1cb88f722a8ee876542980a77af5e07efe",
+        "alignment": "R8.2.14家具包络、轮廓与标高和本图所用R8.2.8输入一致；图上其他专业信息不可由此推定。"
+      },
+      "designPeakPopulation": null,
+      "sourceStatus": "MODEL_GEOMETRY_PRESENT_FULL_PLAN_UNASSESSED",
+      "planCoverage": "UNASSESSED_MISSING_FULL_PLAN",
+      "fireEgressVerified": false,
+      "accessibilityVerified": false,
+      "reviewGap": "3D类别节点只证明现有模型含相应示意；不能还原经核对的墙门柱尺寸、房间边界、机电与疏散路线。"
+    }
+  ],
+  "intakeRequirements": [
+    "逐层建筑平面：经核对的用途、面积、墙/柱/门/窗、核心筒、标高、世界坐标与版本。",
+    "逐层机电与卫生设施：竖井、排水、空调/排烟/喷淋及门洞净尺寸。",
+    "逐层运营人数与消防疏散：设计峰值人数、房间界限、出口、路线与桥廊使用条件。",
+    "逐层无障碍：从电梯和楼梯厅到主要空间及厕所的连续路线。",
+    "将获批图与现有3D节点对位，记录偏差并由相应专业复核。"
+  ],
+  "acceptance": "取得三层逐层可核对活动平面与专业审查记录后，重新测量净空、碰撞、疏散和无障碍；在此之前保持UNASSESSED。"
+}

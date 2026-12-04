@@ -1,0 +1,8 @@
+{
+  "version": "R8.2.9",
+  "observedError": "TypeError: i.updateWorldMatrix is not a function",
+  "cause": "GLTFLoader.loadAsync returns the GLTF wrapper; the new cache expected its scene root",
+  "fix": "Unwrap .scene before preparing/indexing the cached model",
+  "diagnostic": "{\"body\":{\"r827Shell\":\"true\",\"r828Shell\":\"true\",\"ready\":\"false\",\"r828Ready\":\"false\",\"r829Ready\":\"false\",\"error\":\"TypeError: i.updateWorldMatrix is not a function\"},\"loading\":\"模型加载失败，请重试\",\"api\":true,\"frames\":{\"frames\":2,\"calls\":0,\"triangles\":0,\"lines\":0,\"points\":0},\"resources\":{\"version\":\"R8.2.9\",\"manifestAssets\":53,\"requests\":1,\"loadAttempts\":1,\"scriptLoads\":1,\"cacheHits\":0,\"decompressed\":1,\"compressedBytes\":19845,\"decompressedBytes\":440352,\"errors\":0,\"inFlight\":0,\"resources\":[{\"id\":\"fed00728eb847187e5e5be903e3d1a58107a4c13a5d4ddcfc48fc75d9c1124f7\",\"url\":\"../离线资源/fed00728eb847187e5e5be903e3d1a58107a4c13a5d4ddcfc48fc75d9c1124f7.js\",\"requests\":1,\"attempts\":1,\"scriptLoads\":1,\"failures\":0,\"status\":\"ready\",\"compressedBytes\":19845,\"decompressedBytes\":440352,\"durationMs\":150.39999997615814}]}}\n{\"errors\":[]}\n",
+  "verification": "Use the final local/offline browser and specialist performance reports; this diagnostic is not a passed run"
+}

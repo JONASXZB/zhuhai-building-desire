@@ -1,0 +1,28 @@
+{
+  "version": "R8.2.12",
+  "sourceVersion": "R8.2.11",
+  "sourceWhole": "/assets/d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077.glb",
+  "sourceSHA": "d4f00663d808ac93285ffec2fd725a902f6b9923727a3946bd8132f2e75e4077",
+  "mutableNodes": [
+    59271,
+    139435,
+    139503,
+    139460,
+    111050
+  ],
+  "removedReferences": [
+    {
+      "floorId": "a2f20",
+      "oldNode": 139533,
+      "parent": 111050,
+      "name": "R824_a2f20_CEO_MEETING_4",
+      "reason": "原资源保留；解除仅有桌体的旧四席会议组引用，以有四把实际椅子的新组替代"
+    }
+  ],
+  "changedFloors": [
+    "a2f20"
+  ],
+  "originalBinaryPreserved": true,
+  "professionalApproval": false,
+  "note": "概念家具、设备与使用空间表达；待建筑、结构、消防、电梯、电气及室内专业确认；未计算照度、眩光、声学或配电，不构成工程或规范合规结论"
+}

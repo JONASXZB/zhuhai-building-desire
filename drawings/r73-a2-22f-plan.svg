@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="830" viewBox="0 0 840 830">
+<rect width="840" height="830" fill="#f5f4ec"/>
+<text x="50" y="40" fill="#254e49" font-size="25">海序 R7.3｜A2 22F 扩容平面</text>
+<text x="50" y="69" fill="#526460" font-size="15">北向上 · 米制坐标 · 建筑面积 1279.00㎡ · 标高 +82.80m</text>
+<polygon points="110.00,140.00 575.00,140.00 650.00,215.00 650.00,635.00 605.00,680.00 110.00,680.00" fill="#e1eae5" stroke="#24544d" stroke-width="3"/>
+<polygon points="110.00,200.00 455.00,200.00 530.00,275.00 530.00,605.00 485.00,650.00 110.00,650.00" fill="none" stroke="#9a8f78" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="230" y="260" width="300" height="300" fill="#f4efdf" stroke="#7e9290"/>
+<rect x="260" y="290" width="240" height="240" fill="#b6ccc5" stroke="#7e9290"/>
+<rect x="263.375" y="293.375" width="105.0" height="74.62500000000001" fill="#e9ebe6" stroke="#7e9290"/>
+<rect x="391.6250000000001" y="293.375" width="105.0" height="74.62500000000001" fill="#e9ebe6" stroke="#7e9290"/>
+<rect x="273.87499999999994" y="481.25" width="38.250000000000064" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="317.37499999999994" y="481.25" width="38.250000000000064" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="360.8749999999999" y="481.25" width="38.25000000000017" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="404.375" y="481.25" width="38.24999999999996" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="447.8749999999999" y="481.25" width="38.25000000000017" height="44.25" fill="#f4f5f0" stroke="#7e9290"/>
+<rect x="264.49999999999994" y="395.75" width="62.250000000000085" height="34.5" fill="#c1d7d8" stroke="#7e9290"/>
+<rect x="329.75" y="395.75" width="62.24999999999998" height="34.5" fill="#c1d7d8" stroke="#7e9290"/>
+<rect x="395" y="395.75" width="36.75000000000004" height="34.5" fill="#c1d7d8" stroke="#7e9290"/>
+<rect x="447.5" y="395.75" width="48.00000000000004" height="34.5" fill="#d9c9a8" stroke="#7e9290"/>
+<text x="380" y="350" text-anchor="middle" fill="#254e49" font-size="14">16×16m 核心筒 / CORE</text>
+<text x="380" y="455" text-anchor="middle" fill="#254e49" font-size="13">五梯候梯厅 / FIVE LIFTS</text>
+<polygon points="112.25,142.25 290.00,142.25 290.00,259.25 229.25,259.25 229.25,314.75 112.25,314.75" fill="#e4d5ba" fill-opacity=".65" stroke="#af925c" stroke-width="1.3"/>
+<line x1="229.25000000000006" y1="299.75" x2="229.25000000000006" y2="314.0" stroke="#f5f4ec" stroke-width="5"/>
+<rect x="174.9137931034483" y="183.08552631578948" width="30" height="32.25" fill="#f5f1e8" stroke="#8c7864" transform="rotate(-90.0 189.9137931034483 199.21052631578948)"/>
+<rect x="172.76724137931035" y="261.5" width="52.448275862068954" height="34.500000000000014" fill="#bacfd0" stroke="#7e9290"/>
+<text x="189.9137931034483" y="234.21052631578948" text-anchor="middle" fill="#334e49" font-size="11">A2-2201 · 121.3㎡</text>
+<polygon points="290.00,142.25 485.00,142.25 485.00,259.25 290.00,259.25" fill="#e4d5ba" fill-opacity=".65" stroke="#af925c" stroke-width="1.3"/>
+<line x1="390.50000000000006" y1="259.25" x2="405.50000000000006" y2="259.25" stroke="#f5f4ec" stroke-width="5"/>
+<rect x="320" y="183.08552631578948" width="30" height="32.25" fill="#f5f1e8" stroke="#8c7864" transform="rotate(-90.0 335 199.21052631578948)"/>
+<rect x="426.4999999999999" y="149.9473684210526" width="54.750000000000085" height="101.60526315789474" fill="#bacfd0" stroke="#7e9290"/>
+<text x="335" y="234.21052631578948" text-anchor="middle" fill="#334e49" font-size="11">A2-2202 · 101.4㎡</text>
+<polygon points="112.25,355.25 229.25,355.25 229.25,445.25 112.25,445.25" fill="#e4d5ba" fill-opacity=".65" stroke="#af925c" stroke-width="1.3"/>
+<line x1="229.25000000000006" y1="417.5" x2="229.25000000000006" y2="432.5" stroke="#f5f4ec" stroke-width="5"/>
+<rect x="146.6724137931035" y="400.625" width="30" height="32.25" fill="#f5f1e8" stroke="#8c7864" transform="rotate(0.0 161.6724137931035 416.75)"/>
+<rect x="176.8017241379311" y="357.5" width="48.4137931034482" height="35.25" fill="#bacfd0" stroke="#7e9290"/>
+<text x="161.6724137931035" y="451.75" text-anchor="middle" fill="#334e49" font-size="11">A2-2203 · 46.8㎡</text>
+<polygon points="112.25,445.25 229.25,445.25 229.25,558.50 112.25,558.50" fill="#e4d5ba" fill-opacity=".65" stroke="#af925c" stroke-width="1.3"/>
+<line x1="229.25000000000006" y1="535.25" x2="229.25000000000006" y2="550.25" stroke="#f5f4ec" stroke-width="5"/>
+<rect x="134.56896551724142" y="490.625" width="30" height="32.25" fill="#f5f1e8" stroke="#8c7864" transform="rotate(-90.0 149.56896551724142 506.75)"/>
+<rect x="174.7844827586207" y="447.5" width="50.43103448275858" height="47.25000000000001" fill="#bacfd0" stroke="#7e9290"/>
+<text x="149.56896551724142" y="541.75" text-anchor="middle" fill="#334e49" font-size="11">A2-2204 · 58.9㎡</text>
+<polygon points="112.25,561.50 269.00,561.50 269.00,677.75 112.25,677.75" fill="#e4d5ba" fill-opacity=".65" stroke="#af925c" stroke-width="1.3"/>
+<line x1="241.99999999999994" y1="561.5" x2="256.99999999999994" y2="561.5" stroke="#f5f4ec" stroke-width="5"/>
+<rect x="154.74137931034488" y="627.125" width="30" height="32.25" fill="#f5f1e8" stroke="#8c7864" transform="rotate(-180.0 169.74137931034488 643.25)"/>
+<rect x="116.28448275862073" y="565.5434782608695" width="55.47413793103452" height="48.52173913043477" fill="#bacfd0" stroke="#7e9290"/>
+<text x="169.74137931034488" y="678.25" text-anchor="middle" fill="#334e49" font-size="11">A2-2205 · 81.0㎡</text>
+<polygon points="269.00,561.50 401.00,561.50 401.00,677.75 269.00,677.75" fill="#e4d5ba" fill-opacity=".65" stroke="#af925c" stroke-width="1.3"/>
+<line x1="290" y1="561.5" x2="305" y2="561.5" stroke="#f5f4ec" stroke-width="5"/>
+<rect x="320" y="626.2445652173913" width="30" height="32.25" fill="#f5f1e8" stroke="#8c7864" transform="rotate(-180.0 335 642.3695652173913)"/>
+<rect x="356.0" y="565.5434782608695" width="41.25000000000011" height="48.52173913043477" fill="#bacfd0" stroke="#7e9290"/>
+<text x="335" y="677.3695652173913" text-anchor="middle" fill="#334e49" font-size="11">A2-2206 · 68.2㎡</text>
+<polygon points="647.75,561.50 647.75,632.75 602.75,677.75 401.00,677.75 401.00,561.50" fill="#e4d5ba" fill-opacity=".65" stroke="#af925c" stroke-width="1.3"/>
+<line x1="455" y1="561.5" x2="470" y2="561.5" stroke="#f5f4ec" stroke-width="5"/>
+<rect x="489.49999999999994" y="624.2228260869565" width="30" height="32.25" fill="#f5f1e8" stroke="#8c7864" transform="rotate(-180.0 504.49999999999994 640.3478260869565)"/>
+<rect x="403.24999999999994" y="565.5434782608695" width="43.500000000000085" height="48.52173913043477" fill="#bacfd0" stroke="#7e9290"/>
+<text x="504.49999999999994" y="675.3478260869565" text-anchor="middle" fill="#334e49" font-size="11">A2-2207 · 123.0㎡</text>
+<rect x="123.125" y="226.625" width="6.750000000000043" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="123.125" y="286.625" width="6.750000000000043" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="123.125" y="406.625" width="6.750000000000043" height="6.75" fill="#526460" stroke="#7e9290"/>
+<rect x="123.125" y="526.625" width="6.750000000000043" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="123.125" y="616.625" width="6.750000000000043" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="211.62499999999997" y="150.12499999999994" width="6.750000000000043" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="331.625" y="150.12499999999994" width="6.750000000000043" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="511.6250000000001" y="150.12499999999994" width="6.7499999999998295" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="630.1250000000002" y="286.625" width="6.7499999999998295" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="630.1250000000002" y="406.625" width="6.7499999999998295" height="6.75" fill="#526460" stroke="#7e9290"/>
+<rect x="630.1250000000002" y="526.625" width="6.7499999999998295" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="630.1250000000002" y="586.625" width="6.7499999999998295" height="6.749999999999989" fill="#526460" stroke="#7e9290"/>
+<rect x="511.6250000000001" y="663.125" width="6.7499999999998295" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="331.625" y="663.125" width="6.750000000000043" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<rect x="211.62499999999997" y="663.125" width="6.750000000000043" height="6.750000000000043" fill="#526460" stroke="#7e9290"/>
+<path d="M745 155V105l-8 13m8-13 8 13" fill="none" stroke="#254e49" stroke-width="2"/>
+<text x="741" y="94" fill="#254e49" font-size="15">N</text>
+<line x1="80" y1="737" x2="230" y2="737" stroke="#254e49" stroke-width="3"/>
+<text x="80" y="760" fill="#254e49" font-size="13">0　　　　　　10m</text>
+<text x="50" y="794" fill="#526460" font-size="12">虚线：R7.2原轮廓。核心筒东移2m；净使用面积须扣墙、柱和竖井。概念支承未经专业计算。</text>
+</svg>

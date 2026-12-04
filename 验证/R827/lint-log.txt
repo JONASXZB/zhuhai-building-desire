@@ -1,0 +1,5 @@
+
+> zhuhai-building-desire@8.2.7 lint
+> node 源文件/check-delivery.mjs --syntax-only
+
+{"syntaxPassed":true,"files":115}

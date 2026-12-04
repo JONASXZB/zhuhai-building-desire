@@ -1,0 +1,1002 @@
+{
+  "id": "a2f24",
+  "viewId": "a2f24",
+  "tower": "A2",
+  "floor": 24,
+  "elevation": 90.6,
+  "rootName": "A2_24F",
+  "version": "R8.2.6",
+  "name": [
+    "仅井道概念位置 / 完整平面未覆盖",
+    "shaft envelope only / no full floor plan"
+  ],
+  "polygon": [
+    [
+      46,
+      -18
+    ],
+    [
+      77,
+      -18
+    ],
+    [
+      82,
+      -13
+    ],
+    [
+      82,
+      15
+    ],
+    [
+      79,
+      18
+    ],
+    [
+      46,
+      18
+    ]
+  ],
+  "zones": [],
+  "items": [
+    {
+      "id": "LIB-SOFA-49.5",
+      "zone": "LIBRARY",
+      "rect": [
+        48.35,
+        -14.525,
+        50.65,
+        -13.675
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 65764,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "LIB-TABLE-49.5",
+      "zone": "LIBRARY",
+      "rect": [
+        49.075,
+        -13.225,
+        49.925,
+        -12.775
+      ],
+      "y": [
+        0,
+        0.415
+      ],
+      "sourceNode": 65770,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "LIB-CHAIR-49.5",
+      "zone": "LIBRARY",
+      "rect": [
+        51.0075,
+        -14.355,
+        51.5925,
+        -13.86
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 65773,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "LIB-SOFA-56.8",
+      "zone": "LIBRARY",
+      "rect": [
+        55.65,
+        -14.525,
+        57.95,
+        -13.675
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 65784,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "LIB-TABLE-56.8",
+      "zone": "LIBRARY",
+      "rect": [
+        56.375,
+        -13.225,
+        57.225,
+        -12.775
+      ],
+      "y": [
+        0,
+        0.415
+      ],
+      "sourceNode": 65790,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "LIB-CHAIR-56.8",
+      "zone": "LIBRARY",
+      "rect": [
+        58.3075,
+        -14.355,
+        58.8925,
+        -13.86
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 65793,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "LIB-BOOKS-49.5",
+      "zone": "LIBRARY",
+      "rect": [
+        48.2925,
+        -17.525,
+        50.7075,
+        -17.075
+      ],
+      "y": [
+        0,
+        2.2025
+      ],
+      "sourceNode": 65804,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "LIB-BOOKS-56.8",
+      "zone": "LIBRARY",
+      "rect": [
+        55.5925,
+        -17.525,
+        58.0075,
+        -17.075
+      ],
+      "y": [
+        0,
+        2.2025
+      ],
+      "sourceNode": 65881,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE",
+      "zone": "DINING",
+      "rect": [
+        70.68,
+        -15.02,
+        73.32,
+        -12.38
+      ],
+      "y": [
+        0.015,
+        0.785
+      ],
+      "sourceNode": 65958,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat0",
+      "zone": "DINING",
+      "rect": [
+        71.7075,
+        -11.99,
+        72.2925,
+        -11.495
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 65961,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat1",
+      "zone": "DINING",
+      "rect": [
+        72.63849,
+        -12.3441,
+        73.33831,
+        -11.67041
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 65972,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat2",
+      "zone": "DINING",
+      "rect": [
+        73.3559,
+        -13.06151,
+        74.02959,
+        -12.36169
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 65983,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat3",
+      "zone": "DINING",
+      "rect": [
+        73.71,
+        -13.9925,
+        74.205,
+        -13.4075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 65994,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat4",
+      "zone": "DINING",
+      "rect": [
+        73.3559,
+        -15.03831,
+        74.02959,
+        -14.33849
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66005,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat5",
+      "zone": "DINING",
+      "rect": [
+        72.63849,
+        -15.72959,
+        73.33831,
+        -15.0559
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66016,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat6",
+      "zone": "DINING",
+      "rect": [
+        71.7075,
+        -15.905,
+        72.2925,
+        -15.41
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66027,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat7",
+      "zone": "DINING",
+      "rect": [
+        70.66169,
+        -15.72959,
+        71.36151,
+        -15.0559
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66038,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat8",
+      "zone": "DINING",
+      "rect": [
+        69.97041,
+        -15.03831,
+        70.6441,
+        -14.33849
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66049,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat9",
+      "zone": "DINING",
+      "rect": [
+        69.795,
+        -13.9925,
+        70.29,
+        -13.4075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66060,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat10",
+      "zone": "DINING",
+      "rect": [
+        69.97041,
+        -13.06151,
+        70.6441,
+        -12.36169
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66071,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TABLE-seat11",
+      "zone": "DINING",
+      "rect": [
+        70.66169,
+        -12.3441,
+        71.36151,
+        -11.67041
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66082,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "DINING-TEA",
+      "zone": "DINING",
+      "rect": [
+        63.93,
+        -16.73,
+        66.07,
+        -16.07
+      ],
+      "y": [
+        0,
+        1.22
+      ],
+      "sourceNode": 66093,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SALON1-SOFA",
+      "zone": "SALON",
+      "rect": [
+        48.975,
+        -1.7,
+        49.825,
+        0.7
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 66107,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SALON1-CHAIR1",
+      "zone": "SALON",
+      "rect": [
+        51.46,
+        -1.7925,
+        51.955,
+        -1.2075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66113,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SALON1-CHAIR2",
+      "zone": "SALON",
+      "rect": [
+        51.46,
+        0.2075,
+        51.955,
+        0.7925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66124,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SALON1-TABLE",
+      "zone": "SALON",
+      "rect": [
+        50.475,
+        -1.05,
+        51.125,
+        0.05
+      ],
+      "y": [
+        0,
+        0.435
+      ],
+      "sourceNode": 66135,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SALON2-SOFA",
+      "zone": "SALON",
+      "rect": [
+        48.975,
+        5.2,
+        49.825,
+        7.6
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 66138,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SALON2-CHAIR1",
+      "zone": "SALON",
+      "rect": [
+        51.46,
+        5.1075,
+        51.955,
+        5.6925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66144,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SALON2-CHAIR2",
+      "zone": "SALON",
+      "rect": [
+        51.46,
+        7.1075,
+        51.955,
+        7.6925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66155,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SALON2-TABLE",
+      "zone": "SALON",
+      "rect": [
+        50.475,
+        5.85,
+        51.125,
+        6.95
+      ],
+      "y": [
+        0,
+        0.435
+      ],
+      "sourceNode": 66166,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-SOFA-49.8",
+      "zone": "LOUNGE",
+      "rect": [
+        48.45,
+        14.575,
+        51.15,
+        15.425
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 66169,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-CHAIR-49.8",
+      "zone": "LOUNGE",
+      "rect": [
+        47.8575,
+        12.445,
+        48.4425,
+        12.94
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66175,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-TABLE-49.8",
+      "zone": "LOUNGE",
+      "rect": [
+        49.3,
+        13.55,
+        50.3,
+        14.05
+      ],
+      "y": [
+        0,
+        0.435
+      ],
+      "sourceNode": 66186,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-SOFA-57.8",
+      "zone": "LOUNGE",
+      "rect": [
+        56.45,
+        14.575,
+        59.15,
+        15.425
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 66189,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-CHAIR-57.8",
+      "zone": "LOUNGE",
+      "rect": [
+        55.8575,
+        12.445,
+        56.4425,
+        12.94
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66195,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-TABLE-57.8",
+      "zone": "LOUNGE",
+      "rect": [
+        57.3,
+        13.55,
+        58.3,
+        14.05
+      ],
+      "y": [
+        0,
+        0.435
+      ],
+      "sourceNode": 66206,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "Art-62-15.1",
+      "zone": "PUBLIC",
+      "rect": [
+        61.47661,
+        14.68,
+        62.64955,
+        15.52
+      ],
+      "y": [
+        0.005,
+        1.76841
+      ],
+      "sourceNode": 66209,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-BAR",
+      "zone": "BAR",
+      "rect": [
+        68.85,
+        11.966,
+        76.55,
+        12.825
+      ],
+      "y": [
+        0,
+        1.08
+      ],
+      "sourceNode": 66212,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-BACKBAR",
+      "zone": "BAR",
+      "rect": [
+        69.08,
+        15.37,
+        76.32,
+        16.03
+      ],
+      "y": [
+        0,
+        1.22
+      ],
+      "sourceNode": 66250,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-COFFEE",
+      "zone": "BAR",
+      "rect": [
+        73.335,
+        15.425,
+        74.975,
+        16.19
+      ],
+      "y": [
+        0.945,
+        1.595
+      ],
+      "sourceNode": 66256,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "BAR-SEAT0",
+      "zone": "BAR",
+      "rect": [
+        69.5075,
+        10.845,
+        70.0925,
+        11.34
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66269,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "BAR-SEAT1",
+      "zone": "BAR",
+      "rect": [
+        70.7575,
+        10.845,
+        71.3425,
+        11.34
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66280,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "BAR-SEAT2",
+      "zone": "BAR",
+      "rect": [
+        72.0075,
+        10.845,
+        72.5925,
+        11.34
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66291,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "BAR-SEAT3",
+      "zone": "BAR",
+      "rect": [
+        73.2575,
+        10.845,
+        73.8425,
+        11.34
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66302,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "BAR-SEAT4",
+      "zone": "BAR",
+      "rect": [
+        74.5075,
+        10.845,
+        75.0925,
+        11.34
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66313,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-SOFA-6.3",
+      "zone": "QUIET",
+      "rect": [
+        77.875,
+        -7.5,
+        78.725,
+        -5.1
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 66351,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-CHAIR-6.3",
+      "zone": "QUIET",
+      "rect": [
+        76.06,
+        -7.3925,
+        76.555,
+        -6.8075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66357,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-TABLE-6.3",
+      "zone": "QUIET",
+      "rect": [
+        76.65,
+        -6.8,
+        77.35,
+        -5.8
+      ],
+      "y": [
+        0,
+        0.435
+      ],
+      "sourceNode": 66368,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-SOFA0",
+      "zone": "QUIET",
+      "rect": [
+        77.875,
+        -1.2,
+        78.725,
+        1.2
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 66371,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-CHAIR0",
+      "zone": "QUIET",
+      "rect": [
+        76.06,
+        -1.0925,
+        76.555,
+        -0.5075
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66377,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-TABLE0",
+      "zone": "QUIET",
+      "rect": [
+        76.65,
+        -0.5,
+        77.35,
+        0.5
+      ],
+      "y": [
+        0,
+        0.435
+      ],
+      "sourceNode": 66388,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-SOFA6",
+      "zone": "QUIET",
+      "rect": [
+        77.875,
+        4.8,
+        78.725,
+        7.2
+      ],
+      "y": [
+        0.1,
+        1.02
+      ],
+      "sourceNode": 66391,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-CHAIR6",
+      "zone": "QUIET",
+      "rect": [
+        76.06,
+        4.9075,
+        76.555,
+        5.4925
+      ],
+      "y": [
+        0,
+        1.2
+      ],
+      "sourceNode": 66397,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "QUIET-TABLE6",
+      "zone": "QUIET",
+      "rect": [
+        76.65,
+        5.5,
+        77.35,
+        6.5
+      ],
+      "y": [
+        0,
+        0.435
+      ],
+      "sourceNode": 66408,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "SERVICE-PANTRY",
+      "zone": "SERVICE",
+      "rect": [
+        47.88,
+        -9.23,
+        51.12,
+        -8.57
+      ],
+      "y": [
+        0,
+        1.22
+      ],
+      "sourceNode": 66411,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    },
+    {
+      "id": "CLUB-CLEAN-STORE",
+      "zone": "SERVICE",
+      "rect": [
+        51,
+        -7.6045,
+        52.6,
+        -7.025
+      ],
+      "y": [
+        0,
+        2.2
+      ],
+      "sourceNode": 66417,
+      "dimensionBasis": "R826 actual current geometry; resources and materials retained"
+    }
+  ],
+  "columns": [],
+  "doors": [],
+  "routes": [],
+  "p0": {
+    "shaft": "SV1",
+    "status": "UNASSESSED",
+    "note": "待结构/消防/电梯专业确认",
+    "landing": {
+      "id": "a2f24",
+      "level": "24F",
+      "floor": 24,
+      "elevation": 90.6,
+      "rootName": "A2_24F",
+      "covered": false,
+      "status": "UNASSESSED",
+      "door": {
+        "face": "SOUTH",
+        "from": [
+          69.8,
+          -13
+        ],
+        "to": [
+          71.2,
+          -13
+        ],
+        "width": 1.4,
+        "height": 2.4,
+        "clearHeightVendorConfirmed": false
+      },
+      "landingProbe": {
+        "rect": [
+          69.8,
+          -13,
+          71.2,
+          -11.8
+        ],
+        "y": [
+          90.72,
+          93.11999999999999
+        ]
+      },
+      "note": "待结构/消防/电梯专业确认",
+      "node": 141852,
+      "landingHits": null,
+      "clearance": "UNASSESSED"
+    }
+  },
+  "note": "缺完整平面数据；SV1 冲突消解未覆盖。待结构/消防/电梯专业确认",
+  "floorRoot": 59803,
+  "p0Routes": [],
+  "focusViews": {
+    "SV1": {
+      "position": [
+        76,
+        98.6,
+        -9
+      ],
+      "target": [
+        70.5,
+        92.1,
+        -14.5
+      ]
+    }
+  }
+}

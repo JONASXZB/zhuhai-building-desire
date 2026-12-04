@@ -1,0 +1,80 @@
+[
+  {
+    "id": "FOOD_CLEAN",
+    "origin": "地下收货/验收",
+    "staging": "冷藏干货储存",
+    "destination": "2F厨房/4F备餐",
+    "carrier": "洁净密闭周转车",
+    "requiredCheck": "食品供应与温控、受控客货交叉、井道前室",
+    "selectedLift": null,
+    "verifiedWorldRoute": null,
+    "status": "BLOCKED_SERVICE_TRANSPORT_NOT_SELECTED",
+    "shaftSV1": "WITHDRAWN",
+    "approval": false
+  },
+  {
+    "id": "CROCKERY_DIRTY",
+    "origin": "2F/4F回收点",
+    "staging": "脏餐具暂存",
+    "destination": "洗消/垃圾外运",
+    "carrier": "污物密闭车",
+    "requiredCheck": "不得与洁净出餐同批运输；核对回收门外共享空间",
+    "selectedLift": null,
+    "verifiedWorldRoute": null,
+    "status": "BLOCKED_SERVICE_TRANSPORT_NOT_SELECTED",
+    "shaftSV1": "WITHDRAWN",
+    "approval": false
+  },
+  {
+    "id": "LINEN_CLEAN",
+    "origin": "地下布草接收",
+    "staging": "洁净布草储存",
+    "destination": "26—29F工作间",
+    "carrier": "洁净布草车",
+    "requiredCheck": "酒店服务梯/替代方案、每层工作间与门宽",
+    "selectedLift": null,
+    "verifiedWorldRoute": null,
+    "status": "BLOCKED_SERVICE_TRANSPORT_NOT_SELECTED",
+    "shaftSV1": "WITHDRAWN",
+    "approval": false
+  },
+  {
+    "id": "LINEN_DIRTY",
+    "origin": "26—29F回收",
+    "staging": "污布草暂存",
+    "destination": "地下外运",
+    "carrier": "污布草密闭车",
+    "requiredCheck": "与洁净布草分车分时、清消与暂存",
+    "selectedLift": null,
+    "verifiedWorldRoute": null,
+    "status": "BLOCKED_SERVICE_TRANSPORT_NOT_SELECTED",
+    "shaftSV1": "WITHDRAWN",
+    "approval": false
+  },
+  {
+    "id": "WASTE",
+    "origin": "厨房/客房分类收集",
+    "staging": "各层密闭暂存",
+    "destination": "地下垃圾交接",
+    "carrier": "垃圾密闭车",
+    "requiredCheck": "异味排风、消防分隔、外运时段",
+    "selectedLift": null,
+    "verifiedWorldRoute": null,
+    "status": "BLOCKED_SERVICE_TRANSPORT_NOT_SELECTED",
+    "shaftSV1": "WITHDRAWN",
+    "approval": false
+  },
+  {
+    "id": "EQUIPMENT",
+    "origin": "地下收货",
+    "staging": "设备暂存",
+    "destination": "办公/硬件实验室",
+    "carrier": "设备搬运车",
+    "requiredCheck": "最大包装尺寸/重量、转弯、门净宽和楼板荷载",
+    "selectedLift": null,
+    "verifiedWorldRoute": null,
+    "status": "BLOCKED_SERVICE_TRANSPORT_NOT_SELECTED",
+    "shaftSV1": "WITHDRAWN",
+    "approval": false
+  }
+]

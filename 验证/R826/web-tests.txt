@@ -1,0 +1,25 @@
+
+> zhuhai-building-desire@8.2.6 test:web
+> node --test scripts/test-web.mjs scripts/test-browser-profile.mjs
+
+✔ CI never generates preview screenshots, even in local-server mode (1.037083ms)
+✔ Local visual review keeps existing preview dimensions (0.085917ms)
+✔ Offline and online checks never generate local preview batches (0.078042ms)
+✔ A false CI flag does not change local rendering (0.058917ms)
+✔ fresh clone restores only two existing viewer input models (10.863583ms)
+✔ preflight checks binary integrity while final validation rejects stale viewer references (2.879416ms)
+✔ changed local input is preserved (2.97125ms)
+✔ new floor metadata takes precedence over frozen release history (3.37575ms)
+✔ missing browser model reference rejects deployment (1.941708ms)
+✔ corrupt hash rejects deployment (1.684958ms)
+✔ R8 viewer inputs restore both sample floors without changing R79 (3.029125ms)
+✔ R81 restores frozen R80 only and protects edited inputs (3.0855ms)
+✔ R82 viewer never restores its patched whole model under the frozen R81 filename (3.186166ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 99.807834
